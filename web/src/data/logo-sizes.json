@@ -410,5 +410,53 @@
   "amazon-web-services": {
     "tile": "/logos/tile/amazon-web-services.png",
     "full": "/logos/full/amazon-web-services.png"
+  },
+  "whizlabs": {
+    "tile": "/logos/tile/whizlabs.png",
+    "full": "/logos/full/whizlabs.png"
+  },
+  "ai-certs": {
+    "tile": "/logos/tile/ai-certs.png",
+    "full": "/logos/full/ai-certs.png"
+  },
+  "insead": {
+    "tile": "/logos/tile/insead.png",
+    "full": "/logos/full/insead.png"
+  },
+  "epic-games": {
+    "tile": "/logos/tile/epic-games.png",
+    "full": "/logos/full/epic-games.png"
+  },
+  "hugging-face": {
+    "tile": "/logos/tile/hugging-face.jpg",
+    "full": "/logos/full/hugging-face.jpg"
+  },
+  "simplilearn": {
+    "tile": "/logos/tile/simplilearn.png",
+    "full": "/logos/full/simplilearn.png"
+  },
+  "goodwill-industries-international": {
+    "tile": "/logos/tile/goodwill-industries-international.png",
+    "full": "/logos/full/goodwill-industries-international.png"
+  },
+  "aapc": {
+    "tile": "/logos/tile/aapc.jpg",
+    "full": "/logos/full/aapc.jpg"
+  },
+  "niel-asher-education": {
+    "tile": "/logos/tile/niel-asher-education.jpg",
+    "full": "/logos/full/niel-asher-education.jpg"
+  },
+  "kotter": {
+    "tile": "/logos/tile/kotter.jpg",
+    "full": "/logos/full/kotter.jpg"
+  },
+  "dell": {
+    "tile": "/logos/tile/dell.jpg",
+    "full": "/logos/full/dell.jpg"
+  },
+  "essec-business-school": {
+    "tile": "/logos/tile/essec-business-school.png",
+    "full": "/logos/full/essec-business-school.png"
   }
 }
