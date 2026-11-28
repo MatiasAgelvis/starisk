@@ -21,6 +21,41 @@
       "5": 229
     }
   },
+  "professional-certificates/aws-developer": {
+    "key": "professional-certificates/aws-developer",
+    "type": "professional-certificate",
+    "title": "AWS Developer",
+    "url": "https://www.coursera.org/professional-certificates/aws-developer",
+    "courses": [
+      "learn/aws-developer-introduction-to-aws-developer-learning-plan",
+      "learn/aws-developer-introduction-to-being-an-aws-developer",
+      "learn/aws-developer-building-your-first-serverless-api",
+      "learn/aws-developer-adding-data-to-your-api",
+      "learn/aws-developer-testing-and-error-handling",
+      "learn/aws-developer-scaling-with-data-storage",
+      "learn/aws-developer-advanced-lambda-patterns-for-optimization-and-resilience",
+      "learn/aws-developer-adding-asynchronous-processing",
+      "learn/aws-developer-real-time-data-streaming",
+      "learn/aws-developer-containerized-applications",
+      "learn/aws-developer-building-apis-on-amazon-ec2",
+      "learn/aws-developer-integration-and-advanced-testing",
+      "learn/aws-developer-user-authentication-and-authorization",
+      "learn/aws-developer-securing-data-and-secrets",
+      "learn/aws-developer-infrastructure-as-code",
+      "learn/aws-developer-ci-cd-automation",
+      "learn/aws-developer-monitoring-and-observability",
+      "learn/aws-developer-performance-optimization"
+    ],
+    "provider": "Amazon Web Services",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "professional-certificates/aws-generative-ai-developers": {
     "key": "professional-certificates/aws-generative-ai-developers",
     "type": "professional-certificate",
@@ -174,6 +209,29 @@
       "5": 12
     }
   },
+  "professional-certificates/dell-technologies-technical-customer-support-specialist": {
+    "key": "professional-certificates/dell-technologies-technical-customer-support-specialist",
+    "type": "professional-certificate",
+    "title": "Dell Technologies Technical Customer Support Specialist",
+    "url": "https://www.coursera.org/professional-certificates/dell-technologies-technical-customer-support-specialist",
+    "courses": [
+      "learn/dell-tech-support-career-intro",
+      "learn/dell-hardware-tech-support",
+      "learn/dell-technical-support-for-software",
+      "learn/dell-technical-support-for-networking-and-security",
+      "learn/dell-customer-service-for-tech-support-specialists"
+    ],
+    "provider": "Dell",
+    "coursera": 4.5,
+    "ratings_total": 100,
+    "rating_counts": {
+      "1": 3,
+      "2": 4,
+      "3": 2,
+      "4": 5,
+      "5": 86
+    }
+  },
   "professional-certificates/epic-games-game-design-professional-certificate": {
     "key": "professional-certificates/epic-games-game-design-professional-certificate",
     "type": "professional-certificate",
@@ -269,6 +327,31 @@
       "3": 20,
       "4": 88,
       "5": 460
+    }
+  },
+  "professional-certificates/google-advanced-data-analytics": {
+    "key": "professional-certificates/google-advanced-data-analytics",
+    "type": "professional-certificate",
+    "title": "Google Advanced Data Analytics",
+    "url": "https://www.coursera.org/professional-certificates/google-advanced-data-analytics",
+    "courses": [
+      "learn/foundations-of-data-science",
+      "learn/go-beyond-the-numbers-translate-data-into-insight",
+      "learn/the-power-of-statistics",
+      "learn/regression-analysis-simplify-complex-data-relationships",
+      "learn/the-nuts-and-bolts-of-machine-learning",
+      "learn/google-advanced-data-analytics-capstone",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 15225,
+    "rating_counts": {
+      "1": 186,
+      "2": 123,
+      "3": 352,
+      "4": 1759,
+      "5": 12805
     }
   },
   "professional-certificates/google-cloud-data-analytics-certificate": {
@@ -515,6 +598,39 @@
       "5": 8
     }
   },
+  "professional-certificates/ibm-full-stack-cloud-developer": {
+    "key": "professional-certificates/ibm-full-stack-cloud-developer",
+    "type": "professional-certificate",
+    "title": "IBM Full Stack Software Developer",
+    "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
+    "courses": [
+      "learn/introduction-to-software-engineering",
+      "learn/introduction-to-cloud",
+      "learn/introduction-html-css-javascript",
+      "learn/getting-started-with-git-and-github",
+      "learn/developing-frontend-apps-with-react",
+      "learn/developing-backend-apps-with-nodejs-and-express",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-ai-application-development",
+      "learn/developing-applications-with-sql-databases-and-django",
+      "learn/ibm-containers-docker-kubernetes-openshift",
+      "learn/applications-development-microservices-serverless-openshift",
+      "learn/ibm-cloud-native-full-stack-development-capstone",
+      "learn/full-stack-software-developer-assessment",
+      "learn/generative-ai-elevate-software-development-career",
+      "learn/software-developer-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 65399,
+    "rating_counts": {
+      "1": 1036,
+      "2": 1023,
+      "3": 2758,
+      "4": 12840,
+      "5": 47742
+    }
+  },
   "professional-certificates/ibm-it-systems-administration-and-cloud-operations": {
     "key": "professional-certificates/ibm-it-systems-administration-and-cloud-operations",
     "type": "professional-certificate",
@@ -566,6 +682,35 @@
       "5": 6542
     }
   },
+  "professional-certificates/ibm-relational-database-administrator": {
+    "key": "professional-certificates/ibm-relational-database-administrator",
+    "type": "professional-certificate",
+    "title": "IBM Relational Database Administrator with GenAI",
+    "url": "https://www.coursera.org/professional-certificates/ibm-relational-database-administrator",
+    "courses": [
+      "learn/introduction-to-data-engineering",
+      "learn/introduction-to-relational-databases",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-data-engineering",
+      "learn/sql-data-science",
+      "learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+      "learn/etl-and-data-pipelines-shell-airflow-kafka",
+      "learn/data-warehouse-fundamentals",
+      "learn/relational-database-administration",
+      "learn/relational-database-administration-capstone-project",
+      "learn/generative-ai-elevate-your-data-engineering-career"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 74963,
+    "rating_counts": {
+      "1": 983,
+      "2": 965,
+      "3": 3048,
+      "4": 14578,
+      "5": 55389
+    }
+  },
   "professional-certificates/ibm-systems-analyst": {
     "key": "professional-certificates/ibm-systems-analyst",
     "type": "professional-certificate",
@@ -591,6 +736,50 @@
       "3": 137,
       "4": 844,
       "5": 3890
+    }
+  },
+  "professional-certificates/intuit-bookkeeping": {
+    "key": "professional-certificates/intuit-bookkeeping",
+    "type": "professional-certificate",
+    "title": "Intuit Academy Bookkeeping",
+    "url": "https://www.coursera.org/professional-certificates/intuit-bookkeeping",
+    "courses": [
+      "learn/bookkeeping-basics",
+      "learn/accounting-assets",
+      "learn/liabilities-equity-in-accounting",
+      "learn/financial-statement-analysis"
+    ],
+    "provider": "Intuit",
+    "coursera": 4.6,
+    "ratings_total": 9895,
+    "rating_counts": {
+      "1": 238,
+      "2": 216,
+      "3": 489,
+      "4": 1621,
+      "5": 7331
+    }
+  },
+  "professional-certificates/libertymutual-insurancesalesagent": {
+    "key": "professional-certificates/libertymutual-insurancesalesagent",
+    "type": "professional-certificate",
+    "title": "Liberty Mutual Insurance Sales Agent",
+    "url": "https://www.coursera.org/professional-certificates/libertymutual-insurancesalesagent",
+    "courses": [
+      "learn/foundations-of-insurance",
+      "learn/insurance-product-knowledge",
+      "learn/prospecting-and-selling-insurance",
+      "learn/professional-skills-for-insurance-sales-success"
+    ],
+    "provider": "Liberty Mutual Insurance",
+    "coursera": 4.5,
+    "ratings_total": 93,
+    "rating_counts": {
+      "1": 8,
+      "2": 1,
+      "3": 1,
+      "4": 9,
+      "5": 74
     }
   },
   "professional-certificates/llm-engineering-that-works-prompting-tuning-and-retrieval": {
@@ -659,6 +848,28 @@
       "5": 3
     }
   },
+  "professional-certificates/microsoft-azure-ai-solutions-architect": {
+    "key": "professional-certificates/microsoft-azure-ai-solutions-architect",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure AI Solutions Architect AZ-305",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-azure-ai-solutions-architect",
+    "courses": [
+      "learn/azure-ai-foundations-and-solution-planning",
+      "learn/core-ai-solution-design",
+      "learn/cognitive-and-knowledge-services",
+      "learn/agentic-ai-security-governance-and-operations",
+      "learn/launch-your-azure-ai-solutions-architect-career"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    }
+  },
   "professional-certificates/microsoft-data-architecture-for-modern-data-stacks": {
     "key": "professional-certificates/microsoft-data-architecture-for-modern-data-stacks",
     "type": "professional-certificate",
@@ -696,6 +907,28 @@
       "learn/launch-your-deep-learning-career"
     ],
     "provider": "Microsoft"
+  },
+  "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data": {
+    "key": "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data",
+    "type": "professional-certificate",
+    "title": "Microsoft Foundry for Medical Imaging & Multimodal Data",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data",
+    "courses": [
+      "learn/ai-and-vision-techniques",
+      "learn/healthcare-data-and-informatics",
+      "learn/imaging-modalities-and-analysis",
+      "learn/operational-excellence-and-governance",
+      "learn/launch-your-healthcare-ai-career"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
   },
   "professional-certificates/microsoft-go-to-market-strategy": {
     "key": "professional-certificates/microsoft-go-to-market-strategy",
@@ -741,6 +974,29 @@
       "3": 0,
       "4": 1,
       "5": 10
+    }
+  },
+  "professional-certificates/microsoft-public-relations": {
+    "key": "professional-certificates/microsoft-public-relations",
+    "type": "professional-certificate",
+    "title": "Microsoft Public Relations and Communications Associate",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-public-relations",
+    "courses": [
+      "learn/introduction-to-public-relations",
+      "learn/pr-content-development-and-management",
+      "learn/media-relations-and-crisis-management",
+      "learn/marketing-communication-and-pr",
+      "learn/stakeholder-relations-and-reporting"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 341,
+    "rating_counts": {
+      "1": 6,
+      "2": 5,
+      "3": 7,
+      "4": 33,
+      "5": 290
     }
   },
   "professional-certificates/microsoft-sales-toolkit-with-generative-ai": {
@@ -3357,6 +3613,28 @@
       "5": 1
     }
   },
+  "specializations/az700-exam-prep-and-certification": {
+    "key": "specializations/az700-exam-prep-and-certification",
+    "type": "specialization",
+    "title": "Cloud Network Design, Implementation and Management",
+    "url": "https://www.coursera.org/specializations/az700-exam-prep-and-certification",
+    "courses": [
+      "learn/azure-networking-fundamentals",
+      "learn/azure-network-services",
+      "learn/azure-automation-and-optimization-in-azure",
+      "learn/azure-network-troubleshooting-and-governance"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.7,
+    "ratings_total": 136,
+    "rating_counts": {
+      "1": 4,
+      "2": 3,
+      "3": 2,
+      "4": 8,
+      "5": 119
+    }
+  },
   "specializations/backend-as-a-service": {
     "key": "specializations/backend-as-a-service",
     "type": "specialization",
@@ -3751,6 +4029,30 @@
       "3": 5,
       "4": 30,
       "5": 89
+    }
+  },
+  "specializations/data-collection": {
+    "key": "specializations/data-collection",
+    "type": "specialization",
+    "title": "Survey Data Collection and Analytics",
+    "url": "https://www.coursera.org/specializations/data-collection",
+    "courses": [
+      "learn/data-collection-framework",
+      "learn/data-collection-methods",
+      "learn/questionnaire-design",
+      "learn/sampling-methods",
+      "learn/missing-data",
+      "learn/data-collection-analytics-project"
+    ],
+    "provider": "University of Michigan",
+    "coursera": 4.4,
+    "ratings_total": 1921,
+    "rating_counts": {
+      "1": 72,
+      "2": 58,
+      "3": 170,
+      "4": 455,
+      "5": 1166
     }
   },
   "specializations/data-science-fundamentals": {
@@ -4211,6 +4513,27 @@
       "3": 94,
       "4": 444,
       "5": 2792
+    }
+  },
+  "specializations/goodwill-digital-navigator-certificate": {
+    "key": "specializations/goodwill-digital-navigator-certificate",
+    "type": "specialization",
+    "title": "Goodwill® Digital Navigator Certificate",
+    "url": "https://www.coursera.org/specializations/goodwill-digital-navigator-certificate",
+    "courses": [
+      "learn/the-digital-divide",
+      "learn/the-new-digital-workplace",
+      "learn/building-your-community-resources"
+    ],
+    "provider": "Goodwill Industries International",
+    "coursera": 4.7,
+    "ratings_total": 71,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 8,
+      "4": 9,
+      "5": 54
     }
   },
   "specializations/healthcare-career-explorer-nursing": {
@@ -4917,6 +5240,27 @@
       "5": 11003
     }
   },
+  "specializations/moving-to-rust-from-python-and-bash": {
+    "key": "specializations/moving-to-rust-from-python-and-bash",
+    "type": "specialization",
+    "title": "Moving to Rust from Python and Bash",
+    "url": "https://www.coursera.org/specializations/moving-to-rust-from-python-and-bash",
+    "courses": [
+      "learn/bashrs",
+      "learn/oo",
+      "learn/bigo",
+      "learn/graph"
+    ],
+    "provider": "Pragmatic AI Labs",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/music-production": {
     "key": "specializations/music-production",
     "type": "specialization",
@@ -4966,6 +5310,28 @@
       "3": 81,
       "4": 353,
       "5": 1331
+    }
+  },
+  "specializations/nlp": {
+    "key": "specializations/nlp",
+    "type": "specialization",
+    "title": "Procesamiento de Lenguaje Natural",
+    "url": "https://www.coursera.org/specializations/nlp",
+    "courses": [
+      "learn/introduccion-al-procesamiento-de-lenguaje-natural",
+      "learn/limpieza-de-datos-para-el-procesamiento-de-lenguaje-natural",
+      "learn/nlp-modelos-y-algoritmos",
+      "learn/nlp-system-architecture-and-dev-ops"
+    ],
+    "provider": "Universidad Austral",
+    "coursera": 4.1,
+    "ratings_total": 59,
+    "rating_counts": {
+      "1": 4,
+      "2": 3,
+      "3": 6,
+      "4": 13,
+      "5": 33
     }
   },
   "specializations/object-oriented-programming-s12n": {
@@ -5095,6 +5461,27 @@
       "3": 1,
       "4": 1,
       "5": 16
+    }
+  },
+  "specializations/packt-comptia-project-pk0005": {
+    "key": "specializations/packt-comptia-project-pk0005",
+    "type": "specialization",
+    "title": "CompTIA Project+ (PK0-005)",
+    "url": "https://www.coursera.org/specializations/packt-comptia-project-pk0005",
+    "courses": [
+      "learn/packt-foundations-of-it-project-management-kh4e2",
+      "learn/packt-managing-it-project-scope-schedule-and-resources-mrffh",
+      "learn/packt-advanced-project-management-and-tools-ywn3c"
+    ],
+    "provider": "Packt",
+    "coursera": 5.0,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 14
     }
   },
   "specializations/packt-comptia-secai-plus-certification-prep-and-complete-training": {
@@ -5445,6 +5832,27 @@
       "5": 7748
     }
   },
+  "specializations/public-health-leadership": {
+    "key": "specializations/public-health-leadership",
+    "type": "specialization",
+    "title": "Public Health Leadership",
+    "url": "https://www.coursera.org/specializations/public-health-leadership",
+    "courses": [
+      "learn/public-health-leadership-fundamentals",
+      "learn/public-health-leadership-leadership-in-crisis",
+      "learn/applied-public-health-informatics-for-leaders"
+    ],
+    "provider": "University of Maryland, College Park",
+    "coursera": 4.9,
+    "ratings_total": 9,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 8
+    }
+  },
   "specializations/public-speaking": {
     "key": "specializations/public-speaking",
     "type": "specialization",
@@ -5648,6 +6056,28 @@
       "learn/sage-management-education-critical-research-perspectives"
     ],
     "provider": "Sage Publications"
+  },
+  "specializations/salesforce-certified-platform-app-builder-course": {
+    "key": "specializations/salesforce-certified-platform-app-builder-course",
+    "type": "specialization",
+    "title": "Salesforce Platform App Builder Certification Prep",
+    "url": "https://www.coursera.org/specializations/salesforce-certified-platform-app-builder-course",
+    "courses": [
+      "learn/salesforce-app-builder-salesforce-introduction-and-setup",
+      "learn/salesforce-app-builder-security-and-automation",
+      "learn/salesforce-app-builder-lightning-app-builder",
+      "learn/salesforce-app-builder-reports-dashboards-and-deployment"
+    ],
+    "provider": "LearnKartS",
+    "coursera": 4.6,
+    "ratings_total": 17,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 14
+    }
   },
   "specializations/school-health-for-children-and-adolescents": {
     "key": "specializations/school-health-for-children-and-adolescents",
@@ -6002,6 +6432,26 @@
       "5": 4
     }
   },
+  "specializations/the-art-of-film-and-video-editing": {
+    "key": "specializations/the-art-of-film-and-video-editing",
+    "type": "specialization",
+    "title": "The Art of Film and Video Editing",
+    "url": "https://www.coursera.org/specializations/the-art-of-film-and-video-editing",
+    "courses": [
+      "learn/the-art-of-film-editing-foundations-of-editing",
+      "learn/the-art-of-film-editing-color--visual-storytelling",
+      "learn/the-art-of-film-editing-visual-effects--sound-design"
+    ],
+    "provider": "Skillshare",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
   "specializations/the-creative-reset-clarity-productivity-and-structure": {
     "key": "specializations/the-creative-reset-clarity-productivity-and-structure",
     "type": "specialization",
@@ -6076,6 +6526,26 @@
       "3": 9,
       "4": 28,
       "5": 125
+    }
+  },
+  "specializations/trading-platforms-portfolio-analysis": {
+    "key": "specializations/trading-platforms-portfolio-analysis",
+    "type": "specialization",
+    "title": "Trading Platforms and Portfolio Analysis",
+    "url": "https://www.coursera.org/specializations/trading-platforms-portfolio-analysis",
+    "courses": [
+      "learn/financial-planning-risk-management-essentials",
+      "learn/investment-analysis-and-portfolio-tracking",
+      "learn/stock-market-analysis-trading-tools"
+    ],
+    "provider": "EDUCBA",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
     }
   },
   "specializations/unity-shader-programming-visual-effects": {
