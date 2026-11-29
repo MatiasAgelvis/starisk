@@ -715,14 +715,14 @@ def main(argv: list[str]) -> int:
     project_limit = options["project_limit"]
     if project_limit is None:
         planned = len(sources) - len(fresh)
-        if options["limit"]:
+        if options["limit"] is not None:
             planned = min(planned, options["limit"])
         subjects = f"{planned} course(s)"
     else:
         # Same split `apply_budget` makes, so the message is the work.
         projects = sum(1 for key in sources if key.startswith("projects/") and key not in fresh)
         courses = len(sources) - len(fresh) - projects
-        if options["limit"]:
+        if options["limit"] is not None:
             courses = min(courses, options["limit"])
         projects = min(projects, project_limit)
         planned = courses + projects
