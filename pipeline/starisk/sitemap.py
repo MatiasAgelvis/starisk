@@ -21,6 +21,11 @@ PROGRAM_SITEMAP_CACHE = CACHE_DIR / "coursera-specializations.txt"
 # there are `/certificates/...` marketing pages, so the marker filters them out.
 PROCERT_SITEMAP_URL = "https://www.coursera.org/sitemap~www~certificates.xml"
 PROCERT_SITEMAP_CACHE = CACHE_DIR / "coursera-professional-certificates.txt"
+# Guided Projects are single, short products rather than bundles, but their reviews
+# page renders the same hooks as a course, so they are scored. They are never mixed
+# into the course leaderboard — that is a presentation rule, not a parsing one.
+PROJECT_SITEMAP_URL = "https://www.coursera.org/sitemap~www~guided-projects.xml"
+PROJECT_SITEMAP_CACHE = CACHE_DIR / "coursera-projects.txt"
 
 _LOC = re.compile(r"<loc>([^<]+)</loc>")
 
@@ -88,6 +93,21 @@ def procert_slugs(
     return load_slugs(
         PROCERT_SITEMAP_URL,
         "/professional-certificates/",
+        cache_path,
+        fetch=fetch,
+        refresh=refresh,
+    )
+
+
+def project_slugs(
+    fetch=fetch_page,
+    refresh: bool = False,
+    cache_path: Path = PROJECT_SITEMAP_CACHE,
+) -> list[str]:
+    """Guided Project slugs: the family the crawler scores but nothing expands."""
+    return load_slugs(
+        PROJECT_SITEMAP_URL,
+        "/projects/",
         cache_path,
         fetch=fetch,
         refresh=refresh,
