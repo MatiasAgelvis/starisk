@@ -458,5 +458,13 @@
   "essec-business-school": {
     "tile": "/logos/tile/essec-business-school.png",
     "full": "/logos/full/essec-business-school.png"
+  },
+  "certnexus": {
+    "tile": "/logos/tile/certnexus.png",
+    "full": "/logos/full/certnexus.png"
+  },
+  "emory-university": {
+    "tile": "/logos/tile/emory-university.png",
+    "full": "/logos/full/emory-university.png"
   }
 }
