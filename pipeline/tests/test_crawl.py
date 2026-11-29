@@ -63,6 +63,13 @@ class BudgetTest(unittest.TestCase):
 
         self.assertEqual(apply_budget(work, None, 1), ["learn/a", "learn/b", "projects/x"])
 
+    def test_a_zero_project_quota_leaves_them_out_entirely(self):
+        # 0 is not "no quota": it is what the nightly passes to pause projects, so
+        # they must not ride along in the course budget.
+        work = ["learn/a", "projects/x", "learn/b"]
+
+        self.assertEqual(apply_budget(work, None, 0), ["learn/a", "learn/b"])
+
 
 class ScorePageTest(unittest.TestCase):
     def test_scores_a_good_page(self):
