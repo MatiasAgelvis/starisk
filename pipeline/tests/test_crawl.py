@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from starisk.cache import load_page, path_for, store_page
 from starisk.crawl import (
     _top_review,
+    apply_budget,
     build_stats,
     crawl,
     excerpt,
@@ -44,6 +45,23 @@ EMPTY_HTML = (
     '"aggregateRating":{"ratingCount":2}}'
     "</script>"
 )
+
+
+class BudgetTest(unittest.TestCase):
+    def test_courses_and_projects_take_separate_quotas(self):
+        work = ["learn/a", "learn/b", "projects/x", "learn/c", "projects/y"]
+
+        self.assertEqual(apply_budget(work, 2, 1), ["learn/a", "learn/b", "projects/x"])
+
+    def test_no_project_quota_keeps_one_slice_of_the_staleness_order(self):
+        work = ["learn/a", "projects/x", "learn/b"]
+
+        self.assertEqual(apply_budget(work, 2), ["learn/a", "projects/x"])
+
+    def test_an_uncapped_course_budget_still_caps_projects(self):
+        work = ["learn/a", "learn/b", "projects/x", "projects/y"]
+
+        self.assertEqual(apply_budget(work, None, 1), ["learn/a", "learn/b", "projects/x"])
 
 
 class ScorePageTest(unittest.TestCase):
