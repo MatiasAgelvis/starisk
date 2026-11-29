@@ -23,6 +23,10 @@ these; `pipeline/data/stats.json` has the counts it wrote.
 - **The dissent as a pull quote.** Typographic upgrade to the course page's
   blockquote: hanging gold quotation mark, thin rule, review larger than body copy,
   source and upvotes under it. See `IDEAS.md`, design notes.
+- **Guided Projects sit low on the page on purpose.** They have `/projects`, one line
+  under the home leaderboard and a footer link — no nav tab, because a tab that opens
+  on a dozen rows invites "is that all?". Promote to their own teaser card, then to a
+  nav slot, once the list is in the hundreds (twenty a night: a few weeks).
 - **Search** is the newest surface and the least settled: partial matching shows top
   results as you type, but the ranking is plain substring plus sort order. Worth a
   pass once there's evidence people use it.

@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+import BackLink from '../components/BackLink.astro';
+import ScoreTable from '../components/ScoreTable.svelte';
+import { courses, typeOf } from '../lib/courses.js';
+
+// The other scored product family. Kept off the course leaderboard on purpose:
+// a two-hour project and a twelve-week course are not the same thing to rank.
+const projects = Object.entries(courses).filter(
+  ([key, record]) => typeOf(key, record) === 'project',
+);
+const listed = projects.length;
+
+const rows = projects
+  .map(([slug, record], index) => ({
+    slug,
+    title: record.title,
+    provider: record.provider,
+    image: record.image,
+    categories: record.categories ?? [],
+    low: record.low_sample === true,
+    coursera: record.coursera,
+    starisk: record.starisk,
+    spread: record.spread ?? null,
+    reviews: record.reviews ?? 0,
+    ratings: record.ratings_total ?? null,
+    // Position in `scores.json`: append-only, so this is the arrival order.
+    added: index,
+  }))
+  .filter((row) => typeof row.starisk === 'number');
+
+const noReviews = listed - rows.length;
+const belowBar = rows.filter((row) => row.low).length;
+const reviews = rows.reduce((total, row) => total + row.reviews, 0);
+---
+
+<Base
+  title="Guided Projects — Starisk"
+  description={`${rows.length} Guided Projects scored from the written reviews learners voted most helpful.`}
+>
+  <BackLink fallback="/" />
+
+  <header class="mt-4">
+    <h1 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">Guided Projects</h1>
+    <p class="mt-3 text-base-content/75">
+      A Guided Project is one short product: usually an hour or two, and one thing you build. They
+      are read exactly like the courses — the written reviews learners voted most helpful, weighted
+      by the square root of those votes — and listed apart, because a product you finish in an
+      evening and a twelve-week course are not the same thing to rank.
+    </p>
+    <p class="mt-3 text-sm text-base-content/60">
+      {listed} listed · <strong>{rows.length}</strong> with a score · {reviews} reviews read
+      {noReviews > 0 ? ` · ${noReviews} with no written reviews yet` : ''}
+    </p>
+  </header>
+
+  <section class="mt-8">
+    <ScoreTable
+      client:visible
+      rows={rows}
+      defaultSortKey="starisk"
+      noun="project"
+    />
+    <p class="mt-3 text-sm text-base-content/60">
+      The same table as the course leaderboard: <strong>Gap</strong> is Coursera's rating minus
+      Starisk's, <strong>spread</strong> says whether the sampled reviews agree, and under 15
+      readable reviews there is no consensus label.
+    </p>
+    {
+      belowBar > 0 && (
+        <p class="mt-2 text-sm text-base-content/60">
+          Projects are short, so most fall below that bar: {belowBar} of {rows.length} have fewer
+          than 15 readable reviews. The table opens hiding them; the toggle brings them back, marked{' '}
+          <em>low sample</em>.
+        </p>
+      )
+    }
+  </section>
+
+  <section class="mt-10 space-y-3 text-sm text-base-content/60">
+    <p>
+      A project is a single product, so it belongs to no bundle: nothing here feeds a program's
+      average, and the program pages keep their averages to their courses. What it does share with a
+      course is a provider, a subject and a teacher, so it is read and filtered the same way.
+    </p>
+    <p>
+      Coursera lists roughly 2,200 Guided Projects; the crawl adds twenty a night, so this list is
+      the beginning rather than the set. <a class="link link-hover" href="/coverage">Coverage.</a>
+    </p>
+    <p>
+      <a class="link link-hover font-semibold" href="/">Every course, ranked →</a>{' · '}
+      <a class="link link-hover font-semibold" href="/method">The method →</a>
+    </p>
+  </section>
+</Base>
