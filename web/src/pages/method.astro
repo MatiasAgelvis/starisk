@@ -1,9 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import BackLink from '../components/BackLink.astro';
-import { courses, isRated } from '../lib/courses.js';
+import { courses, isRated, typeOf } from '../lib/courses.js';
 
-const records = Object.values(courses).filter(isRated);
+const records = Object.entries(courses)
+  // Guided Projects are a separate population, so they stay out of every mean and
+  // extreme stated on this page.
+  .filter(([key, record]) => typeOf(key, record) === 'course')
+  .map(([, record]) => record)
+  .filter(isRated);
 const count = records.length;
 const meanCoursera = count ? records.reduce((total, r) => total + r.coursera, 0) / count : 0;
 const meanStarisk = count ? records.reduce((total, r) => total + r.starisk, 0) / count : 0;

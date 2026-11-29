@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import BrandMark from '../components/BrandMark.astro';
 import { STAR_PATH } from '../lib/stars.js';
-import { courses } from '../lib/courses.js';
+import { courses, typeOf } from '../lib/courses.js';
 
 interface Props {
   title?: string;
@@ -50,7 +50,11 @@ const lastCrawl = records
   .filter(Boolean)
   .sort()
   .at(-1);
-const scoredCount = records.filter((record) => typeof record.starisk === 'number').length;
+const scoredCount = Object.entries(courses).filter(
+  // Guided Projects are scored too, but they are not courses and must not inflate
+  // a claim about the course corpus.
+  ([key, record]) => typeOf(key, record) === 'course' && typeof record.starisk === 'number',
+).length;
 const lastCrawlDate = lastCrawl
   ? new Intl.DateTimeFormat('en-GB', {
       day: 'numeric',
