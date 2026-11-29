@@ -721,8 +721,10 @@ def run(options) -> int:
         argv = ["--offline"] if options.offline else []
         if options.limit:
             argv += ["--limit", str(options.limit)]
-        if options.project_limit:
-            argv += ["--project-limit", str(options.project_limit)]
+        # Always passed, including 0: without the flag the crawler falls back to one
+        # shared budget, and queued projects would quietly spend course slots. Zero
+        # has to mean zero for "0 disables them" to be true.
+        argv += ["--project-limit", str(options.project_limit)]
         if crawl.main(argv) != 0:
             return done(env, started, FAILED, "the crawl exited non-zero")
 
