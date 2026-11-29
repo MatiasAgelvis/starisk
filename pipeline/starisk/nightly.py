@@ -49,7 +49,7 @@ from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
 
-from . import crawl, demand, expand, groupings, logo_hires, logos, smoke
+from . import add, crawl, demand, expand, groupings, logo_hires, logos, smoke
 from .paths import LOG_DIR
 
 REPO = Path(__file__).resolve().parents[2]
@@ -61,6 +61,10 @@ BASE = "develop"
 # Courses read per run. Paired with discovery: 20 programs a night is ~100 new member
 # courses, so 100 keeps the never-read queue flat rather than growing without bound.
 DEFAULT_LIMIT = 100
+# Guided Projects have their own quota, discovered and read at the same rate. There
+# are ~2,200 of them against a course catalogue of ~23,000, so 20 a night is roughly
+# proportional; the quota exists because a shared budget would never reach one.
+DEFAULT_PROJECT_LIMIT = 20
 
 OK = 0
 NOTHING = 10
@@ -191,12 +195,24 @@ def _courses(count: int) -> str:
     return f"{count} course" if count == 1 else f"{count} courses"
 
 
+def _added(keys: list[str]) -> str:
+    """`N courses`, `N projects`, or both — the two families are not the same thing."""
+    projects = sum(1 for key in keys if key.startswith("projects/"))
+    courses = len(keys) - projects
+    parts = []
+    if courses:
+        parts.append(_courses(courses))
+    if projects:
+        parts.append(f"{projects} project" if projects == 1 else f"{projects} projects")
+    return " and ".join(parts)
+
+
 def commit_message(summary: dict) -> str:
     added, updated = len(summary["added"]), len(summary["updated"])
     if added and updated:
-        return f"data(crawl): add {_courses(added)}, rescore {updated}"
+        return f"data(crawl): add {_added(summary['added'])}, rescore {updated}"
     if added:
-        return f"data(crawl): add {_courses(added)}"
+        return f"data(crawl): add {_added(summary['added'])}"
     if updated:
         return f"data(crawl): rescore {_courses(updated)}"
     return "data(crawl): refresh course data"
@@ -689,9 +705,24 @@ def run(options) -> int:
             if grown != 0:
                 print("[nightly] crawling the sources we already have")
 
+            # Guided Projects: a small, separate queue. Discovery reads the sitemap
+            # (cached, so at most one request) and appends what is missing; the crawl
+            # below reads `--project-limit` of them, so they neither starve behind
+            # the course queue nor take its budget.
+            if options.project_limit:
+                try:
+                    found = add.main(["--projects", str(options.project_limit)])
+                except Exception as error:  # noqa: BLE001 - discovery is an input
+                    print(f"[nightly] project discovery failed: {error}")
+                    found = 1
+                if found != 0:
+                    print("[nightly] crawling the sources we already have")
+
         argv = ["--offline"] if options.offline else []
         if options.limit:
             argv += ["--limit", str(options.limit)]
+        if options.project_limit:
+            argv += ["--project-limit", str(options.project_limit)]
         if crawl.main(argv) != 0:
             return done(env, started, FAILED, "the crawl exited non-zero")
 
@@ -803,7 +834,17 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         "--limit",
         type=int,
         default=DEFAULT_LIMIT,
-        help=f"fetches per run (default {DEFAULT_LIMIT}; 0 means uncapped)",
+        help=f"course fetches per run (default {DEFAULT_LIMIT}; 0 means uncapped)",
+    )
+    parser.add_argument(
+        "--project-limit",
+        type=int,
+        default=DEFAULT_PROJECT_LIMIT,
+        dest="project_limit",
+        help=(
+            "Guided Projects discovered and read per run "
+            f"(default {DEFAULT_PROJECT_LIMIT}; 0 disables them)"
+        ),
     )
     parser.add_argument("--no-push", action="store_true", help="commit on the branch, do not push")
     parser.add_argument(

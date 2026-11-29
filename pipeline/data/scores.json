@@ -134930,5 +134930,951 @@
     "type": "course",
     "slug": "learn/put-it-all-together-prepare-for-a-cloud-data-analyst-job",
     "scrapedAt": "2026-11-29T03:32:48.703453+00:00"
+  },
+  "projects/cypress-ui-automation-testing-for-absolute-beginners": {
+    "title": "Cypress UI automation testing for absolute beginners",
+    "provider": "Coursera",
+    "description": "Cypress is a complete end-to-end test automation tool built to test modern-day web applications. It is capable of automating both UI and API. This project is for beginner's in Cypress",
+    "image": "/logos/coursera.png",
+    "coursera": 4.3,
+    "starisk": 4.3,
+    "spread": 1.27,
+    "spread_weighted": 1.27,
+    "reviews": 10,
+    "review_counts": {
+      "1.0": 1,
+      "3.0": 1,
+      "4.0": 1,
+      "5.0": 7
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Because English is not my first language, I have to rely on the video transcripts to fully understand the content. In this course, both the video transcripts and the cc were not good, so I couldn't follow well what was happening. Also, the sound felt like \"home made\", so not great quality. The positive: I think the instructor was quite good.",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 11,
+    "ratings_total": 43,
+    "rating_counts": {
+      "1": 2,
+      "2": 2,
+      "3": 6,
+      "4": 5,
+      "5": 28
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Saurabh Dhingra",
+        "slug": "saurabh-dhingra",
+        "url": "https://www.coursera.org/instructor/saurabh-dhingra",
+        "page": "saurabh-dhingra",
+        "id": "63528333",
+        "role": "DevOps Trainer and Consultant",
+        "department": "Consultant and Trainer",
+        "learners": 80724,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/7f/fdae2d3ba34df8ab9034d4fd9243d1/Saurabh-Dhingra-pic-.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/cypress-ui-automation-testing-for-absolute-beginners",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/hiring-onboarding-employees-with-clickup": {
+    "title": "Hiring and Onboarding Employees with ClickUp",
+    "provider": "Coursera",
+    "description": "In this project we will create an employee hiring and onboarding process using ClickUp. ClickUp is a free, cloud based program that helps to improve both your productivity and your budget. ClickUp helps both individuals and groups improve their work performance and productivity by consolidating tasks, documents, goals, and communication into one, all inclusive platform. In this project, we will learn how to create and organize a ClickUp workspace to best meet our hiring and onboarding needs. We will also learn how to create templates to simplify and streamline work and how to better track and manage time spent on tasks. So, whether you’re assigning tasks, scheduling training, or working applicants through the applicant tracking system, ClickUp can help you manage it all!",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 4.2,
+    "spread": 1.19,
+    "spread_weighted": 1.29,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 1,
+      "2.0": 2,
+      "4.0": 3,
+      "5.0": 14
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Seems to be a good course in terms of lessons and presentation, but it is not up to date with the current version of the website which makes the lab difficult to follow along with and complete.",
+      "stars": 2.0,
+      "likes": 3
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 78,
+    "ratings_total": 504,
+    "rating_counts": {
+      "1": 19,
+      "2": 15,
+      "3": 21,
+      "4": 117,
+      "5": 332
+    },
+    "instructors": [
+      {
+        "name": "Abby Saey",
+        "slug": "~50076096",
+        "url": "https://www.coursera.org/instructor/~50076096",
+        "page": "abby-saey",
+        "id": "50076096",
+        "role": null,
+        "department": "Freedom Learning Group",
+        "learners": 386523,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/b8/23644decdc4ebdbfd68a313f5192b1/profile-pic-2.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/hiring-onboarding-employees-with-clickup",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/erstelle-facebook-gruppen": {
+    "title": "Erstelle eine Facebook Gruppe",
+    "provider": "Coursera",
+    "description": "Nach Beendigung dieses Projekts kannst du eine Facebook Gruppe erstellen. Wir werden ein persönliches Profil und eine Unternehmensseite erstellen, wir werden lernen wie du eine Gruppe erstellst, wie du deine Gruppe beschreibst, wie du Leute einlädst, wie du mit den Leuten in deiner Gruppe kommunizierst, und wie du Events gestaltest.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Julia Arteno",
+        "slug": "juliaarteno",
+        "url": "https://www.coursera.org/instructor/juliaarteno",
+        "page": "juliaarteno",
+        "id": "57296888",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 869611,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/9f/c18ba7d7d942e2968aa81ee50610a0/2F26F97C-2264-42D5-962D-227B11FA61E5_1_201_a.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/erstelle-facebook-gruppen",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/adobe-for-beginners-workshop-flyer-design": {
+    "title": "Adobe Indesign for Beginners: Workshop Flyer Design",
+    "provider": "Coursera",
+    "description": "**Enroll in this Guided Project before April 2026, for a free 1-month trial to the Creative Cloud Pro Plan!**\n\nIn this 1-hour long project-based course, you will take your first steps into the world of professional design with Adobe InDesign. Through a series of engaging video lessons and hands-on exercises, you'll gain the fundamental skills to create eye-catching flyers, brochures, and basic publications. You’ll learn how to navigate the InDesign interface with confidence, craft compelling layouts using frames and guides, master text formatting and typography basics, and integrate images for dynamic visuals as well as apply color to enhance your designs. By the end of this project, you'll be able to design professional-looking marketing materials and gain a solid foundation for future InDesign exploration. This course is perfect for beginners with no prior design experience or those seeking a refresher on InDesign's essential tools. Let's unlock your design potential!",
+    "image": "/logos/coursera.png",
+    "coursera": 3.9,
+    "starisk": 3.7,
+    "spread": 0.47,
+    "spread_weighted": 0.47,
+    "reviews": 3,
+    "review_counts": {
+      "3.0": 1,
+      "4.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Cool course with specific directions to the use of InDesign. Although the course concentrates around the idea of making a flyer, all the tips are useful to the overall usage of the software.",
+      "stars": 4.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 2,
+      "4": 5,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Safeya",
+        "slug": "~160968449",
+        "url": "https://www.coursera.org/instructor/~160968449",
+        "page": "safeya",
+        "id": "160968449",
+        "role": null,
+        "department": null,
+        "learners": 3705,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/fa/fc0f5e2b464a3f973dd69f9243008f/IMG_5089-2.jpg"
+      }
+    ],
+    "categories": [
+      "Arts and Humanities"
+    ],
+    "type": "project",
+    "slug": "projects/adobe-for-beginners-workshop-flyer-design",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/facebook-commerce": {
+    "title": "Cómo empezar con Facebook Commerce Manager",
+    "provider": "Coursera",
+    "description": "En este proyecto se recorrerá la plataforma de administrador de ventas de Facebook, Facebook Commerce Manager, conociendo las distintas herramientas que este administrador nos ofrece.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 4.0,
+    "spread": 1.0,
+    "spread_weighted": 1.0,
+    "reviews": 2,
+    "review_counts": {
+      "3.0": 1,
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "María Ignacia España",
+        "slug": "maria-espana",
+        "url": "https://www.coursera.org/instructor/maria-espana",
+        "page": "maria-espana",
+        "id": "67524736",
+        "role": "Ingeniero eléctrico - Robótica",
+        "department": null,
+        "learners": 65305,
+        "courses_taught": 12,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/89/91a7fab1c847a5b5bc75ceb71430ef/MicrosoftTeams-image-1-.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/facebook-commerce",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/how-to-design-facebook-and-ig-stories-using-canva": {
+    "title": "How to design Facebook and IG stories using Canva",
+    "provider": "Coursera",
+    "description": "In this project you will learn how to design stories for Facebook and Instagram using the Canvas platform. Canvas is a great option for those looking for a user-friendly and easy-to-use platform to create attractive designs for their own business or social media content. Canva has many elements that are free and it gives you a lot of freedom when designing. In addition to this, Canva has paid content that offers another endless number of elements and possibilities for the design but they are not mandatory or totally necessary, so the user has the freedom to choose how much content or elements they want to have at their disposal. Canva is an extremely useful tool for those who are just starting out and even becomes a very good tool for those who have spent years designing in more advanced programs. It is a fast option that does not need to be installed on your computer and as long as you have an Internet connection, it will be an accessible tool.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 20,
+    "review_counts": {
+      "5.0": 20
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "This is very helpful to me because I have a Canva Pro subscription that I was not able to maximize since last year and this inspires to make use of it in my content creation.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 34,
+    "ratings_total": 180,
+    "rating_counts": {
+      "1": 7,
+      "2": 5,
+      "3": 8,
+      "4": 40,
+      "5": 120
+    },
+    "instructors": [
+      {
+        "name": "Monica I. Heredia Rodriguez",
+        "slug": "monicaines",
+        "url": "https://www.coursera.org/instructor/monicaines",
+        "page": "monicaines",
+        "id": "94500564",
+        "role": "Social Media Manager",
+        "department": "Marketing",
+        "learners": 144140,
+        "courses_taught": 24,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/702c48403f4a76a2eb0965c4486527/216366067_3945162365595874_5196097662514363387_n.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Arts and Humanities"
+    ],
+    "type": "project",
+    "slug": "projects/how-to-design-facebook-and-ig-stories-using-canva",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/discounted-cash-flow-modeling": {
+    "title": "Discounted Cash Flow Modeling",
+    "provider": "Coursera",
+    "description": "By the end of the project, you will be able to value a company’s shares using the discounted cash flow modeling approach. \n\nATTENTION: To take this course, it is required that you are familiar with the Weighted Average Cost of Capital and Capital Asset Pricing Model concepts. You can gain them by taking the guided project Introduction to Valuation with WACC.\n\nNote: This course works best for learners who are based in the North America region. We're currently working on providing the same experience in other regions.\n\nThis course's content is not intended to be investment advice and does not constitute an offer to perform any operations in the regulated or unregulated financial market",
+    "image": "/logos/coursera.png",
+    "coursera": 4.3,
+    "starisk": 3.1,
+    "spread": 1.81,
+    "spread_weighted": 1.95,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 6,
+      "4.0": 1,
+      "5.0": 13
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "A lecturer just have an excel sheet with historic financials calculate average growth for revenue and opex and make a calculation in excel of FCF formula. It took only 40 minutes to complete it! But the course is not free of charge. I have learnt nothing in it.",
+      "stars": 1.0,
+      "likes": 11
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 127,
+    "ratings_total": 846,
+    "rating_counts": {
+      "1": 53,
+      "2": 17,
+      "3": 60,
+      "4": 194,
+      "5": 522
+    },
+    "instructors": [
+      {
+        "name": "Bekhruzbek Ochilov, MCSI, PAGRC",
+        "slug": "ochilov",
+        "url": "https://www.coursera.org/instructor/ochilov",
+        "page": "ochilov",
+        "id": "10043473",
+        "role": "Investment Banker",
+        "department": null,
+        "learners": 437240,
+        "courses_taught": 45,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/41/5a2d25f99f4d4b87c276168ad057aa/IMG_2959-kopi.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/discounted-cash-flow-modeling",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/unit-testing-in-java": {
+    "title": "Unit Testing in Java",
+    "provider": "Coursera",
+    "description": "Unit testing in Java Guided Project taking you through the fundamentals of unit testing as a beginner.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.3,
+    "spread": 0.94,
+    "spread_weighted": 0.94,
+    "reviews": 3,
+    "review_counts": {
+      "3.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "The best of the best, highly recommended.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 25,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 6,
+      "5": 16
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Emma Martin",
+        "slug": "~63256109",
+        "url": "https://www.coursera.org/instructor/~63256109",
+        "page": "emma-martin",
+        "id": "63256109",
+        "role": null,
+        "department": null,
+        "learners": 43580,
+        "courses_taught": 8,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/unit-testing-in-java",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/designing-formatting-presentation-powerpoint": {
+    "title": "Designing and Formatting a Presentation in PowerPoint",
+    "provider": "Coursera",
+    "description": "PowerPoint 365 can be an effective tool to enhance your presentations. Learn how to design and format a presentation that will engage your audience and make your presentations stand out from the rest. \n\nThis project will walk you step by step through the process of creating a presentation in PowerPoint 365. You will learn how to select a theme that is appropriate for your presentation. Then, you will learn to add and format text and insert visual images or photos into the presentation. Next, you will discover how to  use tables and charts to visually display your data, and finally, you will learn best practices for finalizing your presentation for your audience.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.5,
+    "spread": 0.85,
+    "spread_weighted": 0.96,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 2,
+      "5.0": 17
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "To be honest, it's just too simple Put the functions that you need to explore for an hour into half an hour. They did their best But in reality, the foundation is still too simple",
+      "stars": 3.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 61,
+    "ratings_total": 342,
+    "rating_counts": {
+      "1": 11,
+      "2": 8,
+      "3": 20,
+      "4": 72,
+      "5": 231
+    },
+    "instructors": [
+      {
+        "name": "Lindsey Dumser",
+        "slug": "lindsey-dumser",
+        "url": "https://www.coursera.org/instructor/lindsey-dumser",
+        "page": "lindsey-dumser",
+        "id": "76739708",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 83426,
+        "courses_taught": 8,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/16/9f4a1bcf38437986495d5474fc583b/Lindsey-Photo-sm.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/designing-formatting-presentation-powerpoint",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/primeros-pasos-con-microsoft-word": {
+    "title": "Primeros Pasos con Microsoft Word",
+    "provider": "Coursera",
+    "description": "Al final de este proyecto, sabrá utilizar las múltiples funcionalidades que nos ofrece Microsoft Word.  A lo largo de las tareas, podrá utilizar plantillas, editarlas, modificar sus titulares y textos, colocar fotografías para un documento atractivo creado en Word.\n\nEste proyecto guiado es para principiantes, está destinado a aquellas personas interesadas en mejorar su emprendimiento y conocer cómo utilizar las herramientas que nos proporciona Word. Además, vamos a comprender la utilización de plantillas y cómo editarlas según sea necesario.\n\nEste proyecto le proporcionará la capacidad de crear documentos y archivos utilizando Word, que combina la versatilidad de las utilidades de documentos junto con la capacidad de variedad de herramientas que nos brinda Word. Saber crear y editar documentos con Word te abre una gran posibilidad de crecer profesionalmente, puede ser un acercamiento al mundo laboral ¡especialmente en campos prometedores como administración, publicidad o para mejorar tus estudios o emprendimiento! \n\nMicrosoft Word es un software de procesamiento o tratamiento de textos. Es accesible y utilizado del mismo modo por emprendedores como por principiantes en el área de administración, entre tantas posibilidades.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "María Florencia Smith",
+        "slug": "florencia-smith",
+        "url": "https://www.coursera.org/instructor/florencia-smith",
+        "page": "florencia-smith",
+        "id": "94125256",
+        "role": "Diseñadora Gráfica Profesional",
+        "department": "Diseño Gráfico",
+        "learners": 1633,
+        "courses_taught": 3,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/8d/e23bf8c6dd436aabb509ffe85242cf/1605997145652.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/primeros-pasos-con-microsoft-word",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/googlecloud-create-an-internal-load-balancer-mhs4r": {
+    "title": "Create an Internal Load Balancer",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab, you create two managed instance groups in the same region. Then, you configure an Internal Load Balancer with the instances groups as the backends.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4898892,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-create-an-internal-load-balancer-mhs4r",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/googlecloud-getting-started-with-splunk-cloud-gdi-on-google-cloud-ohwd5": {
+    "title": "Getting Started with Splunk Cloud GDI on Google Cloud",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. A step-by-step guide through the process to configure multiple methods to ingest Google Cloud data into Splunk",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4898892,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-getting-started-with-splunk-cloud-gdi-on-google-cloud-ohwd5",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/increase-seo-traffic-with-wordpress": {
+    "title": "Increase SEO Traffic with WordPress",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will learn how to increase SEO on your free WordPress website.  You will add tags, categories, and links to an existing WordPress website and manage content in order to increase SEO.   You will learn where to read analytics within WordPress in order to drive content management related to SEO within your WordPress website.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 3.3,
+    "spread": 1.6,
+    "spread_weighted": 1.54,
+    "reviews": 19,
+    "review_counts": {
+      "1.0": 4,
+      "2.0": 1,
+      "3.0": 4,
+      "4.0": 1,
+      "5.0": 9
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "for incredibly easy tasks, you don't need to show how to do it multiple times. for example, this course showed how to add alt text to images twice, and showed how to add hyperlinks to content three times. I think one for each task is enough, since the idea, logic and implementation is quite easy.",
+      "stars": 3.0,
+      "likes": 7
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 206,
+    "ratings_total": 801,
+    "rating_counts": {
+      "1": 17,
+      "2": 24,
+      "3": 47,
+      "4": 164,
+      "5": 549
+    },
+    "instructors": [
+      {
+        "name": "Stacey Shanklin-Langford",
+        "slug": "staceyshanklinlangford",
+        "url": "https://www.coursera.org/instructor/staceyshanklinlangford",
+        "page": "staceyshanklinlangford",
+        "id": "50135143",
+        "role": null,
+        "department": "Freedom Learning Group",
+        "learners": 736041,
+        "courses_taught": 18,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/49/8767d1172441ef8e99ad8c312875c4/Langford-Headshot-EDIT.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/increase-seo-traffic-with-wordpress",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/conduct-5-whys-analysis-miro": {
+    "title": "Conduct a 5 Whys Analysis in Miro",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will be able to conduct a 5 Whys Analysis to engage in a focused discussion to uncover why a problem exists, identify the core issue that can be addressed, and arrive at possible solutions.\n\nTo do this, you will gain hands-on experience applying the 5 Whys brainstorming strategies while you visualize the results in the Miro online visual collaboration platform for teamwork.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.0,
+    "spread": 1.0,
+    "spread_weighted": 1.0,
+    "reviews": 4,
+    "review_counts": {
+      "3.0": 2,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "The explanations are simple and easy to understand with good examples.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 32,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 4,
+      "4": 4,
+      "5": 23
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Freedom Learning Group",
+        "slug": "~42393309",
+        "url": "https://www.coursera.org/instructor/~42393309",
+        "page": "freedom-learning-group",
+        "id": "42393309",
+        "role": null,
+        "department": "Freedom Learning Group",
+        "learners": 30634,
+        "courses_taught": 16,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/71/ce0bd6c6b94cf8a4187f0b83658280/Freedom-Learning-Group-Logo.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/conduct-5-whys-analysis-miro",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/copywriting-with-chatgpt-crafting-high-quality-blog-content": {
+    "title": "Copywriting with ChatGPT: Crafting High-Quality Blog Content",
+    "provider": "Coursera",
+    "description": "Over 80% of bloggers agree that blogging gets results – but creating high-quality blog content takes time! The average copywriter takes about 4 hours to write a blog post. For marketing copywriters, AI is a powerful tool—saving time, enhancing ideation, and improving editing. While 65% of bloggers have embraced AI to varying degrees, few use it for everything. \nThis Guided Project was created to help marketing professionals and copywriters unlock the full potential of generative AI in blogging. You will use ChatGPT to support each stage of your creative process—from preparing for an interview to transcribing, writing, editing, and producing your final product. \nThis project will balance the raw power of AI with the nuance of human creativity, playing to the strengths of both. In this 2-hour course, you will learn how to design effective ChatGPT prompts for blog writing, create and evaluate content generated by ChatGPT, and integrate human creativity and brand voice into ChatGPT-generated content. \nTo achieve this, you’ll put yourself in the shoes of a senior marketing copywriter tasked by the sales team to showcase a customer testimonial via a high-quality blog post. \nThis course is aimed at learners who want to improve their ChatGPT-supported writing skills, save time, and create high-quality blog posts that get results. \nAny competent writer and casual ChatGPT user should be able to complete the project successfully.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.2,
+    "starisk": 2.4,
+    "spread": 1.7,
+    "spread_weighted": 1.36,
+    "reviews": 3,
+    "review_counts": {
+      "1.0": 1,
+      "2.0": 1,
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The Project effectively teaches how to create blog posts from interviews, which is useful for specific content creation skills. However, it is limited to this single type of content, despite the broader implications of its title. Additionally, the frequent absence of necessary materials in the resource folder was frustrating and hindered the learning experience. For a paid project, it is essential to have all referenced and necessary materials available to ensure a comprehensive learning experience.",
+      "stars": 2.0,
+      "likes": 8
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 22,
+    "rating_counts": {
+      "1": 1,
+      "2": 3,
+      "3": 2,
+      "4": 1,
+      "5": 15
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Jana Porter",
+        "slug": "~147737856",
+        "url": "https://www.coursera.org/instructor/~147737856",
+        "page": "jana-porter",
+        "id": "147737856",
+        "role": null,
+        "department": null,
+        "learners": 24963,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c6/d25733f5e247b786236b73550f8bb1/Jana-Porter-3.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/copywriting-with-chatgpt-crafting-high-quality-blog-content",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/googlecloud-deploying-a-python-flask-web-application-to-app-engine-flexibl-2w3lz": {
+    "title": "Deploying a Python Flask Web Application to App Engine Flexible",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console.\n\nIn this lab, you will learn how to use App Engine Flexible with Python’s Flask framework. You’ll deploy a web application that allows users to upload photos of people’s faces and do simple facial recognition with the Cloud Vision API.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 2,
+    "review_counts": {
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Interesting course, but need more information about connection to db, and working with flask. For first time is good.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4898892,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-deploying-a-python-flask-web-application-to-app-engine-flexibl-2w3lz",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/supply-chain-network-optimization": {
+    "title": "Supply Chain Network Optimization Using MILP on RStudio",
+    "provider": "Coursera",
+    "description": "Supply Chain Network Optimization",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 4.0,
+    "spread": 1.41,
+    "spread_weighted": 1.41,
+    "reviews": 3,
+    "review_counts": {
+      "2.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The data in the material files were messy. I had to fix them. The functions were not explained and I still not know if those commands are native from \"R\" or they were a function/routine/programm developed to solve this particular problem.",
+      "stars": 2.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 5,
+      "5": 8
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Moses Gummadi",
+        "slug": "mosesgummadi",
+        "url": "https://www.coursera.org/instructor/mosesgummadi",
+        "page": "mosesgummadi",
+        "id": "1695792",
+        "role": "Consultant & Educator",
+        "department": "Operational Excellence, Data Science",
+        "learners": 13049,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/1b/8b44aee3314ca4b487bfbf8f9e6405/Moses-Gummadi-Profile-Pic.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/supply-chain-network-optimization",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/googlecloud-dialogflow-cx-enable-ivr-features-for-your-voice-agent-9oetz": {
+    "title": "Dialogflow CX: Enable IVR Features for your Voice Agent",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. Build a conversational agent that include IVR features that Dialogflow CX provides.\n\nDialogflow CX provides a simple, visual bot building approach to virtual agent design. For a full voice experience, your Dialogflow CX Agent can be integrated with various conversational platforms, including telephony providers. In this lab, you'll explore these Interactive Voice Response (IVR) features as well as two additional features - conversation repair and Speech Synthesis Markup Language (SSML) - that help end users feel as though they're having a natural, interactive, and cooperative conversation.\n\nThis lab will show you how to enable various IVR features, but you will only be able to test some of them with the Dialogflow CX Phone Gateway. Features like DTMF (Dual-Tone Multi-Frequency) and Barge-in (where the user can interrupt the bot) are not supported in Dialogflow Telephony and can only be tested with your telephony provider.\n\nIn this lab you will continue building a conversational agent, exploring and adding the IVR features that Dialogflow CX provides.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4898892,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-dialogflow-cx-enable-ivr-features-for-your-voice-agent-9oetz",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/build-automated-image-quality-inspection-using-amazon-lookout-for-vision": {
+    "title": "Build Image Quality Inspection using AWS Lookout for Vision",
+    "provider": "Coursera",
+    "description": "In this guided project, you will learn how to build automated image quality inspection using Amazon Lookout for Vision.  Amazon Lookout for Vision is a Machine Learning as a Service from Amazon Web services which you could leverage to do Image Analytics and address interesting use cases such as drone detection, defect detection, object detection, smile detection, fall detection without writing a single line of code. \n\nPlease note:  As part of this course, you would need your AWS Account to complete the course.  It would be charged as per your usage of AWS Lookout for Vision service.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.8,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 2,
+    "review_counts": {
+      "5.0": 2
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 2,
+    "ratings_total": 21,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 16
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Ranjan Relan",
+        "slug": "ranjan-relan",
+        "url": "https://www.coursera.org/instructor/ranjan-relan",
+        "page": "ranjan-relan",
+        "id": "14146027",
+        "role": "AI and Data Strategy Expert",
+        "department": null,
+        "learners": 20606,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/1a/0f0a0bdbb344379f68b751c463c0bc/Ranjan_Relan.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/build-automated-image-quality-inspection-using-amazon-lookout-for-vision",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
+  },
+  "projects/media-web-development-optimize-travel-website": {
+    "title": "Media for Web Development: Optimize a Travel Website",
+    "provider": "Coursera",
+    "description": "In this 1.5 hours guided project. You will learn the different formats, encoding and delivering strategy for images, audio, and video media for websites. We will do this buy modernizing an antiqued travel website step by step using media conversion, HTML5, and JavaScript.\n\nThis project will help web developers understand the formatting options for images and media as well as developing accessible websites that delivers a responsive user experience, increases site traffic, and search engine ranking.\n\nTo succeed in this course, you should already be familiar with HTML tags, attributes, and resource linking. Optional JavaScript skills including objects, functions, and function expressions are helpful.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Harrison Kong",
+        "slug": "harrisonkong",
+        "url": "https://www.coursera.org/instructor/harrisonkong",
+        "page": "harrisonkong",
+        "id": "49899246",
+        "role": "Subject Matter Expert / Instructor",
+        "department": null,
+        "learners": 248844,
+        "courses_taught": 48,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/cc/7b2cd0f2024559a6ba0b336d2e7cba/Harry.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/media-web-development-optimize-travel-website",
+    "scrapedAt": "2026-11-29T16:33:16.024345+00:00"
   }
 }

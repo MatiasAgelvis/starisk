@@ -95,3 +95,16 @@ test('a course with no title falls back to its key', () => {
   const data = buildFindings(fixture);
   assert.ok(data.scored.some((course) => course.title === 'learn/c'));
 });
+
+test('Guided Projects do not enter the course distributions', () => {
+  const data = buildFindings({
+    'learn/course': { starisk: 4.0, coursera: 4.6, title: 'Course' },
+    'projects/guided': { starisk: 1.9, coursera: 4.4, title: 'Guided' },
+    'projects/untyped': { starisk: 1.9, coursera: 4.4, title: 'Untyped' },
+  });
+
+  assert.equal(data.scored.length, 1);
+  assert.equal(data.rated.length, 1);
+  assert.equal(data.scored[0].key, 'learn/course');
+  assert.equal(data.ours[1].count, 0);
+});

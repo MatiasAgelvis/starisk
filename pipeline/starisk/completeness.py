@@ -25,17 +25,19 @@ from .crawl import DATA_DIR, SCORES_PATH
 from .groupings import GROUPINGS_PATH
 from .link import load_slugs as course_slugs
 from .paths import CACHE_DIR
-from .sitemap import load_slugs, procert_slugs, program_slugs
+from .sitemap import (
+    PROJECT_SITEMAP_CACHE,
+    PROJECT_SITEMAP_URL,
+    load_slugs,
+    procert_slugs,
+    program_slugs,
+)
 
 COMPLETENESS_PATH = DATA_DIR / "completeness.json"
 
 # Families whose pages we can count from a sitemap we do not otherwise read.
 EXTRA_SITEMAPS = {
-    "projects": (
-        "https://www.coursera.org/sitemap~www~guided-projects.xml",
-        "/projects/",
-        CACHE_DIR / "coursera-projects.txt",
-    ),
+    "projects": (PROJECT_SITEMAP_URL, "/projects/", PROJECT_SITEMAP_CACHE),
     "mastertrack": (
         "https://www.coursera.org/sitemap~www~mastertrack.xml",
         "/mastertrack/",

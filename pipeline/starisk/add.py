@@ -25,6 +25,8 @@ from pathlib import Path
 
 from .crawl import SOURCES_PATH, normalize_source, reviews_url, write_atomic
 from .fetch import fetch_page
+from .groupings import spread
+from .sitemap import project_slugs
 
 _SLUG = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 
@@ -77,6 +79,18 @@ def reachable(key: str, fetch=fetch_page) -> bool:
         return False
 
 
+def next_projects(slugs: list[str], existing: list[str], limit: int) -> list[str]:
+    """The next `limit` Guided Project keys the crawl list does not have yet.
+
+    The sitemap is sorted, so taking from the top would spend the first months of
+    the budget on `a` and `b`. The spread order gives every project an equal place
+    in line, and it never reorders what is already queued.
+    """
+    seen = set(existing)
+    keys = spread([f"projects/{slug}" for slug in slugs])
+    return [key for key in keys if key not in seen][:limit]
+
+
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         prog="python -m starisk.add",
@@ -104,29 +118,42 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         action="store_true",
         help="show what would change without writing",
     )
+    parser.add_argument(
+        "--projects",
+        type=int,
+        metavar="N",
+        help="discover the next N Guided Projects from Coursera's sitemap",
+    )
     return parser.parse_args(argv)
 
 
 def main(argv: list[str]) -> int:
     options = parse_args(argv)
 
-    raw = list(options.sources)
-    if options.source_file:
-        text = (
-            sys.stdin.read()
-            if options.source_file == "-"
-            else Path(options.source_file).read_text(encoding="utf-8")
-        )
-        raw.extend(sources_from_text(text))
-
-    if not raw:
-        print(
-            "usage: python3 -m starisk.add <url|slug> [more...] "
-            "[--from file|-] [--check] [--dry-run]"
-        )
-        return 1
-
     existing = json.loads(SOURCES_PATH.read_text(encoding="utf-8")) if SOURCES_PATH.exists() else []
+
+    if options.projects:
+        raw = next_projects(project_slugs(), existing, options.projects)
+        if not raw:
+            print("nothing to add: every project in the sitemap is already listed.")
+            return 0
+    else:
+        raw = list(options.sources)
+        if options.source_file:
+            text = (
+                sys.stdin.read()
+                if options.source_file == "-"
+                else Path(options.source_file).read_text(encoding="utf-8")
+            )
+            raw.extend(sources_from_text(text))
+
+        if not raw:
+            print(
+                "usage: python3 -m starisk.add <url|slug> [more...] "
+                "[--from file|-] [--check] [--dry-run] | --projects N"
+            )
+            return 1
+
     added, duplicates, invalid, merged = merge(raw, existing)
 
     missing = []

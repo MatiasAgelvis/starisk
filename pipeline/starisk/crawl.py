@@ -150,6 +150,29 @@ def order_by_staleness(keys: list[str], scores: dict) -> list[str]:
     return sorted(keys, key=rank)
 
 
+def apply_budget(
+    work: list[str],
+    limit: int | None,
+    project_limit: int | None = None,
+) -> list[str]:
+    """Take the budget, keeping Guided Projects on their own quota.
+
+    `expand` adds on the order of a hundred course links a night and the crawl reads
+    a hundred, so the course queue is roughly break-even. A single shared budget
+    would therefore never reach a project: every slot would go to a course. With
+    `project_limit=None` the old behaviour is unchanged — one slice of the staleness
+    order, whatever the family.
+    """
+    if project_limit is None:
+        return work if limit is None else work[:limit]
+
+    courses = [key for key in work if key.split("/", 1)[0] != "projects"]
+    projects = [key for key in work if key.split("/", 1)[0] == "projects"]
+    if limit is not None:
+        courses = courses[:limit]
+    return courses + projects[:project_limit]
+
+
 def excerpt(text: str, limit: int = TOP_REVIEW_LIMIT) -> str:
     """Trim to `limit` characters without ending mid-word or mid-sentence.
 
@@ -307,6 +330,7 @@ def crawl(
     sleep=time.sleep,
     max_age_days: float | None = None,
     limit: int | None = None,
+    project_limit: int | None = None,
     offline: bool = False,
     cache_dir: Path = CACHE_DIR,
     progress=None,
@@ -350,8 +374,7 @@ def crawl(
     # last, so this does not change which courses a `--limit` run picks.
     if max_age_days is not None:
         work = [key for key in work if not is_fresh(scores.get(key), moment, max_age_days)]
-    if limit is not None:
-        work = work[:limit]
+    work = apply_budget(work, limit, project_limit)
 
     total = len(work)
     for index, key in enumerate(work, start=1):
@@ -616,6 +639,12 @@ def parse_args(argv: list[str]) -> dict:
     )
     parser.add_argument("--limit", type=int, help="fetch at most this many courses")
     parser.add_argument(
+        "--project-limit",
+        type=int,
+        dest="project_limit",
+        help="fetch at most this many Guided Projects, on top of --limit",
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="ignore freshness and refetch everything",
@@ -631,6 +660,7 @@ def parse_args(argv: list[str]) -> dict:
         "delay": options.delay,
         "max_age": 0.0 if options.force else options.max_age,
         "limit": options.limit,
+        "project_limit": options.project_limit,
         "offline": options.offline,
         "sources": options.sources or None,
     }
@@ -672,19 +702,31 @@ def main(argv: list[str]) -> int:
     moment = datetime.now(timezone.utc)
     # Offline means "re-parse what we already have": freshness is irrelevant.
     max_age = 0.0 if options["offline"] else options["max_age"]
-    skipped = (
-        sum(1 for key in sources if is_fresh(existing.get(key), moment, max_age))
+    fresh = (
+        {key for key in sources if is_fresh(existing.get(key), moment, max_age)}
         if max_age
-        else 0
+        else set()
     )
 
     state = {"drawn": False, "done": 0, "problems": []}
     started = time.monotonic()
     interactive = sys.stdout.isatty()
 
-    planned = len(sources) - skipped
-    if options["limit"]:
-        planned = min(planned, options["limit"])
+    project_limit = options["project_limit"]
+    if project_limit is None:
+        planned = len(sources) - len(fresh)
+        if options["limit"] is not None:
+            planned = min(planned, options["limit"])
+        subjects = f"{planned} course(s)"
+    else:
+        # Same split `apply_budget` makes, so the message is the work.
+        projects = sum(1 for key in sources if key.startswith("projects/") and key not in fresh)
+        courses = len(sources) - len(fresh) - projects
+        if options["limit"] is not None:
+            courses = min(courses, options["limit"])
+        projects = min(projects, project_limit)
+        planned = courses + projects
+        subjects = f"{courses} course(s) + {projects} project(s)"
     if planned:
         verb = "re-parsing" if options["offline"] else "crawling"
         pause = (
@@ -692,7 +734,7 @@ def main(argv: list[str]) -> int:
             if options["delay"] and not options["offline"]
             else ""
         )
-        print(f"{verb} {planned} course(s) of {len(sources)} listed{pause}")
+        print(f"{verb} {subjects} of {len(sources)} listed{pause}")
 
     def report(done, total, key):
         state["drawn"] = True
@@ -715,6 +757,7 @@ def main(argv: list[str]) -> int:
         now=moment,
         max_age_days=max_age,
         limit=options["limit"],
+        project_limit=options["project_limit"],
         offline=options["offline"],
         progress=report,
         retired=retired,
@@ -746,7 +789,7 @@ def main(argv: list[str]) -> int:
     elapsed = time.monotonic() - started
     spent = f"{elapsed:.0f}s" if elapsed < 60 else f"{elapsed / 60:.1f} min"
     print(
-        f"listed {len(sources)} | skipped fresh {skipped} | {verb} {state['done']} "
+        f"listed {len(sources)} | skipped fresh {len(fresh)} | {verb} {state['done']} "
         f"| records {stats['records']} | scored {stats['scored']} "
         f"| no reviews {stats['no_reviews']} | errors {stats['errors']} | {spent}"
     )

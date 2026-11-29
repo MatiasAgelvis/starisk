@@ -2,7 +2,7 @@ import io
 import unittest
 from contextlib import redirect_stderr
 
-from starisk.add import classify, merge, parse_args, sources_from_text
+from starisk.add import classify, merge, next_projects, parse_args, sources_from_text
 
 
 class ParseArgsTest(unittest.TestCase):
@@ -20,6 +20,12 @@ class ParseArgsTest(unittest.TestCase):
     def test_unknown_flags_are_rejected(self):
         with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             parse_args(["--nope"])
+
+    def test_projects_discovery_flag(self):
+        options = parse_args(["--projects", "20"])
+
+        self.assertEqual(options.projects, 20)
+        self.assertEqual(options.sources, [])
 
 
 class ClassifyTest(unittest.TestCase):
@@ -78,6 +84,25 @@ class MergeTest(unittest.TestCase):
         existing = ["learn/a"]
         merge(["learn/b"], existing)
         self.assertEqual(existing, ["learn/a"])
+
+
+class NextProjectsTest(unittest.TestCase):
+    def test_skips_what_the_list_already_has(self):
+        picked = next_projects(["a", "b", "c"], ["projects/a"], 5)
+
+        self.assertNotIn("projects/a", picked)
+        self.assertEqual(sorted(picked), ["projects/b", "projects/c"])
+
+    def test_takes_the_requested_number_in_a_stable_spread_order(self):
+        slugs = [f"p{index}" for index in range(50)]
+
+        picked = next_projects(slugs, [], 3)
+
+        self.assertEqual(len(picked), 3)
+        # Same answer on every run: the order is a hash, not a shuffle.
+        self.assertEqual(picked, next_projects(slugs, [], 3))
+        # Not the alphabetical head, which is where a nightly walk would stall.
+        self.assertNotEqual(picked, ["projects/p0", "projects/p1", "projects/p2"])
 
 
 if __name__ == "__main__":

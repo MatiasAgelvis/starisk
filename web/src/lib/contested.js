@@ -2,7 +2,7 @@
 // inside its reviews. Like /findings, everything is derived at build time from
 // `scores.json`; the chart draws plain SVG from these rows.
 
-import { courses } from './courses.js';
+import { courses, typeOf } from './courses.js';
 
 export const SCORE_SPLIT = 3.5;
 export const SPREAD_SPLIT = 1.2;
@@ -64,6 +64,7 @@ export function buildContested(data = courses) {
   const counts = { contested: 0, divisive: 0, consensusGood: 0, consensusPoor: 0, tooFew: 0 };
 
   for (const [key, course] of Object.entries(data)) {
+    if (typeOf(key, course) !== 'course') continue;
     if (typeof course.starisk !== 'number' || typeof course.spread !== 'number') continue;
     const reviews = course.reviews ?? 0;
     const row = {
@@ -96,7 +97,8 @@ export function buildContested(data = courses) {
 export function spreadShareBelow(spread, data = courses) {
   let lower = 0;
   let total = 0;
-  for (const course of Object.values(data)) {
+  for (const [key, course] of Object.entries(data)) {
+    if (typeOf(key, course) !== 'course') continue;
     if (typeof course.spread !== 'number') continue;
     total += 1;
     if (course.spread < spread) lower += 1;

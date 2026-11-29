@@ -62,7 +62,13 @@ const topShare = (bins) => `${Math.round(bins[bins.length - 1].share * 100)}%`;
       Every rating deserves an asterisk.
     </p>
     <div class="mt-8">
-      <Lookup client:load scores={lookup} teachers={teachers} programs={programs} />
+      <Lookup
+        client:load
+        scores={lookup}
+        teachers={teachers}
+        programs={programs}
+        courseCount={rows.length}
+      />
     </div>
   </section>
 
