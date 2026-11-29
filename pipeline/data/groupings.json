@@ -21,6 +21,67 @@
       "5": 229
     }
   },
+  "professional-certificates/ace-health-coach": {
+    "key": "professional-certificates/ace-health-coach",
+    "type": "professional-certificate",
+    "title": "ACE Health Coach",
+    "url": "https://www.coursera.org/professional-certificates/ace-health-coach",
+    "courses": [
+      "learn/foundations-health-wellness-coaching",
+      "learn/foundations-behavior-change-coaching",
+      "learn/lifestyle-wellness-strategies",
+      "learn/chronic-diseases-comorbid-conditions",
+      "learn/professional-conduct-establishing-coaching-practice",
+      "learn/hc-exam-preparation"
+    ],
+    "provider": "American Council on Exercise",
+    "coursera": 4.4,
+    "ratings_total": 32,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 6,
+      "5": 21
+    }
+  },
+  "professional-certificates/american-medical-association-pre-med-patient-care": {
+    "key": "professional-certificates/american-medical-association-pre-med-patient-care",
+    "type": "professional-certificate",
+    "title": "American Medical Association Pre-Med Patient Care",
+    "url": "https://www.coursera.org/professional-certificates/american-medical-association-pre-med-patient-care",
+    "courses": [
+      "learn/ama-teams-safety-ai",
+      "learn/making-decisions-in-medicine-ethics-law-ai",
+      "learn/ama-medicine-beyond-the-clinic-community-health"
+    ],
+    "provider": "American Medical Association"
+  },
+  "professional-certificates/aws-cloud-support-associate": {
+    "key": "professional-certificates/aws-cloud-support-associate",
+    "type": "professional-certificate",
+    "title": "AWS Cloud Support Associate",
+    "url": "https://www.coursera.org/professional-certificates/aws-cloud-support-associate",
+    "courses": [
+      "learn/information-technology-and-aws",
+      "learn/aws-cloud-technical-essentials",
+      "learn/skills-and-best-practices-for-cloud-support-associates",
+      "learn/cloud-support-essentials",
+      "learn/automation-in-aws",
+      "learn/aws-python-serverless",
+      "learn/aws-capstone-cloud-support-associate"
+    ],
+    "provider": "Amazon Web Services",
+    "coursera": 4.8,
+    "ratings_total": 7109,
+    "rating_counts": {
+      "1": 67,
+      "2": 30,
+      "3": 126,
+      "4": 1107,
+      "5": 5779
+    }
+  },
   "professional-certificates/aws-developer": {
     "key": "professional-certificates/aws-developer",
     "type": "professional-certificate",
@@ -282,6 +343,32 @@
       "5": 4
     }
   },
+  "professional-certificates/fractal-data-science": {
+    "key": "professional-certificates/fractal-data-science",
+    "type": "professional-certificate",
+    "title": "Fractal Data Science",
+    "url": "https://www.coursera.org/professional-certificates/fractal-data-science",
+    "courses": [
+      "learn/structured-problem-solving",
+      "learn/data-analysis-sql",
+      "learn/power-bi-insights",
+      "learn/python-data-science",
+      "learn/human-decision-making-and-its-biases",
+      "learn/foundations-of-machine-learning",
+      "learn/advanced-machine-learning-algorithms",
+      "learn/data-storytelling-fractal"
+    ],
+    "provider": "Fractal Analytics",
+    "coursera": 4.4,
+    "ratings_total": 796,
+    "rating_counts": {
+      "1": 45,
+      "2": 16,
+      "3": 28,
+      "4": 148,
+      "5": 559
+    }
+  },
   "professional-certificates/gcp-cloud-architect": {
     "key": "professional-certificates/gcp-cloud-architect",
     "type": "professional-certificate",
@@ -305,6 +392,29 @@
       "3": 2561,
       "4": 19732,
       "5": 75645
+    }
+  },
+  "professional-certificates/generative-ai-for-leaders": {
+    "key": "professional-certificates/generative-ai-for-leaders",
+    "type": "professional-certificate",
+    "title": "Generative AI Leader",
+    "url": "https://www.coursera.org/professional-certificates/generative-ai-for-leaders",
+    "courses": [
+      "learn/gen-ai-beyond-the-chatbot",
+      "learn/gen-ai-unlock-foundational-concepts",
+      "learn/gen-ai-navigate-the-landscape",
+      "learn/gen-ai-apps-transform-your-work",
+      "learn/gen-ai-agents-transform-your-organization"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 1619,
+    "rating_counts": {
+      "1": 25,
+      "2": 20,
+      "3": 56,
+      "4": 249,
+      "5": 1269
     }
   },
   "professional-certificates/goodwill-career-coach-and-navigator": {
@@ -428,6 +538,31 @@
       "5": 255376
     }
   },
+  "professional-certificates/google-project-management": {
+    "key": "professional-certificates/google-project-management",
+    "type": "professional-certificate",
+    "title": "Google Project Management",
+    "url": "https://www.coursera.org/professional-certificates/google-project-management",
+    "courses": [
+      "learn/project-management-foundations",
+      "learn/project-initiation-google",
+      "learn/project-planning-google",
+      "learn/project-execution-google",
+      "learn/agile-project-management",
+      "learn/applying-project-management",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 187435,
+    "rating_counts": {
+      "1": 746,
+      "2": 511,
+      "3": 2317,
+      "4": 20055,
+      "5": 163806
+    }
+  },
   "professional-certificates/google-ux-design": {
     "key": "professional-certificates/google-ux-design",
     "type": "professional-certificate",
@@ -445,13 +580,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 129266,
+    "ratings_total": 129271,
     "rating_counts": {
       "1": 587,
       "2": 468,
       "3": 1982,
       "4": 15147,
-      "5": 111082
+      "5": 111087
     }
   },
   "professional-certificates/human-centered-ai-transformation-strategy-ethics": {
@@ -631,6 +766,35 @@
       "5": 47742
     }
   },
+  "professional-certificates/ibm-it-project-manager": {
+    "key": "professional-certificates/ibm-it-project-manager",
+    "type": "professional-certificate",
+    "title": "IBM IT Project Manager",
+    "url": "https://www.coursera.org/professional-certificates/ibm-it-project-manager",
+    "courses": [
+      "learn/introduction-to-project-management",
+      "learn/project-management-foundations-initiation-and-planning",
+      "learn/project-lifecycle-information-sharing-risk-management",
+      "learn/project-management-communication-stakeholders-and-leadership",
+      "learn/information-technology-it-fundamentals-for-everyone",
+      "learn/introduction-to-software-engineering",
+      "learn/agile-development-and-scrum",
+      "learn/introduction-to-scrum-master-profession",
+      "learn/ibm-project-management-capstone",
+      "learn/practice-exam-for-pmi-capm-certification",
+      "learn/project-management-career-guide-and-interview-prep"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 12383,
+    "rating_counts": {
+      "1": 159,
+      "2": 97,
+      "3": 307,
+      "4": 1755,
+      "5": 10065
+    }
+  },
   "professional-certificates/ibm-it-systems-administration-and-cloud-operations": {
     "key": "professional-certificates/ibm-it-systems-administration-and-cloud-operations",
     "type": "professional-certificate",
@@ -758,6 +922,29 @@
       "3": 489,
       "4": 1621,
       "5": 7331
+    }
+  },
+  "professional-certificates/jira-essentials-beginner-intermediate-mastery": {
+    "key": "professional-certificates/jira-essentials-beginner-intermediate-mastery",
+    "type": "professional-certificate",
+    "title": "Jira Essentials: Beginner-Intermediate Mastery",
+    "url": "https://www.coursera.org/professional-certificates/jira-essentials-beginner-intermediate-mastery",
+    "courses": [
+      "learn/agile-sprint-planning-and-delivery-with-jira",
+      "learn/jira-issue-tracking-and-quality-assurance",
+      "learn/configuring-and-automating-jira-for-visibility-and-performance",
+      "learn/ai-powered-jira-automation-and-workflow-optimization",
+      "learn/jira-job-preparation-portfolio-resume-interview"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.8,
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 4
     }
   },
   "professional-certificates/libertymutual-insurancesalesagent": {
@@ -907,6 +1094,29 @@
       "learn/launch-your-deep-learning-career"
     ],
     "provider": "Microsoft"
+  },
+  "professional-certificates/microsoft-enterprise-ai-governance-ethics-and-security": {
+    "key": "professional-certificates/microsoft-enterprise-ai-governance-ethics-and-security",
+    "type": "professional-certificate",
+    "title": "Microsoft Enterprise AI Governance, Ethics & Security",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-enterprise-ai-governance-ethics-and-security",
+    "courses": [
+      "learn/governance-and-compliance-management",
+      "learn/responsible-ai-ethics-and-data-practice",
+      "learn/risk-and-security-strategy",
+      "learn/privacy-and-secure-ai-operations",
+      "learn/launch-your-ai-governance-career"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.1,
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "4": 4,
+      "5": 4
+    }
   },
   "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data": {
     "key": "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data",
@@ -3613,6 +3823,27 @@
       "5": 1
     }
   },
+  "specializations/aws-certified-ai-practitioner": {
+    "key": "specializations/aws-certified-ai-practitioner",
+    "type": "specialization",
+    "title": "AWS AI Practitioner Certification Prep",
+    "url": "https://www.coursera.org/specializations/aws-certified-ai-practitioner",
+    "courses": [
+      "learn/aws-introduction-ai-machine-learning",
+      "learn/aws-ai-tools-services",
+      "learn/aws-responsible-ai-security-governance"
+    ],
+    "provider": "LearnKartS",
+    "coursera": 4.3,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 2,
+      "4": 3,
+      "5": 13
+    }
+  },
   "specializations/az700-exam-prep-and-certification": {
     "key": "specializations/az700-exam-prep-and-certification",
     "type": "specialization",
@@ -3872,6 +4103,31 @@
       "3": 0,
       "4": 2,
       "5": 9
+    }
+  },
+  "specializations/content-creation-and-copywriting": {
+    "key": "specializations/content-creation-and-copywriting",
+    "type": "specialization",
+    "title": "Content Creation and Copywriting",
+    "url": "https://www.coursera.org/specializations/content-creation-and-copywriting",
+    "courses": [
+      "learn/content-creation-with-generative-ai",
+      "learn/leveraging-ai-for-enhanced-content-creation",
+      "learn/ai-enhanced-content-creationelevate-copywriting-with-humata",
+      "learn/ai-enhanced-copywriting-surferseo-upword-and-anyword",
+      "learn/create-infographic-canva",
+      "learn/how-to-design-facebookig-stories-using-canva",
+      "learn/create-storyboard-in-canva"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.5,
+    "ratings_total": 834,
+    "rating_counts": {
+      "1": 31,
+      "2": 19,
+      "3": 40,
+      "4": 151,
+      "5": 593
     }
   },
   "specializations/creatividad-diseno-innovacion": {
@@ -4868,6 +5124,29 @@
       "5": 537
     }
   },
+  "specializations/investment-banking-operations-financial-markets": {
+    "key": "specializations/investment-banking-operations-financial-markets",
+    "type": "specialization",
+    "title": "Investment Banking Operations & Financial Markets",
+    "url": "https://www.coursera.org/specializations/investment-banking-operations-financial-markets",
+    "courses": [
+      "learn/analyze-investment-banking-ipo-strategies",
+      "learn/analyze-investment-banking-fundamentals-financial-deals",
+      "learn/analyze-forex-markets-apply-trading-mechanisms",
+      "learn/analyze-trade-life-cycle-investment-banking-ops",
+      "learn/analyze-swift-messaging-investment-banking"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 83,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 82
+    }
+  },
   "specializations/investment-management-python-machine-learning": {
     "key": "specializations/investment-management-python-machine-learning",
     "type": "specialization",
@@ -4890,6 +5169,27 @@
       "5": 1915
     }
   },
+  "specializations/itil-foundation": {
+    "key": "specializations/itil-foundation",
+    "type": "specialization",
+    "title": "ITIL 4 Foundation",
+    "url": "https://www.coursera.org/specializations/itil-foundation",
+    "courses": [
+      "learn/itil-4-foundations-framework-lo093054",
+      "learn/itil-4-core-principles-components-lo093054",
+      "learn/itil-4-management-practices-lo093054"
+    ],
+    "provider": "Logical Operations",
+    "coursera": 4.6,
+    "ratings_total": 145,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 4,
+      "4": 35,
+      "5": 104
+    }
+  },
   "specializations/java-database-connectivity": {
     "key": "specializations/java-database-connectivity",
     "type": "specialization",
@@ -4910,6 +5210,28 @@
       "3": 4,
       "4": 4,
       "5": 54
+    }
+  },
+  "specializations/kotlin-android-app-development-specialization": {
+    "key": "specializations/kotlin-android-app-development-specialization",
+    "type": "specialization",
+    "title": "Apply Kotlin to Build Real-World Android Apps",
+    "url": "https://www.coursera.org/specializations/kotlin-android-app-development-specialization",
+    "courses": [
+      "learn/master-kotlin-programming-fundamentals-oop-concepts",
+      "learn/design-build-advanced-android-apps-with-kotlin",
+      "learn/build-android-calculator-app-using-kotlin",
+      "learn/build-doctor-appointment-system-using-kotlin"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.8,
+    "ratings_total": 40,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 4,
+      "5": 35
     }
   },
   "specializations/leadership-nursing-informatics": {
@@ -5075,6 +5397,28 @@
       "3": 11,
       "4": 46,
       "5": 261
+    }
+  },
+  "specializations/machine-learning-predictive-business-analytics": {
+    "key": "specializations/machine-learning-predictive-business-analytics",
+    "type": "specialization",
+    "title": "Apply Machine Learning for Predictive Business Analytics",
+    "url": "https://www.coursera.org/specializations/machine-learning-predictive-business-analytics",
+    "courses": [
+      "learn/analyze-build-churn-prediction-model-r",
+      "learn/analyze-financial-fraud-machine-learning-analytics",
+      "learn/analyze-predict-shipping-time-machine-learning",
+      "learn/analyze-supply-chain-demand-trends-heatmaps"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 26,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 26
     }
   },
   "specializations/master-go-programming-concurrency": {
@@ -5399,6 +5743,18 @@
       "5": 1
     }
   },
+  "specializations/packt-beginning-c-game-programming": {
+    "key": "specializations/packt-beginning-c-game-programming",
+    "type": "specialization",
+    "title": "Beginning C++ Game Programming",
+    "url": "https://www.coursera.org/specializations/packt-beginning-c-game-programming",
+    "courses": [
+      "learn/packt-foundations-of-c-game-programming-and-interactive-graphics",
+      "learn/packt-object-oriented-game-development-with-c-and-sfml",
+      "learn/packt-advanced-c-game-architecture-and-visual-effects"
+    ],
+    "provider": "Packt"
+  },
   "specializations/packt-big-data-foundations-with-hadoop-and-spark": {
     "key": "specializations/packt-big-data-foundations-with-hadoop-and-spark",
     "type": "specialization",
@@ -5578,6 +5934,26 @@
       "5": 5
     }
   },
+  "specializations/packt-mastering-terraform": {
+    "key": "specializations/packt-mastering-terraform",
+    "type": "specialization",
+    "title": "Mastering Terraform",
+    "url": "https://www.coursera.org/specializations/packt-mastering-terraform",
+    "courses": [
+      "learn/packt-terraform-fundamentals-architecture-core-utilities-g3hub",
+      "learn/packt-automating-cloud-infrastructure-with-terraform-vms-cicd-khdst",
+      "learn/packt-advanced-terraform-multi-cloud-production-management-s6u11"
+    ],
+    "provider": "Packt",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "specializations/packt-md-102-endpoint-administrator": {
     "key": "specializations/packt-md-102-endpoint-administrator",
     "type": "specialization",
@@ -5744,6 +6120,23 @@
       "learn/planning-for-retirement"
     ],
     "provider": "Madecraft"
+  },
+  "specializations/principles-microeconomics": {
+    "key": "specializations/principles-microeconomics",
+    "type": "specialization",
+    "title": "Principles of Microeconomics",
+    "url": "https://www.coursera.org/specializations/principles-microeconomics",
+    "courses": [
+      "learn/introduction-to-economic-concepts",
+      "learn/supply-and-demand",
+      "learn/economic-efficiency-and-its-obstacles",
+      "learn/international-trade-public-goods-and-externalities",
+      "learn/consumer-choice",
+      "learn/perfect-competition-monopoly",
+      "learn/monopolistic-competition-oligopoly",
+      "learn/the-labor-market-inequality"
+    ],
+    "provider": "Pearson"
   },
   "specializations/principles-of-management": {
     "key": "specializations/principles-of-management",
@@ -6390,6 +6783,19 @@
       "4": 29,
       "5": 114
     }
+  },
+  "specializations/surface-pattern-design-procreate-to-spoonflower": {
+    "key": "specializations/surface-pattern-design-procreate-to-spoonflower",
+    "type": "specialization",
+    "title": "Surface Pattern Design: Procreate to Spoonflower",
+    "url": "https://www.coursera.org/specializations/surface-pattern-design-procreate-to-spoonflower",
+    "courses": [
+      "learn/patterns-with-procreate--create-symmetrical-repeat-patterns",
+      "learn/easy-striped-patterns-in-procreate",
+      "learn/patterns-in-procreate-create-a-seamless-scallop-pattern",
+      "learn/how-to-sell-your-surface-pattern-designs-on-spoonflower"
+    ],
+    "provider": "Skillshare"
   },
   "specializations/sustainable-circular-product-development": {
     "key": "specializations/sustainable-circular-product-development",
