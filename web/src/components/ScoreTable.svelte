@@ -15,6 +15,9 @@
     compact = false,
     defaultSortKey = 'inflation',
     defaultSortDir = 'desc',
+    // What this table lists. Guided Projects reuse the same table, and copy that
+    // calls them courses would be wrong on every filter.
+    noun = 'course',
   } = $props();
 
   let query = $state('');
@@ -63,6 +66,16 @@
   ];
 
   const sortKeyOf = (column) => column.sortKey ?? column.key;
+
+  // The first column names the row itself, so it follows the noun: "Course" on the
+  // leaderboard, "Project" on the Guided Projects listing.
+  const columns = $derived(
+    COLUMNS.map((column) =>
+      column.key === 'title'
+        ? { ...column, label: `${noun[0].toUpperCase()}${noun.slice(1)}` }
+        : column,
+    ),
+  );
 
   // Percentages work on the wide leaderboard, but the detail pages are max-w-3xl:
   // there the numeric columns would be starved and their contents would spill
@@ -265,8 +278,8 @@
         class="input input-sm w-full sm:w-56"
         value={query}
         oninput={search}
-        placeholder="Filter by course, provider…"
-        aria-label="Filter courses"
+        placeholder={`Filter by ${noun}, provider…`}
+        aria-label={`Filter ${noun}s`}
       />
     </div>
 
@@ -296,27 +309,29 @@
       </div>
     {/if}
 
-    <div class="flex flex-wrap items-center gap-1.5">
-      <span class="mr-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
-        Topic
-      </span>
-      <button
-        class="btn btn-xs whitespace-nowrap {topic === 'all' ? 'btn-neutral' : 'btn-ghost'}"
-        aria-pressed={topic === 'all'}
-        onclick={() => pickTopic('all')}
-      >
-        Any
-      </button>
-      {#each topics as [name, count] (name)}
+    {#if topics.length > 0}
+      <div class="flex flex-wrap items-center gap-1.5">
+        <span class="mr-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
+          Topic
+        </span>
         <button
-          class="btn btn-xs whitespace-nowrap {topic === name ? 'btn-neutral' : 'btn-ghost'}"
-          aria-pressed={topic === name}
-          onclick={() => pickTopic(name)}
+          class="btn btn-xs whitespace-nowrap {topic === 'all' ? 'btn-neutral' : 'btn-ghost'}"
+          aria-pressed={topic === 'all'}
+          onclick={() => pickTopic('all')}
         >
-          {name} <span class="opacity-50">{count}</span>
+          Any
         </button>
-      {/each}
-    </div>
+        {#each topics as [name, count] (name)}
+          <button
+            class="btn btn-xs whitespace-nowrap {topic === name ? 'btn-neutral' : 'btn-ghost'}"
+            aria-pressed={topic === name}
+            onclick={() => pickTopic(name)}
+          >
+            {name} <span class="opacity-50">{count}</span>
+          </button>
+        {/each}
+      </div>
+    {/if}
 
     <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
       <div class="flex flex-wrap items-center gap-3">
@@ -327,7 +342,7 @@
             checked={hideLow}
             onchange={toggleLow}
           />
-          Hide courses with fewer than 15 reviews
+          Hide {noun}s with fewer than 15 reviews
           <span class="badge badge-ghost badge-sm">{lowCount}</span>
         </label>
         <span class="hidden h-4 w-px bg-base-300 sm:inline-block" aria-hidden="true"></span>
@@ -337,7 +352,7 @@
           </span>
           <select
             class="select select-xs"
-            aria-label="Sort courses"
+            aria-label={`Sort ${noun}s`}
             value={sortMode}
             onchange={pickSort}
           >
@@ -350,7 +365,7 @@
         </div>
       </div>
       <p class="text-xs text-base-content/60" aria-live="polite">
-        Showing {ordered.length} of {rows.length} scored courses
+        Showing {ordered.length} of {rows.length} scored {noun}s
       </p>
     </div>
   </div>
@@ -363,7 +378,7 @@
   <table class="table table-zebra w-full table-fixed">
     <thead>
       <tr>
-        {#each COLUMNS as column (column.key)}
+        {#each columns as column (column.key)}
           <th
             class="{column.align} {widthOf(column)} {hiddenClass(column)}"
             aria-sort={ariaSort(sortKeyOf(column))}
@@ -459,7 +474,7 @@
 
   {#if ordered.length === 0}
     <div class="py-10 text-center text-sm text-base-content/60">
-      <p>No course matches those filters.</p>
+      <p>No {noun} matches those filters.</p>
       <button class="btn btn-sm btn-ghost mt-3" onclick={clearFilters}>Reset filters</button>
     </div>
   {:else if narrowed || pageCount > 1}
