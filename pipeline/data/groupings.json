@@ -45,6 +45,29 @@
       "5": 21
     }
   },
+  "professional-certificates/adobe-graphic-designer": {
+    "key": "professional-certificates/adobe-graphic-designer",
+    "type": "professional-certificate",
+    "title": "Adobe Graphic Designer: Design that Demands Attention",
+    "url": "https://www.coursera.org/professional-certificates/adobe-graphic-designer",
+    "courses": [
+      "learn/design-fundamentals-ai",
+      "learn/generative-ai-content-creation",
+      "learn/image-editing",
+      "learn/adobe-graphic-design",
+      "learn/document-design"
+    ],
+    "provider": "Adobe",
+    "coursera": 4.7,
+    "ratings_total": 3673,
+    "rating_counts": {
+      "1": 71,
+      "2": 33,
+      "3": 116,
+      "4": 571,
+      "5": 2882
+    }
+  },
   "professional-certificates/american-medical-association-pre-med-patient-care": {
     "key": "professional-certificates/american-medical-association-pre-med-patient-care",
     "type": "professional-certificate",
@@ -173,6 +196,32 @@
       "5": 1
     }
   },
+  "professional-certificates/azure-developer-associate": {
+    "key": "professional-certificates/azure-developer-associate",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure Developer Associate (AZ-204) Exam Prep",
+    "url": "https://www.coursera.org/professional-certificates/azure-developer-associate",
+    "courses": [
+      "learn/create-serverless-applications",
+      "learn/connect-your-services-with-microsoft-azure-service-bus",
+      "learn/data-storage-microsoft-azure-developers",
+      "learn/deploy-a-website-with-azure-virtual-machines",
+      "learn/manage-resources-azure",
+      "learn/deploy-a-website-to-azure-with-azure-app-service",
+      "learn/secure-your-cloud-data",
+      "learn/az-204-developing-solutions-for-microsoft-azure"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.5,
+    "ratings_total": 396,
+    "rating_counts": {
+      "1": 13,
+      "2": 11,
+      "3": 13,
+      "4": 61,
+      "5": 298
+    }
+  },
   "professional-certificates/beginners-guide-to-c-sharp-fundamentals": {
     "key": "professional-certificates/beginners-guide-to-c-sharp-fundamentals",
     "type": "professional-certificate",
@@ -246,6 +295,33 @@
       "3": 15,
       "4": 76,
       "5": 720
+    }
+  },
+  "professional-certificates/data-warehouse-engineering": {
+    "key": "professional-certificates/data-warehouse-engineering",
+    "type": "professional-certificate",
+    "title": "IBM Data Warehouse Engineer",
+    "url": "https://www.coursera.org/professional-certificates/data-warehouse-engineering",
+    "courses": [
+      "learn/introduction-to-data-engineering",
+      "learn/introduction-to-relational-databases",
+      "learn/sql-practical-introduction-for-querying-databases",
+      "learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+      "learn/relational-database-administration",
+      "learn/etl-and-data-pipelines-shell-airflow-kafka",
+      "learn/data-warehouse-fundamentals",
+      "learn/bi-dashboards-with-ibm-cognos-analytics-and-google-looker",
+      "learn/data-warehousing-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 8127,
+    "rating_counts": {
+      "1": 163,
+      "2": 87,
+      "3": 261,
+      "4": 1338,
+      "5": 6278
     }
   },
   "professional-certificates/dell-technologies-sales-rep": {
@@ -394,6 +470,29 @@
       "5": 75645
     }
   },
+  "professional-certificates/gcp-data-engineering-jp": {
+    "key": "professional-certificates/gcp-data-engineering-jp",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Data Engineer Professional Certificate 日本語版",
+    "url": "https://www.coursera.org/professional-certificates/gcp-data-engineering-jp",
+    "courses": [
+      "learn/data-lakes-data-warehouses-gcp-jp",
+      "learn/batch-data-pipelines-gcp-jp",
+      "learn/streaming-analytics-systems-gcp-jp",
+      "learn/smart-analytics-machine-learning-ai-gcp-jp",
+      "learn/preparing-cloud-professional-data-engineer-exam-jp"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.4,
+    "ratings_total": 141,
+    "rating_counts": {
+      "1": 0,
+      "2": 3,
+      "3": 13,
+      "4": 41,
+      "5": 84
+    }
+  },
   "professional-certificates/generative-ai-for-leaders": {
     "key": "professional-certificates/generative-ai-for-leaders",
     "type": "professional-certificate",
@@ -464,6 +563,29 @@
       "5": 12805
     }
   },
+  "professional-certificates/google-cloud-cybersecurity-certificate": {
+    "key": "professional-certificates/google-cloud-cybersecurity-certificate",
+    "type": "professional-certificate",
+    "title": "Google Cloud Cybersecurity",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-cybersecurity-certificate",
+    "courses": [
+      "learn/introduction-to-security-principles-in-cloud-computing",
+      "learn/strategies-for-cloud-security-risk-management",
+      "learn/cloud-security-risks-identify-and-protect-against-threats",
+      "learn/detect-respond-and-recover-from-cloud-cybersecurity-attacks",
+      "learn/put-it-all-together-prepare-for-a-cloud-security-analyst-job"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.5,
+    "ratings_total": 564,
+    "rating_counts": {
+      "1": 37,
+      "2": 7,
+      "3": 8,
+      "4": 64,
+      "5": 448
+    }
+  },
   "professional-certificates/google-cloud-data-analytics-certificate": {
     "key": "professional-certificates/google-cloud-data-analytics-certificate",
     "type": "professional-certificate",
@@ -485,6 +607,30 @@
       "3": 10,
       "4": 43,
       "5": 248
+    }
+  },
+  "professional-certificates/google-cloud-digital-leader-training": {
+    "key": "professional-certificates/google-cloud-digital-leader-training",
+    "type": "professional-certificate",
+    "title": "Google Cloud Digital Leader Training",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-digital-leader-training",
+    "courses": [
+      "learn/digital-transformation-google-cloud",
+      "learn/innovating-with-data-google-cloud",
+      "learn/innovating-with-google-cloud-artificial-intelligence",
+      "learn/google-cloud-product-fundamentals",
+      "learn/trust-and-security-with-google-cloud",
+      "learn/understanding-google-cloud-security-and-operations"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.8,
+    "ratings_total": 6244,
+    "rating_counts": {
+      "1": 41,
+      "2": 33,
+      "3": 136,
+      "4": 892,
+      "5": 5142
     }
   },
   "professional-certificates/google-data-analytics": {
@@ -512,6 +658,32 @@
       "3": 5798,
       "4": 34996,
       "5": 206860
+    }
+  },
+  "professional-certificates/google-digital-marketing-ecommerce": {
+    "key": "professional-certificates/google-digital-marketing-ecommerce",
+    "type": "professional-certificate",
+    "title": "Google Digital Marketing & E-commerce",
+    "url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+    "courses": [
+      "learn/foundations-of-digital-marketing-and-e-commerce",
+      "learn/attract-and-engage-customers",
+      "learn/from-likes-to-leads",
+      "learn/think-outside-the-inbox",
+      "learn/assess-for-success",
+      "learn/make-the-sale",
+      "learn/satisfaction-guaranteed",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 64056,
+    "rating_counts": {
+      "1": 505,
+      "2": 307,
+      "3": 1150,
+      "4": 7477,
+      "5": 54617
     }
   },
   "professional-certificates/google-it-support": {
@@ -676,6 +848,101 @@
       "3": 900,
       "4": 6235,
       "5": 30726
+    }
+  },
+  "professional-certificates/ibm-data-architect": {
+    "key": "professional-certificates/ibm-data-architect",
+    "type": "professional-certificate",
+    "title": "IBM Data Architecture",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-architect",
+    "courses": [
+      "learn/introduction-to-data-engineering",
+      "learn/introduction-to-relational-databases",
+      "learn/sql-practical-introduction-for-querying-databases",
+      "learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+      "learn/relational-database-administration",
+      "learn/data-warehouse-fundamentals",
+      "learn/introduction-to-nosql-databases",
+      "learn/etl-and-data-pipelines-shell-airflow-kafka",
+      "learn/introduction-to-big-data-with-spark-hadoop",
+      "learn/data-integration-storage-migration-strategies",
+      "learn/data-privacy-security-governance-risk-and-compliance",
+      "learn/enterprise-data-architecture-and-operations",
+      "learn/data-architect-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 9047,
+    "rating_counts": {
+      "1": 197,
+      "2": 110,
+      "3": 316,
+      "4": 1503,
+      "5": 6921
+    }
+  },
+  "professional-certificates/ibm-data-engineer": {
+    "key": "professional-certificates/ibm-data-engineer",
+    "type": "professional-certificate",
+    "title": "IBM Data Engineering",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-engineer",
+    "courses": [
+      "learn/introduction-to-data-engineering",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-data-engineering",
+      "learn/introduction-to-relational-databases",
+      "learn/sql-data-science",
+      "learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+      "learn/relational-database-administration",
+      "learn/etl-and-data-pipelines-shell-airflow-kafka",
+      "learn/data-warehouse-fundamentals",
+      "learn/bi-dashboards-with-ibm-cognos-analytics-and-google-looker",
+      "learn/introduction-to-nosql-databases",
+      "learn/introduction-to-big-data-with-spark-hadoop",
+      "learn/machine-learning-with-apache-spark",
+      "learn/data-enginering-capstone-project",
+      "learn/generative-ai-elevate-your-data-engineering-career",
+      "learn/data-engineering-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 76225,
+    "rating_counts": {
+      "1": 1019,
+      "2": 993,
+      "3": 3120,
+      "4": 14783,
+      "5": 56310
+    }
+  },
+  "professional-certificates/ibm-data-manager": {
+    "key": "professional-certificates/ibm-data-manager",
+    "type": "professional-certificate",
+    "title": "IBM Data Management",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-manager",
+    "courses": [
+      "learn/introduction-to-data-engineering",
+      "learn/excel-basics-data-analysis-ibm",
+      "learn/statistics-fundamentals-using-excel",
+      "learn/data-visualization-dashboards-excel-cognos",
+      "learn/introduction-to-relational-databases",
+      "learn/sql-practical-introduction-for-querying-databases",
+      "learn/data-warehouse-fundamentals",
+      "learn/getting-started-with-tableau",
+      "learn/data-integration-storage-migration-strategies",
+      "learn/data-privacy-security-governance-risk-and-compliance",
+      "learn/data-management-capstone-project",
+      "learn/practice-test-for-comptia-data-certification"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 21493,
+    "rating_counts": {
+      "1": 259,
+      "2": 169,
+      "3": 549,
+      "4": 3509,
+      "5": 17007
     }
   },
   "professional-certificates/ibm-data-science": {
@@ -902,6 +1169,33 @@
       "5": 3890
     }
   },
+  "professional-certificates/ibm-technical-support": {
+    "key": "professional-certificates/ibm-technical-support",
+    "type": "professional-certificate",
+    "title": "IBM IT Support",
+    "url": "https://www.coursera.org/professional-certificates/ibm-technical-support",
+    "courses": [
+      "learn/introduction-to-technical-support",
+      "learn/introduction-to-hardware-and-operating-systems",
+      "learn/introduction-software-programming-and-databases",
+      "learn/introduction-to-networking-and-storage",
+      "learn/introduction-to-cybersecurity-essentials",
+      "learn/introduction-to-cloud",
+      "learn/practice-exam-for-comptia-itf-plus-certification",
+      "learn/technical-support-case-studies",
+      "learn/tech-support-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 14685,
+    "rating_counts": {
+      "1": 184,
+      "2": 139,
+      "3": 456,
+      "4": 2434,
+      "5": 11472
+    }
+  },
   "professional-certificates/intuit-bookkeeping": {
     "key": "professional-certificates/intuit-bookkeeping",
     "type": "professional-certificate",
@@ -947,6 +1241,33 @@
       "5": 4
     }
   },
+  "professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai": {
+    "key": "professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai",
+    "type": "professional-certificate",
+    "title": "KPMG India Business Analyst in the Age of AI",
+    "url": "https://www.coursera.org/professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai",
+    "courses": [
+      "learn/kpmg-india-business-analysis-foundations-in-the-age-of-ai",
+      "learn/kpmg-india-requirements-elicitation-stakeholder-management-with-ai",
+      "learn/kpmg-india-business-process-modelling-gap-benchmarking-analysis",
+      "learn/kpmg-india-root-cause-strategic-performance-analysis-with-ai",
+      "learn/kpmg-india-data-gathering-excel-analytics-ai-augmented-dashboarding",
+      "learn/kpmg-india-business-case-cost-benefit-risk-analysis-with-ai",
+      "learn/kpmg-india-agile-methodologies-documentation-governance-with-ai",
+      "learn/kpmg-india-uat-post-implementation-review-with-ai",
+      "learn/kpmg-india-ai-native-ba-operating-model",
+      "learn/kpmg-india-capstone-portfolio-career-readiness"
+    ],
+    "provider": "KPMG India",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
   "professional-certificates/libertymutual-insurancesalesagent": {
     "key": "professional-certificates/libertymutual-insurancesalesagent",
     "type": "professional-certificate",
@@ -990,6 +1311,54 @@
       "3": 2,
       "4": 0,
       "5": 1
+    }
+  },
+  "professional-certificates/machine-learning-scikit-learn-pytorch-hugging-face": {
+    "key": "professional-certificates/machine-learning-scikit-learn-pytorch-hugging-face",
+    "type": "professional-certificate",
+    "title": "Machine Learning with Scikit-learn, PyTorch & Hugging Face",
+    "url": "https://www.coursera.org/professional-certificates/machine-learning-scikit-learn-pytorch-hugging-face",
+    "courses": [
+      "learn/foundations-of-machine-learning-1",
+      "learn/advanced-machine-learning-techniques-1",
+      "learn/deep-learning-with-pytorch",
+      "learn/generative-ai-and-large-language-models",
+      "learn/building-a-machine-learning-solution"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.2,
+    "ratings_total": 50,
+    "rating_counts": {
+      "1": 3,
+      "2": 4,
+      "3": 1,
+      "4": 6,
+      "5": 36
+    }
+  },
+  "professional-certificates/marketing-digital-e-e-commerce-do-google": {
+    "key": "professional-certificates/marketing-digital-e-e-commerce-do-google",
+    "type": "professional-certificate",
+    "title": "Marketing digital e e-commerce do Google",
+    "url": "https://www.coursera.org/professional-certificates/marketing-digital-e-e-commerce-do-google",
+    "courses": [
+      "learn/fundamentos-do-marketing-digital-e-do-e-commerce",
+      "learn/atrair-e-engajar-clientes-com-marketing-digital",
+      "learn/de-curtidas-a-leads-como-interagir-com-os-clientes-on-line",
+      "learn/pense-fora-da-caixa-de-entrada-e-mail-marketing",
+      "learn/o-sucesso-por-meio-das-avaliacoes-analise-e-medicao-de-marketing",
+      "learn/faca-a-venda-crie-lance-e-gerencie-lojas-de-e-commerce",
+      "learn/satisfacao-garantida-desenvolva-a-fidelidade-de-clientes"
+    ],
+    "provider": "Google",
+    "coursera": 4.9,
+    "ratings_total": 449,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 3,
+      "4": 27,
+      "5": 418
     }
   },
   "professional-certificates/microsoft-account-manager-with-generative-ai": {
@@ -1118,6 +1487,65 @@
       "5": 4
     }
   },
+  "professional-certificates/microsoft-excel-for-beginners": {
+    "key": "professional-certificates/microsoft-excel-for-beginners",
+    "type": "professional-certificate",
+    "title": "Microsoft Excel for Beginners",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-excel-for-beginners",
+    "courses": [
+      "learn/introduction-to-microsoft-excel",
+      "learn/excel-interface-and-basic-features",
+      "learn/formulas-functions-and-references",
+      "learn/data-calculations-microsoft-excel",
+      "learn/finding-sorting-filtering-data-microsoft-excel",
+      "learn/data-validation-formatting-and-summarization",
+      "learn/interweaving-tables-references-links-excel",
+      "learn/conditional-formatting-tables-charts-microsoft-excel",
+      "learn/introduction-data-analysis-microsoft-excel",
+      "learn/data-preparation-using-functions",
+      "learn/working-with-pivot-tables",
+      "learn/data-visualization-microsoft-excel",
+      "learn/create-charts-dashboards-using-microsoft-excel",
+      "learn/copilot-for-beginners-sales-data-analysis-in-excel",
+      "learn/chatgpt-for-beginners-save-time-with-microsoft-excel",
+      "learn/present-compelling-data-stories-with-excel",
+      "learn/excel-collaboration-sharing-co-authoring-version-control",
+      "learn/excel-foundations-portfolio-project"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 7856,
+    "rating_counts": {
+      "1": 147,
+      "2": 55,
+      "3": 242,
+      "4": 1320,
+      "5": 6092
+    }
+  },
+  "professional-certificates/microsoft-fabric-analytics-engineer": {
+    "key": "professional-certificates/microsoft-fabric-analytics-engineer",
+    "type": "professional-certificate",
+    "title": "Microsoft Fabric Analytics Engineer DP-600",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-fabric-analytics-engineer",
+    "courses": [
+      "learn/fabric-foundations",
+      "learn/data-storage--processing",
+      "learn/data-factory--orchestration",
+      "learn/real-time-intelligence--semantic-modeling",
+      "learn/security-governance--devops",
+      "learn/launching-your-fabric-analytics-career"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 2
+    }
+  },
   "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data": {
     "key": "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data",
     "type": "professional-certificate",
@@ -1186,6 +1614,55 @@
       "5": 10
     }
   },
+  "professional-certificates/microsoft-javascript-starter-kit": {
+    "key": "professional-certificates/microsoft-javascript-starter-kit",
+    "type": "professional-certificate",
+    "title": "Microsoft JavaScript Starter Kit",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-javascript-starter-kit",
+    "courses": [
+      "learn/introduction-to-javascript-programming",
+      "learn/web-development-fundamentals",
+      "learn/javascript-data-and-applications",
+      "learn/javascript-development-tools-and-react",
+      "learn/javascript-career-launch-and-capstone"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.2,
+    "ratings_total": 26,
+    "rating_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 18
+    }
+  },
+  "professional-certificates/microsoft-power-bi-data-analyst": {
+    "key": "professional-certificates/microsoft-power-bi-data-analyst",
+    "type": "professional-certificate",
+    "title": "Microsoft Power BI Data Analyst",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
+    "courses": [
+      "learn/preparing-data-for-analysis-with-microsoft-excel",
+      "learn/harnessing-the-power-of-data-with-power-bi",
+      "learn/extract-transform-and-load-data-in-power-bi",
+      "learn/data-modeling-in-power-bi",
+      "learn/data-analysis-and-visualization-with-power-bi",
+      "learn/creative-designing-in-power-bi",
+      "learn/deploy-and-maintain-power-bi-assets-and-capstone-project",
+      "learn/microsoft-pl-300-exam-preparation-and-practice"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 12196,
+    "rating_counts": {
+      "1": 291,
+      "2": 201,
+      "3": 459,
+      "4": 1931,
+      "5": 9314
+    }
+  },
   "professional-certificates/microsoft-public-relations": {
     "key": "professional-certificates/microsoft-public-relations",
     "type": "professional-certificate",
@@ -1208,6 +1685,20 @@
       "4": 33,
       "5": 290
     }
+  },
+  "professional-certificates/microsoft-recommender-systems-engineering-with-linkedin": {
+    "key": "professional-certificates/microsoft-recommender-systems-engineering-with-linkedin",
+    "type": "professional-certificate",
+    "title": "Microsoft Recommender Systems Engineering with LinkedIn",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-recommender-systems-engineering-with-linkedin",
+    "courses": [
+      "learn/candidate-generation-and-retrieval-architectures",
+      "learn/ranking-models-and-feature-engineering",
+      "learn/re-ranking-multi-task-learning-and-generative-recsys",
+      "learn/productionization-experimentation-and-mlops",
+      "learn/launch-your-recommender-systems-career"
+    ],
+    "provider": "Microsoft"
   },
   "professional-certificates/microsoft-sales-toolkit-with-generative-ai": {
     "key": "professional-certificates/microsoft-sales-toolkit-with-generative-ai",
@@ -1251,6 +1742,27 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "professional-certificates/sas-advanced-programmer": {
+    "key": "professional-certificates/sas-advanced-programmer",
+    "type": "professional-certificate",
+    "title": "SAS Advanced Programmer",
+    "url": "https://www.coursera.org/professional-certificates/sas-advanced-programmer",
+    "courses": [
+      "learn/sas-sql",
+      "learn/sas-macro-language",
+      "learn/advanced-sas-programming-techniques"
+    ],
+    "provider": "SAS",
+    "coursera": 4.8,
+    "ratings_total": 535,
+    "rating_counts": {
+      "1": 2,
+      "2": 3,
+      "3": 7,
+      "4": 52,
+      "5": 471
     }
   },
   "professional-certificates/sas-statistical-business-analyst": {
@@ -3608,6 +4120,18 @@
       "5": 25
     }
   },
+  "specializations/ai-for-risk-management": {
+    "key": "specializations/ai-for-risk-management",
+    "type": "specialization",
+    "title": "AI for Risk Management",
+    "url": "https://www.coursera.org/specializations/ai-for-risk-management",
+    "courses": [
+      "learn/introduction-to-ai-for-risk-management-professionals",
+      "learn/practical-ai-and-prompting-for-risk-management-professionals",
+      "learn/ai-agents-creator-tools-for-risk-management-professionals"
+    ],
+    "provider": "AI Business School"
+  },
   "specializations/ai-healthcare": {
     "key": "specializations/ai-healthcare",
     "type": "specialization",
@@ -3629,6 +4153,27 @@
       "3": 102,
       "4": 517,
       "5": 2721
+    }
+  },
+  "specializations/ai-literacy": {
+    "key": "specializations/ai-literacy",
+    "type": "specialization",
+    "title": "AI Literacy: Responsible, Trustworthy, Effective",
+    "url": "https://www.coursera.org/specializations/ai-literacy",
+    "courses": [
+      "learn/responsible-innovation-and-trustworthy-ai",
+      "learn/ethics-of-ai-agents-and-agentic-ai",
+      "learn/generative-ai-using-sas"
+    ],
+    "provider": "SAS",
+    "coursera": 4.8,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 17
     }
   },
   "specializations/ai-marketing-mastery": {
@@ -3654,6 +4199,35 @@
       "3": 1,
       "4": 2,
       "5": 14
+    }
+  },
+  "specializations/ai-model-development-and-deployment": {
+    "key": "specializations/ai-model-development-and-deployment",
+    "type": "specialization",
+    "title": "AI Model Development & Deployment",
+    "url": "https://www.coursera.org/specializations/ai-model-development-and-deployment",
+    "courses": [
+      "learn/design-and-build-custom-neural-networks",
+      "learn/optimize-deep-learning-models-for-peak-ai",
+      "learn/engineer-validate-and-govern-ml-data",
+      "learn/deconstruct-ai-complex-ml-problems",
+      "learn/build-testable-python-packages-for-ai",
+      "learn/develop-production-ready-ml-apis-with-mlops",
+      "learn/document-ai-project--api-writing",
+      "learn/automate-and-evaluate-ml-pipeline-tests",
+      "learn/deploy-and-optimize-cloud-ai-architectures",
+      "learn/design-scalable-ai-systems-and-components",
+      "learn/integrate-and-optimize-ai-services-seamlessly",
+      "learn/build--optimize-tensorflow-ml-workflows"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
     }
   },
   "specializations/ai-powered-cybersecurity-mqcsa": {
@@ -3783,6 +4357,26 @@
       "5": 965
     }
   },
+  "specializations/ansible-automation": {
+    "key": "specializations/ansible-automation",
+    "type": "specialization",
+    "title": "Ansible Automation: From Fundamentals to Enterprise",
+    "url": "https://www.coursera.org/specializations/ansible-automation",
+    "courses": [
+      "learn/foundation-of-ansible-automation",
+      "learn/advance-automation-playbooks-role-workflow-automation",
+      "learn/enterprise-automation-and-advanced-use-cases-with-ansible"
+    ],
+    "provider": "Board Infinity",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    }
+  },
   "specializations/applied-ai-cybersecurity": {
     "key": "specializations/applied-ai-cybersecurity",
     "type": "specialization",
@@ -3801,6 +4395,27 @@
       "3": 0,
       "4": 0,
       "5": 0
+    }
+  },
+  "specializations/applied-ai-data-analysis-workflows-and-decisions": {
+    "key": "specializations/applied-ai-data-analysis-workflows-and-decisions",
+    "type": "specialization",
+    "title": "Applied AI: Data Analysis, Workflows, and Decisions",
+    "url": "https://www.coursera.org/specializations/applied-ai-data-analysis-workflows-and-decisions",
+    "courses": [
+      "learn/ai-powered-data-analysis-a-practical-introduction",
+      "learn/systems-thinking-for-ai-and-automation",
+      "learn/rethink-how-you-decide-with-ai"
+    ],
+    "provider": "University of Michigan",
+    "coursera": 4.6,
+    "ratings_total": 60,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 5,
+      "4": 9,
+      "5": 45
     }
   },
   "specializations/assistant-editing-in-film-with-adobe-premiere": {
@@ -3886,6 +4501,31 @@
       "3": 1,
       "4": 9,
       "5": 32
+    }
+  },
+  "specializations/bioinformatics": {
+    "key": "specializations/bioinformatics",
+    "type": "specialization",
+    "title": "Bioinformatics",
+    "url": "https://www.coursera.org/specializations/bioinformatics",
+    "courses": [
+      "learn/dna-analysis",
+      "learn/genome-sequencing",
+      "learn/comparing-genomes",
+      "learn/molecular-evolution",
+      "learn/genomic-data",
+      "learn/dna-mutations",
+      "learn/bioinformatics-project"
+    ],
+    "provider": "University of California San Diego",
+    "coursera": 4.3,
+    "ratings_total": 1812,
+    "rating_counts": {
+      "1": 113,
+      "2": 47,
+      "3": 83,
+      "4": 363,
+      "5": 1206
     }
   },
   "specializations/blender-3d-modeling-rendering-games-animation": {
@@ -4431,6 +5071,28 @@
       "5": 446
     }
   },
+  "specializations/differential": {
+    "key": "specializations/differential",
+    "type": "specialization",
+    "title": "Creating a Differential Competitive Advantage -Jagdish Sheth",
+    "url": "https://www.coursera.org/specializations/differential",
+    "courses": [
+      "learn/branding",
+      "learn/segmenting-the-market",
+      "learn/creating-global-brands",
+      "learn/how-technology-will-shape-marketing"
+    ],
+    "provider": "Kennesaw State University",
+    "coursera": 3.7,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/direccion-empresas": {
     "key": "specializations/direccion-empresas",
     "type": "specialization",
@@ -4684,6 +5346,30 @@
     ],
     "provider": "Madecraft"
   },
+  "specializations/general-psychology": {
+    "key": "specializations/general-psychology",
+    "type": "specialization",
+    "title": "General Psychology",
+    "url": "https://www.coursera.org/specializations/general-psychology",
+    "courses": [
+      "learn/sensation-perception-and-consciousness",
+      "learn/learning-and-memory",
+      "learn/cognition-motivation-and-emotion",
+      "learn/human-development-sexuality-and-gender",
+      "learn/health-stress-and-theories-of-personality",
+      "learn/psychological-disorders-and-therapies",
+      "learn/social-thought-and-behavior"
+    ],
+    "provider": "Pearson",
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 6,
+      "4": 2,
+      "5": 1
+    }
+  },
   "specializations/generative-ai-development-with-hugging-face": {
     "key": "specializations/generative-ai-development-with-hugging-face",
     "type": "specialization",
@@ -4725,6 +5411,28 @@
       "5": 10507
     }
   },
+  "specializations/generative-ai-llm-application-development": {
+    "key": "specializations/generative-ai-llm-application-development",
+    "type": "specialization",
+    "title": "Generative AI and LLM Application Development",
+    "url": "https://www.coursera.org/specializations/generative-ai-llm-application-development",
+    "courses": [
+      "learn/build-ai-apps-python-large-language-models",
+      "learn/python-llm-development-retrieval-augmented-ai",
+      "learn/build-ai-agents-fine-tuned-llms",
+      "learn/production-llm-evaluation-deployment"
+    ],
+    "provider": "The Skill Valley",
+    "coursera": 4.9,
+    "ratings_total": 20,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 18
+    }
+  },
   "specializations/genomic-data-science": {
     "key": "specializations/genomic-data-science",
     "type": "specialization",
@@ -4747,6 +5455,29 @@
       "3": 641,
       "4": 2306,
       "5": 5657
+    }
+  },
+  "specializations/global-leadership": {
+    "key": "specializations/global-leadership",
+    "type": "specialization",
+    "title": "Global Leadership: Cross-Cultural Management & Strategy",
+    "url": "https://www.coursera.org/specializations/global-leadership",
+    "courses": [
+      "learn/ethics-culture-and-global-perspectives",
+      "learn/business-ethics",
+      "learn/global-impact-cross-cultural-management",
+      "learn/global-strategy",
+      "learn/global-strategy-two"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.7,
+    "ratings_total": 1302,
+    "rating_counts": {
+      "1": 18,
+      "2": 6,
+      "3": 28,
+      "4": 182,
+      "5": 1068
     }
   },
   "specializations/good-with-words": {
@@ -5124,6 +5855,29 @@
       "5": 537
     }
   },
+  "specializations/investment-and-corporate-finance": {
+    "key": "specializations/investment-and-corporate-finance",
+    "type": "specialization",
+    "title": "Investment and Corporate Finance",
+    "url": "https://www.coursera.org/specializations/investment-and-corporate-finance",
+    "courses": [
+      "learn/financial-management-cost-control-basics",
+      "learn/corporate-finance-capital-budgeting",
+      "learn/cost-of-capital-investment-evaluation",
+      "learn/corporate-finance-leverage-financing-decisions",
+      "learn/stock-valuation-dividend-policy-analysis",
+      "learn/global-finance-currency-market-fundamentals"
+    ],
+    "provider": "EDUCBA",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
   "specializations/investment-banking-operations-financial-markets": {
     "key": "specializations/investment-banking-operations-financial-markets",
     "type": "specialization",
@@ -5169,6 +5923,29 @@
       "5": 1915
     }
   },
+  "specializations/investment-management": {
+    "key": "specializations/investment-management",
+    "type": "specialization",
+    "title": "Investment Management",
+    "url": "https://www.coursera.org/specializations/investment-management",
+    "courses": [
+      "learn/understanding-financial-markets",
+      "learn/meeting-investors-goals",
+      "learn/portfolio-risk-management",
+      "learn/investment-returns-long-run",
+      "learn/wealth-planning-capstone"
+    ],
+    "provider": "University of Geneva",
+    "coursera": 4.7,
+    "ratings_total": 11919,
+    "rating_counts": {
+      "1": 57,
+      "2": 57,
+      "3": 295,
+      "4": 2061,
+      "5": 9449
+    }
+  },
   "specializations/itil-foundation": {
     "key": "specializations/itil-foundation",
     "type": "specialization",
@@ -5210,6 +5987,27 @@
       "3": 4,
       "4": 4,
       "5": 54
+    }
+  },
+  "specializations/java-servlet-development-from-basics-to-real-world-projects": {
+    "key": "specializations/java-servlet-development-from-basics-to-real-world-projects",
+    "type": "specialization",
+    "title": "Java Servlet Development: From Basics to Real-World Projects",
+    "url": "https://www.coursera.org/specializations/java-servlet-development-from-basics-to-real-world-projects",
+    "courses": [
+      "learn/java-servlets-tutorial",
+      "learn/java-servlets-case-study-email-marketing-tool",
+      "learn/java-servlets-case-study-online-admission-process"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.6,
+    "ratings_total": 71,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 28,
+      "5": 40
     }
   },
   "specializations/kotlin-android-app-development-specialization": {
@@ -5798,6 +6596,27 @@
       "5": 37
     }
   },
+  "specializations/packt-complete-dapp-solidity-and-react-blockchain-development": {
+    "key": "specializations/packt-complete-dapp-solidity-and-react-blockchain-development",
+    "type": "specialization",
+    "title": "Complete DApp - Solidity and React - Blockchain Development",
+    "url": "https://www.coursera.org/specializations/packt-complete-dapp-solidity-and-react-blockchain-development",
+    "courses": [
+      "learn/packt-blockchain-basics-and-smart-contract-foundations-bfx1b",
+      "learn/packt-advanced-blockchain-development-and-solidity-projects-bfx1b",
+      "learn/packt-full-stack-dapp-development-with-react-and-web3-605x4"
+    ],
+    "provider": "Packt",
+    "coursera": 4.5,
+    "ratings_total": 13,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 9
+    }
+  },
   "specializations/packt-comptia-it-fundamentals-fc0-u61": {
     "key": "specializations/packt-comptia-it-fundamentals-fc0-u61",
     "type": "specialization",
@@ -5911,6 +6730,26 @@
       "3": 0,
       "4": 0,
       "5": 3
+    }
+  },
+  "specializations/packt-master-scrum-and-agile-with-ai-jira-and-agile-workflow": {
+    "key": "specializations/packt-master-scrum-and-agile-with-ai-jira-and-agile-workflow",
+    "type": "specialization",
+    "title": "Master Scrum & Agile with AI, Jira, and Agile Workflow",
+    "url": "https://www.coursera.org/specializations/packt-master-scrum-and-agile-with-ai-jira-and-agile-workflow",
+    "courses": [
+      "learn/packt-mastering-agile-scrum-from-basics-to-advanced-with-jira-projects-sqbxu",
+      "learn/packt-the-ai-enhanced-scrum-master-automate-analyse-and-accelerate-agile-gzmlm",
+      "learn/packt-the-scrum-repair-guide-get-agile-teams-back-on-track-goqyf"
+    ],
+    "provider": "Packt",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
     }
   },
   "specializations/packt-mastering-java-from-beginner-to-intermediate": {
@@ -6225,6 +7064,27 @@
       "5": 7748
     }
   },
+  "specializations/psychology-of-substance-use-depressive-disorders-and-trauma": {
+    "key": "specializations/psychology-of-substance-use-depressive-disorders-and-trauma",
+    "type": "specialization",
+    "title": "Psychology of Substance Use, Depressive Disorders, & Trauma",
+    "url": "https://www.coursera.org/specializations/psychology-of-substance-use-depressive-disorders-and-trauma",
+    "courses": [
+      "learn/disorders-due-to-substance-use-and-addictive-behaviors",
+      "learn/depressive-and-bipolar-disorders",
+      "learn/disorders-related-to-trauma"
+    ],
+    "provider": "American Psychological Association",
+    "coursera": 4.8,
+    "ratings_total": 218,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 4,
+      "4": 25,
+      "5": 186
+    }
+  },
   "specializations/public-health-leadership": {
     "key": "specializations/public-health-leadership",
     "type": "specialization",
@@ -6360,6 +7220,27 @@
       "3": 0,
       "4": 0,
       "5": 14
+    }
+  },
+  "specializations/real-world-ai-for-everyone": {
+    "key": "specializations/real-world-ai-for-everyone",
+    "type": "specialization",
+    "title": "Real-World AI with Claude",
+    "url": "https://www.coursera.org/specializations/real-world-ai-for-everyone",
+    "courses": [
+      "learn/ai-for-everyone-ai-fundamentals-with-claude",
+      "learn/ai-for-everyone-ai-collaboration-with-claude",
+      "learn/ai-for-everyone-ai-automation-with-claude"
+    ],
+    "provider": "Anthropic",
+    "coursera": 4.6,
+    "ratings_total": 174,
+    "rating_counts": {
+      "1": 5,
+      "2": 1,
+      "3": 4,
+      "4": 31,
+      "5": 133
     }
   },
   "specializations/real-world-cloud-pm": {
@@ -6534,6 +7415,48 @@
       "3": 0,
       "4": 2,
       "5": 0
+    }
+  },
+  "specializations/security-a-comprehensive-approach": {
+    "key": "specializations/security-a-comprehensive-approach",
+    "type": "specialization",
+    "title": "Security: A Comprehensive Approach",
+    "url": "https://www.coursera.org/specializations/security-a-comprehensive-approach",
+    "courses": [
+      "learn/hardware-and-os-foundations-iii",
+      "learn/illinois-tech-cloud-computing-security-mit",
+      "learn/illinois-tech-cloud-infrastructure-as-a-service-mit"
+    ],
+    "provider": "Illinois Tech",
+    "coursera": 4.7,
+    "ratings_total": 39,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 3,
+      "4": 1,
+      "5": 34
+    }
+  },
+  "specializations/security-analyst-fundamentals": {
+    "key": "specializations/security-analyst-fundamentals",
+    "type": "specialization",
+    "title": "Security Analyst Fundamentals",
+    "url": "https://www.coursera.org/specializations/security-analyst-fundamentals",
+    "courses": [
+      "learn/ibm-penetration-testing-threat-hunting-cryptography",
+      "learn/ibm-incident-response-digital-forensics",
+      "learn/cybersecurity-case-studies-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 6089,
+    "rating_counts": {
+      "1": 79,
+      "2": 63,
+      "3": 192,
+      "4": 963,
+      "5": 4792
     }
   },
   "specializations/semiconductor-characterization": {
@@ -6836,6 +7759,28 @@
       "3": 0,
       "4": 2,
       "5": 4
+    }
+  },
+  "specializations/test-driven-development": {
+    "key": "specializations/test-driven-development",
+    "type": "specialization",
+    "title": "Test-Driven Development",
+    "url": "https://www.coursera.org/specializations/test-driven-development",
+    "courses": [
+      "learn/test-driven-development-overview",
+      "learn/a-practical-introduction-to-test-driven-development",
+      "learn/test-driven-development-workflow",
+      "learn/capstone-project-random-person-generator-using-tdd"
+    ],
+    "provider": "LearnQuest",
+    "coursera": 4.0,
+    "ratings_total": 115,
+    "rating_counts": {
+      "1": 10,
+      "2": 7,
+      "3": 9,
+      "4": 23,
+      "5": 66
     }
   },
   "specializations/the-art-of-film-and-video-editing": {

@@ -466,5 +466,29 @@
   "emory-university": {
     "tile": "/logos/tile/emory-university.png",
     "full": "/logos/full/emory-university.png"
+  },
+  "sas": {
+    "tile": "/logos/tile/sas.png",
+    "full": "/logos/full/sas.png"
+  },
+  "xbox": {
+    "tile": "/logos/tile/xbox.png",
+    "full": "/logos/full/xbox.png"
+  },
+  "sage-publications": {
+    "tile": "/logos/tile/sage-publications.jpg",
+    "full": "/logos/full/sage-publications.jpg"
+  },
+  "intuit": {
+    "tile": "/logos/tile/intuit.jpg",
+    "full": "/logos/full/intuit.jpg"
+  },
+  "pragmatic-ai-labs": {
+    "tile": "/logos/tile/pragmatic-ai-labs.png",
+    "full": "/logos/full/pragmatic-ai-labs.png"
+  },
+  "liberty-mutual-insurance": {
+    "tile": "/logos/tile/liberty-mutual-insurance.png",
+    "full": "/logos/full/liberty-mutual-insurance.png"
   }
 }
