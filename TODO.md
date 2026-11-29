@@ -4,9 +4,9 @@ Small, near-term work. The bigger threads — polarization, the dataset, calibra
 the transcript — live in [`IDEAS.md`](IDEAS.md) with their reasoning and an order of
 work. Shipped and rejected threads live in [`ARCHIVE.md`](ARCHIVE.md).
 
-Current shape (2026-11-27): **2,089 courses indexed, 1,535 scored, 554 with no
-written reviews, 0 errors, 200 programs, 169 queued, 2 requests.** The nightly
-moves these; `pipeline/data/stats.json` has the counts it wrote.
+Current shape (2026-11-29): **2,489 courses indexed, 1,757 scored, 732 with no
+written reviews, 0 errors, 324 programs, 310 queued, 3 retired.** The nightly moves
+these; `pipeline/data/stats.json` has the counts it wrote.
 
 ## Next
 
@@ -45,8 +45,8 @@ moves these; `pipeline/data/stats.json` has the counts it wrote.
 
 Grow along the edges that already exist (`mise run pipeline:expand`): the teacher
 graph has been the productive one, and program discovery adds the directory.
-2,261 sources listed against 2,089 records — the gap is courses that were listed but
-never scored (554 have no written reviews at all).
+2,802 sources listed against 2,489 records — the gap is courses that were listed but
+never scored (732 have no written reviews at all).
 
 - **Program memberships drift slowly, and no program page is ever re-read.**
   Coursera usually replaces a course or ships a new program (which discovery finds),
@@ -86,7 +86,7 @@ and the gap to "all of them":
 | Courses | `learn/*` | ~23k | **in** — scored from written reviews |
 | Specializations | `specializations/*` | ~3.6k | **in** — discovered, expanded to members |
 | Professional Certificates | `professional-certificates/*` | ~300 | **in** — second sitemap, aliases deduped |
-| Guided Projects | `projects/*` | ~2,188 | **out** — scoreable, not pipelined yet |
+| Guided Projects | `projects/*` | ~2,188 | **in progress** — scored, discovered 20/night |
 | MasterTrack | `mastertrack/*` | ~31 | **out** — no course-list hook |
 | Degrees | `degrees/*` | ~64 | **out** — no course list or reviews |
 
@@ -96,8 +96,8 @@ Not products: `collections/*` (editorial groupings, ~412), `browse` / `explore` 
 
 - **Guided Projects are the biggest gap (2,188).** Single, short products rather
   than bundles, but `/projects/<slug>/reviews` renders the same `review-table-card`
-  hooks as a course, so they are scoreable. The open question is presentation, not
-  data: keep them separate from courses (see the plan below).
+  hooks as a course, so they are scoreable. The pipeline reads them
+  (`--project-limit`); what is still missing is the site surface, below.
 - **MasterTrack and Degrees are a different model.** No course list to expand and no
   written reviews to score, so they would need their own fields (institution,
   tuition, format) rather than the course pipeline.
@@ -113,17 +113,20 @@ incomparable things. Leaning: separate type, separate listing.
 
 1. **Crawler:** accept `projects/{slug}` in `normalize_source` / `_TYPES` /
    `reviews_url`, with `/projects/{slug}/reviews` (same `review-table-card` hooks —
-   verified 20 cards on `getting-started-in-google-analytics`).
-2. **Discovery:** `guided-projects.xml` (~2,188) into `sources.json`. Budget it like
-   program discovery (N/night) or run it as a one-off; it competes with the course
-   queue, so the pace is a decision.
+   verified 20 cards on `getting-started-in-google-analytics`). **Done.**
+2. **Discovery:** `project_slugs()` reads `guided-projects.xml`; `add --projects N`
+   appends the next N in spread order, and the nightly runs it before the crawl.
+   **Done**, at 20 a night (`--project-limit`). They get their own crawl quota
+   instead of sharing `--limit`, because `expand` refills the course queue at
+   roughly the crawl's own rate: a shared budget would never reach a project.
 3. **Data:** `scores.json` gains `projects/*` records with the same score model.
+   **In progress** — the first batch lands with the next run.
 4. **Site:** detail pages already render via `[type]/[slug]`. Build a separate
    `/projects` leaderboard (reuse `ScoreTable`) plus a small link under the home
    table — "We also read Guided Projects →". No top-nav tab until there is data.
-   Keep projects out of `findings` / `contested` (`type === 'course'`) and adjust
-   the detail-page copy. **Deferred until the first batch is scored**; until then
-   `/coverage` is the only place they show up.
+   `findings`, `contested` and `buildFindings` are already pinned to
+   `type === 'course'`. **Pending**; until then `/coverage` is the only place they
+   show up.
 
 Open: do project reviews join the calibration sample, or stay a separate
 population? They are short and may rate differently.
