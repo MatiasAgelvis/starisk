@@ -1152,6 +1152,54 @@ class RekeyTest(unittest.TestCase):
         self.assertIn("learn/alias", scores)
 
 
+class FamilyMigrationTest(unittest.TestCase):
+    """A canonical source must not create a second record for a scored product."""
+
+    def test_a_fresh_alias_record_moves_instead_of_being_fetched(self):
+        calls = []
+        existing = {
+            "learn/chatgpt": {
+                "starisk": 4.7,
+                "reviews": 20,
+                "scrapedAt": STAMP.isoformat(),
+                "type": "course",
+                "slug": "learn/chatgpt",
+            }
+        }
+        sources = ["learn/chatgpt"]
+
+        scores = run_crawl(
+            sources,
+            existing=existing,
+            fetch=lambda url: calls.append(url) or GOOD_FIXTURE.read_text(encoding="utf-8"),
+            now=STAMP,
+            max_age_days=30,
+            projects=frozenset({"chatgpt"}),
+            delay=0,
+            sleep=lambda _: None,
+        )
+
+        self.assertEqual(calls, [])
+        self.assertEqual(list(scores), ["projects/chatgpt"])
+        self.assertEqual(scores["projects/chatgpt"]["type"], "project")
+        self.assertEqual(scores["projects/chatgpt"]["slug"], "projects/chatgpt")
+        self.assertEqual(sources, ["projects/chatgpt"])
+
+    def test_two_keys_for_one_product_merge_keeping_the_fresher(self):
+        existing = {
+            "learn/chatgpt": {"starisk": 4.0, "scrapedAt": "2026-01-01T00:00:00+00:00"},
+            "projects/chatgpt": {
+                "starisk": 4.9,
+                "scrapedAt": "2026-02-01T00:00:00+00:00",
+            },
+        }
+
+        scores = run_crawl([], existing=existing, projects=frozenset({"chatgpt"}))
+
+        self.assertEqual(list(scores), ["projects/chatgpt"])
+        self.assertEqual(scores["projects/chatgpt"]["starisk"], 4.9)
+
+
 class RekeyStatsTest(unittest.TestCase):
     def test_a_rename_is_not_an_addition(self):
         stats = build_stats(

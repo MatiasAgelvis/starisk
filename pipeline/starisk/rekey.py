@@ -32,7 +32,13 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
-from .crawl import SCORES_PATH, SOURCES_PATH, canonical_source, type_of, write_atomic
+from .crawl import (
+    SCORES_PATH,
+    SOURCES_PATH,
+    canonical_source,
+    migrate_family,
+    write_atomic,
+)
 from .fetch import HEADERS, jitter
 from .groupings import GROUPINGS_PATH
 from .sitemap import (
@@ -54,15 +60,6 @@ class Move:
     merged: bool  # the target key already had a record
 
 
-def _fresher(first: dict, second: dict) -> dict:
-    """Whichever record was scraped later. ISO stamps compare as strings."""
-    return (
-        second
-        if str(second.get("scrapedAt") or "") > str(first.get("scrapedAt") or "")
-        else first
-    )
-
-
 def _target(key: str, projects: frozenset[str], blocked: frozenset[str]) -> str:
     return key if key in blocked else canonical_source(key, projects)
 
@@ -72,30 +69,11 @@ def rekey_scores(
 ) -> tuple[dict, list[Move]]:
     """Rewrite score keys, merging duplicates at the earliest position.
 
-    Position is arrival order (the "newest" sort), so a moved record keeps the
-    slot of the first key it had. A merge keeps the fresher parse: two crawls of
-    one product are not a disagreement, just a later look.
+    The move itself is the crawl's: this command and the nightly must not drift
+    on what a rename does to `type`, `slug` or a duplicate pair.
     """
-    best: dict[str, dict] = {}
-    order: list[str] = []
-    moves: list[Move] = []
-
-    for key, record in scores.items():
-        target = _target(key, projects, blocked)
-        if target != key:
-            # The record carries its own key twice: the front trusts `type` over the
-            # prefix, and every page links `slug`. A rename that leaves them behind
-            # is a record that still calls itself a course.
-            record = {**record, "type": type_of(target), "slug": target}
-        if target not in best:
-            order.append(target)
-            best[target] = record
-        else:
-            best[target] = _fresher(best[target], record)
-        if target != key:
-            moves.append(Move(key, target, merged=target in scores))
-
-    return {target: best[target] for target in order}, moves
+    out, moved = migrate_family(scores, projects, blocked)
+    return out, [Move(old, new, merged=new in scores) for old, new in moved]
 
 
 def rekey_sources(
