@@ -272,6 +272,29 @@
       "5": 1
     }
   },
+  "professional-certificates/azure-data-scientist": {
+    "key": "professional-certificates/azure-data-scientist",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure Data Scientist Associate (DP-100) Exam Prep",
+    "url": "https://www.coursera.org/professional-certificates/azure-data-scientist",
+    "courses": [
+      "learn/create-machine-learning-models-in-microsoft-azure",
+      "learn/microsoft-azure-machine-learning-for-data-scientist",
+      "learn/build-and-operate-machine-learning-solutions-with-azure",
+      "learn/perform-data-science-with-azure-databricks",
+      "learn/prepare-for-dp-100-design-a-data-science-solution-on-azure"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.2,
+    "ratings_total": 748,
+    "rating_counts": {
+      "1": 60,
+      "2": 28,
+      "3": 50,
+      "4": 153,
+      "5": 457
+    }
+  },
   "professional-certificates/azure-developer-associate": {
     "key": "professional-certificates/azure-developer-associate",
     "type": "professional-certificate",
@@ -373,6 +396,28 @@
       "5": 14369
     }
   },
+  "professional-certificates/build-ai-agents-with-openai-tools": {
+    "key": "professional-certificates/build-ai-agents-with-openai-tools",
+    "type": "professional-certificate",
+    "title": "Build Powerful AI Agents with OpenAI Tools",
+    "url": "https://www.coursera.org/professional-certificates/build-ai-agents-with-openai-tools",
+    "courses": [
+      "learn/building-your-first-ai-agent-with-openai",
+      "learn/advanced-tool-development-and-integration",
+      "learn/multi-agent-systems-and-orchestration",
+      "learn/production-deployment-and-advanced-patterns"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.0,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 10
+    }
+  },
   "professional-certificates/canva-essentials": {
     "key": "professional-certificates/canva-essentials",
     "type": "professional-certificate",
@@ -450,6 +495,29 @@
       "3": 12,
       "4": 32,
       "5": 319
+    }
+  },
+  "professional-certificates/certified-data-science-practitioner": {
+    "key": "professional-certificates/certified-data-science-practitioner",
+    "type": "professional-certificate",
+    "title": "CertNexus Certified Data Science Practitioner",
+    "url": "https://www.coursera.org/professional-certificates/certified-data-science-practitioner",
+    "courses": [
+      "learn/address-business-issues-with-data-science",
+      "learn/extract-transform-and-load-data",
+      "learn/analyze-data-cdsp",
+      "learn/train-machine-learning-models",
+      "learn/finalize-a-data-science-project"
+    ],
+    "provider": "CertNexus",
+    "coursera": 4.7,
+    "ratings_total": 101,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 17,
+      "5": 79
     }
   },
   "professional-certificates/data-engineering": {
@@ -1149,6 +1217,31 @@
     ],
     "provider": "Coursera"
   },
+  "professional-certificates/ibm-ai-native-data-engineering": {
+    "key": "professional-certificates/ibm-ai-native-data-engineering",
+    "type": "professional-certificate",
+    "title": "IBM AI-Native Data Engineering",
+    "url": "https://www.coursera.org/professional-certificates/ibm-ai-native-data-engineering",
+    "courses": [
+      "learn/foundations-of-ai-native-data-engineering",
+      "learn/ai-systems-automation-cicd-and-data-engineering-workflows",
+      "learn/vector-databases-and-retrieval-data-engineering",
+      "learn/lakehouse-architecture-for-ai-native-data-platforms",
+      "learn/unstructured-data-engineering-for-ai",
+      "learn/reproducible-training-data-and-ml-ready-data-pipelines",
+      "learn/capstone-build-and-operate-an-ai-native-data-platform"
+    ],
+    "provider": "IBM",
+    "coursera": 3.4,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 11
+    }
+  },
   "professional-certificates/ibm-building-and-managing-agentic-teams": {
     "key": "professional-certificates/ibm-building-and-managing-agentic-teams",
     "type": "professional-certificate",
@@ -1195,6 +1288,38 @@
       "3": 401,
       "4": 2692,
       "5": 12988
+    }
+  },
+  "professional-certificates/ibm-cybersecurity-analyst": {
+    "key": "professional-certificates/ibm-cybersecurity-analyst",
+    "type": "professional-certificate",
+    "title": "IBM Cybersecurity Analyst",
+    "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst",
+    "courses": [
+      "learn/introduction-to-cybersecurity-careers",
+      "learn/introduction-to-cybersecurity-essentials",
+      "learn/introduction-cybersecurity-cyber-attacks",
+      "learn/operating-systems-overview-administration-security",
+      "learn/network-security-database-vulnerabilities",
+      "learn/database-essentials-and-vulnerabilities",
+      "learn/cybersecurity-architecture",
+      "learn/cybersecurity-compliance-framework-standards-regulations",
+      "learn/ibm-penetration-testing-threat-hunting-cryptography",
+      "learn/ibm-incident-response-digital-forensics",
+      "learn/cybersecurity-case-studies-capstone-project",
+      "learn/cybersecurity-assessment-comptia-security-cysa",
+      "learn/generative-ai-boost-your-cybersecurity-career",
+      "learn/cybersecurity-job-search-resume-and-interview-prep"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 40574,
+    "rating_counts": {
+      "1": 602,
+      "2": 528,
+      "3": 1634,
+      "4": 7352,
+      "5": 30458
     }
   },
   "professional-certificates/ibm-data-analyst-r-excel": {
@@ -2305,6 +2430,30 @@
       "5": 10
     }
   },
+  "professional-certificates/microsoft-it-support-specialist": {
+    "key": "professional-certificates/microsoft-it-support-specialist",
+    "type": "professional-certificate",
+    "title": "Microsoft IT Support Specialist",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-it-support-specialist",
+    "courses": [
+      "learn/introduction-to-computers",
+      "learn/introduction-to-secure-networking",
+      "learn/essential-aspects-of-software-hardware-and-data-backup",
+      "learn/cybersecurity-and-privacy",
+      "learn/the-microsoft-365-ecosystem",
+      "learn/technical-diagnostics-and-troubleshooting-techniques"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 2130,
+    "rating_counts": {
+      "1": 31,
+      "2": 21,
+      "3": 46,
+      "4": 230,
+      "5": 1802
+    }
+  },
   "professional-certificates/microsoft-javascript-starter-kit": {
     "key": "professional-certificates/microsoft-javascript-starter-kit",
     "type": "professional-certificate",
@@ -2478,6 +2627,74 @@
     ],
     "provider": "Coursera"
   },
+  "professional-certificates/nasm-personal-fitness-trainer": {
+    "key": "professional-certificates/nasm-personal-fitness-trainer",
+    "type": "professional-certificate",
+    "title": "NASM Personal Fitness Trainer",
+    "url": "https://www.coursera.org/professional-certificates/nasm-personal-fitness-trainer",
+    "courses": [
+      "learn/getting-started-as-a-personal-fitness-trainer",
+      "learn/anatomy-physiology-and-kinesiology-for-fitness",
+      "learn/understanding-fitness-programming",
+      "learn/nutrition-and-weight-management-for-fitness-professionals",
+      "learn/nasm-personal-training-exam-preparation"
+    ],
+    "provider": "National Academy of Sports Medicine",
+    "coursera": 4.7,
+    "ratings_total": 515,
+    "rating_counts": {
+      "1": 20,
+      "2": 7,
+      "3": 12,
+      "4": 53,
+      "5": 423
+    }
+  },
+  "professional-certificates/nursing-prerequisites-essential-sciences-for-future-nurses": {
+    "key": "professional-certificates/nursing-prerequisites-essential-sciences-for-future-nurses",
+    "type": "professional-certificate",
+    "title": "Nursing Prerequisites: Essential Sciences for Future Nurses",
+    "url": "https://www.coursera.org/professional-certificates/nursing-prerequisites-essential-sciences-for-future-nurses",
+    "courses": [
+      "learn/lecturio-chemistry",
+      "learn/lecturio-microbiology-foundations",
+      "learn/lecturio-molecular-and-cell-biology",
+      "learn/lecturio-psychology-and-sociology"
+    ],
+    "provider": "Lecturio",
+    "coursera": 4.4,
+    "ratings_total": 28,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 22
+    }
+  },
+  "professional-certificates/open-source-data-engineering-with-spark-dbt-and-airflow": {
+    "key": "professional-certificates/open-source-data-engineering-with-spark-dbt-and-airflow",
+    "type": "professional-certificate",
+    "title": "Open source Data Engineering with Spark, dbt & Airflow",
+    "url": "https://www.coursera.org/professional-certificates/open-source-data-engineering-with-spark-dbt-and-airflow",
+    "courses": [
+      "learn/building-automated-data-pipelines-with-sparkdbtand-airflow",
+      "learn/optimizing-spark-and-cloud-data-storage-for-analytics",
+      "learn/data-modeling-and-warehousing-fundamentals-for-data-engineering",
+      "learn/devops-and-cicd-for-data-engineering-performance",
+      "learn/data-quality-and-debugging-for-reliable-pipelines",
+      "learn/career-development-for-open-source-data-engineering"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 9,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    }
+  },
   "professional-certificates/product-marketing-manager-with-ai": {
     "key": "professional-certificates/product-marketing-manager-with-ai",
     "type": "professional-certificate",
@@ -2650,6 +2867,28 @@
       "3": 9,
       "4": 49,
       "5": 245
+    }
+  },
+  "professional-certificates/unilever-supply-chain-data-analyst": {
+    "key": "professional-certificates/unilever-supply-chain-data-analyst",
+    "type": "professional-certificate",
+    "title": "Unilever Supply Chain Data Analyst",
+    "url": "https://www.coursera.org/professional-certificates/unilever-supply-chain-data-analyst",
+    "courses": [
+      "learn/supply-chain-management-and-analytics",
+      "learn/using-data-analytics-in-supply-chain",
+      "learn/implementing-supply-chain-analytics",
+      "learn/supply-chain-software-tools"
+    ],
+    "provider": "Unilever",
+    "coursera": 4.7,
+    "ratings_total": 860,
+    "rating_counts": {
+      "1": 15,
+      "2": 7,
+      "3": 25,
+      "4": 97,
+      "5": 716
     }
   },
   "professional-certificates/ux-design": {
@@ -6275,6 +6514,27 @@
       "5": 4
     }
   },
+  "specializations/digital-marketing-social-media-ads": {
+    "key": "specializations/digital-marketing-social-media-ads",
+    "type": "specialization",
+    "title": "Digital Marketing & Social Media Ads",
+    "url": "https://www.coursera.org/specializations/digital-marketing-social-media-ads",
+    "courses": [
+      "learn/social-media-marketing-strategies-analytics",
+      "learn/data-driven-social-media-marketing",
+      "learn/social-media-ads-content-growth-strategies"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.5,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 9,
+      "5": 10
+    }
+  },
   "specializations/direccion-empresas": {
     "key": "specializations/direccion-empresas",
     "type": "specialization",
@@ -6529,6 +6789,29 @@
       "3": 844,
       "4": 8800,
       "5": 73802
+    }
+  },
+  "specializations/financial-analysis-reporting": {
+    "key": "specializations/financial-analysis-reporting",
+    "type": "specialization",
+    "title": "Financial Analysis & Reporting",
+    "url": "https://www.coursera.org/specializations/financial-analysis-reporting",
+    "courses": [
+      "learn/financial-statement-ratio-analysis",
+      "learn/responsibility-accounting-transfer-pricing",
+      "learn/ifrs-segment-reporting-financial-analysis",
+      "learn/asset-liability-management-banking-risk",
+      "learn/shadow-accounting-investment-funds"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.7,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 14
     }
   },
   "specializations/financial-reporting-cost-management-foundations": {
@@ -7394,6 +7677,18 @@
       "5": 35
     }
   },
+  "specializations/leadership-management-essentials": {
+    "key": "specializations/leadership-management-essentials",
+    "type": "specialization",
+    "title": "Leadership and Management Essentials",
+    "url": "https://www.coursera.org/specializations/leadership-management-essentials",
+    "courses": [
+      "learn/workplace-feedback-essentials",
+      "learn/workplace-communication-collaboration",
+      "learn/team-leadership-essentials"
+    ],
+    "provider": "Chegg Skills"
+  },
   "specializations/leadership-nursing-informatics": {
     "key": "specializations/leadership-nursing-informatics",
     "type": "specialization",
@@ -8012,6 +8307,26 @@
       "5": 1
     }
   },
+  "specializations/packt-asp-net-core-mvc-net-8-the-complete-guide": {
+    "key": "specializations/packt-asp-net-core-mvc-net-8-the-complete-guide",
+    "type": "specialization",
+    "title": "ASP.NET Core MVC [.NET 8] - The Complete Guide",
+    "url": "https://www.coursera.org/specializations/packt-asp-net-core-mvc-net-8-the-complete-guide",
+    "courses": [
+      "learn/packt-asp-net-core-mvc-fundamentals-crud-asd1a",
+      "learn/packt-authentication-e-commerce-features-order-management-hjj1v",
+      "learn/packt-advanced-asp-net-core-mvc-deployment-user-management-sjt1v"
+    ],
+    "provider": "Packt",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    }
+  },
   "specializations/packt-az-800-windows-server-hybrid-core-administration": {
     "key": "specializations/packt-az-800-windows-server-hybrid-core-administration",
     "type": "specialization",
@@ -8235,6 +8550,41 @@
       "5": 3
     }
   },
+  "specializations/packt-linux-kernel-programming": {
+    "key": "specializations/packt-linux-kernel-programming",
+    "type": "specialization",
+    "title": "Linux Kernel Programming",
+    "url": "https://www.coursera.org/specializations/packt-linux-kernel-programming",
+    "courses": [
+      "learn/packt-foundations-of-linux-kernel-development",
+      "learn/packt-linux-kernel-internals-processes-memory-scheduling",
+      "learn/packt-advanced-linux-kernel-programming-concurrency-sync"
+    ],
+    "provider": "Packt"
+  },
+  "specializations/packt-master-lean-six-sigma-and-ai-driven-quality-for-professionals": {
+    "key": "specializations/packt-master-lean-six-sigma-and-ai-driven-quality-for-professionals",
+    "type": "specialization",
+    "title": "Master Lean Six Sigma & AI-Driven Quality for Professionals",
+    "url": "https://www.coursera.org/specializations/packt-master-lean-six-sigma-and-ai-driven-quality-for-professionals",
+    "courses": [
+      "learn/packt-certified-mistake-proofing-poka-yoke-specialist-hgyf9",
+      "learn/packt-risk-management-excellence-with-iso-frameworksvewib",
+      "learn/packt-lean-six-sigma-professional-track-from-green-to-black-belt-ldbal",
+      "learn/packt-ai-driven-quality-white-belt-champion-essentials-r74vb",
+      "learn/packt-smarter-processes-chatgpt-for-lean-six-sigma-quality-management-kplpk"
+    ],
+    "provider": "Packt",
+    "coursera": 4.6,
+    "ratings_total": 25,
+    "rating_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 21
+    }
+  },
   "specializations/packt-master-scrum-and-agile-with-ai-jira-and-agile-workflow": {
     "key": "specializations/packt-master-scrum-and-agile-with-ai-jira-and-agile-workflow",
     "type": "specialization",
@@ -8315,6 +8665,27 @@
       "3": 0,
       "4": 4,
       "5": 41
+    }
+  },
+  "specializations/packt-nist-cybersecurity-and-risk-management-frameworks": {
+    "key": "specializations/packt-nist-cybersecurity-and-risk-management-frameworks",
+    "type": "specialization",
+    "title": "NIST Cybersecurity and Risk Management Frameworks",
+    "url": "https://www.coursera.org/specializations/packt-nist-cybersecurity-and-risk-management-frameworks",
+    "courses": [
+      "learn/packt-foundations-of-nist-cybersecurity-frameworks-mx3vy",
+      "learn/packt-incident-response-and-risk-management-ce9ny",
+      "learn/packt-advanced-risk-management-security-controls-monitoring-q3ofr"
+    ],
+    "provider": "Packt",
+    "coursera": 4.7,
+    "ratings_total": 58,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 2,
+      "4": 7,
+      "5": 48
     }
   },
   "specializations/packt-node-js-cookbook": {
@@ -8402,6 +8773,31 @@
       "3": 0,
       "4": 2,
       "5": 2
+    }
+  },
+  "specializations/pearson-certified-kubernetes-application-developer-ckad": {
+    "key": "specializations/pearson-certified-kubernetes-application-developer-ckad",
+    "type": "specialization",
+    "title": "Certified Kubernetes Application Developer (CKAD)",
+    "url": "https://www.coursera.org/specializations/pearson-certified-kubernetes-application-developer-ckad",
+    "courses": [
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-iupea",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-mieb1",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-txkjq",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-crozh",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-jkxwc",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-igtrt",
+      "learn/pearson-certified-kubernetes-application-developer-ckad-4th-edition-video-v3ov4"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.7,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 11
     }
   },
   "specializations/pearson-comptia-cybersecurity-analyst-cysa-cs0-003": {
@@ -8715,6 +9111,28 @@
       "3": 15,
       "4": 27,
       "5": 83
+    }
+  },
+  "specializations/python-gui-development-tkinter-pycharm": {
+    "key": "specializations/python-gui-development-tkinter-pycharm",
+    "type": "specialization",
+    "title": "Python GUI Development with Tkinter & PyCharm",
+    "url": "https://www.coursera.org/specializations/python-gui-development-tkinter-pycharm",
+    "courses": [
+      "learn/python-gui-development-design-build-apps",
+      "learn/python-tkinter-design-build-integrate-guis",
+      "learn/python-gui-design-manage-deliver",
+      "learn/python-gui-calculators-tkinter-build-implement"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.6,
+    "ratings_total": 30,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 27
     }
   },
   "specializations/python-real-world-data-analysis": {
@@ -9259,6 +9677,27 @@
       "3": 0,
       "4": 1,
       "5": 8
+    }
+  },
+  "specializations/socialmediamarketingandbrandadvocacy": {
+    "key": "specializations/socialmediamarketingandbrandadvocacy",
+    "type": "specialization",
+    "title": "Social Media Marketing and Brand Advocacy",
+    "url": "https://www.coursera.org/specializations/socialmediamarketingandbrandadvocacy",
+    "courses": [
+      "learn/behavioral-marketing",
+      "learn/socialmediamarketing",
+      "learn/digital-marketing-landscape"
+    ],
+    "provider": "Simplilearn",
+    "coursera": 4.5,
+    "ratings_total": 43,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 0,
+      "4": 7,
+      "5": 33
     }
   },
   "specializations/statistical-methods-for-computer-science": {

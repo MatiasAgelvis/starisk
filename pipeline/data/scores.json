@@ -171054,5 +171054,1371 @@
     "type": "project",
     "slug": "projects/getting-started-azure-devops-boards",
     "scrapedAt": "2026-11-30T18:17:32.591646+00:00"
+  },
+  "learn/personality-action-science-life": {
+    "title": "Personality in Action: Science to Shape Your Life",
+    "provider": "Ashoka University",
+    "description": "Every pattern you repeat at work, in relationships, under stress — is driven by personality traits you carry, biases you have absorbed, and habits you have built over time. \n\nThis course gives you the scientific framework to understand all three: who you are, why you behave the way you do, and what it takes to change your behaviour.\n\nOver seven modules, Dr Sanna Balsari-Palsule, a behavioural scientist, University of Cambridge PhD, and active researcher whose work spans personality change, workplace behaviour, and the science of more meaningful relationships, will guide you through why you behave the way you do, and what it actually takes to shift it.\n\nUsing the Big Five personality framework, weekly self-observation challenges, and evidence-based behaviour change tools, you will build a personal picture of your own traits and leave with a plan to work with them.\n\nThis is not a course about motivation or mindset. It is about the science of who you are and the practice \nof becoming who you want to be as a leader, colleague, partner, or friend.",
+    "image": "/logos/ashoka-university.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Dr. Sanna Balsari-Palsule",
+        "slug": "~152496620",
+        "url": "https://www.coursera.org/instructor/~152496620",
+        "page": "sanna-balsari-palsule",
+        "id": "152496620",
+        "role": null,
+        "department": null,
+        "learners": 531,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/b3/b9deaa8b3e4278a57736ea2bf300bc/Sanna-Bio.jpg"
+      }
+    ],
+    "categories": [
+      "Personal Development",
+      "Health"
+    ],
+    "type": "course",
+    "slug": "learn/personality-action-science-life",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/logging-monitoring-observability-google-cloud": {
+    "title": "Logging and Monitoring in Google Cloud",
+    "provider": "Google Cloud",
+    "description": "Welcome to the two-part course on Logging, Monitoring, and Observability in Google Cloud. The core operations tools in Google Cloud break down into two major categories. The operations-focused components and the application performance management tools. This course, Logging and Monitoring in Google Cloud, covers the operations-focused components including Logging, Monitoring, and Service Monitoring. After taking this course, it is suggested that you complete part 2, Observability in Google Cloud, to learn about the available application performance management tools.",
+    "image": "/logos/google-cloud.png",
+    "coursera": 4.6,
+    "starisk": 4.7,
+    "spread": 0.65,
+    "spread_weighted": 0.83,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "- Instructors are clearly reading, they probably don't understand what the course is about, and are bored of reading the course materials. At some point I stopped listening to them and downloaded the powerpoints and read from there.",
+      "stars": 2.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 33,
+    "ratings_total": 225,
+    "rating_counts": {
+      "1": 4,
+      "2": 3,
+      "3": 9,
+      "4": 38,
+      "5": 171
+    },
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "level": "Beginner",
+    "enrollment": 18793,
+    "type": "course",
+    "slug": "learn/logging-monitoring-observability-google-cloud",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/microsoft-big-data-machine-learning": {
+    "title": "Data Analytics and Machine Learning for Big Data",
+    "provider": "Microsoft",
+    "description": "This advanced course teaches machine learning and AI techniques for big data systems. Learners will build end-to-end ML pipelines with PySpark ML, implement supervised and unsupervised models, and apply NLP techniques at scale. The course also explores deep learning, distributed training, and integrating Generative AI into big data workflows.\n\nBy the end of this course, you will be able to:\n\n- Implement ML pipelines using PySpark ML\n\n- Build supervised, unsupervised, and recommendation models\n\n- Apply NLP and text analytics to large datasets\n\n -Integrate Generative AI and LLMs with big data systems\n\nTools & Software: \n\nPySpark ML, PyTorch, TensorFlow, Azure Machine Learning, Azure OpenAI Service\n\nSkills: \n\nMachine learning, NLP, Deep learning, Generative AI, Model evaluation",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/microsoft-big-data-machine-learning",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/microsoft-big-data-optimization": {
+    "title": "Big Data Management and Optimization",
+    "provider": "Microsoft",
+    "description": "This course focuses on the enterprise aspects of managing and optimizing big data systems. Learners will implement governance frameworks, configure security controls, and apply data protection strategies. You’ll also master performance optimization, scaling strategies, and cost management practices to ensure enterprise-grade deployments.\n\nBy the end of this course, you will be able to:\n\n- Implement governance, cataloging, and lineage tracking\n\n- Configure security and compliance for big data systems\n\n- Optimize queries, caching, and workload performance\n\n- Apply scaling and cost optimization strategies in Azure\n\nTools & Software: \n\nMicrosoft Purview, Azure Active Directory, Azure Key Vault, Azure Monitor, Azure Cost Management\n\nSkills: \n\nData governance, Security, Performance optimization, Cost management, Cloud scaling",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/microsoft-big-data-optimization",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/microsoft-big-data-storage-management": {
+    "title": "Data Storage and Management for Big Data",
+    "provider": "Microsoft",
+    "description": "This course provides a comprehensive overview of data storage and management approaches for big data. Learners will explore structured, semi-structured, and unstructured data formats, compare SQL and NoSQL database technologies, and implement data lakes and data warehouses. The course includes working with various file formats and understanding the differences between batch and real-time processing approaches.\n\nCourse Learning Objectives: \n\nBy the end of this course, you will be able to:\n- Compare and implement SQL and NoSQL database solutions for different big data scenarios\n- Work effectively with structured, semi-structured, and unstructured data formats\n- Design and implement data lakes and data warehouses for big data workloads\n- Build data pipelines using ETL and ELT approaches with Azure Data Factory\n- Differentiate between batch and real-time processing methodologies and implement appropriate solutions",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/microsoft-big-data-storage-management",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/microsoft-exploratory-analysis-data-processing": {
+    "title": "Data Processing, Exploratory Analysis and Visualization",
+    "provider": "Microsoft",
+    "description": "This course introduces distributed computing frameworks and big data visualization techniques. Learners will explore MapReduce, work with Apache Spark, implement transformations with PySpark, and use Spark SQL for large-scale analysis. The course concludes with building compelling dashboards and reports using Power BI for actionable business insights.\n\nBy the end of this course, you will be able to:\n\n- Explain distributed computing and MapReduce concepts\n\n- Process large datasets using Apache Spark and PySpark\n\n- Apply Spark SQL for advanced queries and transformations\n\n- Create dashboards and visualizations using Power BI\n\nTools & Software: \n\nApache Spark, PySpark, Azure Databricks, Power BI\n\nSkills: \n\nDistributed computing, Data analysis, PySpark, Spark SQL, Data visualization",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/microsoft-exploratory-analysis-data-processing",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/moving-beyond-basics-dairy-nutrition-and-diet-formulation": {
+    "title": "Moving Beyond Basics: Dairy Nutrition and Diet Formulation",
+    "provider": "University of Illinois Urbana-Champaign",
+    "description": "This course offers a comprehensive exploration of dairy cattle nutrition, focusing on feeding strategies for cows, calves, and heifers. Students will learn to formulate diets, identify key nutritional markers, and understand the impact of dietary choices on health and reproduction. The course covers colostrum management, liquid feeding strategies, and nutrient interactions to optimize dairy cow productivity. Expert instructors guide learners through practical applications, ensuring a thorough understanding of feeding practices during critical periods like the transition phase.\n\nThis course is part of the College of ACES suite of online programs, including the graduate certificate, \"Dairy Nutrition for Udder Success\" that can be stacked toward an advanced degree in the College of ACES. To learn more about online programs from the College of ACES and explore ways to apply your Coursera work toward a degree program at the University of Illinois, visit ACES Online at acesonline.illinois.edu.",
+    "image": "/logos/university-of-illinois-urbana-champaign.webp",
+    "coursera": 5.0,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 6,
+    "review_counts": {
+      "5.0": 6
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I enjoyed taking this course at my own pace and being able to return to videos when I didn't understand a certain topic. The topics were separated like protein , carbohydrates, etc each had their own video and didn't feel like I was overwhelmed with information. I recommend taking this class I felt like a had a good understanding of dairy nutrition after this course.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 6,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 19
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Phil Cardoso, DVM, MS, PhD",
+        "slug": "~138803610",
+        "url": "https://www.coursera.org/instructor/~138803610",
+        "page": "phil-cardoso-dvm-ms",
+        "id": "138803610",
+        "role": "Phil Cardoso, Veterinarian, MS, PhD",
+        "department": "Department of Animal Sciences",
+        "learners": 2978,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/fc/15420d0f78490eace6942e729b1d54/Phil-Cardoso.jpg"
+      },
+      {
+        "name": "James K. Drackley, Ph.D.",
+        "slug": "~78627739",
+        "url": "https://www.coursera.org/instructor/~78627739",
+        "page": "james-k-drackley",
+        "id": "78627739",
+        "role": "Emeritus Professor of Animal Sciences",
+        "department": "Department of Animal Sciences",
+        "learners": 1991,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/1c/26699907604106b3261f34e6c0ddcc/drackley_.jpg"
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "level": "Mixed",
+    "enrollment": 1991,
+    "type": "course",
+    "slug": "learn/moving-beyond-basics-dairy-nutrition-and-diet-formulation",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/packt-data-modeling-and-advanced-analytics-in-power-bi": {
+    "title": "Data Modeling and Advanced Analytics in Power BI",
+    "provider": "Packt",
+    "description": "Master data transformation, semantic modeling, and advanced analytics techniques to unlock deeper insights with Power BI. Develop the skills to create robust models and perform sophisticated analyses for business decision-making.\n\nThis course delves into connecting and transforming data, building semantic models, and performing advanced calculations in Power BI. Learners will explore techniques for cleaning and shaping data, establishing relationships, and creating calculated columns and measures. The course also covers advanced analysis features such as hierarchies, roles, report navigation, and best practices for Q&A, empowering you to derive actionable insights from complex datasets.\n\nThe course uses step-by-step guidance and real-world scenarios to help learners build and refine data models, apply advanced analytics, and leverage Power BI's powerful features for insightful reporting.\n\nThis course is part two of a three-course Specialization designed to build a complete and cohesive understanding of the subject. While it offers valuable skills on its own, you'll gain the most benefit by progressing through all three courses as a structured learning journey.\n\nThis course is based on Learn Microsoft Power BI, by Greg Deckler.\n\nPackt is one of the world's most prolific publishers of cutting-edge technical content. For over two decades we've made it our mission to curate and publish the knowledge of only the very best technical experts. We focus on real-world courses that help our customers get the job done, with coverage that extends across a wide range of established and cutting-edge technical topics. If you're an individual or an organisation that embraces learning by doing, Packt is the perfect fit for you.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 788937,
+        "courses_taught": 2690,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/packt-data-modeling-and-advanced-analytics-in-power-bi",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/packt-foundations-of-business-intelligence-with-power-bi": {
+    "title": "Foundations of Business Intelligence with Power BI",
+    "provider": "Packt",
+    "description": "Build a strong foundation in business intelligence by exploring core concepts, project planning, and the essentials of Power BI Desktop. Learn how to organize, visualize, and prepare data for impactful analysis.\n\nThis course introduces the fundamentals of business intelligence and guides learners through the initial stages of working with Microsoft Power BI. You will gain a clear understanding of structured and unstructured data, licensing options, and integrated Microsoft technologies. The course covers project planning, designing data models, and provides a comprehensive tour of Power BI Desktop, including creating visualizations and using DAX for calculations. By the end, you will be equipped to start your own Power BI projects with confidence.\n\nThrough clear explanations and practical examples, this course breaks down complex concepts into manageable steps. Learners progress from foundational knowledge to hands-on skills in Power BI Desktop, ensuring a smooth transition into the world of business intelligence.\n\nThis course is part one of a three-course Specialization designed to build a complete and cohesive understanding of the subject. While it offers valuable skills on its own, you'll gain the most benefit by progressing through all three courses as a structured learning journey.\n\nThis course is based on Learn Microsoft Power BI, by Greg Deckler.\n\nPackt is one of the world's most prolific publishers of cutting-edge technical content. For over two decades we've made it our mission to curate and publish the knowledge of only the very best technical experts. We focus on real-world courses that help our customers get the job done, with coverage that extends across a wide range of established and cutting-edge technical topics. If you're an individual or an organisation that embraces learning by doing, Packt is the perfect fit for you.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 788937,
+        "courses_taught": 2690,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/packt-foundations-of-business-intelligence-with-power-bi",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "learn/packt-power-bi-reporting-deployment-and-next-generation-tools": {
+    "title": "Power BI Reporting, Deployment, and Next-Generation Tools",
+    "provider": "Packt",
+    "description": "Learn to create compelling reports, share insights, and manage Power BI deployments while exploring the latest innovations like Microsoft Fabric and Copilot. Prepare to apply your Power BI expertise in professional settings.\n\nThis course covers the end-to-end process of building final reports, publishing and sharing content, and utilizing the Power BI Service for collaboration. Learners will understand dashboards, apps, metrics, and security, as well as content refreshing and governance. The course introduces advanced tools such as Microsoft Fabric and Copilot, and concludes with practical guidance on leveraging Power BI skills in the workplace, including career tips and industry insights.\n\nWith a focus on practical application and the latest Power BI advancements, this course guides learners through report creation, deployment strategies, and professional development, ensuring readiness for real-world business intelligence challenges.\n\nThis course is part three of a three-course Specialization designed to build a complete and cohesive understanding of the subject. While it offers valuable skills on its own, you'll gain the most benefit by progressing through all three courses as a structured learning journey.\n\nThis course is based on Learn Microsoft Power BI, by Greg Deckler.\n\nPackt is one of the world's most prolific publishers of cutting-edge technical content. For over two decades we've made it our mission to curate and publish the knowledge of only the very best technical experts. We focus on real-world courses that help our customers get the job done, with coverage that extends across a wide range of established and cutting-edge technical topics. If you're an individual or an organisation that embraces learning by doing, Packt is the perfect fit for you.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 788937,
+        "courses_taught": 2690,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/packt-power-bi-reporting-deployment-and-next-generation-tools",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-a-tour-of-google-cloud-hands-on-labs-5s3nf": {
+    "title": "A Tour of Google Cloud Hands-on Labs",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this first hands-on lab you will access the Google Cloud Platform Console and use these basic Google Cloud features: Projects, Resources, IAM Users, Roles, Permissions, and APIs.",
+    "image": "/logos/google-cloud.png",
+    "coursera": 4.7,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 20,
+    "review_counts": {
+      "5.0": 20
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "This project was so good in teaching practical things live to do on our own without help of instructors but with the help of instructions we made it in second attempt.I am glad to share this experience to hone my hidden talent.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 45,
+    "ratings_total": 306,
+    "rating_counts": {
+      "1": 7,
+      "2": 4,
+      "3": 7,
+      "4": 25,
+      "5": 263
+    },
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-a-tour-of-google-cloud-hands-on-labs-5s3nf",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/optimiere-instagram-business-profil": {
+    "title": "Optimiere dein Instagram Business Profil",
+    "provider": "Coursera",
+    "description": "Nach Abschluss dieses Projekts wirst du, unabhängig davon, ob du eine neue Marke startest oder eine bestehende mithilfe deiner Social-Media-Strategie optimieren möchtest, diese gezielt auf Instagram bewerben können.\n\nZiel dieses Projekts ist es, dich mit der Nutzung von Instagram for Business vertraut zu machen und dein Instagram Business Profil zu optimieren. Mit einem Instagram Business Account  kannst du dein Unternehmen auf Instagram bewerben indem du Werbeanzeigen, Fotos und mehr mit deiner Zielgruppe teilst.\n\nDu wirst heute mehrere Techniken lernen, die dir dabei behilflich sein werden dein Instagram Business Profil zu optimieren  um möglichst viele User zu erreichen und deine Marke erfolgreich auf Instagram zu bewerben.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 4.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "4.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Sehr informativ, ich konnte einige Infos mitnehmen",
+      "stars": 4.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Michelle Flores",
+        "slug": "michelle-flores",
+        "url": "https://www.coursera.org/instructor/michelle-flores",
+        "page": "michelle-flores",
+        "id": "74149180",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 169072,
+        "courses_taught": 96,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/77/da1829bd0443d28ac0ae4d72faa262/michelle-profile.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/optimiere-instagram-business-profil",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/use-canva-to-create-social-media-visuals-for-business": {
+    "title": "Use Canva to Create Social Media Visuals for Business",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will create six social media visuals(Facebook Cover, Facebook Post, YouTube Thumbnail, YouTube Channel Art, Instagram Post and Twitter Header) for your  business. These visuals are shareable across other social media channels. This course will include an introduction to Canva, how to create social media visuals from scratch by keeping one business theme in mind and prepare them for publishing.\n\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.9,
+    "spread": 0.22,
+    "spread_weighted": 0.25,
+    "reviews": 20,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Learned how to easily create multiple social media posts from templates and from scratch and how to download or publish directly from Canva.",
+      "stars": 5.0,
+      "likes": 4
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 324,
+    "ratings_total": 1445,
+    "rating_counts": {
+      "1": 56,
+      "2": 33,
+      "3": 86,
+      "4": 292,
+      "5": 978
+    },
+    "instructors": [
+      {
+        "name": "Chaitra Deshpande",
+        "slug": "~2015792",
+        "url": "https://www.coursera.org/instructor/~2015792",
+        "page": "chaitra-deshpande",
+        "id": "2015792",
+        "role": "Web Developer",
+        "department": "Electronics and Communication",
+        "learners": 215724,
+        "courses_taught": 13,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a8/5d2e72033c492db13f5dedc85bf9b6/Screen-Shot-2020-10-12-at-12.21.48-PM.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/use-canva-to-create-social-media-visuals-for-business",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/terraform-for-absolute-beginners": {
+    "title": "Terraform for absolute beginners",
+    "provider": "Coursera",
+    "description": "Terraform allows infrastructure to be expressed as code. The desired state is expressed in a simple human-readable language. Terraform uses this language to provide an execution plan of changes, which can be reviewed for safety and then applied to make changes. Extensible providers allow Terraform to manage a broad range of resources, including hardware, IaaS, PaaS, and SaaS services.\n\nIn this 1-hour long project-based course, you will get\n\nUnderstanding of Infrastructure as code\nUnderstanding of Terraform basics and its execution flow\nUnderstanding HCL language (Harshicorp Language System) syntax\nCreating infrastructure using Terraform\nDefining variables in Terraform",
+    "image": "/logos/coursera.png",
+    "coursera": 4.3,
+    "starisk": 3.8,
+    "spread": 1.42,
+    "spread_weighted": 1.75,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 3,
+      "4.0": 2,
+      "5.0": 15
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "I mean, the course is deprecated. And the accent of the instructor was very present. That should not be a problem if the subtitles were not auto-generated. I don't want to demotivate him, but you can get better overall value on YouTube. If you do not have Coursera plus already. I would say, don't even bother. I don't want to be cruel. Just honest.",
+      "stars": 1.0,
+      "likes": 6
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 34,
+    "ratings_total": 199,
+    "rating_counts": {
+      "1": 8,
+      "2": 8,
+      "3": 19,
+      "4": 49,
+      "5": 115
+    },
+    "instructors": [
+      {
+        "name": "Saurabh Dhingra",
+        "slug": "saurabh-dhingra",
+        "url": "https://www.coursera.org/instructor/saurabh-dhingra",
+        "page": "saurabh-dhingra",
+        "id": "63528333",
+        "role": "DevOps Trainer and Consultant",
+        "department": "Consultant and Trainer",
+        "learners": 80738,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/7f/fdae2d3ba34df8ab9034d4fd9243d1/Saurabh-Dhingra-pic-.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/terraform-for-absolute-beginners",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-cloud-ngfw-migrate-vpc-firewall-rules-that-use-network-tags-rvo0t": {
+    "title": "Cloud NGFW: Migrate VPC Firewall Rules that use Network Tags",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. Migrate VPC firewall rules that use network tags to a global network firewall policy",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-cloud-ngfw-migrate-vpc-firewall-rules-that-use-network-tags-rvo0t",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/marketing-with-zapier--chatgpt-automated-content-calendars": {
+    "title": "Marketing with Zapier & ChatGPT: Automated Content Calendars",
+    "provider": "Coursera",
+    "description": "This Guided Project, 'Marketing with Zapier & ChatGPT: Automated Content Calendars,' is designed for Digital Marketers, Content Strategists, and Social Media Managers seeking to harness the power of AI and automation in their content creation processes. \n\nIn this practical course, you will learn to seamlessly integrate ChatGPT with Zapier, build a dynamic content calendar in Google Sheets, and execute an automated content plan that aligns with your marketing strategy.\n\nThe project unfolds through a series of tasks, each building upon the last. You'll start by mastering the setup of ChatGPT and Zapier, understanding the nuances of API integration and plugin use. Next, you'll develop the skill to create a detailed content calendar in Google Sheets, which will serve as the blueprint for your content strategy. \n\nThe focus will then shift to executing an automated content plan, where you'll use Zapier Actions in conjunction with ChatGPT to generate and populate your content calendar with innovative and brand-aligned content ideas.\n\nThroughout the course, you will gain hands-on experience in content automation, learning how to streamline the content generation process while maintaining a high standard of creativity and brand coherence. The skills acquired in this project are invaluable for modern marketers looking to optimize their content workflow in the age of AI and automation.\n\nBy the end of this project, you will not only have a robust understanding of integrating ChatGPT with Zapier for content automation but also a practical framework for applying these skills to enhance your digital marketing efforts. This project is essential for anyone looking to stay ahead in the rapidly evolving landscape of digital marketing and content creation.\n\nPre-requisites:\nChatGPT Plus Account\n\nZapier Proficiency: A working understanding of how to navigate and create Zaps in Zapier, including setting up triggers and actions between different apps.\n\nContent Marketing Fundamentals: Familiarity with content marketing principles, including content creation, distribution channels, and audience segmentation.\n\nAPI Utilization: Basic knowledge of what an API is and how it can be used to connect applications. No coding experience is required, but an understanding of API keys and authentication will be helpful.\n\nGoogle Sheets Experience: Competence in using Google Sheets for data organization, including creating tables and tabs.\n\nProject Management Basics: Awareness of content scheduling and the ability to manage a content calendar, considering the timing and frequency of posts.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 2,
+    "review_counts": {
+      "1.0": 2
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "This course is outdated. It should be deleted.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Khristian Serrano",
+        "slug": "khrisserrano",
+        "url": "https://www.coursera.org/instructor/khrisserrano",
+        "page": "khrisserrano",
+        "id": "139975266",
+        "role": "Marketing Director",
+        "department": "Marketing AI",
+        "learners": 9322,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/de069fb44649f48978e23e69de4d27/IMG_4496.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/marketing-with-zapier--chatgpt-automated-content-calendars",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-analyzing-billing-data-with-bigquery-1hx75": {
+    "title": "Analyzing Billing Data with BigQuery",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab you will create datasets and tables, import data from billing reports, and conduct a variety of queries on the data using BigQuery.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "1.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-analyzing-billing-data-with-bigquery-1hx75",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-creating-date-partitioned-tables-in-bigquery-6wdzc": {
+    "title": "Creating Date-Partitioned Tables in BigQuery",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. This lab focuses on how to query partitioned datasets and how to create your own dataset partitions to improve query performance, which reduces cost.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-creating-date-partitioned-tables-in-bigquery-6wdzc",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/create-website-videos-canva": {
+    "title": "Create website videos with Canva",
+    "provider": "Coursera",
+    "description": "At the end of this project, you will have all the basic skills to create videos for your website using Canva, an online tool for creating and editing Marketing visuals. You will use the various design tools, colors and graphics offered by Canva.\nThis project is intended for intermediaries, small business owners and startups who have little to no knowledge of graphic design. It is ideal to create professional videos for websites using various video templates offered by Canva.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.2,
+    "spread": 1.2,
+    "spread_weighted": 1.18,
+    "reviews": 19,
+    "review_counts": {
+      "1.0": 1,
+      "2.0": 1,
+      "3.0": 3,
+      "4.0": 2,
+      "5.0": 12
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "It is all very basic. If you are compleatly lost in Canva, can be usefull for you, otherwise, the things the course shows you can understand on your own in the website.",
+      "stars": 3.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 19,
+    "ratings_total": 81,
+    "rating_counts": {
+      "1": 2,
+      "2": 2,
+      "3": 5,
+      "4": 17,
+      "5": 55
+    },
+    "instructors": [
+      {
+        "name": "Sara Nefzaoui",
+        "slug": "sara-nefzaoui",
+        "url": "https://www.coursera.org/instructor/sara-nefzaoui",
+        "page": "sara-nefzaoui",
+        "id": "26958800",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 67372,
+        "courses_taught": 115,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/73/27e3380e874e978efb86d5431e203c/sara.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/create-website-videos-canva",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-biglake-qwik-start-tcvlx": {
+    "title": "BigLake: Qwik Start",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab, you will learn how to implement BigLake tables.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "1.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Specifically, the \"Create a Data Catalog taxonomy\" did not work: hard to find, but when I got to step 5, \"Click Create.\" I get an error: The taxonomy name is already used. if I try a different name, datalake-taxonomy_hack it works, but when I try to Enable Access Control, I get an error: Error: BigQuery Data Policy API has not been used in project 576882594343 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/bigquerydatapolicy.googleapis.com/overview?project=576882594343 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry. If I go to https://console.developers.google.com/apis/api/bigquerydatapolicy.googleapis.com/overview?project=576882594343, I get an error: There was an error while loading /apis/api/bigquerydatapolicy.googleapis.com/overview?project=576882594343. You are missing the following required permissions: Project 576882594343 resourcemanager.projects.get serviceusage.services.get Check that the project ID is valid and you have permissions to access it. had to enable BigQuery Data Policy API first, but then the verify step didn't work. …",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-biglake-qwik-start-tcvlx",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-clean-up-unused-and-orphaned-persistent-disks-806hr": {
+    "title": "Clean Up Unused and Orphaned Persistent Disks",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab you will schedule a Cloud Function to identify and clean up unused and orphaned persistent disks.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-clean-up-unused-and-orphaned-persistent-disks-806hr",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-automating-response-to-phishing-with-cortex-xsoar-bzial": {
+    "title": "Automating Response to Phishing with Cortex XSOAR",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. Work through an actual email phishing use case using Cortex XSOAR’s phishing response playbook.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 4
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-automating-response-to-phishing-with-cortex-xsoar-bzial",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/creer-presentation-professionnelle-avec-prezi": {
+    "title": "Créer une présentation professionnelle avec Prezi",
+    "provider": "Coursera",
+    "description": "Ce projet va vous permettre de concevoir une présentation professionnelle rapidement et facilement avec Prezi, plateforme en ligne de conception de présentations en tout genre. Vous découvrirez les fonctionnalités de Prezi et serez en mesure de créer une présentation attractive et animée. Ce projet est destiné aux professionnels ou étudiants qui souhaiteraient apprendre à utiliser Prezi pour créer des présentations professionnelles que ce soit pour le milieu du travail ou éducatif.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Sara Nefzaoui",
+        "slug": "sara-nefzaoui",
+        "url": "https://www.coursera.org/instructor/sara-nefzaoui",
+        "page": "sara-nefzaoui",
+        "id": "26958800",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 67372,
+        "courses_taught": 115,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/73/27e3380e874e978efb86d5431e203c/sara.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/creer-presentation-professionnelle-avec-prezi",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/principal-component-analysis-numpy": {
+    "title": "Principal Component Analysis with NumPy",
+    "provider": "Coursera",
+    "description": "Welcome to this 2 hour long project-based course on Principal Component Analysis with NumPy and Python. In this project, you will do all the machine learning without using any of the popular machine learning libraries such as scikit-learn and statsmodels. The aim of this project and is to implement all the machinery of the various learning algorithms yourself, so you have a deeper understanding of the fundamentals. By the time you complete this project, you will be able to implement and apply PCA from scratch using NumPy in Python, conduct basic exploratory data analysis, and create simple data visualizations with Seaborn and Matplotlib. The prerequisites for this project are prior programming experience in Python and a basic understanding of machine learning theory.\n\nThis course runs on Coursera's hands-on project platform called Rhyme. On Rhyme, you do projects in a hands-on manner in your browser. You will get instant access to pre-configured cloud desktops containing all of the software and data you need for the project. Everything is already set up directly in your internet browser so you can just focus on learning. For this project, you’ll get instant access to a cloud desktop with Python, Jupyter, NumPy, and Seaborn pre-installed.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.6,
+    "starisk": 4.3,
+    "spread": 0.92,
+    "spread_weighted": 0.99,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 3,
+      "4.0": 1,
+      "5.0": 15
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Did not focus on the mathematics part of PCA. The explanation could have been better and easy to understand.",
+      "stars": 3.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 52,
+    "ratings_total": 298,
+    "rating_counts": {
+      "1": 5,
+      "2": 2,
+      "3": 11,
+      "4": 68,
+      "5": 212
+    },
+    "instructors": [
+      {
+        "name": "Snehan Kekre",
+        "slug": "snehan-kekre",
+        "url": "https://www.coursera.org/instructor/snehan-kekre",
+        "page": "snehan-kekre",
+        "id": "15528766",
+        "role": "Machine Learning Instructor",
+        "department": "Machine Learning",
+        "learners": 133032,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/30/b894a5e9eb4ed2bfa14d5ac3747af9/me.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/principal-component-analysis-numpy",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/fahem-mostkhdem-facebook-almotadel": {
+    "title": "فهم مستخدم فيسبوك المعتدل",
+    "provider": "Coursera",
+    "description": "في هذه الدورة التدريبية القائمة على المشروع والتي تستغرق ساعة واحدة، ستتعرف على طرق متعددة لفهم مستخدم فيسبوك وكيفية الإستفادة منها لتطوير نشاطك التجاري. \nفي نهاية هذه الدورة، ستصبح قادرا على الإطلاع على أحدث الإحصائيات حول طبيعة مستخدم فيسبوك، كما ستتمكن من مراقبة تفاعل جمهورك المستهدف ومعرفة اهتماماته عبر رؤى الصفحة التجارية الخاصة بك.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Hoda Younes",
+        "slug": "hoda-younes",
+        "url": "https://www.coursera.org/instructor/hoda-younes",
+        "page": "hoda-younes",
+        "id": "76916594",
+        "role": "Guided Project Instructor",
+        "department": null,
+        "learners": 324,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/9b/44092b612b4a38835300662db80c47/Capture.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/fahem-mostkhdem-facebook-almotadel",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/program-management-communications-planning": {
+    "title": "Program Communications Planning in ClickUp",
+    "provider": "Coursera",
+    "description": "By the end of this guided project, you will be fluent in creating Program Communications artefacts for the Identification/Planning Phase for diverse programs. You will utilise a logical diagramming plan in an agile environment to develop the solution. This will enable you to identify and classify the required components for communication strategy and planning. Furthermore, it will help develop a structural model for learning about the field of Program Management.\n\nIf you are interested in building up the knowledge leading to this guided project, the following is the link to:\n\n[ Developing Programme Management Blueprint with ClickUp] \nhttps://www.coursera.org/projects/program-blueprint \n\n[Advanced Programme Planning Phases Framework in ClickUp]\nhttps://www.coursera.org/projects/program-advanced-planning\n\nThis Guided Project is essential for individuals wanting to learn about the field, or looking to transition into working in Program Management. This guided project is designed to engage and harness your visionary and exploratory abilities. You will use proven models in an agile environment with ClickUp to engage in a hands-on learning experience.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.0,
+    "spread": 1.0,
+    "spread_weighted": 1.0,
+    "reviews": 2,
+    "review_counts": {
+      "3.0": 1,
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "the course is good but it's not updated. I couldn't follow with the instructor because we didn't have the same options were removed and I can't do the assignment following his instructions. I would go back to the course if it's updated",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 2,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 2,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Jasper Albert",
+        "slug": "jasper",
+        "url": "https://www.coursera.org/instructor/jasper",
+        "page": "jasper",
+        "id": "4563695",
+        "role": "Senior Strategy Professional",
+        "department": "Products & Business Development",
+        "learners": 74827,
+        "courses_taught": 23,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/32/72fd7c0251468a86e381a4b45ab60c/1.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/program-management-communications-planning",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/rudi-hinds-ai-build-a-chatbot-with-voiceflow-ecommerce-customer-support": {
+    "title": "Build a Chatbot with Voiceflow: Ecommerce Customer Support",
+    "provider": "Coursera",
+    "description": "Are you interested in using one of the cutting-edge AI chatbot technologies to create innovative business solutions?\n\nIn this 2-hour long project-based course, you will learn how to set up a customer support chatbot using Voiceflow, a powerful conversational design tool. By the end of this course, you will have mastered the basics of setting up a chatbot, capturing user responses, and managing complex interactions with conditional variables.\n\nTo achieve this, you will create a fully functional customer support chatbot for an ecommerce store, capable of handling common customer queries, providing product information, and tracking orders. You'll work through real-world scenarios, integrating a knowledge base and customizing the chatbot’s appearance to align with the brand.\n\nThis project is unique because it offers hands-on experience in building a practical and scalable customer support solution using Voiceflow. No prior experience with Voiceflow is required, making this course accessible to all aspiring chatbot developers looking to enhance their business automation abilities.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.3,
+    "starisk": 3.2,
+    "spread": 1.79,
+    "spread_weighted": 1.79,
+    "reviews": 4,
+    "review_counts": {
+      "1.0": 1,
+      "2.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "not something to learnable and understandable.",
+      "stars": 2.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 8
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Rudi Hinds",
+        "slug": "rudi-hinds",
+        "url": "https://www.coursera.org/instructor/rudi-hinds",
+        "page": "rudi-hinds",
+        "id": "11940487",
+        "role": "Software Engineer",
+        "department": null,
+        "learners": 102592,
+        "courses_taught": 41,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/e8/0a133e80ac499db8bcf373927c3227/photo-3411.jpga.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/rudi-hinds-ai-build-a-chatbot-with-voiceflow-ecommerce-customer-support",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/analyze-data-seaborn-python": {
+    "title": "Analyze Box Office Data with Seaborn and Python",
+    "provider": "Coursera",
+    "description": "Welcome to this project-based course on Analyzing Box Office Data with Seaborn and Python. In this course, you will be working with the The Movie Database (TMDB) Box Office Prediction data set. The motion picture industry is raking in more revenue than ever with its expansive growth the world over. Can we build models to accurately predict movie revenue? Could the results from these models be used to further increase revenue? We try to answer these questions by way of exploratory data analysis (EDA) in this project and the next. The statistical data visualization libraries Seaborn and Plotly will be our workhorses to generate interactive, publication-quality graphs. By the end of this course, you will be able to produce data visualizations in Python with Seaborn, and apply graphical techniques used in exploratory data analysis (EDA).\n\nThis course runs on Coursera's hands-on project platform called Rhyme. On Rhyme, you do projects in a hands-on manner in your browser. You will get instant access to pre-configured cloud desktops containing all of the software and data you need for the project. Everything is already set up directly in your internet browser so you can just focus on learning. For this project, you’ll get instant access to a cloud desktop with Python, Jupyter, and scikit-learn pre-installed.\n\nNotes:\n-  You will be able to access the cloud desktop 5 times. However, you will be able to access instructions videos as many times as you want.\n- This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 5.0,
+    "spread": 0.22,
+    "spread_weighted": 0.21,
+    "reviews": 20,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Snehan is a great instructor. With this course you'll learn how to use some Seaborn plots and how to do some EDA with pandas.",
+      "stars": 5.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 29,
+    "ratings_total": 182,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 13,
+      "4": 45,
+      "5": 121
+    },
+    "instructors": [
+      {
+        "name": "Snehan Kekre",
+        "slug": "snehan-kekre",
+        "url": "https://www.coursera.org/instructor/snehan-kekre",
+        "page": "snehan-kekre",
+        "id": "15528766",
+        "role": "Machine Learning Instructor",
+        "department": "Machine Learning",
+        "learners": 133032,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/30/b894a5e9eb4ed2bfa14d5ac3747af9/me.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/analyze-data-seaborn-python",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/googlecloud-leveraging-netapp-cloud-volume-ontap-remote-caching-capabiliti-ituqs": {
+    "title": "Leveraging NetApp Cloud Volume ONTAP Remote Caching Capabilities for EDA Workloads",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab you will learn how to leverage NetApp Cloud Volumes ONTAP remote caching for EDA workloads.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-leveraging-netapp-cloud-volume-ontap-remote-caching-capabiliti-ituqs",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
+  },
+  "projects/aggregate-data-sql-mysql-workbench": {
+    "title": "Aggregate Data in SQL using MySQL Workbench",
+    "provider": "Coursera",
+    "description": "In this project you will use MySQL Workbench to write SQL queries that aggregate (group) data. Incorporating aggregate functions like COUNT, SUM, and AVG, your SQL queries will group and summarize data. Data that is aggregated and presented in a logical format makes it a more valuable decision-making tool for users. \n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 4,
+    "review_counts": {
+      "5.0": 4
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "The MySQL guided projects from Judy Richardson are very helpful. They give hands on experience and clarify concepts that I sometimes struggle with while working through some of the longer MySQL and Database courses.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 6
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Judy Richardson",
+        "slug": "judyrichardson",
+        "url": "https://www.coursera.org/instructor/judyrichardson",
+        "page": "judyrichardson",
+        "id": "56217608",
+        "role": "Subject Matter Expert",
+        "department": null,
+        "learners": 378970,
+        "courses_taught": 28,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/78/c90ab0e965485ab40cd6a1ffc29fce/Judy2.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/aggregate-data-sql-mysql-workbench",
+    "scrapedAt": "2026-11-30T19:04:32.294579+00:00"
   }
 }
