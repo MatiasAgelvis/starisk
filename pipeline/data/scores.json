@@ -3755,7 +3755,7 @@
     "slug": "learn/building-community-habits-of-learning",
     "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
   },
-  "learn/building-systems-with-the-chatgpt-api-project": {
+  "projects/building-systems-with-the-chatgpt-api-project": {
     "title": "Building Systems with the ChatGPT API",
     "provider": "DeepLearning.AI",
     "description": "In Building Systems With The ChatGPT API, you will learn how to automate complex workflows using chain calls to a large language model. Unlock new development capabilities and improve your efficiency in this brand new short course.\n\nYou’ll build: \n1. Chains of prompts that interact with the completions of prior prompts. \n2. Systems where Python code interacts with both completions and new prompts. \n3. A customer service chatbot using all the techniques from this course.\n\nYou’ll learn how to apply these skills to practical scenarios, including classifying user queries to a chat agent’s response, evaluating user queries for safety, and processing tasks for chain-of-thought, multi-step reasoning. \n\nThis one-hour course, taught by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI), builds on the lessons taught in the popular ChatGPT Prompt Engineering for Developers, though it is not a prerequisite. Hands-on examples make each concept easy to understand. Built-in Jupyter notebooks allow you to seamlessly experiment with the code and prompts presented in the course.",
@@ -3815,10 +3815,11 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/building-systems-with-the-chatgpt-api-project",
-    "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
+    "slug": "projects/building-systems-with-the-chatgpt-api-project",
+    "scrapedAt": "2026-10-23T11:13:55.547220+00:00",
+    "type": "project"
   },
-  "learn/chatgpt-prompt-engineering-for-developers-project": {
+  "projects/chatgpt-prompt-engineering-for-developers-project": {
     "title": "ChatGPT Prompt Engineering for Developers",
     "provider": "DeepLearning.AI",
     "description": "Go beyond the chat box. Use API access to leverage LLMs into your own applications, and learn to build a custom chatbot.\n\nIn ChatGPT Prompt Engineering for Developers, you will learn how to use a large language model (LLM) to quickly build new and powerful applications.  Using the OpenAI API, you’ll be able to quickly build capabilities that learn to innovate and create value in ways that were cost-prohibitive, highly technical, or simply impossible before now. This short course taught by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI) will describe how LLMs work, provide best practices for prompt engineering, and show how LLM APIs can be used in applications for a variety of tasks, including:\n\n- Summarizing (e.g., summarizing user reviews for brevity)\n- Inferring (e.g., sentiment classification, topic extraction)\n- Transforming text (e.g., translation, spelling & grammar correction)\n- Expanding (e.g., automatically writing emails)\n\nIn addition, you’ll learn two key principles for writing effective prompts, how to systematically engineer good prompts, and also learn to build a custom chatbot. All concepts are illustrated with numerous examples, which you can play with directly in our Jupyter notebook environment to get hands-on experience with prompt engineering",
@@ -3881,8 +3882,9 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/chatgpt-prompt-engineering-for-developers-project",
-    "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
+    "slug": "projects/chatgpt-prompt-engineering-for-developers-project",
+    "scrapedAt": "2026-10-23T11:13:55.547220+00:00",
+    "type": "project"
   },
   "learn/classification-vector-spaces-in-nlp": {
     "title": "Natural Language Processing with Classification and Vector Spaces",
@@ -5366,7 +5368,7 @@
     "slug": "learn/iot-connectivity-security",
     "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
   },
-  "learn/langchain-for-llm-application-development-project": {
+  "projects/langchain-for-llm-application-development-project": {
     "title": "LangChain for LLM Application Development",
     "provider": "DeepLearning.AI",
     "description": "In LangChain for LLM Application Development, you will gain essential skills in expanding the use cases and capabilities of language models in application development using the LangChain framework.\nIn this course you will learn and get experience with the following topics:\n\n1. Models, Prompts and Parsers: Calling LLMs, providing prompts and parsing the response.\n2. Memories for LLMs: Memories to store conversations and manage limited context space.\n3. Chains: Creating sequences of operations.\n4. Question Answering over Documents: Apply LLMs to your proprietary data and use case requirements.\n5. Agents: Explore the powerful emerging development of LLM as reasoning agents.\n\nAt the end of the course, you will have a model that can serve as a starting point for your own exploration of diffusion models for your applications.\n\nThis one-hour course, instructed by the creator of LangChain Harrison Chase as well as Andrew Ng will vastly expand the possibilities for leveraging powerful language models, where you can now create incredibly robust applications in a matter of hours.",
@@ -5428,8 +5430,9 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/langchain-for-llm-application-development-project",
-    "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
+    "slug": "projects/langchain-for-llm-application-development-project",
+    "scrapedAt": "2026-10-23T11:13:55.547220+00:00",
+    "type": "project"
   },
   "learn/learning-chatgpt": {
     "title": "Accelerate Your Learning with ChatGPT",
@@ -6114,7 +6117,7 @@
     "slug": "learn/nlp-sequence-models",
     "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
   },
-  "learn/pair-programming-llm": {
+  "projects/pair-programming-llm": {
     "title": "Pair Programming with a Large Language Model",
     "provider": "DeepLearning.AI",
     "description": "AI pair programming is being rapidly adopted by developers to help with tasks across the tech stack, from catching bugs to quickly inserting entire code snippets. \n\nLearn how LLMs can enhance, debug, and document your code in this new course built in collaboration with Google.\n\nGet free access to Google’s PaLM API and get hands-on experience that you can apply to your own projects. You’ll learn how to use an LLM in pair programming to:\n\n1. Simplify and improve your code\n\n2. Write test cases \n\n3. Debug and refactor your code\n\n4. Explain and document any complex code written in any coding language",
@@ -6161,8 +6164,9 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/pair-programming-llm",
-    "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
+    "slug": "projects/pair-programming-llm",
+    "scrapedAt": "2026-10-23T11:13:55.547220+00:00",
+    "type": "project"
   },
   "learn/probabilistic-models-in-nlp": {
     "title": "Natural Language Processing with Probabilistic Models",
@@ -6888,7 +6892,7 @@
     "slug": "learn/uncommon-sense-teaching",
     "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
   },
-  "learn/understanding-and-applying-text-embeddings-project": {
+  "projects/understanding-and-applying-text-embeddings-project": {
     "title": "Understanding and Applying Text Embeddings",
     "provider": "DeepLearning.AI",
     "description": "The Vertex AI Text-Embeddings API enhances the process of generating text embeddings. These text embeddings, which are numerical representations of text, play a pivotal role in many tasks involving the identification of similar items, like Google searches, online shopping recommendations, and personalized music suggestions.\n\nDuring this course, you’ll use text embeddings for tasks like classification, outlier detection, text clustering and semantic search. You’ll combine semantic search with the text generation capabilities of an LLM to build a question-answering systems using Google Cloud’s Vertex AI.",
@@ -6950,8 +6954,9 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/understanding-and-applying-text-embeddings-project",
-    "scrapedAt": "2026-10-23T11:13:55.547220+00:00"
+    "slug": "projects/understanding-and-applying-text-embeddings-project",
+    "scrapedAt": "2026-10-23T11:13:55.547220+00:00",
+    "type": "project"
   },
   "learn/unsupervised-learning-recommenders-reinforcement-learning": {
     "title": "Unsupervised Learning, Recommenders, Reinforcement Learning",
@@ -8315,7 +8320,7 @@
     "slug": "learn/ai-agents-architecture-python",
     "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
   },
-  "learn/ai-agents-in-langgraph": {
+  "projects/ai-agents-in-langgraph": {
     "title": "AI Agents in LangGraph",
     "provider": "DeepLearning.AI",
     "description": "LangChain, a popular open source framework for building LLM applications, recently introduced LangGraph. This extension allows developers to create highly controllable agents.\n\nIn this course you will learn to build an agent from scratch using Python and an LLM, and then you will rebuild it using LangGraph, learning about  its components and how to combine them to build flow-based applications.\n\nAdditionally, you will learn about agentic search, which returns multiple answers in an agent-friendly format, enhancing the agent’s built-in knowledge. This course will show you how to use agentic search in your applications to provide better data for agents to enhance their output.\n\nIn detail:\n\n1. Build an agent from scratch, and understand the division of tasks between the LLM and the code around the LLM.\n\n2. Implement the agent you built using LangGraph.\n\n3. Learn how agentic search retrieves multiple answers in a predictable format, unlike traditional search engines that return links.\n\n4. Implement persistence in agents, enabling state management across multiple threads, conversation switching, and the ability to reload previous states.\n\n5. Incorporate human-in-the-loop into agent systems.\n\n6. Develop an agent for essay writing, replicating the workflow of a researcher working on this task.\n\nStart building more controllable agents using LangGraph!",
@@ -8374,8 +8379,9 @@
     "categories": [
       "Computer Science"
     ],
-    "slug": "learn/ai-agents-in-langgraph",
-    "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
+    "slug": "projects/ai-agents-in-langgraph",
+    "scrapedAt": "2026-10-23T11:39:16.840281+00:00",
+    "type": "project"
   },
   "learn/ai-agents-java": {
     "title": "AI Agents in Java with Generative AI",
@@ -10793,7 +10799,7 @@
     "slug": "learn/capstone-project-applying-business-analysis-skills",
     "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
   },
-  "learn/carbon-aware-computing-for-genai-developers": {
+  "projects/carbon-aware-computing-for-genai-developers": {
     "title": "Carbon Aware Computing for GenAI Developers",
     "provider": "DeepLearning.AI",
     "description": "Learn how to perform model training and inference jobs with cleaner, low-carbon energy in the cloud!\n\nLearn from Nikita Namjoshi, developer advocate at Google Cloud and Google Fellow on the Permafrost Discovery Gateway, and explore how to measure the environmental impact of your machine learning jobs, and also how to optimize their use of clean electricity. \n\n1. Query real-time electricity grid data: Explore the world map, and based on latitude and longitude coordinates, get the power breakdown of a region (e.g. wind, hydro, coal etc.) and the carbon intensity (CO2 equivalent emissions per kWh of energy consumed).\n\n2. Train a model with low-carbon energy: Select a region that has a low average carbon intensity to upload your training job and data. Optimize even further by selecting the lowest carbon intensity region using real-time grid data from ElectricityMaps. \n\n3. Retrieve measurements of the carbon footprint for ongoing cloud jobs. \n\n4. Use the Google Cloud Carbon Footprint tool, which provides a comprehensive measure of your carbon footprint by estimating greenhouse gas emissions from your usage of Google Cloud.\n \nThroughout the course, you’ll work with ElectricityMaps, a free API for querying electricity grid information globally. You’ll also use Google Cloud to run a model training job in a cloud data center that is powered by low-carbon energy.\n\nGet started, and learn how to make more carbon-aware decisions as a developer!",
@@ -10840,8 +10846,9 @@
     "categories": [
       "Computer Science"
     ],
-    "slug": "learn/carbon-aware-computing-for-genai-developers",
-    "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
+    "slug": "projects/carbon-aware-computing-for-genai-developers",
+    "scrapedAt": "2026-10-23T11:39:16.840281+00:00",
+    "type": "project"
   },
   "learn/career-guide-and-interview-prep-for-data-analyst": {
     "title": "Data Analyst Career Guide and Interview Preparation",
@@ -15379,11 +15386,11 @@
     "slug": "learn/functional-programming-with-java-and-threads",
     "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
   },
-  "learn/functions-tools-and-agents-with-langchain-project": {
+  "projects/functions-tools-and-agents-with-langchain-project": {
     "title": "Functions, Tools and Agents with LangChain",
     "provider": "DeepLearning.AI",
     "description": "The landscape of LLMs and the libraries that support them has evolved rapidly in recent months. This course is designed to keep you ahead of these changes. \n\nYou’ll explore new advancements like ChatGPT’s function calling capability, and build a conversational agent using a new syntax called LangChain Expression Language (LCEL) for tasks like tagging, extraction, tool selection, and routing.\n\nAfter taking this course, you’ll know how to: \n\n- Generate structured output, including function calls, using LLMs;\n- Use LCEL, which simplifies the customization of chains and agents, to build applications;\n- Apply function calling to tasks like tagging and data extraction;\n- Understand tool selection and routing using LangChain tools and LLM function calling – and much more.\n- Start applying these new capabilities to build and improve your applications today.",
-    "image": "/logos/tile/deeplearning-ai.png",
+    "image": "/logos/deeplearning-ai.png",
     "coursera": 4.7,
     "starisk": 5.0,
     "spread": 0.0,
@@ -15399,14 +15406,14 @@
       "likes": 2
     },
     "model": "sqrt-likes",
-    "reviews_total": 29,
-    "ratings_total": 129,
+    "reviews_total": 30,
+    "ratings_total": 135,
     "rating_counts": {
       "1": 3,
       "2": 0,
       "3": 2,
       "4": 22,
-      "5": 102
+      "5": 108
     },
     "instructors": [
       {
@@ -15417,7 +15424,7 @@
         "id": "137328572",
         "role": "Co-Founder and CEO",
         "department": "LangChain",
-        "learners": 104115,
+        "learners": 105747,
         "courses_taught": 4,
         "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ca/edc97effbc43ae97b09cfa49516a09/HC.jpg"
       }
@@ -15425,8 +15432,9 @@
     "categories": [
       "Computer Science"
     ],
-    "slug": "learn/functions-tools-and-agents-with-langchain-project",
-    "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
+    "type": "project",
+    "slug": "projects/functions-tools-and-agents-with-langchain-project",
+    "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
   "learn/fundamental-machine-learning-healthcare": {
     "title": "Fundamentals of Machine Learning for Healthcare",
@@ -19327,7 +19335,7 @@
     "slug": "learn/judgmental-business-forecasting-in-excel",
     "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
   },
-  "learn/langchain-chat-with-your-data-project": {
+  "projects/langchain-chat-with-your-data-project": {
     "title": "LangChain Chat with Your Data",
     "provider": "DeepLearning.AI",
     "description": "LangChain: Chat With Your Data delves into two main topics: (1) Retrieval Augmented Generation (RAG), a common LLM application that retrieves contextual documents from an external dataset, and (2) a guide to building a chatbot that responds to queries based on the content of your documents, rather than the information it has learned in training.\n\nYou’ll learn about: \n\n1. Document Loading: Learn the fundamentals of data loading and discover over 80 unique loaders LangChain provides to access diverse data sources, including audio and video. \n2. Document Splitting: Discover the best practices and considerations for splitting data. \n3. Vector stores and embeddings: Dive into the concept of embeddings and explore vector store integrations within LangChain.\n4. Retrieval: Grasp advanced techniques for accessing and indexing data in the vector store, enabling you to retrieve the most relevant information beyond semantic queries. \n5. Question Answering: Build a one-pass question-answering solution. \n6. Chat: Learn how to track and select pertinent information from conversations and data sources, as you build your own chatbot using LangChain.Start building practical applications that allow you to interact with data using LangChain and LLMs.",
@@ -19376,8 +19384,9 @@
       "Data Science",
       "Computer Science"
     ],
-    "slug": "learn/langchain-chat-with-your-data-project",
-    "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
+    "slug": "projects/langchain-chat-with-your-data-project",
+    "scrapedAt": "2026-10-23T11:39:16.840281+00:00",
+    "type": "project"
   },
   "learn/lesson-express-yourself-pronunciation": {
     "title": "Lesson | Express Yourself: Pronunciation",
@@ -23953,7 +23962,7 @@
     "slug": "learn/reimbursement",
     "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
   },
-  "learn/reinforcement-learning-from-human-feedback-project": {
+  "projects/reinforcement-learning-from-human-feedback-project": {
     "title": "Reinforcement Learning from Human Feedback",
     "provider": "DeepLearning.AI",
     "description": "Large language models (LLMs) are trained on human-generated text, but additional methods are needed to align an LLM with human values and preferences.\n\nReinforcement Learning from Human Feedback (RLHF) is currently the main method for aligning LLMs with human values and preferences. RLHF is also used for further tuning a base LLM to align with values and preferences that are specific to your use case.  \n\nIn this course, you will gain a conceptual understanding of the RLHF training process, and then practice applying RLHF to tune an LLM. You will: \n\n1. Explore the two datasets that are used in RLHF training: the “preference” and “prompt” datasets.\n\n2. Use the open source Google Cloud Pipeline Components Library, to fine-tune the Llama 2 model with RLHF.\n\n3. Assess the tuned LLM against the original base model by comparing loss curves and using the “Side-by-Side (SxS)” method.",
@@ -24001,8 +24010,9 @@
     "categories": [
       "Computer Science"
     ],
-    "slug": "learn/reinforcement-learning-from-human-feedback-project",
-    "scrapedAt": "2026-10-23T11:39:16.840281+00:00"
+    "slug": "projects/reinforcement-learning-from-human-feedback-project",
+    "scrapedAt": "2026-10-23T11:39:16.840281+00:00",
+    "type": "project"
   },
   "learn/reproducible-research": {
     "title": "Reproducible Research",
@@ -118127,7 +118137,7 @@
     "slug": "learn/ai-marketing-brand-growth",
     "scrapedAt": "2026-11-27T16:27:34.014021+00:00"
   },
-  "learn/analyze-social-media-python": {
+  "projects/analyze-social-media-python": {
     "title": "Clean and analyze social media usage data with Python",
     "provider": "Coursera",
     "description": "In this project, you'll serve as a data analyst at a marketing firm specializing in social media brand promotion. Your task is to use Python to extract, clean, and analyze tweets in specific categories (health, family, food, etc.) and generate visualizations.\n\nYour analysis will provide valuable insights to help clients enhance their social media performance and allow the firm to deliver tweets on time and within budget, leading to faster results.\n\nThere isn’t just one right approach or solution in this scenario, which means you can create a truly unique project that helps you stand out to employers.\n\nROLE: Data Analyst\n\nSKILLS: Python\n\nPREREQUISITES: \nPython, Numpy, Matplotlib or Seaborn, Git, Jupyter Notebook",
@@ -118177,8 +118187,8 @@
       "Data Science",
       "Computer Science"
     ],
-    "type": "course",
-    "slug": "learn/analyze-social-media-python",
+    "type": "project",
+    "slug": "projects/analyze-social-media-python",
     "scrapedAt": "2026-11-27T16:27:34.014021+00:00"
   },
   "learn/apply-agile-procurement-stakeholder-strategies": {
@@ -120926,7 +120936,7 @@
     "slug": "learn/pearson-building-linux-servers-dhcp-dns-and-directory-services-livelessons-uzcyu",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/perform-exploratory-data-analysis-on-retail-data-with-python": {
+  "projects/perform-exploratory-data-analysis-on-retail-data-with-python": {
     "title": "Perform exploratory data analysis on retail data with Python",
     "provider": "Coursera",
     "description": "In this project, you'll serve as a data analyst at an online retail company helping interpret real-world data to help make key business decisions. Your task is to explore and analyze this dataset to gain insights into the store's sales trends, customer behavior, and popular products. \n\nUpon completion, you’ll be able to demonstrate your ability to perform a comprehensive data analysis project that involves critical thinking, extensive data analysis and visualization, and making data-driven business decisions.\n\nThere isn’t just one right approach or solution in this scenario, which means you can create a truly unique project that helps you stand out to employers.\n\nROLE: Data Analyst\n\nSKILLS: Python\n\nPREREQUISITES: \nPython, Numpy, Matplotlib or Seaborn, Git, Jupyter Notebook",
@@ -120970,8 +120980,8 @@
       "Data Science",
       "Computer Science"
     ],
-    "type": "course",
-    "slug": "learn/perform-exploratory-data-analysis-on-retail-data-with-python",
+    "type": "project",
+    "slug": "projects/perform-exploratory-data-analysis-on-retail-data-with-python",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/planning-for-retirement": {
@@ -121176,7 +121186,7 @@
     "slug": "learn/providing-social-emotional-behavioral-and-special-education-services-in-school",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/python-nltk-for-beginners-customer-satisfaction-analysis": {
+  "projects/python-nltk-for-beginners-customer-satisfaction-analysis": {
     "title": "Python NLTK for Beginners: Customer Satisfaction Analysis",
     "provider": "Coursera",
     "description": "In this 2-hour course, we'll learn to analyze customer reviews for an online women's clothing shop. Our task is determining which clothing category (Tops, Bottoms, Jackets, Dresses, or Intimate) has higher customer satisfaction. The data consists of text reviews, and we'll use Python with pandas for data manipulation and the NLTK module for text preprocessing and sentiment analysis. Prior knowledge of Python and pandas is required. By the end of the course, learners will gain practical experience in text data analysis and customer sentiment evaluation. This project is aimed at learners interested in Natural Language Processing (NLP) using Python.",
@@ -121218,8 +121228,8 @@
     "categories": [
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/python-nltk-for-beginners-customer-satisfaction-analysis",
+    "type": "project",
+    "slug": "projects/python-nltk-for-beginners-customer-satisfaction-analysis",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/quality-control-and-regulatory-in-cosmetic-science": {
@@ -121961,7 +121971,7 @@
     "slug": "learn/underground-metros-shafts-and-caverns",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/using-python-data-analyst": {
+  "projects/using-python-data-analyst": {
     "title": "Data Analysis with Python: Inform a Business Decision",
     "provider": "Coursera",
     "description": "In this project-based course, you will learn how to use the Python programming language and Pandas as a data analyst. A data analyst analyzes and visualizes data, as well as communicates the findings and insights effectively across an organization. In many cases, these findings are meant to answer a business question. \n\nFor this project-based course, Airbnb is looking for excellent deals to promote hosts in New York City using a new social media ad campaign. We will do this by obtaining, cleaning, and analyzing existing data to help Airbnb decide which hosts will be promoted.\n\nData analysis is a valuable skill to have if you want to use open-source data to help make business decisions. This project will help an aspiring data analyst use Python and Pandas to load, clean, and use data to answer important business questions.",
@@ -122009,8 +122019,8 @@
       "Data Science",
       "Computer Science"
     ],
-    "type": "course",
-    "slug": "learn/using-python-data-analyst",
+    "type": "project",
+    "slug": "projects/using-python-data-analyst",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/4-day-creative-reset-reduce-stress--boost-productivity": {
@@ -122274,7 +122284,7 @@
     "slug": "learn/christian-theology-virtues",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/conditional-formatting-tables-charts-microsoft-excel": {
+  "projects/conditional-formatting-tables-charts-microsoft-excel": {
     "title": "Conditional Formatting, Tables and Charts in Microsoft Excel",
     "provider": "Coursera",
     "description": "In this project, you will learn how to analyze data and identify trends using a variety of tools in Microsoft Excel. Conditional formatting and charts are two tools that focus on highlighting and representing data in a visual form. With conditional formatting, you can define rules to highlight cells using a range of color scales and icons and to help you analyze data and identify trends or outliers. You will then use PivotTables to create summaries of the data that focuses on specific relationships which you will represent as a line chart and column chart. Both conditional formatting and charts are two useful ways of visually analyzing data and exploring trends.",
@@ -122321,11 +122331,11 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/conditional-formatting-tables-charts-microsoft-excel",
+    "type": "project",
+    "slug": "projects/conditional-formatting-tables-charts-microsoft-excel",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/create-charts-dashboards-using-microsoft-excel": {
+  "projects/create-charts-dashboards-using-microsoft-excel": {
     "title": "Create Charts and Dashboards Using Microsoft Excel",
     "provider": "Coursera",
     "description": "In this project, you will learn how to create charts in Microsoft Excel to analyze sales data of a sample company. You will learn how to create PivotTables to assess different aspects of the sales information, and represent the information from the tables as line, bar, and pie charts. When creating the charts, you will learn how to format them so they are easily interpreted and you will then assemble the charts in a dashboard to provide a global picture of the sales data.",
@@ -122372,8 +122382,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/create-charts-dashboards-using-microsoft-excel",
+    "type": "project",
+    "slug": "projects/create-charts-dashboards-using-microsoft-excel",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/defeat-procrastination-design-your-own-creative-workflow": {
@@ -122714,7 +122724,7 @@
     "slug": "learn/microsoft-copilot-for-power-bi-ai-powered-report-insights",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/microsoft-powerpoint-how-to-customize-your-slides-and-visualize-your-data": {
+  "projects/microsoft-powerpoint-how-to-customize-your-slides-and-visualize-your-data": {
     "title": "How To Visualize Your Data Using Microsoft Powerpoint",
     "provider": "Coursera",
     "description": "In this project, you will learn a few methods on how to make your presentations more engaging and visual so you can captivate your audience’s attention and make them easily remember all of the information you are presenting.\n\nThis guided project is for students, employees and business owners who are beginner users of Microsoft Powerpoint and want their presentations to be more visual and engaging.\nUsing online Microsoft Powerpoint, you will learn how to customize your slides through changing their backgrounds, how to visualize your data through inserting videos and using SmartArt, and how to animate the slides content. Finally, you will learn how to apply and control the transitions between your slides.",
@@ -122762,8 +122772,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/microsoft-powerpoint-how-to-customize-your-slides-and-visualize-your-data",
+    "type": "project",
+    "slug": "projects/microsoft-powerpoint-how-to-customize-your-slides-and-visualize-your-data",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/model-power-bi-data-with-security": {
@@ -123533,7 +123543,7 @@
     "slug": "learn/pearson-comptia-cybersecurity-analyst-cysa-cs0-003-video-course-5-xyh21",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/power-bi-for-beginners-interactive-dashboard-fundamentals": {
+  "projects/power-bi-for-beginners-interactive-dashboard-fundamentals": {
     "title": "Power BI for Beginners: Interactive Dashboard Fundamentals",
     "provider": "Coursera",
     "description": "Power BI can feel overwhelming because it has so many different components and endless variety in charts, visualizations and color schemas. That’s why we’ve designed this end-to-end tutorial to help you create your first Power BI dashboard and guide you through visualization techniques and dashboard design principles to be able to transform raw data into compelling visual stories.\n\nThis guided project was designed for beginner level business analysts and data visualization enthusiasts to help them set foot in their data analysis journey with Power BI.\n\nMore specifically during the following hour you will learn how to:\n- Import, analyze data, and define key performance indicators (KPIs) for dashboard tracking\n- Apply visualization best practices by matching chart types to specific data insights\n- Design an interactive dashboard that integrates multiple visualizations to tell a cohesive story\n\nTo achieve this, you will create an interactive sales performance dashboard that showcases key business metrics through various visualizations. This dashboard will include sales trends, regional performance, and product analysis using different chart types and interactive filters.\n\nThis project is unique because it combines fundamental data visualization principles with hands-on practice, allowing you to learn Power BI's core features while building something practical that resembles real-world business reporting scenarios.\n\nIn order to be successful in this project, you will need basic understanding of Excel spreadsheets and simple data formats, access to a Windows machine to run Power BI Desktop, and a Microsoft account to download the software and save your work.",
@@ -123581,11 +123591,11 @@
       "Data Science",
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/power-bi-for-beginners-interactive-dashboard-fundamentals",
+    "type": "project",
+    "slug": "projects/power-bi-for-beginners-interactive-dashboard-fundamentals",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/powerbi-for-beginners-build-your-first-report": {
+  "projects/powerbi-for-beginners-build-your-first-report": {
     "title": "Power BI for Beginners: Build your First Report",
     "provider": "Coursera",
     "description": "This guided project, \"Data Visualization with Power BI: Build Your First Report,\" is tailored for beginner data analysts who want to harness the power of data storytelling to make more informed decisions and improve decision-making processes.\n\nIn this 1-hour project-based course, you you will learn how to build a data dashboard using Power BI Desktop software. You will start by exploring various ways to import data into Power BI and familiarize yourself with the Power BI interface. Next, you will learn how to bring in data from Excel and begin the data preparation process. You will observe the data, identify parts that need cleaning, and learn how to transform raw data to fit business needs (e.g., replacing values, fixing data formats, deselecting unnecessary fields, adding relationships, etc.). After cleaning the data, you will learn how to visualize it in a presentable dashboard using various visuals (bar charts, line charts, maps, cards, etc.). You will also enhance the report by applying important formatting and color themes. The final step is to publish the report on the Power BI workspace, enabling you to share it with teammates and future clients.\n\nThis project is unique because it provides a step-by-step lesson on creating a Power BI dashboard, marking the beginning of your data analytics journey. By learning these steps, you will gain the fundamental knowledge needed to explore additional Power BI functions, such as real-time analytics, reading data from websites, and more.\n\nPlease note, to be successful in this project, you will need a basic understanding of data, some familiarity with data cleaning and relationships, and a Microsoft account.",
@@ -123635,11 +123645,11 @@
       "Data Science",
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/powerbi-for-beginners-build-your-first-report",
+    "type": "project",
+    "slug": "projects/powerbi-for-beginners-build-your-first-report",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
-  "learn/powerbi-for-beginners-data-transformation": {
+  "projects/powerbi-for-beginners-data-transformation": {
     "title": "PowerBI for Beginners: Data transformation",
     "provider": "Coursera",
     "description": "In this 2-hour long project-based course, you will learn how to transform date, time, and duration data for analysis in Power BI, merge and clean datasets by handling inconsistencies and outliers, and apply mean imputation and other cleaning techniques to prepare data for predictive modeling.\n\nTo achieve this, you will create a fully transformed and cleaned dataset by working through a real-world scenario, where you will assist TY77, a travel agency, in preparing their flight data for a pricing model using Excel sheets containing flight information and routes.\nThis Guided Project was created to help mid-level data analysts develop essential skills in data transformation and cleaning using Power BI to prepare datasets for advanced analysis.\nThis project is unique because it offers hands-on experience in tackling real-world data challenges, such as merging multiple datasets and dealing with inconsistencies. In order to be successful in this project, you will need basic familiarity with Power BI and a foundational understanding of data tables, though no prior experience in data transformation is required.",
@@ -123688,8 +123698,8 @@
       "Data Science",
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/powerbi-for-beginners-data-transformation",
+    "type": "project",
+    "slug": "projects/powerbi-for-beginners-data-transformation",
     "scrapedAt": "2026-11-28T03:33:00.433469+00:00"
   },
   "learn/powerbi-visualize--publish-data": {
@@ -130503,7 +130513,7 @@
     "slug": "learn/google-data-analytics-capstone",
     "scrapedAt": "2026-11-29T03:32:48.703453+00:00"
   },
-  "learn/googlecloud-how-to-build-a-bi-dashboard-using-google-data-studio-and-bigqu-cfi1a": {
+  "projects/googlecloud-how-to-build-a-bi-dashboard-using-google-data-studio-and-bigqu-cfi1a": {
     "title": "How to Build a BI Dashboard Using Google Looker Studio and BigQuery",
     "provider": "Google Cloud",
     "description": "This is a self-paced lab that takes place in the Google Cloud console. Learn how to build a BI dashboard with Looker Studio as the front end, powered by BigQuery on the back end",
@@ -130552,8 +130562,8 @@
       "Information Technology",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/googlecloud-how-to-build-a-bi-dashboard-using-google-data-studio-and-bigqu-cfi1a",
+    "type": "project",
+    "slug": "projects/googlecloud-how-to-build-a-bi-dashboard-using-google-data-studio-and-bigqu-cfi1a",
     "scrapedAt": "2026-11-29T03:32:48.703453+00:00"
   },
   "learn/gtm-planning-and-campaign-execution": {
@@ -138768,7 +138778,7 @@
     "slug": "learn/assertive-communication",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/automate-document-review-process-sharepoint-power-automate": {
+  "projects/automate-document-review-process-sharepoint-power-automate": {
     "title": "Automate Doc Review Process with SharePoint & Power Automate",
     "provider": "Coursera",
     "description": "Every company must create various documents or reports and show them to responsible colleagues, mostly their supervisors, so they can approve or reject the document. Employees spend a lot of time chasing those responsible colleagues all over the company or sending them multiple emails to remind them about the documents waiting to be checked. \n\nFor example, a junior business analyst creates a business offer document and of course, it needs to be reviewed and approved by a senior business analyst, a CEO, or another superior. You can imagine how exhausting and time consuming it can be for the employee to find the corresponding colleague and get the wanted feedback on the document, or to send them repetitive emails each morning reminding them about it. Thankfully, we can leverage Power Automate and SharePoint functionalities and automate the whole process after the document is created. An employee will just create the document, upload it to the SharePoint document library and Power Automate will handle the rest automatically. This might be a huge timesaver for the employee since they don’t need to chase colleagues or send them emails anymore.\n\nThis Guided Project \"Automate Doc Review Process with SharePoint & Power Automate\" is for any business professional who is looking to automate any kind of document or report approval.\n\nIn this Guided Project, you will learn how to create a SharePoint site, document library and list, and how to use Power Automate to automate the process of sending requests for document approval to the corresponding employees. What’s great about SharePoint and Power Automate is that anyone can learn to use them regardless of their educational background.\n\nSince this project uses Power Automate (part of the Microsoft Power Platform) and SharePoint, you will need access to a Microsoft account and a Microsoft 365 Developer Program subscription. In the video at the beginning of the project you will be given instructions on how to sign up for both.\n\nIf you are ready to make your and your colleagues’ lives easier by starting to automate manual, time-consuming processes which are hard to track, then this project is for you! Let's get started!",
@@ -138819,11 +138829,11 @@
       "Information Technology",
       "Computer Science"
     ],
-    "type": "course",
-    "slug": "learn/automate-document-review-process-sharepoint-power-automate",
+    "type": "project",
+    "slug": "projects/automate-document-review-process-sharepoint-power-automate",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/bing-copilot-for-beginners-enhancing-productivity-with-ai": {
+  "projects/bing-copilot-for-beginners-enhancing-productivity-with-ai": {
     "title": "Bing Copilot for Beginners: Enhancing Productivity with AI",
     "provider": "Coursera",
     "description": "Dive into the world of AI-powered productivity with Bing Copilot in this dynamic and interactive project. Designed for beginners and professionals alike, this course will guide you through the nuances of using Bing Copilot as a versatile tool for both personal and professional enhancement. You'll learn to apply Bing Copilot in various work areas including research, ideation, design, writing, and data analysis, transforming how you approach these key tasks.\n\nThroughout this journey, you'll engage in practical applications like researching market trends, generating innovative product ideas, crafting compelling marketing copy, and analyzing financial data. You'll also explore Bing Copilot's DALL-E functionality to create visually appealing designs for product packaging and promotional materials.\n\nAs you progress, you'll master different AI prompting techniques, learning how to elicit the most effective responses from Bing Copilot for a variety of scenarios. This hands-on experience will culminate in a comprehensive project where you'll assume the role of a Product Development and Marketing Manager at a snack food company, CrunchTime Snacks. Here, you'll apply everything you've learned to develop and market a new line of chips, from conceptualization to predicting financial success.\n\nBy the end of this project, you will have developed a rich skill set in utilizing Bing Copilot to enhance productivity and creativity in the workplace. You'll walk away with a deep understanding of how to integrate AI into your daily workflows, making you more efficient and adept in the digital landscape.\n\nPrerequisites: Learners should be familiar with working on web browsers like Microsoft Edge or Google Chrome.",
@@ -138864,8 +138874,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/bing-copilot-for-beginners-enhancing-productivity-with-ai",
+    "type": "project",
+    "slug": "projects/bing-copilot-for-beginners-enhancing-productivity-with-ai",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/bonds-and-stocks": {
@@ -139086,7 +139096,7 @@
     "slug": "learn/brand-identity-design-in-canva",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/brand-marketing-seo-tools-using-wix": {
+  "projects/brand-marketing-seo-tools-using-wix": {
     "title": "Brand Marketing and SEO Tools using Wix",
     "provider": "Coursera",
     "description": "In this project we are going to design a company brand using Wix’s website builder, branding and marketing tools, and their SEO (search engine optimization) tools. By the end of this project you will feel confident and capable in improving the strength of your company’s brand and your website’s search ability.\n\nWix is a free website building platform that combines professional designs with easy to use editing features. In addition to their website building capabilities, Wix can also help you build your brand through a wide variety of helpful marketing tools included on their platform. Whether you’re designing a logo or business cards, trying to send out fun and informative emails, or trying to create posts for social media, Wix can do it all. Wix even has a number of search engine optimization (SEO) tools which can help you increase your website’s visibility on web search engines. \n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -139132,8 +139142,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/brand-marketing-seo-tools-using-wix",
+    "type": "project",
+    "slug": "projects/brand-marketing-seo-tools-using-wix",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/brand-voice-for-social-content": {
@@ -139174,7 +139184,7 @@
     "slug": "learn/brand-voice-for-social-content",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/build-a-social-media-presence-for-your-business-using-canva": {
+  "projects/build-a-social-media-presence-for-your-business-using-canva": {
     "title": "Build a social media presence for your business using Canva",
     "provider": "Coursera",
     "description": "In this guided project you will learn how you can create a social media presence for your small business and how you can use the Canva platform to do so. Canva is a graphic design web platform where we can create any type of material we need, from social media posts, brand kits, summaries, among many other things. Canva offers a number of tools to create content from elements, text sources, video, and audio. Canva has many elements that are free and gives you a lot of freedom when it comes to designing. It is an extremely useful tool for those who are just starting out and it even becomes a very good tool for those who have been designing more advanced programs for years. It is a quick option that does not need to be installed on your computer and as long as you have an Internet connection, it will be an accessible tool. Today you will learn how to use Canva to grow your small business, define your goals, find your ideal platform, create your own logo, discover ways to create innovative and eye-catching content, and finally learn how to plan your content in advance using Canva.",
@@ -139224,8 +139234,8 @@
       "Computer Science",
       "Arts and Humanities"
     ],
-    "type": "course",
-    "slug": "learn/build-a-social-media-presence-for-your-business-using-canva",
+    "type": "project",
+    "slug": "projects/build-a-social-media-presence-for-your-business-using-canva",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/building-webpages-with-html-css": {
@@ -139489,7 +139499,7 @@
     "slug": "learn/conflict-resolution-at-work",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/create-a-simple-project-timeline": {
+  "projects/create-a-simple-project-timeline": {
     "title": "Create a Simple Project Timeline in Google Sheets",
     "provider": "Coursera",
     "description": "By the end of this project, you will be able to create a simple Project Timeline using Google Sheets. You will have a better understanding of how to use this tool to help track and present project schedules. \n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -139537,11 +139547,11 @@
       "Business",
       "Information Technology"
     ],
-    "type": "course",
-    "slug": "learn/create-a-simple-project-timeline",
+    "type": "project",
+    "slug": "projects/create-a-simple-project-timeline",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/create-business-marketing-brand-kit-using-canva": {
+  "projects/create-business-marketing-brand-kit-using-canva": {
     "title": "Create a Business Marketing Brand Kit Using Canva",
     "provider": "Coursera",
     "description": "By the end of this course, you will create a marketing ready brand kit for a business. You will take a closer look at the free tools provided in Canva in order to create your brand kit. You will be able to incorporate a complete business style guide in order to create brand recognition as part of your multi-media marketing strategy. This course will include step by step guides to building an easily accessible style guide, creating folders for project organization, and building branded templates to add to your brand kit.  You’ll have media that is ready for print or posting in your brand kit.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -139588,11 +139598,11 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/create-business-marketing-brand-kit-using-canva",
-    "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
+    "type": "project",
+    "slug": "projects/create-business-marketing-brand-kit-using-canva",
+    "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
-  "learn/create-tasks-lists-clickup": {
+  "projects/create-tasks-lists-clickup": {
     "title": "Create Tasks and Lists with ClickUp",
     "provider": "Coursera",
     "description": "In this 2-hour long project-based course, you will learn how to create tasks and lists with Click-Up. Click-Up is an all-in one desktop and mobile app for project managers and other people who want to boost their productivity. We will create a free Click-Up account and explore the most basic features, such as tasks and lists.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -139639,8 +139649,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/create-tasks-lists-clickup",
+    "type": "project",
+    "slug": "projects/create-tasks-lists-clickup",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/creating-responsive-websites-for-any-device": {
@@ -140995,7 +141005,7 @@
     "slug": "learn/illinois-tech-relational-database-implementation-and-applications",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/improve-productivity-performance-canva": {
+  "projects/improve-productivity-performance-canva": {
     "title": "Improve your productivity and performance with Canva",
     "provider": "Coursera",
     "description": "By the end of this project, you will create printables that you can use to structure your day, improve your productivity and enhance your performance.\n\nYou will be able to incorporate a color scheme, images, and other design elements for aesthetically pleasing and value added business marketing collateral. Creating high quality teaching printables is the perfect way to offer digital products to your students, blog readers or clients to market your business and grow it.\n\nThis project will include intermediate to advanced level skills using the free version of Canva.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -141044,8 +141054,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/improve-productivity-performance-canva",
+    "type": "project",
+    "slug": "projects/improve-productivity-performance-canva",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/interactive-document-design-in-canva": {
@@ -141667,7 +141677,7 @@
     "slug": "learn/non-verbal-communication-body-language",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
-  "learn/obsidian-for-beginners-journal-and-track-tasks": {
+  "projects/obsidian-for-beginners-journal-and-track-tasks": {
     "title": "Obsidian for Beginners: Journal and Track Tasks",
     "provider": "Coursera",
     "description": "In this 1.5-hour guided, project-based course, you will learn the basics of using Obsidian, a powerful and flexible note-taking application, for journaling. We will do this by taking on the role of a Marketing Manager at a mid-sized tech startup, utilizing Obsidian's Daily Notes feature for efficient journaling, task tracking, and project management.\n\nThrough a practical, hands-on scenario, you will build a personalized system for tracking daily tasks, documenting insights from meetings, and reflecting on progress and challenges in a marketing project. You will learn how to effectively use daily notes, links and backlinks, tags, search queries and graph view to journal daily, link your daily notes to ongoing projects, and review your tasks and reflections for insights. By the end of this project, you will have a fully functional setup in Obsidian to streamline your daily journaling and enhance your personal productivity.\n\nThis is an intermediate project-based course which should take approximately 1.5 hours to finish. Throughout the course, you will learn how to sync shared vaults for the training team, enable and configure plugins to facilitate collaboration, create interactive and collaborative visuals using Excalidraw to design curriculum structures and program plans, manage task assignments, deadlines, and progress using the Daily Note, Tasks and Kanban plugins. Track task progress and assignment using Dataview, ensuring tasks are assigned correctly and deadlines are met.\n\nThis course is aimed at learners who are looking to implement Obsidian as a customizable solution for project management and team collaboration. There are no specific prerequisites, but a basic understanding of Obsidian will be helpful.\n\nPlease note Obsidian requires a paid business license if used for business, specifically for revenue-generating or work-related activities within a for‑profit organization that has two or more employees. Check details and FAQ on https://obsidian.md/pricing for more information. \n\nPlease note Obsidian requires a paid business license if used business, specifically for revenue-generating or work-related activities within a for‑profit organization that has two or more employees. Check details and FAQ on https://obsidian.md/pricing for more information. \n\nPlease note Obsidian requires a paid business license if used business, specifically for revenue-generating or work-related activities within a for‑profit organization that has two or more employees. Check details and FAQ on https://obsidian.md/pricing for more information. \n\nThis course is ideal for learners who want to get started with Obsidian for personal or professional use. No prior experience with Obsidian is required, and any competent computer user can successfully complete this project.\n\nPlease note Obsidian requires a paid business license if used business, specifically for revenue-generating or work-related activities within a for‑profit organization that has two or more employees. Check details and FAQ on https://obsidian.md/pricing for more information.",
@@ -141713,8 +141723,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/obsidian-for-beginners-journal-and-track-tasks",
+    "type": "project",
+    "slug": "projects/obsidian-for-beginners-journal-and-track-tasks",
     "scrapedAt": "2026-11-29T22:05:26.621899+00:00"
   },
   "learn/optimize-splunk-performance-for-scalable-data-analysis": {
@@ -149185,7 +149195,7 @@
     "slug": "learn/content-creation-with-generative-ai",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
-  "learn/create-infographic-canva": {
+  "projects/create-infographic-canva": {
     "title": "Create an Infographic in Canva",
     "provider": "Coursera",
     "description": "This course will teach the learner how to create an infographic, step-by-step. Infographics are used to visually share complex numeric or written information in one glance. The learner will start by gathering the information and goals for creating an infographic and then walk through each step of creating the infographic in Canva. By the end, the learner will have the ability to share a complete infographic.",
@@ -149233,11 +149243,11 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/create-infographic-canva",
+    "type": "project",
+    "slug": "projects/create-infographic-canva",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
-  "learn/create-storyboard-in-canva": {
+  "projects/create-storyboard-in-canva": {
     "title": "Create a Storyboard in Canva",
     "provider": "Coursera",
     "description": "By the end of this project, you will learn how to create a Storyboard from scratch using the free version of Canva. \nA storyboard is a graphic organizer that consists of illustrations or images displayed in sequence for the purpose of pre-visualising a motion picture, animation, motion graphic or interactive media sequence.\n\nYou will be able to incorporate a color scheme, images, and other design elements for aesthetically pleasing and value added business marketing collateral.  We can use Canva to complete this project because it provides all the tools you need to create an organized and visually appealing product while offering a variety of options for sharing and collaboration. You will learn how to plan and organize your ideas and utilize graphic design tools as you create a Storyboard template for your next visual experience.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -149285,8 +149295,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/create-storyboard-in-canva",
+    "type": "project",
+    "slug": "projects/create-storyboard-in-canva",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
   "learn/data-analysis-sql": {
@@ -150043,7 +150053,7 @@
     "slug": "learn/hc-exam-preparation",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
-  "learn/how-to-design-facebookig-stories-using-canva": {
+  "projects/how-to-design-facebookig-stories-using-canva": {
     "title": "How to design Facebook/IG Stories using Canva",
     "provider": "Coursera",
     "description": "In this 1-hour long project-based course, you will learn how to create designs for Instagram/Facebook stories using Canva. We will use the Canva platform to create social media(Instagram and Facebook) stories using built-in templates as well as from the scratch. This course includes Canva introduction, exploration of Canva dashboard, you will learn to use different elements from Canva, creation of social media stories using built-in templates, and from the scratch. You will also learn how you can use free images from a third-party source like Pixabay.\n\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
@@ -150090,8 +150100,8 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/how-to-design-facebookig-stories-using-canva",
+    "type": "project",
+    "slug": "projects/how-to-design-facebookig-stories-using-canva",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
   "learn/how-to-sell-your-surface-pattern-designs-on-spoonflower": {
@@ -151396,57 +151406,6 @@
     "slug": "projects/nightcafe-for-beginners-create-ai-art",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
-  "projects/create-business-marketing-brand-kit-using-canva": {
-    "title": "Create a Business Marketing Brand Kit Using Canva",
-    "provider": "Coursera",
-    "description": "By the end of this course, you will create a marketing ready brand kit for a business. You will take a closer look at the free tools provided in Canva in order to create your brand kit. You will be able to incorporate a complete business style guide in order to create brand recognition as part of your multi-media marketing strategy. This course will include step by step guides to building an easily accessible style guide, creating folders for project organization, and building branded templates to add to your brand kit.  You’ll have media that is ready for print or posting in your brand kit.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
-    "image": "/logos/coursera.png",
-    "coursera": 4.6,
-    "starisk": 4.7,
-    "spread": 0.65,
-    "spread_weighted": 0.94,
-    "reviews": 20,
-    "review_counts": {
-      "2.0": 1,
-      "5.0": 19
-    },
-    "top_review": {
-      "kind": "dissent",
-      "text": "Altough the content is reasonably structured, Canva's tools are poorly ued (aligning and spacing objects manually...?) and design principles are ignored on several occasions. Also, after the logo and business card, the remaining projects are about copying and pasting, with zero explanation of each templata and medium, or any individual considerantions about any of them. Just copy and paste. Not quite up to Coursera standards.",
-      "stars": 2.0,
-      "likes": 6
-    },
-    "model": "sqrt-likes",
-    "reviews_total": 219,
-    "ratings_total": 931,
-    "rating_counts": {
-      "1": 21,
-      "2": 10,
-      "3": 41,
-      "4": 183,
-      "5": 676
-    },
-    "instructors": [
-      {
-        "name": "Stacey Shanklin-Langford",
-        "slug": "staceyshanklinlangford",
-        "url": "https://www.coursera.org/instructor/staceyshanklinlangford",
-        "page": "staceyshanklinlangford",
-        "id": "50135143",
-        "role": null,
-        "department": "Freedom Learning Group",
-        "learners": 736041,
-        "courses_taught": 18,
-        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/49/8767d1172441ef8e99ad8c312875c4/Langford-Headshot-EDIT.jpg"
-      }
-    ],
-    "categories": [
-      "Business"
-    ],
-    "type": "project",
-    "slug": "projects/create-business-marketing-brand-kit-using-canva",
-    "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
-  },
   "projects/introduction-project-management": {
     "title": "Introduction to Project Management",
     "provider": "Coursera",
@@ -152005,56 +151964,6 @@
     ],
     "type": "project",
     "slug": "projects/googlecloud-develop-genai-apps-with-gemini-and-google-maps-ymuh1",
-    "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
-  },
-  "projects/functions-tools-and-agents-with-langchain-project": {
-    "title": "Functions, Tools and Agents with LangChain",
-    "provider": "DeepLearning.AI",
-    "description": "The landscape of LLMs and the libraries that support them has evolved rapidly in recent months. This course is designed to keep you ahead of these changes. \n\nYou’ll explore new advancements like ChatGPT’s function calling capability, and build a conversational agent using a new syntax called LangChain Expression Language (LCEL) for tasks like tagging, extraction, tool selection, and routing.\n\nAfter taking this course, you’ll know how to: \n\n- Generate structured output, including function calls, using LLMs;\n- Use LCEL, which simplifies the customization of chains and agents, to build applications;\n- Apply function calling to tasks like tagging and data extraction;\n- Understand tool selection and routing using LangChain tools and LLM function calling – and much more.\n- Start applying these new capabilities to build and improve your applications today.",
-    "image": "/logos/deeplearning-ai.png",
-    "coursera": 4.7,
-    "starisk": 5.0,
-    "spread": 0.0,
-    "spread_weighted": 0.0,
-    "reviews": 20,
-    "review_counts": {
-      "5.0": 20
-    },
-    "top_review": {
-      "kind": "consensus",
-      "text": "It was very technical but a great way to learn what's possible with OpenAI and how LangChain helps developers to speed their work. Im personally a product professional but still found it fun to play with the OpenAI and LangChain tech.",
-      "stars": 5.0,
-      "likes": 2
-    },
-    "model": "sqrt-likes",
-    "reviews_total": 30,
-    "ratings_total": 135,
-    "rating_counts": {
-      "1": 3,
-      "2": 0,
-      "3": 2,
-      "4": 22,
-      "5": 108
-    },
-    "instructors": [
-      {
-        "name": "Harrison Chase",
-        "slug": "~137328572",
-        "url": "https://www.coursera.org/instructor/~137328572",
-        "page": "harrison-chase",
-        "id": "137328572",
-        "role": "Co-Founder and CEO",
-        "department": "LangChain",
-        "learners": 105747,
-        "courses_taught": 4,
-        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ca/edc97effbc43ae97b09cfa49516a09/HC.jpg"
-      }
-    ],
-    "categories": [
-      "Computer Science"
-    ],
-    "type": "project",
-    "slug": "projects/functions-tools-and-agents-with-langchain-project",
     "scrapedAt": "2026-11-30T03:33:24.488337+00:00"
   },
   "projects/googlecloud-use-vertex-ai-studio-for-healthcare-q6b8t": {
@@ -154073,7 +153982,7 @@
     "slug": "learn/capstone-project-random-person-generator-using-tdd",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/chatgpt-for-beginners-save-time-with-microsoft-excel": {
+  "projects/chatgpt-for-beginners-save-time-with-microsoft-excel": {
     "title": "ChatGPT for Beginners: Save time with Microsoft Excel",
     "provider": "Coursera",
     "description": "Take your Excel productivity to the next level by learning how to leverage the capabilities of ChatGPT, regardless of whether you are an Excel amateur or seasoned power-user. Over the span of this course, you will learn how to effectively standardize, extract, classify, and generate data through the combined power of Excel and ChatGPT. \n\nThrough hands-on projects and real-world scenarios, you will gain practical experience in creating standardized datasets, writing formulas for data cleaning and classification, extracting text from URLs, conducting sentiment analysis, and generating dummy data for surveys. This course offers a unique opportunity to explore the potential of combining AI capabilities with common business challenges faced within Excel. Basic knowledge of Excel is recommended to make the most of this course.",
@@ -154122,8 +154031,8 @@
       "Business",
       "Information Technology"
     ],
-    "type": "course",
-    "slug": "learn/chatgpt-for-beginners-save-time-with-microsoft-excel",
+    "type": "project",
+    "slug": "projects/chatgpt-for-beginners-save-time-with-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/cloud-security-risks-identify-and-protect-against-threats": {
@@ -154355,7 +154264,7 @@
     "slug": "learn/connect-your-services-with-microsoft-azure-service-bus",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/copilot-for-beginners-sales-data-analysis-in-excel": {
+  "projects/copilot-for-beginners-sales-data-analysis-in-excel": {
     "title": "Copilot for Beginners: Sales Data Analysis in Excel",
     "provider": "Coursera",
     "description": "Do you want to figure out how to make the most of Copilot in Microsoft Excel? Then join us in \nthis 1.5 hour guided project  in which you will learn the fundamentals of analyzing sales data using Excel’s AI-powered Microsoft Copilot. You will work on a practical project with a fictional technology company generating and formatting sample sales data, organizing it into clean, actionable tables using Copilot. You will learn how to clean up sales data, identify key sales trends and insights and create compelling data visualizations, leveraging the power of AI and conversational editing.\n\nBy the end of the course, you'll have a comprehensive understanding of how to use Microsoft Copilot in Excel to streamline data analysis, generate insights, chart data and forecast sales growth.\n\nThere are no special requirements for this project, a basic knowledge of Microsoft Excel is preferable.",
@@ -154403,8 +154312,8 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/copilot-for-beginners-sales-data-analysis-in-excel",
+    "type": "project",
+    "slug": "projects/copilot-for-beginners-sales-data-analysis-in-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/corporate-finance-capital-budgeting": {
@@ -154728,7 +154637,7 @@
     "slug": "learn/data-analysis-and-visualization-with-power-bi",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/data-calculations-microsoft-excel": {
+  "projects/data-calculations-microsoft-excel": {
     "title": "Data calculations in Microsoft Excel",
     "provider": "Coursera",
     "description": "By the end of this project, you will create a free account on Microsoft 365, will get access to Microsoft Excel, you will create a table with data that you will later be able to manipulate to calculate sums, average amounts, percentages, and also calculate with certain criteria. Your new skills will help you efficiently manipulate data and operate with formulas that can help make more efficient management decisions in the future.",
@@ -154777,8 +154686,8 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/data-calculations-microsoft-excel",
+    "type": "project",
+    "slug": "projects/data-calculations-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/data-factory--orchestration": {
@@ -155206,7 +155115,7 @@
     "slug": "learn/data-validation-formatting-and-summarization",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/data-visualization-microsoft-excel": {
+  "projects/data-visualization-microsoft-excel": {
     "title": "Data Visualization using Microsoft Excel",
     "provider": "Coursera",
     "description": "Have you ever been asked to create a report based on a lot of data and you did not know where to begin? Or, you simply needed to demonstrate data from different sources all in one place with minimum effort? By the end of this project, you will learn how to operate data to generate a report and demonstrate information in a comprehensive visual way in Microsoft Excel.\n\nIn this project, you will create a free account on Microsoft 365, you will get access to Microsoft Excel and use data to generate a report with informative charts that you can present to your audience. Your new skills will help you efficiently make decisions based on a visual data presentation.",
@@ -155255,8 +155164,8 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/data-visualization-microsoft-excel",
+    "type": "project",
+    "slug": "projects/data-visualization-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/de-curtidas-a-leads-como-interagir-com-os-clientes-on-line": {
@@ -156797,7 +156706,7 @@
     "slug": "learn/financial-management-cost-control-basics",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/finding-sorting-filtering-data-microsoft-excel": {
+  "projects/finding-sorting-filtering-data-microsoft-excel": {
     "title": "Finding, Sorting, & Filtering Data in Microsoft Excel",
     "provider": "Coursera",
     "description": "In this project you will learn to use the searching, sorting, and filtering features of Microsoft Excel. Using the free version of Office 365’s Excel for the web, you will manipulate spreadsheet data to make it more useful for effective business decision-making. Using a filter, you’ll isolate just the data needed. You can then sort it into a logical sequence that can turn data into the information needed for effective decision making.",
@@ -156845,8 +156754,8 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/finding-sorting-filtering-data-microsoft-excel",
+    "type": "project",
+    "slug": "projects/finding-sorting-filtering-data-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/formulas-functions-and-references": {
@@ -158231,7 +158140,7 @@
     "slug": "learn/integrate-and-optimize-ai-services-seamlessly",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/interweaving-tables-references-links-excel": {
+  "projects/interweaving-tables-references-links-excel": {
     "title": "Interweaving Tables, References, and Links in Excel",
     "provider": "Coursera",
     "description": "Microsoft Excel has a wide array of versatility and application across countless industries.  However, it can be very particular in how the formulas need to be written to reference images, cells, sheets, and even other files. In this project, we discuss navigating the web of connections Excel is capable of, in hopes of making your life just a little bit easier.",
@@ -158264,11 +158173,11 @@
     "categories": [
       "Business"
     ],
-    "type": "course",
-    "slug": "learn/interweaving-tables-references-links-excel",
+    "type": "project",
+    "slug": "projects/interweaving-tables-references-links-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/introduction-data-analysis-microsoft-excel": {
+  "projects/introduction-data-analysis-microsoft-excel": {
     "title": "Introduction to Data Analysis using Microsoft Excel",
     "provider": "Coursera",
     "description": "In this project, you will learn the foundation of data analysis with Microsoft Excel using sales data from a sample company. You will learn how to use sorting and filtering tools to reorganize your data and access specific information about your data. You will also learn about the use of functions like IF and VLOOKUP functions to create new data and relate data from different tables. Finally, you will learn how to create PivotTables to summarize and look at comparisons within your data. These skills will help you efficiently perform data analysis on many different types of data and give you the foundation to expand your toolbox as you explore other strategies for data analysis.",
@@ -158318,8 +158227,8 @@
       "Business",
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/introduction-data-analysis-microsoft-excel",
+    "type": "project",
+    "slug": "projects/introduction-data-analysis-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/introduction-to-ai-for-risk-management-professionals": {
@@ -158425,7 +158334,7 @@
     "slug": "learn/introduction-to-javascript-programming",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
-  "learn/introduction-to-microsoft-excel": {
+  "projects/introduction-to-microsoft-excel": {
     "title": "Introduction to Microsoft Excel",
     "provider": "Coursera",
     "description": "At the end of this project, you will be able to start a simple spreadsheet in Microsoft Excel. Being able to use Microsoft Excel will allow you to simplify many of your daily tasks at work but also at home. There is no limit to what you can use Microsoft Excel for, you can use it to plan the annual budget of your business, you can use it to track business expenses but you can also use it simply to keep inventory of all the books you own.",
@@ -158472,8 +158381,8 @@
     "categories": [
       "Data Science"
     ],
-    "type": "course",
-    "slug": "learn/introduction-to-microsoft-excel",
+    "type": "project",
+    "slug": "projects/introduction-to-microsoft-excel",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
   },
   "learn/introduction-to-security-principles-in-cloud-computing": {
