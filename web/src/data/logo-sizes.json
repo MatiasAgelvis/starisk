@@ -490,5 +490,13 @@
   "liberty-mutual-insurance": {
     "tile": "/logos/tile/liberty-mutual-insurance.png",
     "full": "/logos/full/liberty-mutual-insurance.png"
+  },
+  "fractal-analytics": {
+    "tile": "/logos/tile/fractal-analytics.png",
+    "full": "/logos/full/fractal-analytics.png"
+  },
+  "american-medical-association": {
+    "tile": "/logos/tile/american-medical-association.png",
+    "full": "/logos/full/american-medical-association.png"
   }
 }
