@@ -35,7 +35,12 @@ from pathlib import Path
 from .crawl import SCORES_PATH, SOURCES_PATH, canonical_source, type_of, write_atomic
 from .fetch import HEADERS, jitter
 from .groupings import GROUPINGS_PATH
-from .sitemap import project_slug_set
+from .sitemap import (
+    PROJECT_SITEMAP_CACHE,
+    PROJECT_SLUGS_MAX_AGE_DAYS,
+    project_slug_set,
+    project_slugs,
+)
 
 COURSERA = "https://www.coursera.org"
 
@@ -190,8 +195,20 @@ def main(argv: list[str]) -> int:
     options = parse_args(argv)
     projects = project_slug_set()
     if not projects:
-        print("no projects sitemap cached; run `python -m starisk.add --projects 1` first.")
-        return 1
+        # A person ran this command, so one request is fair; the crawl never
+        # downloads the index on its own. This is also what makes the repair
+        # usable on a laptop, where the cache lives somewhere else entirely.
+        print(f"no projects sitemap cached at {PROJECT_SITEMAP_CACHE}; downloading it ...")
+        try:
+            projects = frozenset(
+                project_slugs(max_age_days=PROJECT_SLUGS_MAX_AGE_DAYS)
+            )
+        except Exception as error:  # noqa: BLE001 - report it, do not traceback
+            print(f"could not read the projects sitemap: {error}")
+            return 1
+        if not projects:
+            print("the projects sitemap is empty; nothing to compare against.")
+            return 1
 
     sources = _read(SOURCES_PATH, [])
     scores = _read(SCORES_PATH, {})

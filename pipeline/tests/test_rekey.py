@@ -1,7 +1,12 @@
+import json
 import unittest
 import urllib.error
 from email.message import Message
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest import mock
 
+from starisk import rekey
 from starisk.rekey import (
     Move,
     migrate,
@@ -137,6 +142,45 @@ class RedirectTest(unittest.TestCase):
 
     def test_a_page_that_does_not_redirect_is_not_a_project(self):
         self.assertFalse(redirects_to_project("chatgpt-for-beginners", opener=_FakeOpener()))
+
+
+class MainTest(unittest.TestCase):
+    def run_main(self, argv=(), sitemap=None, download_error=None):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "scores.json").write_text(json.dumps({"learn/x": {"starisk": 4.0}}))
+            (root / "sources.json").write_text(json.dumps(["learn/x"]))
+            (root / "groupings.json").write_text(json.dumps({}))
+            with (
+                mock.patch.object(rekey, "project_slug_set", return_value=frozenset()),
+                mock.patch.object(
+                    rekey,
+                    "project_slugs",
+                    return_value=sitemap or [],
+                    side_effect=download_error,
+                ) as download,
+                mock.patch.object(rekey, "SCORES_PATH", root / "scores.json"),
+                mock.patch.object(rekey, "SOURCES_PATH", root / "sources.json"),
+                mock.patch.object(rekey, "GROUPINGS_PATH", root / "groupings.json"),
+            ):
+                code = rekey.main(list(argv))
+            return code, download
+
+    def test_a_missing_sitemap_is_downloaded_once(self):
+        code, download = self.run_main(sitemap=["x"])
+
+        self.assertEqual(code, 0)
+        download.assert_called_once()
+
+    def test_an_unreadable_sitemap_is_reported(self):
+        code, _ = self.run_main(download_error=RuntimeError("offline"))
+
+        self.assertEqual(code, 1)
+
+    def test_an_empty_sitemap_is_not_a_migration(self):
+        code, _ = self.run_main(sitemap=[])
+
+        self.assertEqual(code, 1)
 
 
 if __name__ == "__main__":
