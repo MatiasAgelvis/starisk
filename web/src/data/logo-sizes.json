@@ -526,5 +526,9 @@
   "university-of-pennsylvania": {
     "tile": "/logos/tile/university-of-pennsylvania.png",
     "full": "/logos/full/university-of-pennsylvania.png"
+  },
+  "hrci": {
+    "tile": "/logos/tile/hrci.png",
+    "full": "/logos/full/hrci.png"
   }
 }

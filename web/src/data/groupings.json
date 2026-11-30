@@ -429,6 +429,29 @@
       "5": 5579
     }
   },
+  "professional-certificates/certified-artificial-intelligence-practitioner": {
+    "key": "professional-certificates/certified-artificial-intelligence-practitioner",
+    "type": "professional-certificate",
+    "title": "CertNexus Certified Artificial Intelligence Practitioner",
+    "url": "https://www.coursera.org/professional-certificates/certified-artificial-intelligence-practitioner",
+    "courses": [
+      "learn/solve-problems-ai-machine-learning",
+      "learn/follow-machine-learning-workflow",
+      "learn/build-regression-classification-clustering-models",
+      "learn/build-decision-trees-svms-neural-networks",
+      "learn/preparing-for-your-certnexus-certification-exam"
+    ],
+    "provider": "CertNexus",
+    "coursera": 4.7,
+    "ratings_total": 381,
+    "rating_counts": {
+      "1": 16,
+      "2": 2,
+      "3": 12,
+      "4": 32,
+      "5": 319
+    }
+  },
   "professional-certificates/data-engineering": {
     "key": "professional-certificates/data-engineering",
     "type": "professional-certificate",
@@ -594,6 +617,29 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "professional-certificates/financial-analyst-ai-excel-and-power-bi-skills": {
+    "key": "professional-certificates/financial-analyst-ai-excel-and-power-bi-skills",
+    "type": "professional-certificate",
+    "title": "Financial Analyst: AI, Excel, and Power BI Skills",
+    "url": "https://www.coursera.org/professional-certificates/financial-analyst-ai-excel-and-power-bi-skills",
+    "courses": [
+      "learn/financial-modeling-statements-costs-and-forecasts",
+      "learn/ai-driven-financial-planning-forecasting-and-automation",
+      "learn/statistical-and-predictive-modeling-for-finance",
+      "learn/financial-data-analysis-with-excel-python-and-power-bi",
+      "learn/analysis-budgeting-and-risk-management",
+      "learn/financial-reporting-controls-and-performance-storytelling"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 6,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 3
     }
   },
   "professional-certificates/fractal-data-science": {
@@ -790,6 +836,28 @@
       "5": 14162
     }
   },
+  "professional-certificates/google-business-intelligence": {
+    "key": "professional-certificates/google-business-intelligence",
+    "type": "professional-certificate",
+    "title": "Google Business Intelligence",
+    "url": "https://www.coursera.org/professional-certificates/google-business-intelligence",
+    "courses": [
+      "learn/foundations-of-business-intelligence",
+      "learn/the-path-to-insights-data-models-and-pipelines",
+      "learn/decisions-decisions-dashboards-and-reports",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 10884,
+    "rating_counts": {
+      "1": 114,
+      "2": 68,
+      "3": 194,
+      "4": 1274,
+      "5": 9234
+    }
+  },
   "professional-certificates/google-cloud-cybersecurity-certificate": {
     "key": "professional-certificates/google-cloud-cybersecurity-certificate",
     "type": "professional-certificate",
@@ -836,6 +904,32 @@
       "5": 248
     }
   },
+  "professional-certificates/google-cloud-developer": {
+    "key": "professional-certificates/google-cloud-developer",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Developer",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-developer",
+    "courses": [
+      "projects/googlecloud-a-tour-of-google-cloud-hands-on-labs-5s3nf",
+      "learn/gcp-fundamentals",
+      "learn/developing-applications-with-google-cloud-foundations",
+      "learn/service-orchestration-and-choreography-on-google-cloud",
+      "learn/developing-applications-with-cloud-functions-on-google-cloud",
+      "learn/developing-containerized-applications-on-google-cloud",
+      "learn/developing-applications-with-cloud-run-on-gcp-fundamentals",
+      "learn/integrating-applications-with-gemini-pro-on-google-cloud"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 49536,
+    "rating_counts": {
+      "1": 256,
+      "2": 207,
+      "3": 1210,
+      "4": 9825,
+      "5": 38038
+    }
+  },
   "professional-certificates/google-cloud-digital-leader-training": {
     "key": "professional-certificates/google-cloud-digital-leader-training",
     "type": "professional-certificate",
@@ -858,6 +952,36 @@
       "3": 136,
       "4": 892,
       "5": 5142
+    }
+  },
+  "professional-certificates/google-cloud-networking": {
+    "key": "professional-certificates/google-cloud-networking",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Network Engr",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-networking",
+    "courses": [
+      "learn/preparing-for-the-professional-cloud-network-engineer-journe",
+      "learn/gcp-fundamentals",
+      "learn/networking-gcp-defining-implementing-networks",
+      "learn/networking-gcp-hybrid-connectivity-network-management",
+      "learn/networking-in-google-cloud-load-balancing",
+      "learn/networking-in-google-cloud-network-security",
+      "learn/networking-in-google-cloud-network-architecture",
+      "learn/networking-in-google-cloud-hybrid-and-multicloud",
+      "learn/introduction-to-cloud-next-generation-firewall",
+      "learn/plan-your-cloud-next-generation-firewall-needs",
+      "learn/logging-monitoring-observability-google-cloud",
+      "learn/observability-in-google-cloud"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 52058,
+    "rating_counts": {
+      "1": 269,
+      "2": 207,
+      "3": 1252,
+      "4": 10202,
+      "5": 40128
     }
   },
   "professional-certificates/google-data-analytics": {
@@ -928,13 +1052,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 306449,
+    "ratings_total": 306453,
     "rating_counts": {
       "1": 1653,
       "2": 1498,
       "3": 6500,
       "4": 41411,
-      "5": 255387
+      "5": 255391
     }
   },
   "professional-certificates/google-project-management": {
@@ -1865,6 +1989,27 @@
       "5": 3
     }
   },
+  "professional-certificates/microsoft-azure-ai-in-healthcare": {
+    "key": "professional-certificates/microsoft-azure-ai-in-healthcare",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure AI in Healthcare",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-azure-ai-in-healthcare",
+    "courses": [
+      "learn/azure-ai-and-healthcare-cloud-fundamentals",
+      "learn/machine-learning-and-ai-applications-in-healthcare",
+      "learn/azure-ai-clinical-workflow-automation",
+      "learn/healthcare-data-management-security-and-compliance"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
+    }
+  },
   "professional-certificates/microsoft-azure-ai-solutions-architect": {
     "key": "professional-certificates/microsoft-azure-ai-solutions-architect",
     "type": "professional-certificate",
@@ -1907,6 +2052,31 @@
       "2": 0,
       "3": 1,
       "4": 1,
+      "5": 9
+    }
+  },
+  "professional-certificates/microsoft-customer-service-with-ai": {
+    "key": "professional-certificates/microsoft-customer-service-with-ai",
+    "type": "professional-certificate",
+    "title": "Microsoft Customer Service (with AI)",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-customer-service-with-ai",
+    "courses": [
+      "learn/ai-and-data-insights",
+      "learn/customer-engagement-and-relationship",
+      "learn/problem-and-conflict-resolution",
+      "learn/service-operations-management",
+      "learn/team-effectiveness",
+      "learn/customer-service-excellence-capstone",
+      "learn/launch-your-customer-engagement-career"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
       "5": 9
     }
   },
@@ -2050,6 +2220,29 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "professional-certificates/microsoft-generative-ai-engineering": {
+    "key": "professional-certificates/microsoft-generative-ai-engineering",
+    "type": "professional-certificate",
+    "title": "Microsoft Generative AI Engineering",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-generative-ai-engineering",
+    "courses": [
+      "learn/microsoft-getting-started-with-generative-ai-in-azure",
+      "learn/microsoft-core-generative-models-and-techniques",
+      "learn/microsoft-working-with-large-language-models-using-azure",
+      "learn/microsoft-multimodal-and-cross-modal-ai-integrations",
+      "learn/microsoft-mlops-and-responsible-ai-practices"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.2,
+    "ratings_total": 42,
+    "rating_counts": {
+      "1": 4,
+      "2": 4,
+      "3": 1,
+      "4": 5,
+      "5": 28
     }
   },
   "professional-certificates/microsoft-generative-ai-operations": {
@@ -2305,6 +2498,29 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "professional-certificates/python-sql-tableau-data-science": {
+    "key": "professional-certificates/python-sql-tableau-data-science",
+    "type": "professional-certificate",
+    "title": "Python, SQL, Tableau for Data Science",
+    "url": "https://www.coursera.org/professional-certificates/python-sql-tableau-data-science",
+    "courses": [
+      "learn/sql-for-data-science-and-version-control-with-github",
+      "learn/python-for-data-science-and-version-control-with-github",
+      "learn/data-visualization-with-tableau-and-microsoft-excel",
+      "learn/advanced-data-science-techniques-with-aws-integration",
+      "learn/building-a-real-world-data-science-solution"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.6,
+    "ratings_total": 51,
+    "rating_counts": {
+      "1": 11,
+      "2": 1,
+      "3": 3,
+      "4": 4,
+      "5": 32
     }
   },
   "professional-certificates/pytorch-for-deep-learning": {
@@ -5459,6 +5675,28 @@
       "5": 306
     }
   },
+  "specializations/como-ser-feliz-familia-economia-politicas": {
+    "key": "specializations/como-ser-feliz-familia-economia-politicas",
+    "type": "specialization",
+    "title": "Cómo mejorar tu bienestar: Familia, Economía y Políticas Públicas",
+    "url": "https://www.coursera.org/specializations/como-ser-feliz-familia-economia-politicas",
+    "courses": [
+      "learn/bienestar-integral-estrategias-para-mejorar-calidad-de-vida",
+      "learn/politicas-publicas-bienestar-estrategias-para-sociedades-mas-felices",
+      "learn/bienestar-familiar-estrategias-para-fortalecer-los-vinculos",
+      "learn/economia-y-bienestar-decisiones-que-mejoran-tu-calidad-de-vida"
+    ],
+    "provider": "Universidad de Palermo",
+    "coursera": 4.7,
+    "ratings_total": 33,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 28
+    }
+  },
   "specializations/comptia-securityplus-sy0701-training-labs": {
     "key": "specializations/comptia-securityplus-sy0701-training-labs",
     "type": "specialization",
@@ -5645,6 +5883,27 @@
       "3": 1,
       "4": 1,
       "5": 7
+    }
+  },
+  "specializations/cyberhealthcare": {
+    "key": "specializations/cyberhealthcare",
+    "type": "specialization",
+    "title": "ISC2 Healthcare Certificate",
+    "url": "https://www.coursera.org/specializations/cyberhealthcare",
+    "courses": [
+      "learn/information-security-in-healthcare-settings",
+      "learn/privacy-and-security-for-healthcare-organizations",
+      "learn/risk-management-and-risk-assessment-in-a-healthcare-setting"
+    ],
+    "provider": "ISC2",
+    "coursera": 4.7,
+    "ratings_total": 26,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 23
     }
   },
   "specializations/cybersecurity-foundations": {
@@ -6037,6 +6296,28 @@
       "3": 44,
       "4": 488,
       "5": 3595
+    }
+  },
+  "specializations/direccion-y-gestion-de-negocios": {
+    "key": "specializations/direccion-y-gestion-de-negocios",
+    "type": "specialization",
+    "title": "Dirección y Gestión de Negocios",
+    "url": "https://www.coursera.org/specializations/direccion-y-gestion-de-negocios",
+    "courses": [
+      "learn/administracion-de-recursos-humanos",
+      "learn/fundamentos-del-marketing",
+      "learn/economia-y-finanzas-de-empresas",
+      "learn/gestion-de-tecnologias-de-la-informacion"
+    ],
+    "provider": "Universidad de Palermo",
+    "coursera": 4.8,
+    "ratings_total": 3622,
+    "rating_counts": {
+      "1": 21,
+      "2": 17,
+      "3": 66,
+      "4": 387,
+      "5": 3131
     }
   },
   "specializations/diversity-and-inclusion": {
@@ -6695,6 +6976,27 @@
       "3": 1,
       "4": 1,
       "5": 24
+    }
+  },
+  "specializations/human-anatomy-physiology-2": {
+    "key": "specializations/human-anatomy-physiology-2",
+    "type": "specialization",
+    "title": "Human Anatomy & Physiology II",
+    "url": "https://www.coursera.org/specializations/human-anatomy-physiology-2",
+    "courses": [
+      "learn/anatomy-physiology-fluids-transport-defense",
+      "learn/anatomy-physiology-exchange-energy",
+      "learn/anatomy-physiology-filtration-reproduction"
+    ],
+    "provider": "Rice University",
+    "coursera": 4.8,
+    "ratings_total": 64,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 5,
+      "5": 57
     }
   },
   "specializations/image-processing": {
@@ -7572,6 +7874,28 @@
       "5": 3343
     }
   },
+  "specializations/negotiation-mediation-conflict-resolution": {
+    "key": "specializations/negotiation-mediation-conflict-resolution",
+    "type": "specialization",
+    "title": "Negotiation, Mediation and Conflict Resolution",
+    "url": "https://www.coursera.org/specializations/negotiation-mediation-conflict-resolution",
+    "courses": [
+      "learn/negotiation-fundamentals",
+      "learn/international-negotiation",
+      "learn/conflict-resolution-mediation",
+      "learn/negotiation-project"
+    ],
+    "provider": "ESSEC Business School",
+    "coursera": 4.7,
+    "ratings_total": 3574,
+    "rating_counts": {
+      "1": 51,
+      "2": 32,
+      "3": 107,
+      "4": 543,
+      "5": 2841
+    }
+  },
   "specializations/next-gen-brand-management": {
     "key": "specializations/next-gen-brand-management",
     "type": "specialization",
@@ -7686,6 +8010,26 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "specializations/packt-az-800-windows-server-hybrid-core-administration": {
+    "key": "specializations/packt-az-800-windows-server-hybrid-core-administration",
+    "type": "specialization",
+    "title": "AZ-800: Windows Server Hybrid Core Administration",
+    "url": "https://www.coursera.org/specializations/packt-az-800-windows-server-hybrid-core-administration",
+    "courses": [
+      "learn/packt-deploying-managing-active-directory-in-hybrid-environments-xwnzm",
+      "learn/packt-managing-hybrid-infrastructure-and-virtualized-environments-wtcfs",
+      "learn/packt-managing-hybrid-storage-file-services-and-network-9jlk4"
+    ],
+    "provider": "Packt",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
     }
   },
   "specializations/packt-beginning-c-game-programming": {
@@ -8103,6 +8447,27 @@
       "3": 0,
       "4": 5,
       "5": 4
+    }
+  },
+  "specializations/pearson-terraform-in-aws-from-basics-to-guru": {
+    "key": "specializations/pearson-terraform-in-aws-from-basics-to-guru",
+    "type": "specialization",
+    "title": "Terraform in AWS from Basics to Guru",
+    "url": "https://www.coursera.org/specializations/pearson-terraform-in-aws-from-basics-to-guru",
+    "courses": [
+      "learn/pearson-essential-terraform-in-aws-video-course-nhzoj",
+      "learn/pearson-aws-global-networking-in-terraform-video-course-fu9re",
+      "learn/pearson-terraform-core-functionality-video-course-faewe"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.6,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 8
     }
   },
   "specializations/people-and-soft-skills-for-professional-success": {
@@ -8808,6 +9173,30 @@
     ],
     "provider": "SkillUp"
   },
+  "specializations/skillup-edtech-office-productivity-software": {
+    "key": "specializations/skillup-edtech-office-productivity-software",
+    "type": "specialization",
+    "title": "Office Productivity Software",
+    "url": "https://www.coursera.org/specializations/skillup-edtech-office-productivity-software",
+    "courses": [
+      "learn/office-productivity-software-windows-fundamentals1",
+      "learn/get-started-with-mail-and-calendar-applications-outlook",
+      "learn/get-started-with-word-processing-applications-word",
+      "learn/get-started-with-presentation-apps-powerpoint",
+      "learn/get-started-with-spreadsheet-applications-excel",
+      "learn/get-started-with-messaging-and-collaboration-apps-teams-zoom"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.7,
+    "ratings_total": 836,
+    "rating_counts": {
+      "1": 12,
+      "2": 9,
+      "3": 25,
+      "4": 111,
+      "5": 679
+    }
+  },
   "specializations/social-determinants-on-health": {
     "key": "specializations/social-determinants-on-health",
     "type": "specialization",
@@ -9194,6 +9583,29 @@
       "5": 0
     }
   },
+  "specializations/trading-strategy": {
+    "key": "specializations/trading-strategy",
+    "type": "specialization",
+    "title": "Trading Strategies in Emerging Markets",
+    "url": "https://www.coursera.org/specializations/trading-strategy",
+    "courses": [
+      "learn/trading-basics",
+      "learn/trading-algorithm",
+      "learn/advanced-trading-algorithms",
+      "learn/investment-portfolio",
+      "learn/design-trading-strategy-culminating-project"
+    ],
+    "provider": "Indian School of Business",
+    "coursera": 4.2,
+    "ratings_total": 3892,
+    "rating_counts": {
+      "1": 190,
+      "2": 138,
+      "3": 323,
+      "4": 1050,
+      "5": 2191
+    }
+  },
   "specializations/united-states-federal-taxation": {
     "key": "specializations/united-states-federal-taxation",
     "type": "specialization",
@@ -9280,6 +9692,27 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "specializations/wphs": {
+    "key": "specializations/wphs",
+    "type": "specialization",
+    "title": "Workplace Psychological Health and Safety",
+    "url": "https://www.coursera.org/specializations/wphs",
+    "courses": [
+      "learn/best-self",
+      "learn/people-leader",
+      "learn/where-people-want-to-be"
+    ],
+    "provider": "University of Alberta",
+    "coursera": 4.9,
+    "ratings_total": 68,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 63
     }
   },
   "specializations/writing-secure-code-android": {
