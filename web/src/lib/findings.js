@@ -4,7 +4,7 @@
 // field, no client fetch. The charts the page draws are just these numbers with
 // coordinates attached, which is why they can be generated as plain SVG.
 
-import { courses } from './courses.js';
+import { courses, typeOf } from './courses.js';
 
 export const MIN = 1;
 export const MAX = 5;
@@ -80,6 +80,9 @@ function hash(text) {
 export function buildFindings(data = courses) {
   const scored = [];
   for (const [key, course] of Object.entries(data)) {
+    // One population per page: Guided Projects are shorter products with their own
+    // distribution, so the course scatter must not absorb them.
+    if (typeOf(key, course) !== 'course') continue;
     if (typeof course.starisk !== 'number') continue;
     scored.push({
       key,

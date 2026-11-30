@@ -5,7 +5,7 @@
   import { buildSearchIndex, search } from '../lib/search.js';
   import { verdictOf } from '../lib/verdict.js';
 
-  let { scores = {}, teachers = {}, programs = {} } = $props();
+  let { scores = {}, teachers = {}, programs = {}, courseCount = 0 } = $props();
 
   let query = $state('');
   let result = $state(null);
@@ -42,9 +42,9 @@
   // The payload only carries courses that can be answered, so its size is an
   // honest "read so far" number for the miss state. Scored-only matches the
   // leaderboard's own count, rather than including courses with no reviews.
-  const scoredCount = Object.values(scores).filter(
-    (record) => typeof record.starisk === 'number',
-  ).length;
+  // Counted by the page: Guided Projects are in the payload too, and they are not
+  // courses, so the island cannot derive this number from its own props.
+  const scoredCount = $derived(courseCount);
   const programCount = Object.keys(programs).length;
 
   function verdictLabel(record) {

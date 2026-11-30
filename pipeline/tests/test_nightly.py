@@ -192,6 +192,15 @@ class MessageTest(unittest.TestCase):
             "data(crawl): rescore 3 courses",
         )
 
+    def test_a_mixed_batch_names_both_families(self):
+        summary = self.summary(added=2)
+        summary["added"] += ["projects/guided", "projects/another"]
+
+        self.assertEqual(
+            nightly.commit_message(summary),
+            "data(crawl): add 2 courses and 2 projects",
+        )
+
     def test_fallback_when_only_metadata_moved(self):
         self.assertEqual(
             nightly.commit_message(self.summary()), "data(crawl): refresh course data"

@@ -69,3 +69,22 @@ test('spreadShareBelow counts only strictly lower spreads', () => {
   assert.equal(spreadShareBelow(3.0, data), 1);
   assert.equal(spreadShareBelow(1.0, {}), 0);
 });
+
+test('Guided Projects stay out of the course quadrants', () => {
+  const data = buildContested({
+    'learn/course': { starisk: 4.0, spread: 0.6, reviews: 20 },
+    'projects/guided': { starisk: 4.0, spread: 1.9, reviews: 20 },
+    // No `type` field: the key prefix is what decides for older records.
+    'projects/untyped': { starisk: 4.0, spread: 1.9, reviews: 20 },
+    'learn/typed': { type: 'project', starisk: 4.0, spread: 1.9, reviews: 20 },
+  });
+
+  assert.equal(data.total, 1);
+  assert.equal(data.rows[0].key, 'learn/course');
+  // And the page-level percentile is computed over courses only, so a project's
+  // lower spread cannot drag the reference down.
+  assert.equal(
+    spreadShareBelow(0.4, { 'learn/a': { spread: 0.5 }, 'projects/b': { spread: 0.2 } }),
+    0,
+  );
+});

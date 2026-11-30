@@ -47,6 +47,11 @@ const teachers = teacherIndex(buildInstructors(courses));
 // The findings page restates these; computing them here keeps the teaser honest.
 const findings = buildFindings(courses);
 const topShare = (bins) => `${Math.round(bins[bins.length - 1].share * 100)}%`;
+
+// The other scored family, linked only once there is something to read.
+const projectCount = Object.entries(courses).filter(
+  ([key, record]) => typeOf(key, record) === 'project' && typeof record.starisk === 'number',
+).length;
 ---
 
 <Base title="Starisk — what learners actually say">
@@ -62,7 +67,13 @@ const topShare = (bins) => `${Math.round(bins[bins.length - 1].share * 100)}%`;
       Every rating deserves an asterisk.
     </p>
     <div class="mt-8">
-      <Lookup client:load scores={lookup} teachers={teachers} programs={programs} />
+      <Lookup
+        client:load
+        scores={lookup}
+        teachers={teachers}
+        programs={programs}
+        courseCount={rows.length}
+      />
     </div>
   </section>
 
@@ -77,6 +88,16 @@ const topShare = (bins) => `${Math.round(bins[bins.length - 1].share * 100)}%`;
       marks it <strong>inflated</strong> at ≥ 1.5, <strong>padded</strong> at ≥ 0.5, otherwise{' '}
       <strong>holds up</strong>. Sort by any column, or use the sort menu for the presets.
     </p>
+    {
+      projectCount > 0 && (
+        <p class="mt-3 text-sm text-base-content/60">
+          Guided Projects are read the same way but listed apart —{' '}
+          <a class="link link-hover font-semibold" href="/projects">
+            {projectCount} short, project-based products →
+          </a>
+        </p>
+      )
+    }
   </section>
 
   <section class="mt-12">
