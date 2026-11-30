@@ -498,5 +498,29 @@
   "american-medical-association": {
     "tile": "/logos/tile/american-medical-association.png",
     "full": "/logos/full/american-medical-association.png"
+  },
+  "university-of-california-san-diego": {
+    "tile": "/logos/tile/university-of-california-san-diego.jpg",
+    "full": "/logos/full/university-of-california-san-diego.jpg"
+  },
+  "american-psychological-association": {
+    "tile": "/logos/tile/american-psychological-association.png",
+    "full": "/logos/full/american-psychological-association.png"
+  },
+  "university-of-geneva": {
+    "tile": "/logos/tile/university-of-geneva.jpg",
+    "full": "/logos/full/university-of-geneva.jpg"
+  },
+  "kpmg-india": {
+    "tile": "/logos/tile/kpmg-india.png",
+    "full": "/logos/full/kpmg-india.png"
+  },
+  "meta": {
+    "tile": "/logos/tile/meta.png",
+    "full": "/logos/full/meta.png"
+  },
+  "fundacao-instituto-de-administracao": {
+    "tile": "/logos/tile/fundacao-instituto-de-administracao.png",
+    "full": "/logos/full/fundacao-instituto-de-administracao.png"
   }
 }
