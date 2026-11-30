@@ -8,12 +8,15 @@ import Logo from '../../components/Logo.astro';
 import { verdictOf, VERDICT } from '../../lib/verdict.js';
 import { buildMemberships } from '../../lib/groupings.js';
 import groupings from '../../data/groupings.json';
-import { courses, isScoredEntry } from '../../lib/courses.js';
+import { courses } from '../../lib/courses.js';
 import { CELLS, TOO_FEW, cellOf } from '../../lib/contested.js';
 
 export function getStaticPaths() {
   return Object.entries(courses)
-    .filter(isScoredEntry)
+    // A course with no written reviews still has a page: we know its title,
+    // provider, description and Coursera's rating population. Only a failed scrape
+    // (an error record) has nothing to show, and that is not a page.
+    .filter(([, record]) => typeof record.starisk === 'number' || record.no_reviews === true)
     .map(([key, record]) => {
       const [type, slug] = key.split('/');
       return { params: { type, slug }, props: { record, key } };
@@ -21,13 +24,24 @@ export function getStaticPaths() {
 }
 
 const { record, key } = Astro.props;
-const inflation = record.coursera == null ? null : record.coursera - record.starisk;
-const top = record.top_review;
+const scored = typeof record.starisk === 'number';
+const inflation =
+  scored && record.coursera != null ? record.coursera - record.starisk : null;
+const top = scored ? record.top_review : null;
 const title = record.title ?? key;
+
+// Coursera publishes its whole rating distribution in the page data. That is the
+// population — every rating ever — and it is more honest than any sample we read.
+// It exists even when there are no written reviews, which is what makes a page
+// worth drawing for those courses.
+const counts = record.rating_counts ?? null;
+const ratingsTotal =
+  record.ratings_total ?? (counts ? Object.values(counts).reduce((a, b) => a + b, 0) : null);
+const ratingCount = ratingsTotal ?? 0;
 
 // Where this course sits on the score-vs-disagreement plot. The share is of
 // courses with a lower spread, so a high value means the reviews scatter more.
-const spread = typeof record.spread === 'number' ? record.spread : null;
+const spread = scored && typeof record.spread === 'number' ? record.spread : null;
 const spreadCell = spread == null ? null : cellOf(record.starisk, spread, record.reviews ?? 0);
 const spreadCellInfo = spreadCell
   ? spreadCell === 'tooFew'
@@ -37,10 +51,13 @@ const spreadCellInfo = spreadCell
 const spreadLabel = spreadCellInfo?.label ?? null;
 const spreadBadge = spreadCellInfo?.badge ?? 'badge-ghost';
 
-const description =
-  record.coursera == null
+const description = scored
+  ? record.coursera == null
     ? `${title}: the most-upvoted learner reviews put it at ${record.starisk.toFixed(1)} out of 5.`
-    : `${title}: Coursera rates it ${record.coursera.toFixed(1)}, the most-upvoted reviews say ${record.starisk.toFixed(1)}.`;
+    : `${title}: Coursera rates it ${record.coursera.toFixed(1)}, the most-upvoted reviews say ${record.starisk.toFixed(1)}.`
+  : ratingCount
+    ? `${title}: Coursera lists ${ratingCount} ${ratingCount === 1 ? 'rating' : 'ratings'} and no written reviews, so Starisk has no score.`
+    : `${title}: Coursera shows no ratings or written reviews, so Starisk has no score.`;
 
 const readOn = record.scrapedAt
   ? new Date(record.scrapedAt).toLocaleDateString('en-GB', {
@@ -57,14 +74,20 @@ const categories = record.categories ?? [];
 // build time from the same index the programs directory uses.
 const memberships = buildMemberships(groupings, courses).get(key) ?? [];
 
-// Coursera publishes its whole rating distribution in the page data. That is the
-// population — every rating ever — and it is more honest than any sample we read.
-const counts = record.rating_counts ?? null;
-const ratingsTotal =
-  record.ratings_total ?? (counts ? Object.values(counts).reduce((a, b) => a + b, 0) : null);
+// What we can say without a written review: Coursera's own population.
+const populationLine =
+  record.coursera != null
+    ? `Coursera rates this course ${record.coursera.toFixed(1)}${
+        ratingCount ? ` from ${ratingCount.toLocaleString('en-GB')} ratings` : ''
+      }, but shows no written reviews.`
+    : ratingCount
+      ? `Coursera lists ${ratingCount.toLocaleString('en-GB')} ${
+          ratingCount === 1 ? 'rating' : 'ratings'
+        } for this course, and no written reviews.`
+      : 'Coursera lists no ratings and no written reviews for this course.';
 
 function verdictText() {
-  if (inflation == null) return 'No headline rating to compare';
+  if (!scored || inflation == null) return 'No headline rating to compare';
   return VERDICT[verdictOf(record.coursera, record.starisk)].label;
 }
 
@@ -110,7 +133,9 @@ const about = splitDescription(aboutText);
           >
         </p>
         <p class="mt-1 text-xs text-base-content/50">
-          <a class="link link-hover" href="/bookmarklet">Or see the score while you browse.</a>
+          {scored && (
+            <a class="link link-hover" href="/bookmarklet">Or see the score while you browse.</a>
+          )}
         </p>
         {
           instructors.length > 0 && (
@@ -155,36 +180,55 @@ const about = splitDescription(aboutText);
       )
     }
 
-    <div class="mt-6">
-      <ScoreGap
-        coursera={record.coursera ?? null}
-        starisk={record.starisk}
-        verdict={verdictText()}
-      />
-    </div>
-
-    {counts != null && <RatingBar counts={counts} ratings={ratingsTotal} class="mt-3" />}
-
     {
-      spread != null && spreadLabel && (
-        <p class="mt-3 flex flex-wrap items-center gap-2 text-xs text-base-content/60">
-          <span class={`badge whitespace-nowrap ${spreadBadge} badge-sm`}>{spreadLabel}</span>
-          <a class="link link-hover" href="/findings#contested">What this means</a>
-        </p>
-      )
-    }
+      scored ? (
+        <>
+          <div class="mt-6">
+            <ScoreGap
+              coursera={record.coursera ?? null}
+              starisk={record.starisk}
+              verdict={verdictText()}
+            />
+          </div>
 
-    {
-      record.low_sample && (
-        <div class="alert alert-warning mt-6 text-sm">
-          <span>
-            <strong>Small sample.</strong> Only {record.reviews}{
-              record.reviews === 1 ? ' review was' : ' reviews were'
-            } readable
-            {record.source === 'jsonld' ? ' and they carry no upvotes' : ''}, so this score
-            is a hint, not a verdict. Every other course page reads about 20 of the
-            most-helpful reviews.
-          </span>
+          {counts != null && <RatingBar counts={counts} ratings={ratingsTotal} class="mt-3" />}
+
+          {spread != null && spreadLabel && (
+            <p class="mt-3 flex flex-wrap items-center gap-2 text-xs text-base-content/60">
+              <span class={`badge whitespace-nowrap ${spreadBadge} badge-sm`}>{spreadLabel}</span>
+              <a class="link link-hover" href="/findings#contested">What this means</a>
+            </p>
+          )}
+
+          {record.low_sample && (
+            <div class="alert alert-warning mt-6 text-sm">
+              <span>
+                <strong>Small sample.</strong> Only {record.reviews}{
+                  record.reviews === 1 ? ' review was' : ' reviews were'
+                } readable
+                {record.source === 'jsonld' ? ' and they carry no upvotes' : ''}, so this score
+                is a hint, not a verdict. Every other course page reads about 20 of the
+                most-helpful reviews.
+              </span>
+            </div>
+          )}
+        </>
+      ) : (
+        <div class="mt-6 rounded-box border border-base-300 bg-base-200/50 p-5">
+          <div class="text-xs font-semibold uppercase tracking-wide text-base-content/50">
+            No written reviews
+          </div>
+          <p class="mt-2 max-w-prose text-sm leading-relaxed text-base-content/80">
+            {populationLine} Starisk scores what learners wrote and voted helpful, so there is
+            nothing to weigh here — no score is shown rather than inventing one from the stars.
+          </p>
+          {counts != null && <RatingBar counts={counts} ratings={ratingsTotal} class="mt-4" />}
+          <a
+            class="link link-hover mt-4 inline-block text-sm"
+            href={`https://www.coursera.org/${key}/reviews`}
+            target="_blank"
+            rel="noopener noreferrer">Check the reviews on Coursera ↗</a
+          >
         </div>
       )
     }
@@ -256,8 +300,9 @@ const about = splitDescription(aboutText);
     <section class="mt-8 border-t border-base-300 pt-4">
       <div class="grid gap-x-10 gap-y-2 sm:grid-cols-[1fr_auto]">
         <p class="max-w-prose text-sm leading-relaxed text-base-content/60">
-          Scores come from the reviews learners voted most helpful, not a verdict on
-          quality — see{' '}
+          {scored
+            ? 'Scores come from the reviews learners voted most helpful, not a verdict on quality — see '
+            : 'Starisk scores the reviews learners voted most helpful; this course has none to read yet — see '}
           <a class="link link-hover font-medium text-base-content/90" href="/method"
             >the method</a
           >.
@@ -265,7 +310,7 @@ const about = splitDescription(aboutText);
         {
           readOn && (
             <p class="text-xs text-base-content/45 sm:pt-1 sm:text-right">
-              Reviews read on {readOn}
+              {scored ? 'Reviews read on' : 'Checked on'} {readOn}
             </p>
           )
         }
