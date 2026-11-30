@@ -168,6 +168,40 @@ def replace_source(sources: list[str], old: str, new: str) -> None:
         sources[index] = new
 
 
+def migrate_family(
+    scores: dict, projects: frozenset[str], blocked: frozenset[str] = frozenset()
+) -> tuple[dict, list[tuple[str, str]]]:
+    """Move records whose key names the wrong family, keeping arrival order.
+
+    The queue can be canonicalised before a fetch, but a record already stored
+    under the alias would then read as a new product: the crawl would fetch it
+    again and leave two rows for one thing. So the scores move with the sources.
+
+    A product that somehow has both keys is merged into the first position, and
+    the fresher parse wins — two crawls of one product are a later look, not a
+    disagreement. `blocked` is for a caller that has decided not to move a key.
+    """
+    out: dict = {}
+    moved: list[tuple[str, str]] = []
+
+    for key, record in scores.items():
+        target = key if key in blocked else canonical_source(key, projects)
+        if target != key:
+            # The record names its key twice: the front trusts `type` over the
+            # prefix, and every page links `slug`.
+            record = {**record, "type": type_of(target), "slug": target}
+            moved.append((key, target))
+
+        existing = out.get(target)
+        fresher = existing is None or str(record.get("scrapedAt") or "") > str(
+            existing.get("scrapedAt") or ""
+        )
+        if fresher:
+            out[target] = record
+
+    return out, moved
+
+
 def is_fresh(record: dict | None, now: datetime, max_age_days: float) -> bool:
     """Was this record scraped recently enough to skip?
 
@@ -410,7 +444,11 @@ def crawl(
 
     # Canonicalise the caller's list too, not just the work list: a project filed
     # under `/learn/` must leave `sources.json` under the key it is stored with.
-    sources[:] = unique_sources(sources, projects)
+    # The records move with it, or a fresh alias record would look like a new
+    # product and be fetched a second time.
+    known = project_slug_set() if projects is None else projects
+    scores, _ = migrate_family(scores, known)
+    sources[:] = unique_sources(sources, known)
     work = order_by_staleness(sources, scores)
     # Program pages have no written reviews of their own — Coursera renders the
     # widget of whichever course is selected — so fetching one as a course would
@@ -797,7 +835,8 @@ def main(argv: list[str]) -> int:
         sources = []
 
     listed = list(sources)
-    sources = unique_sources(sources)
+    known = project_slug_set()
+    sources = unique_sources(sources, known)
     if not sources:
         print(f"no sources. add course slugs to {SOURCES_PATH}")
         return 1
@@ -811,8 +850,12 @@ def main(argv: list[str]) -> int:
     moment = datetime.now(timezone.utc)
     # Offline means "re-parse what we already have": freshness is irrelevant.
     max_age = 0.0 if options["offline"] else options["max_age"]
+    # The queue is canonicalised above, so freshness has to be read from the same
+    # keys: a product whose record is stored under its alias is not new work.
+    # `existing` stays untouched so the stats can report the move.
+    migrated, _ = migrate_family(existing, known)
     fresh = (
-        {key for key in sources if is_fresh(existing.get(key), moment, max_age)}
+        {key for key in sources if is_fresh(migrated.get(key), moment, max_age)}
         if max_age
         else set()
     )
