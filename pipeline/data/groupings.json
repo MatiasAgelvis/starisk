@@ -68,6 +68,31 @@
       "5": 2882
     }
   },
+  "professional-certificates/ai-seo-and-geo-boost-ai-visibility": {
+    "key": "professional-certificates/ai-seo-and-geo-boost-ai-visibility",
+    "type": "professional-certificate",
+    "title": "AI SEO & GEO: Boost Your Brand's AI Visibility",
+    "url": "https://www.coursera.org/professional-certificates/ai-seo-and-geo-boost-ai-visibility",
+    "courses": [
+      "learn/seo-visibility-keyword-research-and-auditing",
+      "learn/generative-ai-content-and-prompt-optimization",
+      "learn/ai-content-creation-and-seo-optimization",
+      "learn/ai-marketing-strategy-analytics",
+      "learn/ai-marketing-and-campaign-optimization",
+      "learn/ai-traffic-analysis-and-optimization",
+      "learn/career-development-ai-seo-and-geo-visibility"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.1,
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 6
+    }
+  },
   "professional-certificates/american-medical-association-pre-med-patient-care": {
     "key": "professional-certificates/american-medical-association-pre-med-patient-care",
     "type": "professional-certificate",
@@ -138,6 +163,27 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "professional-certificates/aws-generative-ai-applications": {
+    "key": "professional-certificates/aws-generative-ai-applications",
+    "type": "professional-certificate",
+    "title": "AWS Generative AI Applications",
+    "url": "https://www.coursera.org/professional-certificates/aws-generative-ai-applications",
+    "courses": [
+      "learn/ai-fundamentals-and-the-cloud",
+      "learn/aws-services-for-ai-solutions",
+      "learn/bringing-ideas-to-life-using-ai"
+    ],
+    "provider": "Amazon Web Services",
+    "coursera": 4.5,
+    "ratings_total": 150,
+    "rating_counts": {
+      "1": 7,
+      "2": 0,
+      "3": 9,
+      "4": 27,
+      "5": 107
     }
   },
   "professional-certificates/aws-generative-ai-developers": {
@@ -242,6 +288,35 @@
       "3": 0,
       "4": 0,
       "5": 13
+    }
+  },
+  "professional-certificates/bi-analyst": {
+    "key": "professional-certificates/bi-analyst",
+    "type": "professional-certificate",
+    "title": "IBM Business Intelligence (BI) Analyst",
+    "url": "https://www.coursera.org/professional-certificates/bi-analyst",
+    "courses": [
+      "learn/business-intelligence-essentials",
+      "learn/excel-basics-data-analysis-ibm",
+      "learn/data-visualization-dashboards-excel-cognos",
+      "learn/introduction-to-relational-databases",
+      "learn/sql-practical-introduction-for-querying-databases",
+      "learn/data-warehouse-fundamentals",
+      "learn/statistics-fundamentals-using-excel",
+      "learn/getting-started-with-tableau",
+      "learn/advanced-data-visualization-with-tableau",
+      "learn/bi-analyst-capstone-project",
+      "learn/generative-ai-elevate-your-business-intelligence-career"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 18196,
+    "rating_counts": {
+      "1": 228,
+      "2": 153,
+      "3": 477,
+      "4": 2969,
+      "5": 14369
     }
   },
   "professional-certificates/canva-essentials": {
@@ -785,6 +860,29 @@
       "5": 111087
     }
   },
+  "professional-certificates/hrci-human-resource-associate": {
+    "key": "professional-certificates/hrci-human-resource-associate",
+    "type": "professional-certificate",
+    "title": "HRCI Human Resource Associate",
+    "url": "https://www.coursera.org/professional-certificates/hrci-human-resource-associate",
+    "courses": [
+      "learn/talent-acquisition",
+      "learn/learning-and-development",
+      "learn/compensation-and-benefits",
+      "learn/employee-relations",
+      "learn/compliance-and-risk-management"
+    ],
+    "provider": "HRCI",
+    "coursera": 4.8,
+    "ratings_total": 4397,
+    "rating_counts": {
+      "1": 50,
+      "2": 35,
+      "3": 70,
+      "4": 491,
+      "5": 3751
+    }
+  },
   "professional-certificates/human-centered-ai-transformation-strategy-ethics": {
     "key": "professional-certificates/human-centered-ai-transformation-strategy-ethics",
     "type": "professional-certificate",
@@ -1161,6 +1259,30 @@
       "5": 7
     }
   },
+  "professional-certificates/ibm-machine-learning": {
+    "key": "professional-certificates/ibm-machine-learning",
+    "type": "professional-certificate",
+    "title": "IBM Machine Learning",
+    "url": "https://www.coursera.org/professional-certificates/ibm-machine-learning",
+    "courses": [
+      "learn/ibm-exploratory-data-analysis-for-machine-learning",
+      "learn/supervised-machine-learning-regression",
+      "learn/supervised-machine-learning-classification",
+      "learn/ibm-unsupervised-machine-learning",
+      "learn/deep-learning-reinforcement-learning",
+      "learn/machine-learning-capstone"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 4842,
+    "rating_counts": {
+      "1": 83,
+      "2": 70,
+      "3": 176,
+      "4": 838,
+      "5": 3675
+    }
+  },
   "professional-certificates/ibm-product-owner": {
     "key": "professional-certificates/ibm-product-owner",
     "type": "professional-certificate",
@@ -1522,6 +1644,33 @@
       "5": 418
     }
   },
+  "professional-certificates/mathworks-computer-vision-engineer": {
+    "key": "professional-certificates/mathworks-computer-vision-engineer",
+    "type": "professional-certificate",
+    "title": "MathWorks Computer Vision Engineer",
+    "url": "https://www.coursera.org/professional-certificates/mathworks-computer-vision-engineer",
+    "courses": [
+      "learn/introduction-image-processing",
+      "learn/image-segmentation",
+      "learn/automating-image-processing",
+      "learn/intro-computer-vision",
+      "learn/ml-computer-vision",
+      "learn/object-tracking-and-motion-computer-vision",
+      "learn/introduction-deep-learning-computer-vision",
+      "learn/deep-learning-object-detection",
+      "learn/advanced-deep-learning-techniques-computer-vision"
+    ],
+    "provider": "MathWorks",
+    "coursera": 4.7,
+    "ratings_total": 475,
+    "rating_counts": {
+      "1": 10,
+      "2": 2,
+      "3": 6,
+      "4": 59,
+      "5": 398
+    }
+  },
   "professional-certificates/meta-data-analyst": {
     "key": "professional-certificates/meta-data-analyst",
     "type": "professional-certificate",
@@ -1608,6 +1757,29 @@
       "3": 0,
       "4": 0,
       "5": 0
+    }
+  },
+  "professional-certificates/microsoft-big-data-management-and-analytics": {
+    "key": "professional-certificates/microsoft-big-data-management-and-analytics",
+    "type": "professional-certificate",
+    "title": "Microsoft Big Data Management and Analytics",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-big-data-management-and-analytics",
+    "courses": [
+      "learn/fundamentals-of-big-data-with-microsoft-azure",
+      "learn/microsoft-big-data-storage-management",
+      "learn/microsoft-exploratory-analysis-data-processing",
+      "learn/microsoft-big-data-machine-learning",
+      "learn/microsoft-big-data-optimization"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.1,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 9
     }
   },
   "professional-certificates/microsoft-data-architecture-for-modern-data-stacks": {
@@ -1861,6 +2033,33 @@
       "5": 9314
     }
   },
+  "professional-certificates/microsoft-project-management": {
+    "key": "professional-certificates/microsoft-project-management",
+    "type": "professional-certificate",
+    "title": "Microsoft Project Management: Build Job-Ready Skills",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-project-management",
+    "courses": [
+      "learn/project-management-fundamentals-microsoft",
+      "learn/team-building-and-leadership-in-project-management",
+      "learn/project-manager-engagement-with-stakeholders",
+      "learn/process-groups-and-processes-in-project-management",
+      "learn/pmp-formulas",
+      "learn/project-management-principles",
+      "learn/project-management-performance-domains",
+      "learn/agile-and-hybrid-approaches-in-a-project-environment",
+      "learn/pmp-application-process-and-practice-exam"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 1097,
+    "rating_counts": {
+      "1": 33,
+      "2": 16,
+      "3": 22,
+      "4": 136,
+      "5": 890
+    }
+  },
   "professional-certificates/microsoft-public-relations": {
     "key": "professional-certificates/microsoft-public-relations",
     "type": "professional-certificate",
@@ -1942,6 +2141,28 @@
       "5": 1
     }
   },
+  "professional-certificates/sap-business-analyst": {
+    "key": "professional-certificates/sap-business-analyst",
+    "type": "professional-certificate",
+    "title": "SAP Business Analyst",
+    "url": "https://www.coursera.org/professional-certificates/sap-business-analyst",
+    "courses": [
+      "learn/foundations-business-analysis",
+      "learn/requirements-gathering-documentation",
+      "learn/business-process-modeling-analysis",
+      "learn/strategic-analysis-solution-design"
+    ],
+    "provider": "SAP",
+    "coursera": 4.5,
+    "ratings_total": 251,
+    "rating_counts": {
+      "1": 14,
+      "2": 7,
+      "3": 7,
+      "4": 25,
+      "5": 198
+    }
+  },
   "professional-certificates/sas-advanced-programmer": {
     "key": "professional-certificates/sas-advanced-programmer",
     "type": "professional-certificate",
@@ -1982,6 +2203,29 @@
       "3": 6,
       "4": 47,
       "5": 229
+    }
+  },
+  "professional-certificates/sre-devops-engineer-google-cloud": {
+    "key": "professional-certificates/sre-devops-engineer-google-cloud",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud DevOps Engr",
+    "url": "https://www.coursera.org/professional-certificates/sre-devops-engineer-google-cloud",
+    "courses": [
+      "learn/gcp-fundamentals",
+      "learn/developing-a-google-sre-culture",
+      "learn/cloud-infrastructure-design-process",
+      "learn/logging-monitoring-observability-google-cloud",
+      "learn/google-kubernetes-engine"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 61251,
+    "rating_counts": {
+      "1": 354,
+      "2": 303,
+      "3": 1622,
+      "4": 12242,
+      "5": 46730
     }
   },
   "professional-certificates/tally-bookkeeper": {
@@ -4661,6 +4905,27 @@
       "5": 45
     }
   },
+  "specializations/asp-dot-net-experience": {
+    "key": "specializations/asp-dot-net-experience",
+    "type": "specialization",
+    "title": "ASP.NET for Experienced Developers",
+    "url": "https://www.coursera.org/specializations/asp-dot-net-experience",
+    "courses": [
+      "learn/c-sharp-for-dot-net",
+      "learn/backend-development-with-asp-dot-net",
+      "learn/microservices-and-deployment-by-using-aspnet"
+    ],
+    "provider": "Board Infinity",
+    "coursera": 4.1,
+    "ratings_total": 438,
+    "rating_counts": {
+      "1": 32,
+      "2": 26,
+      "3": 36,
+      "4": 112,
+      "5": 232
+    }
+  },
   "specializations/assistant-editing-in-film-with-adobe-premiere": {
     "key": "specializations/assistant-editing-in-film-with-adobe-premiere",
     "type": "specialization",
@@ -4744,6 +5009,38 @@
       "3": 1,
       "4": 9,
       "5": 32
+    }
+  },
+  "specializations/basics-of-healthcare-data-analytics-boost-patient-outcomes": {
+    "key": "specializations/basics-of-healthcare-data-analytics-boost-patient-outcomes",
+    "type": "specialization",
+    "title": "Basics of Healthcare Data Analytics: Boost Patient Outcomes",
+    "url": "https://www.coursera.org/specializations/basics-of-healthcare-data-analytics-boost-patient-outcomes",
+    "courses": [
+      "learn/healthcare-sql-for-patient-outcomes",
+      "learn/extract-map-and-analyze-clinical-data",
+      "learn/transform-analyze-and-healthcare-data",
+      "learn/classify-document--validate-healthcare-data",
+      "learn/transform-healthcare-data-cleanse-and-evaluate",
+      "learn/error-free-healthcare-data-entry",
+      "learn/analyze-healthcare-data-boost-patient-outcomes",
+      "learn/analyze-healthcare-data-for-patient-outcomes",
+      "learn/analyze-healthcare-data-with-confidence",
+      "learn/decide-with-data-boost-patient-outcomes",
+      "learn/visualize-healthcare-data-build--critique-dashboards",
+      "learn/present-compelling-data-stories-drive-outcomes",
+      "learn/govern-healthcare-data-protect-patient-privacy",
+      "learn/secure-healthcare-data-encrypt-audit-protect"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.3,
+    "ratings_total": 9,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 5
     }
   },
   "specializations/bioinformatics": {
@@ -5058,6 +5355,18 @@
       "5": 593
     }
   },
+  "specializations/content-creation-confidence-storytelling-vlogging": {
+    "key": "specializations/content-creation-confidence-storytelling-vlogging",
+    "type": "specialization",
+    "title": "Content Creation: Confidence, Storytelling & Vlogging",
+    "url": "https://www.coursera.org/specializations/content-creation-confidence-storytelling-vlogging",
+    "courses": [
+      "learn/speak-confidently-on-camera-a-guide-for-content-creators",
+      "learn/shortform-storytelling-creating-impactful-tiktoks-and-reels",
+      "learn/romanticizing-your-life-create-youtube-vlogs-for-beginners"
+    ],
+    "provider": "Skillshare"
+  },
   "specializations/creatividad-diseno-innovacion": {
     "key": "specializations/creatividad-diseno-innovacion",
     "type": "specialization",
@@ -5124,6 +5433,30 @@
       "3": 22,
       "4": 95,
       "5": 637
+    }
+  },
+  "specializations/dairy-nutrition-for-udder-success": {
+    "key": "specializations/dairy-nutrition-for-udder-success",
+    "type": "specialization",
+    "title": "Dairy Nutrition for Udder Success",
+    "url": "https://www.coursera.org/specializations/dairy-nutrition-for-udder-success",
+    "courses": [
+      "learn/fundamentals-of-dairy-nutrition-forage-and-feed",
+      "learn/moving-beyond-basics-dairy-nutrition-and-diet-formulation",
+      "learn/dairy-nutrition-and-health-analyzing-cow-wellness",
+      "learn/advancing-dairy-management-with-ai",
+      "learn/discovering-dairy-whats-in-your-milk",
+      "learn/dairy-economics-maximizing-profits-through-milk-quality"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.9,
+    "ratings_total": 40,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 38
     }
   },
   "specializations/data-analysis-numpy-pandas": {
@@ -5290,6 +5623,27 @@
       "3": 71,
       "4": 357,
       "5": 1498
+    }
+  },
+  "specializations/datasciencedecisionsintime": {
+    "key": "specializations/datasciencedecisionsintime",
+    "type": "specialization",
+    "title": "Data Science Decisions in Time",
+    "url": "https://www.coursera.org/specializations/datasciencedecisionsintime",
+    "courses": [
+      "learn/data-science-decisions-in-time-using-data-effectively",
+      "learn/data-science-decisions-over-time-sequential-hypothesis-testing",
+      "learn/information-theory-and-games",
+      "learn/data-science-decisions-in-time-using-causal-information"
+    ],
+    "provider": "Johns Hopkins University",
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 8
     }
   },
   "specializations/deep-learning": {
@@ -5473,6 +5827,27 @@
       "3": 99,
       "4": 337,
       "5": 870
+    }
+  },
+  "specializations/english-intermediate-b1": {
+    "key": "specializations/english-intermediate-b1",
+    "type": "specialization",
+    "title": "English Intermediate B1",
+    "url": "https://www.coursera.org/specializations/english-intermediate-b1",
+    "courses": [
+      "learn/english-lower-intermediateb1",
+      "learn/english-intermediate-b1-2",
+      "learn/english-business-b1"
+    ],
+    "provider": "Università di Napoli Federico II",
+    "coursera": 4.5,
+    "ratings_total": 546,
+    "rating_counts": {
+      "1": 28,
+      "2": 6,
+      "3": 15,
+      "4": 88,
+      "5": 409
     }
   },
   "specializations/entrepreneurial-finance": {
@@ -5773,6 +6148,30 @@
       "3": 641,
       "4": 2306,
       "5": 5657
+    }
+  },
+  "specializations/global-challenges-business": {
+    "key": "specializations/global-challenges-business",
+    "type": "specialization",
+    "title": "Global Challenges in Business",
+    "url": "https://www.coursera.org/specializations/global-challenges-business",
+    "courses": [
+      "learn/global-strategy",
+      "learn/global-strategy-two",
+      "learn/global-marketing-cultural-frameworks",
+      "learn/global-marketing-building-iconic-brands",
+      "learn/global-impact-cross-cultural-management",
+      "learn/global-impact-multiculturalism"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.8,
+    "ratings_total": 654,
+    "rating_counts": {
+      "1": 13,
+      "2": 4,
+      "3": 11,
+      "4": 72,
+      "5": 554
     }
   },
   "specializations/global-leadership": {
@@ -7093,6 +7492,18 @@
     ],
     "provider": "Packt"
   },
+  "specializations/packt-learn-microsoft-power-bi": {
+    "key": "specializations/packt-learn-microsoft-power-bi",
+    "type": "specialization",
+    "title": "Learn Microsoft Power BI",
+    "url": "https://www.coursera.org/specializations/packt-learn-microsoft-power-bi",
+    "courses": [
+      "learn/packt-foundations-of-business-intelligence-with-power-bi",
+      "learn/packt-data-modeling-and-advanced-analytics-in-power-bi",
+      "learn/packt-power-bi-reporting-deployment-and-next-generation-tools"
+    ],
+    "provider": "Packt"
+  },
   "specializations/packt-leetcode-in-c-top-100-coding-interview-problems": {
     "key": "specializations/packt-leetcode-in-c-top-100-coding-interview-problems",
     "type": "specialization",
@@ -7305,6 +7716,28 @@
       "5": 37
     }
   },
+  "specializations/pearson-linux-security-basics-and-beyond": {
+    "key": "specializations/pearson-linux-security-basics-and-beyond",
+    "type": "specialization",
+    "title": "Linux Security Basics and Beyond",
+    "url": "https://www.coursera.org/specializations/pearson-linux-security-basics-and-beyond",
+    "courses": [
+      "learn/pearson-linux-security-basics-and-beyond-video-course-1-4rbbr",
+      "learn/pearson-linux-security-basics-and-beyond-video-course-2-jfmt2",
+      "learn/pearson-linux-security-basics-and-beyond-video-course-3-a62gw",
+      "learn/pearson-linux-security-basics-and-beyond-video-course-4-17pwq"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.5,
+    "ratings_total": 9,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 4
+    }
+  },
   "specializations/people-and-soft-skills-for-professional-success": {
     "key": "specializations/people-and-soft-skills-for-professional-success",
     "type": "specialization",
@@ -7422,6 +7855,28 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "specializations/project-management-in-healthcare": {
+    "key": "specializations/project-management-in-healthcare",
+    "type": "specialization",
+    "title": "Project Management in Healthcare",
+    "url": "https://www.coursera.org/specializations/project-management-in-healthcare",
+    "courses": [
+      "learn/project-management-leadership-life-sciences-healthcare",
+      "learn/soft-skills-for-clinicians-communication",
+      "learn/soft-skills-for-clinicians-leadership",
+      "learn/soft-skills-for-clinicians-conflict-resolution"
+    ],
+    "provider": "Creo Incubator",
+    "coursera": 4.0,
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
     }
   },
   "specializations/prompt-engineering-for-law": {
