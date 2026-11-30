@@ -52,6 +52,17 @@ class ClassifyTest(unittest.TestCase):
         self.assertIsNone(classify("   "))
         self.assertIsNone(classify("not a slug at all"))
 
+    def test_a_bare_project_slug_gets_the_project_family(self):
+        projects = frozenset({"chatgpt-for-beginners"})
+
+        self.assertEqual(
+            classify("chatgpt-for-beginners", projects), "projects/chatgpt-for-beginners"
+        )
+        self.assertEqual(
+            classify("learn/chatgpt-for-beginners", projects),
+            "projects/chatgpt-for-beginners",
+        )
+
 
 class SourcesFromTextTest(unittest.TestCase):
     def test_one_per_line_ignores_blanks_and_comments(self):
