@@ -51,18 +51,9 @@ import scores from '../data/scores.json' with { type: 'json' };
 /** @type {Record<string, Course>} */
 export const courses = /** @type {any} */ (scores);
 
-/**
- * The product family. `type` is optional on records written before Guided
- * Projects existed, so a missing value falls back to the key prefix.
- *
- * @param {string} key
- * @param {Course} [course]
- * @returns {'course' | 'project'}
- */
-export function typeOf(key, course = {}) {
-  if (course.type === 'project' || course.type === 'course') return course.type;
-  return key.startsWith('projects/') ? 'project' : 'course';
-}
+// Kept in its own module so a client island can classify a member without
+// importing this file (and with it, the whole scores payload).
+export { typeOf } from './family.js';
 
 /** @param {Course} course @returns {course is Scored} */
 export function isScored(course) {
