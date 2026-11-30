@@ -6,6 +6,7 @@
 // into `scores.json`.
 
 import { verdictOf } from './verdict.js';
+import { typeOf } from './family.js';
 
 const TYPE_LABELS = {
   specialization: 'Specialization',
@@ -35,11 +36,17 @@ export function buildGroupings(groupings, scores) {
     const members = (group.courses ?? []).map((courseKey) => ({
       key: courseKey,
       ...(scores[courseKey] ?? {}),
+      // The family is a property of the product, so a bundle that contains a
+      // Guided Project says so instead of calling it a course. `typeOf` falls back
+      // to the key prefix, which still works for a member we have never crawled.
+      type: typeOf(courseKey, scores[courseKey]),
       // A member we have never crawled has no record at all: no title, no
       // provider, no score. Program pages fold those into one counted line
       // instead of drawing rows that read as broken.
       read: Boolean(scores[courseKey]?.title),
     }));
+    const courseCount = members.filter((course) => course.type === 'course').length;
+    const projectCount = members.length - courseCount;
     const scored = members.filter((course) => typeof course.starisk === 'number');
     const reviews = scored.reduce((total, course) => total + (course.reviews ?? 0), 0);
     // Why a set is incomplete matters: a course we have never crawled is a crawl
@@ -96,6 +103,8 @@ export function buildGroupings(groupings, scores) {
       ),
       scored: scored.length,
       total: members.length,
+      courseCount,
+      projectCount,
       complete: members.length > 0 && scored.length === members.length,
       reviews,
       average,
@@ -141,6 +150,20 @@ export function buildMemberships(groupings, scores) {
 }
 
 /**
+ * What a program's members are called.
+ *
+ * Most bundles are all courses. A few are all Guided Projects, and some mix the
+ * two; calling a project a course in the copy is the one thing this page cannot
+ * afford, so the mixed case uses "members". `plural=false` gives the singular.
+ */
+export function memberNoun(program, plural = true) {
+  const projects = program.projectCount ?? 0;
+  const courses = program.courseCount ?? 0;
+  const noun = projects === 0 ? 'course' : courses === 0 ? 'project' : 'member';
+  return plural ? `${noun}s` : noun;
+}
+
+/**
  * The lookup island's program payload: only the fields a result card and a
  * suggestion row draw. Keyed by program key, like the course lookup.
  */
@@ -156,6 +179,9 @@ export function buildProgramLookup(groupings, scores) {
         provider: program.provider,
         total: program.total,
         scored: program.scored,
+        courseCount: program.courseCount,
+        projectCount: program.projectCount,
+        noun: memberNoun(program),
         average: program.average,
         reviews: program.reviews,
       },

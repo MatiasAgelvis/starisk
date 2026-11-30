@@ -18,6 +18,10 @@
     // What this table lists. Guided Projects reuse the same table, and copy that
     // calls them courses would be wrong on every filter.
     noun = 'course',
+    // A program can contain both families. Naming the project rows keeps a
+    // two-hour product from reading as a course; off elsewhere, where every row
+    // is the same thing.
+    showType = false,
   } = $props();
 
   let query = $state('');
@@ -425,6 +429,9 @@
                     <a class="link link-hover" href={`/${idOf(row)}`}>{row.title ?? idOf(row)}</a>
                   {:else}
                     {row.title ?? idOf(row)}
+                  {/if}
+                  {#if showType && row.type === 'project'}
+                    <span class="badge badge-info badge-sm ml-1.5 align-middle">Project</span>
                   {/if}
                 </div>
                 <div class="truncate text-xs text-base-content/50">
