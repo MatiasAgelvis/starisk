@@ -129,12 +129,21 @@ def allowed(path: str) -> bool:
 
 
 def diff_summary(before: dict, after: dict) -> dict:
-    """What changed between two `scores.json` snapshots, plus the corpus counts."""
+    """What changed between two `scores.json` snapshots, plus the corpus counts.
+
+    A re-key is neither an addition nor a disappearance: the same product changed
+    key. Counting it as either would inflate the run or trip the `removed` gate,
+    which is exactly the night-losing failure the family fix exists to prevent.
+    """
+    moved = crawl.renamed_keys(before, after)
+    renamed_from = {old for old, _ in moved}
+    renamed_to = {new for _, new in moved}
     return {
         **crawl.summarize(after),
         "scored_before": crawl.summarize(before)["scored"],
-        "added": sorted(set(after) - set(before)),
-        "removed": sorted(set(before) - set(after)),
+        "added": sorted(set(after) - set(before) - renamed_to),
+        "removed": sorted(set(before) - set(after) - renamed_from),
+        "rekeyed": moved,
         "updated": sorted(
             key for key in set(after) & set(before) if after[key] != before[key]
         ),
@@ -209,12 +218,16 @@ def _added(keys: list[str]) -> str:
 
 def commit_message(summary: dict) -> str:
     added, updated = len(summary["added"]), len(summary["updated"])
+    moved = len(summary.get("rekeyed") or [])
     if added and updated:
         return f"data(crawl): add {_added(summary['added'])}, rescore {updated}"
     if added:
         return f"data(crawl): add {_added(summary['added'])}"
     if updated:
         return f"data(crawl): rescore {_courses(updated)}"
+    if moved:
+        noun = "key" if moved == 1 else "keys"
+        return f"fix(data): rekey {moved} project {noun}"
     return "data(crawl): refresh course data"
 
 
@@ -261,6 +274,11 @@ def pr_body(
         f"{len(summary['updated'])} rescored",
         f"- {summary['errors']} record(s) with errors",
     ]
+    if summary.get("rekeyed"):
+        lines.append(
+            f"- {len(summary['rekeyed'])} key(s) moved to their canonical family "
+            "(a Guided Project filed as a course)"
+        )
     lines += coverage_lines(coverage)
     lines += [
         "",
