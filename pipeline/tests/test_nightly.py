@@ -225,6 +225,27 @@ class MessageTest(unittest.TestCase):
         self.assertIn("committed", body)
 
 
+class CoverageTest(unittest.TestCase):
+    def test_a_family_per_line_with_its_share(self):
+        lines = nightly.coverage_lines(
+            {
+                "families": [
+                    {"label": "Courses", "have": 2489, "total": 22767, "scored": 1757},
+                    {"label": "MasterTrack", "have": 0, "total": 30},
+                ]
+            }
+        )
+
+        self.assertEqual(lines[0], "")
+        self.assertEqual(lines[1], "Corpus coverage:")
+        self.assertEqual(lines[2], "- Courses 2,489 / 22,767 · 10.9% · 1,757 scored")
+        # No scored figure at all: the family has no reviews to read.
+        self.assertEqual(lines[3], "- MasterTrack 0 / 30 · 0.0%")
+
+    def test_nothing_to_report_is_not_a_block(self):
+        self.assertEqual(nightly.coverage_lines(None), [])
+
+
 class EnvFileTest(unittest.TestCase):
     def test_values_land_in_the_environment(self):
         with tempfile.TemporaryDirectory() as tmp:
