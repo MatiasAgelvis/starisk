@@ -105,6 +105,36 @@
     ],
     "provider": "American Medical Association"
   },
+  "professional-certificates/aws-ai-business-strategist": {
+    "key": "professional-certificates/aws-ai-business-strategist",
+    "type": "professional-certificate",
+    "title": "AWS AI Business Strategist",
+    "url": "https://www.coursera.org/professional-certificates/aws-ai-business-strategist",
+    "courses": [
+      "learn/aws-core-ai-concepts-and-terminology",
+      "learn/aws-generative-ai-concepts-and-techniques",
+      "learn/aws-ai-solution-and-enterprise-considerations",
+      "learn/aws-develop-ai-strategies-that-align-with-business",
+      "learn/aws-ai-measure-and-demonstrate-ai-business-value",
+      "learn/aws-position-ai-for-competitive-advantage",
+      "learn/aws-business-responsible-ai-principles-and-dimensions",
+      "learn/aws-ai-governance-and-regulatory-compliance",
+      "learn/aws-ai-risks-and-direct-mitigation-strategies",
+      "learn/aws-assess-business-ai-readiness-and-maturity",
+      "learn/aws-establish-data-and-infrastructure-foundations-for-ai",
+      "learn/aws-lead-enterprise-change-and-build-ai-ready-workforce",
+      "learn/aws-scale-ai-to-enterprise-wide-deployments"
+    ],
+    "provider": "Amazon Web Services",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 3
+    }
+  },
   "professional-certificates/aws-cloud-support-associate": {
     "key": "professional-certificates/aws-cloud-support-associate",
     "type": "professional-certificate",
@@ -268,6 +298,30 @@
       "5": 298
     }
   },
+  "professional-certificates/b2b-sales-negotiation-leveraging-ai": {
+    "key": "professional-certificates/b2b-sales-negotiation-leveraging-ai",
+    "type": "professional-certificate",
+    "title": "B2B Sales Negotiation: Leveraging AI",
+    "url": "https://www.coursera.org/professional-certificates/b2b-sales-negotiation-leveraging-ai",
+    "courses": [
+      "learn/communication-influence-and-sales-techniques",
+      "learn/operations-and-closing-skills",
+      "learn/negotiation-and-deal-closure",
+      "learn/relationship-and-communication--mastery",
+      "learn/ai-and-crm-insight",
+      "learn/strategic--deal-planning",
+      "learn/solution-design-and-presentation"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "professional-certificates/beginners-guide-to-c-sharp-fundamentals": {
     "key": "professional-certificates/beginners-guide-to-c-sharp-fundamentals",
     "type": "professional-certificate",
@@ -348,6 +402,31 @@
       "3": 0,
       "4": 16,
       "5": 88
+    }
+  },
+  "professional-certificates/certificado-de-carrera-de-google-marketing-digital-e-e-commerce": {
+    "key": "professional-certificates/certificado-de-carrera-de-google-marketing-digital-e-e-commerce",
+    "type": "professional-certificate",
+    "title": "Google Marketing Digital e E-Commerce",
+    "url": "https://www.coursera.org/professional-certificates/certificado-de-carrera-de-google-marketing-digital-e-e-commerce",
+    "courses": [
+      "learn/fundamentos-del-marketing-digital-y-comercio-electronico",
+      "learn/atraer-clientes-e-interactuar-con-ellos-as-mediante-el-marketing-digital",
+      "learn/de-me-gusta-a-leads-interactua-con-las-y-los-clientes-en-linea",
+      "learn/creatividad-en-la-bandeja-de-entrada-marketing-por-correo-electronico",
+      "learn/evaluar-para-el-exito-analitica-y-medicion-de-marketing",
+      "learn/consigue-la-venta-crea-lanza-y-administra-tiendas-de-comercio-electronico",
+      "learn/satisfaccion-garantizada-desarrolla-estrategias-fidelizacion-clientes-en-linea"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 6292,
+    "rating_counts": {
+      "1": 25,
+      "2": 14,
+      "3": 83,
+      "4": 591,
+      "5": 5579
     }
   },
   "professional-certificates/data-engineering": {
@@ -442,6 +521,29 @@
       "3": 2,
       "4": 5,
       "5": 86
+    }
+  },
+  "professional-certificates/ec-council-information-security-analyst": {
+    "key": "professional-certificates/ec-council-information-security-analyst",
+    "type": "professional-certificate",
+    "title": "Information Security Analyst",
+    "url": "https://www.coursera.org/professional-certificates/ec-council-information-security-analyst",
+    "courses": [
+      "learn/information-security-fundamentals",
+      "learn/ethical-hacking-essentials-hands-on-edition",
+      "learn/network-defense-essentials-hands-on-edition",
+      "learn/digital-forensic-esssentials-hands-on-edition",
+      "learn/into-the-trenches-security-operations-center"
+    ],
+    "provider": "EC-Council",
+    "coursera": 4.6,
+    "ratings_total": 75,
+    "rating_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 0,
+      "4": 6,
+      "5": 64
     }
   },
   "professional-certificates/epic-games-game-design-professional-certificate": {
@@ -660,6 +762,32 @@
       "3": 0,
       "4": 0,
       "5": 2
+    }
+  },
+  "professional-certificates/google-ai": {
+    "key": "professional-certificates/google-ai",
+    "type": "professional-certificate",
+    "title": "Google AI",
+    "url": "https://www.coursera.org/professional-certificates/google-ai",
+    "courses": [
+      "learn/google-ai-fundamentals",
+      "learn/google-ai-for-brainstorming-and-planning",
+      "learn/google-ai-for-research-and-insights",
+      "learn/google-ai-for-writing-and-communicating",
+      "learn/google-ai-for-content-creation",
+      "learn/google-ai-for-data-analysis",
+      "learn/google-ai-for-app-building",
+      "learn/google-ai-for-app-deployment"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 16635,
+    "rating_counts": {
+      "1": 363,
+      "2": 106,
+      "3": 298,
+      "4": 1706,
+      "5": 14162
     }
   },
   "professional-certificates/google-cloud-cybersecurity-certificate": {
@@ -2083,6 +2211,30 @@
       "5": 290
     }
   },
+  "professional-certificates/microsoft-python-developer": {
+    "key": "professional-certificates/microsoft-python-developer",
+    "type": "professional-certificate",
+    "title": "Microsoft Python Development",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-python-developer",
+    "courses": [
+      "learn/microsoft-python-programming-fundamentals",
+      "learn/microsoft-data-analysis-visualization-with-python",
+      "learn/microsoft-automation-scripting-with-python",
+      "learn/microsoft-web-development-with-python",
+      "learn/microsoft-advanced-python-development-techniques",
+      "learn/microsoft-devops-agile-practices-in-python-development"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.4,
+    "ratings_total": 925,
+    "rating_counts": {
+      "1": 65,
+      "2": 26,
+      "3": 40,
+      "4": 169,
+      "5": 625
+    }
+  },
   "professional-certificates/microsoft-recommender-systems-engineering-with-linkedin": {
     "key": "professional-certificates/microsoft-recommender-systems-engineering-with-linkedin",
     "type": "professional-certificate",
@@ -2119,6 +2271,20 @@
       "5": 4
     }
   },
+  "professional-certificates/multimodal-intelligence-vision-audio-and-language-in-action": {
+    "key": "professional-certificates/multimodal-intelligence-vision-audio-and-language-in-action",
+    "type": "professional-certificate",
+    "title": "Multimodal Intelligence - Vision, Audio & Language in Action",
+    "url": "https://www.coursera.org/professional-certificates/multimodal-intelligence-vision-audio-and-language-in-action",
+    "courses": [
+      "learn/solution-architecture-and-ethical-ai-design",
+      "learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops",
+      "learn/preparing-multimodal-data-vision-audio-and-nlp-pipelines",
+      "learn/production-ready-multimodal-ml-engineering",
+      "learn/career-development-for-multimodal-intelligence"
+    ],
+    "provider": "Coursera"
+  },
   "professional-certificates/product-marketing-manager-with-ai": {
     "key": "professional-certificates/product-marketing-manager-with-ai",
     "type": "professional-certificate",
@@ -2139,6 +2305,27 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "professional-certificates/pytorch-for-deep-learning": {
+    "key": "professional-certificates/pytorch-for-deep-learning",
+    "type": "professional-certificate",
+    "title": "PyTorch for Deep Learning",
+    "url": "https://www.coursera.org/professional-certificates/pytorch-for-deep-learning",
+    "courses": [
+      "learn/pytorch-fundamentals",
+      "learn/pytorch-techniques-and-ecosystem-tools",
+      "learn/pytorch-advanced-architectures-and-deployment"
+    ],
+    "provider": "DeepLearning.AI",
+    "coursera": 4.8,
+    "ratings_total": 168,
+    "rating_counts": {
+      "1": 4,
+      "2": 1,
+      "3": 1,
+      "4": 5,
+      "5": 157
     }
   },
   "professional-certificates/sap-business-analyst": {
@@ -4529,6 +4716,28 @@
     ],
     "provider": "Skillshare"
   },
+  "specializations/ai-for-healthcare-systems": {
+    "key": "specializations/ai-for-healthcare-systems",
+    "type": "specialization",
+    "title": "AI for Healthcare Systems",
+    "url": "https://www.coursera.org/specializations/ai-for-healthcare-systems",
+    "courses": [
+      "learn/foundation-and-potential-of-ai-in-healthcare",
+      "learn/the-data-to-decision-path-for-infusion-of-ai-in-healthcare",
+      "learn/ai-integration-in-healthcare",
+      "learn/ai-agents-in-healthcare-and-capstone"
+    ],
+    "provider": "University of Colorado System",
+    "coursera": 4.6,
+    "ratings_total": 48,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 7,
+      "5": 37
+    }
+  },
   "specializations/ai-for-hr": {
     "key": "specializations/ai-for-hr",
     "type": "specialization",
@@ -5263,6 +5472,30 @@
     ],
     "provider": "KodeKloud"
   },
+  "specializations/computational-thinking-block-programming-k12-education": {
+    "key": "specializations/computational-thinking-block-programming-k12-education",
+    "type": "specialization",
+    "title": "Computational Thinking & Block Programming in K-12 Education",
+    "url": "https://www.coursera.org/specializations/computational-thinking-block-programming-k12-education",
+    "courses": [
+      "learn/computational-thinking-k12-educators-sequences-loops",
+      "learn/block-programming-k12-educators-variables-nested-loops",
+      "learn/block-programming-k12-educators-conditional-loops-if-statement",
+      "learn/block-programming-k12-educators-nested-if-statement-compound-conditionals",
+      "learn/block-programming-k12-educators-abstraction-methods",
+      "learn/computational-thinking-k12-educators-capstone"
+    ],
+    "provider": "University of California San Diego",
+    "coursera": 4.7,
+    "ratings_total": 45,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 37
+    }
+  },
   "specializations/computational-thinking-javascript": {
     "key": "specializations/computational-thinking-javascript",
     "type": "specialization",
@@ -5646,6 +5879,54 @@
       "5": 8
     }
   },
+  "specializations/davinciresolve": {
+    "key": "specializations/davinciresolve",
+    "type": "specialization",
+    "title": "DaVinci Resolve",
+    "url": "https://www.coursera.org/specializations/davinciresolve",
+    "courses": [
+      "learn/davinci-resolve-19-masterclass-video-editing-basics",
+      "learn/davinci-resolve-19-masterclass-audio--visual-polish",
+      "learn/davinci-resolve-19-masterclass-advanced-effects--exporting"
+    ],
+    "provider": "Skillshare",
+    "coursera": 4.1,
+    "ratings_total": 52,
+    "rating_counts": {
+      "1": 5,
+      "2": 2,
+      "3": 6,
+      "4": 10,
+      "5": 29
+    }
+  },
+  "specializations/deal-negotiation-pricing-strategy-stakeholder-mapping": {
+    "key": "specializations/deal-negotiation-pricing-strategy-stakeholder-mapping",
+    "type": "specialization",
+    "title": "Deal Negotiation, Pricing Strategy & Stakeholder Mapping",
+    "url": "https://www.coursera.org/specializations/deal-negotiation-pricing-strategy-stakeholder-mapping",
+    "courses": [
+      "learn/craft-territory-playbook",
+      "learn/map-deal-stakeholders",
+      "learn/plan-negotiation-success",
+      "learn/negotiate-collaboratively",
+      "learn/plan--debrief-deals",
+      "learn/price-talk-tactics",
+      "learn/anchor-price-like-pro",
+      "learn/smart-decision-matrix",
+      "learn/matrix-your-discounts",
+      "learn/seal-deals-smartly"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 6
+    }
+  },
   "specializations/deep-learning": {
     "key": "specializations/deep-learning",
     "type": "specialization",
@@ -5849,6 +6130,21 @@
       "4": 88,
       "5": 409
     }
+  },
+  "specializations/enterprise-cloud-devops-infrastructure-management": {
+    "key": "specializations/enterprise-cloud-devops-infrastructure-management",
+    "type": "specialization",
+    "title": "Enterprise Cloud DevOps & Infrastructure Management",
+    "url": "https://www.coursera.org/specializations/enterprise-cloud-devops-infrastructure-management",
+    "courses": [
+      "learn/it-change-management-automation-itil-cicd",
+      "learn/secure-gitops-for-sovereign-cloud-infrastructure",
+      "learn/blue-green-database-deployment-strategies",
+      "learn/financial-api-gateway-architecture-translation",
+      "learn/mainframe-integration-ci-cd-pipelines",
+      "learn/cloud-finops-financial-cost-optimization"
+    ],
+    "provider": "The Skill Valley"
   },
   "specializations/entrepreneurial-finance": {
     "key": "specializations/entrepreneurial-finance",
@@ -6124,6 +6420,32 @@
       "3": 0,
       "4": 2,
       "5": 18
+    }
+  },
+  "specializations/generative-ai-marketing-execution": {
+    "key": "specializations/generative-ai-marketing-execution",
+    "type": "specialization",
+    "title": "Generative AI for Marketing Execution",
+    "url": "https://www.coursera.org/specializations/generative-ai-marketing-execution",
+    "courses": [
+      "learn/generate-personalized-content-with-ai-prompts",
+      "learn/generate-visuals-for-ab-testing-success",
+      "learn/ai-prompts-for-seo-growth",
+      "learn/analyze-ai-seo--conquer-competitors",
+      "learn/launch--optimize-multi-channel-ad-campaigns",
+      "learn/automate-ai-lead-nurturing--clv-analysis",
+      "learn/leverage-ai-in-marketing",
+      "learn/utilize-chatgpt-for-emails"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.4,
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 4
     }
   },
   "specializations/genomic-data-science": {
@@ -6481,6 +6803,27 @@
       "3": 4,
       "4": 18,
       "5": 176
+    }
+  },
+  "specializations/intermediate-java-development-spring-databases-deployment": {
+    "key": "specializations/intermediate-java-development-spring-databases-deployment",
+    "type": "specialization",
+    "title": "Intermediate Java Development: Spring, Databases, Deployment",
+    "url": "https://www.coursera.org/specializations/intermediate-java-development-spring-databases-deployment",
+    "courses": [
+      "learn/spring-framework-for-java-development",
+      "learn/java-development-with-databases",
+      "learn/java-design-patterns-testing-and-deployment"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.5,
+    "ratings_total": 68,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 13,
+      "5": 50
     }
   },
   "specializations/international-trade-finance-risk-management": {
@@ -7076,6 +7419,30 @@
       "3": 140,
       "4": 673,
       "5": 3206
+    }
+  },
+  "specializations/michiganux": {
+    "key": "specializations/michiganux",
+    "type": "specialization",
+    "title": "User Experience Research and Design",
+    "url": "https://www.coursera.org/specializations/michiganux",
+    "courses": [
+      "learn/introtoux-principles-and-processes",
+      "learn/understanding-user-needs",
+      "learn/evaluating-designs-with-users",
+      "learn/ux-design-concept-wireframe",
+      "learn/ux-research-at-scale",
+      "learn/user-experience-capstone"
+    ],
+    "provider": "University of Michigan",
+    "coursera": 4.7,
+    "ratings_total": 3118,
+    "rating_counts": {
+      "1": 39,
+      "2": 36,
+      "3": 82,
+      "4": 400,
+      "5": 2561
     }
   },
   "specializations/microsoft-generative-and-agentic-ai-basics": {
@@ -8213,6 +8580,29 @@
     ],
     "provider": "Sage Publications"
   },
+  "specializations/sales-management-bridging-gap-strategy-sales": {
+    "key": "specializations/sales-management-bridging-gap-strategy-sales",
+    "type": "specialization",
+    "title": "Strategic Sales Management",
+    "url": "https://www.coursera.org/specializations/sales-management-bridging-gap-strategy-sales",
+    "courses": [
+      "learn/effective-sales-overview",
+      "learn/sales-strategy",
+      "learn/models-frameworks-support-sales-planning",
+      "learn/sales-marketing-alignment",
+      "learn/ssm-final-project"
+    ],
+    "provider": "Fundação Instituto de Administração",
+    "coursera": 4.5,
+    "ratings_total": 708,
+    "rating_counts": {
+      "1": 21,
+      "2": 14,
+      "3": 31,
+      "4": 130,
+      "5": 512
+    }
+  },
   "specializations/salesforce-certified-platform-app-builder-course": {
     "key": "specializations/salesforce-certified-platform-app-builder-course",
     "type": "specialization",
@@ -8802,6 +9192,28 @@
       "3": 0,
       "4": 0,
       "5": 0
+    }
+  },
+  "specializations/united-states-federal-taxation": {
+    "key": "specializations/united-states-federal-taxation",
+    "type": "specialization",
+    "title": "U.S. Federal Taxation",
+    "url": "https://www.coursera.org/specializations/united-states-federal-taxation",
+    "courses": [
+      "learn/federal-taxation-individuals",
+      "learn/federal-taxation-business",
+      "learn/taxation-business-entities-part-1",
+      "learn/taxation-business-entities-part-2"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.8,
+    "ratings_total": 1272,
+    "rating_counts": {
+      "1": 19,
+      "2": 5,
+      "3": 13,
+      "4": 120,
+      "5": 1115
     }
   },
   "specializations/unity-shader-programming-visual-effects": {
