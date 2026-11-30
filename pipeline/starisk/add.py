@@ -23,10 +23,10 @@ import sys
 import time
 from pathlib import Path
 
-from .crawl import SOURCES_PATH, normalize_source, reviews_url, write_atomic
+from .crawl import SOURCES_PATH, canonical_source, reviews_url, write_atomic
 from .fetch import fetch_page
 from .groupings import spread
-from .sitemap import project_slugs
+from .sitemap import PROJECT_SLUGS_MAX_AGE_DAYS, project_slug_set, project_slugs
 
 _SLUG = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 
@@ -44,9 +44,13 @@ def sources_from_text(text: str) -> list[str]:
     ]
 
 
-def classify(raw: str) -> str | None:
-    """A normalised key, or None when the input cannot be a Coursera course."""
-    key = normalize_source(raw)
+def classify(raw: str, projects: frozenset[str] = frozenset()) -> str | None:
+    """A normalised key, or None when the input cannot be a Coursera course.
+
+    `projects` is the family index: a bare slug that belongs to a Guided Project
+    becomes `projects/<slug>`, not `learn/<slug>`.
+    """
+    key = canonical_source(raw, projects)
     if "/" not in key:
         return None
     kind, slug = key.split("/", 1)
@@ -55,12 +59,16 @@ def classify(raw: str) -> str | None:
     return key
 
 
-def merge(raw_sources: list[str], existing: list[str]) -> tuple[list[str], list[str], list[str], list[str]]:
+def merge(
+    raw_sources: list[str],
+    existing: list[str],
+    projects: frozenset[str] = frozenset(),
+) -> tuple[list[str], list[str], list[str], list[str]]:
     """`(added, duplicates, invalid, merged)` — pure, so it is testable."""
     keys = list(existing)
     added, duplicates, invalid = [], [], []
     for raw in raw_sources:
-        key = classify(raw)
+        key = classify(raw, projects)
         if key is None:
             invalid.append(raw)
         elif key in keys:
@@ -133,7 +141,9 @@ def main(argv: list[str]) -> int:
     existing = json.loads(SOURCES_PATH.read_text(encoding="utf-8")) if SOURCES_PATH.exists() else []
 
     if options.projects:
-        raw = next_projects(project_slugs(), existing, options.projects)
+        raw = next_projects(
+            project_slugs(max_age_days=PROJECT_SLUGS_MAX_AGE_DAYS), existing, options.projects
+        )
         if not raw:
             print("nothing to add: every project in the sitemap is already listed.")
             return 0
@@ -154,7 +164,7 @@ def main(argv: list[str]) -> int:
             )
             return 1
 
-    added, duplicates, invalid, merged = merge(raw, existing)
+    added, duplicates, invalid, merged = merge(raw, existing, project_slug_set())
 
     missing = []
     if options.check:
