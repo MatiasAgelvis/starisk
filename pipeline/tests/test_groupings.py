@@ -42,6 +42,22 @@ RATED_PAGE = (
 )
 
 
+class ProjectMemberTest(unittest.TestCase):
+    def test_a_project_member_is_not_keyed_as_a_course(self):
+        grouping = extract_grouping(
+            PAGE, "specializations/algorithms", frozenset({"algorithms-part1"})
+        )
+
+        self.assertEqual(
+            grouping["courses"], ["projects/algorithms-part1", "learn/algorithms-part2"]
+        )
+
+    def test_without_the_index_every_member_stays_a_course(self):
+        grouping = extract_grouping(PAGE, "specializations/algorithms")
+
+        self.assertEqual(grouping["courses"], ["learn/algorithms-part1", "learn/algorithms-part2"])
+
+
 class GroupingKeyTest(unittest.TestCase):
     def test_specialization_and_professional_certificate_pages(self):
         self.assertEqual(

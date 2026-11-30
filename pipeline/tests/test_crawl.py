@@ -10,13 +10,17 @@ from starisk.crawl import (
     _top_review,
     apply_budget,
     build_stats,
+    canonical_source,
     crawl,
     excerpt,
     is_fresh,
+    key_from_url,
     normalize_source,
     order_by_staleness,
     parse_args,
     progress_line,
+    renamed_keys,
+    replace_source,
     resolve_instructors,
     reviews_url,
     score_page,
@@ -982,6 +986,208 @@ class SummarizeTest(unittest.TestCase):
 
         self.assertTrue(stats["rate_limited"])
         self.assertEqual(stats["scored"], 1)
+
+
+class FamilyTest(unittest.TestCase):
+    """A product's family comes from the sitemap, not from the path it arrived on."""
+
+    PROJECTS = frozenset({"chatgpt-for-beginners", "create-a-timeline"})
+
+    def test_a_project_linked_as_a_course_is_keyed_as_a_project(self):
+        expected = "projects/chatgpt-for-beginners"
+        self.assertEqual(canonical_source("learn/chatgpt-for-beginners", self.PROJECTS), expected)
+        self.assertEqual(canonical_source("chatgpt-for-beginners", self.PROJECTS), expected)
+        self.assertEqual(
+            canonical_source(
+                "https://www.coursera.org/learn/chatgpt-for-beginners/reviews",
+                self.PROJECTS,
+            ),
+            expected,
+        )
+
+    def test_a_course_is_left_alone(self):
+        self.assertEqual(
+            canonical_source("learn/algorithms", self.PROJECTS), "learn/algorithms"
+        )
+        self.assertEqual(
+            canonical_source("specializations/algorithms", self.PROJECTS),
+            "specializations/algorithms",
+        )
+
+    def test_an_explicit_project_key_is_trusted(self):
+        self.assertEqual(canonical_source("projects/not-in-the-list", self.PROJECTS), "projects/not-in-the-list")
+
+    def test_variants_of_one_product_collapse_to_one_key(self):
+        sources = [
+            "learn/chatgpt-for-beginners",
+            "projects/chatgpt-for-beginners",
+            "https://www.coursera.org/projects/chatgpt-for-beginners",
+        ]
+
+        self.assertEqual(
+            unique_sources(sources, self.PROJECTS), ["projects/chatgpt-for-beginners"]
+        )
+
+    def test_a_canonical_url_names_the_family(self):
+        self.assertEqual(key_from_url("https://www.coursera.org/projects/x"), "projects/x")
+        self.assertEqual(key_from_url("https://www.coursera.org/learn/x"), "learn/x")
+        self.assertIsNone(key_from_url(None))
+        self.assertIsNone(key_from_url("https://example.com/projects/x"))
+        self.assertIsNone(key_from_url("https://www.coursera.org/specializations/x"))
+
+    def test_replacing_a_source_keeps_its_position(self):
+        sources = ["learn/a", "learn/chatgpt", "learn/b"]
+
+        replace_source(sources, "learn/chatgpt", "projects/chatgpt")
+
+        self.assertEqual(sources, ["learn/a", "projects/chatgpt", "learn/b"])
+
+    def test_replacing_into_an_existing_key_drops_the_duplicate(self):
+        sources = ["learn/a", "learn/chatgpt", "projects/chatgpt"]
+
+        replace_source(sources, "learn/chatgpt", "projects/chatgpt")
+
+        self.assertEqual(sources, ["learn/a", "projects/chatgpt"])
+
+
+class RekeyTest(unittest.TestCase):
+    """The landing page's canonical path corrects a key the sitemap could not."""
+
+    def setUp(self):
+        self.reviews = GOOD_FIXTURE.read_text(encoding="utf-8")
+
+    def landing(self, url):
+        return (
+            '<script type="application/ld+json">'
+            '{"@type":"Course","name":"Sample Course",'
+            f'"url":"{url}","provider":{{"name":"Test University"}}'
+            "}</script>"
+        )
+
+    def crawl_with_landing(self, url, sources, **kwargs):
+        def fetch(address):
+            if address.endswith("/reviews"):
+                return self.reviews
+            return self.landing(url)
+
+        return run_crawl(
+            sources,
+            fetch=fetch,
+            delay=0,
+            now=STAMP,
+            sleep=lambda _: None,
+            projects=frozenset(),
+            **kwargs,
+        )
+
+    def test_a_project_under_a_learn_key_moves_to_its_canonical_key(self):
+        sources = ["learn/chatgpt-for-beginners"]
+        problems = []
+
+        scores = self.crawl_with_landing(
+            "https://www.coursera.org/projects/chatgpt-for-beginners",
+            sources,
+            problems=problems,
+        )
+
+        self.assertNotIn("learn/chatgpt-for-beginners", scores)
+        self.assertIn("projects/chatgpt-for-beginners", scores)
+        self.assertEqual(scores["projects/chatgpt-for-beginners"]["type"], "project")
+        self.assertEqual(
+            scores["projects/chatgpt-for-beginners"]["slug"],
+            "projects/chatgpt-for-beginners",
+        )
+        self.assertEqual(sources, ["projects/chatgpt-for-beginners"])
+        self.assertTrue(any("rekey" in line for line in problems))
+
+    def test_a_duplicate_target_is_merged_into_one_record(self):
+        existing = {
+            "projects/chatgpt-for-beginners": {
+                "starisk": 4.9,
+                "reviews": 3,
+                "scrapedAt": "2020-01-01T00:00:00+00:00",
+            }
+        }
+
+        scores = self.crawl_with_landing(
+            "https://www.coursera.org/projects/chatgpt-for-beginners",
+            ["learn/chatgpt-for-beginners"],
+            existing=existing,
+        )
+
+        self.assertNotIn("learn/chatgpt-for-beginners", scores)
+        self.assertEqual(list(scores), ["projects/chatgpt-for-beginners"])
+
+    def test_a_different_slug_in_the_same_family_is_not_a_rekey(self):
+        # Localized aliases are a different problem: only the family is compared,
+        # so a course is never renamed out from under its own URL.
+        scores = self.crawl_with_landing(
+            "https://www.coursera.org/learn/some-other-slug", ["learn/alias"]
+        )
+
+        self.assertIn("learn/alias", scores)
+        self.assertNotIn("learn/some-other-slug", scores)
+
+    def test_a_different_product_is_never_renamed_onto(self):
+        # A stray JSON-LD node must not turn one record into another product.
+        scores = self.crawl_with_landing(
+            "https://www.coursera.org/projects/unrelated-project", ["learn/alias"]
+        )
+
+        self.assertIn("learn/alias", scores)
+        self.assertNotIn("projects/unrelated-project", scores)
+
+    def test_a_landing_page_without_a_url_changes_nothing(self):
+        scores = run_crawl(
+            ["learn/alias"],
+            fetch=lambda address: self.reviews
+            if address.endswith("/reviews")
+            else "<html><body>no json-ld</body></html>",
+            delay=0,
+            now=STAMP,
+            sleep=lambda _: None,
+            projects=frozenset(),
+        )
+
+        self.assertIn("learn/alias", scores)
+
+
+class RekeyStatsTest(unittest.TestCase):
+    def test_a_rename_is_not_an_addition(self):
+        stats = build_stats(
+            {"learn/chatgpt": {"starisk": 4.0}},
+            {"projects/chatgpt": {"starisk": 4.0}},
+            [],
+            {},
+            STAMP,
+        )
+
+        self.assertEqual(stats["rekeyed"], 1)
+        self.assertEqual(stats["added"], 0)
+
+    def test_an_ordinary_addition_still_counts(self):
+        stats = build_stats({}, {"learn/x": {"starisk": 4.0}}, [], {}, STAMP)
+
+        self.assertEqual(stats["rekeyed"], 0)
+        self.assertEqual(stats["added"], 1)
+
+    def test_a_merge_of_two_existing_keys_is_not_a_negative_addition(self):
+        stats = build_stats(
+            {"learn/chatgpt": {"starisk": 4.0}, "projects/chatgpt": {"starisk": 4.0}},
+            {"projects/chatgpt": {"starisk": 4.0}},
+            [],
+            {},
+            STAMP,
+        )
+
+        self.assertEqual(stats["rekeyed"], 1)
+        self.assertEqual(stats["added"], 0)
+
+    def test_renamed_keys_ignores_unrelated_changes(self):
+        self.assertEqual(
+            renamed_keys({"learn/a": {}, "learn/b": {}}, {"learn/a": {}, "learn/c": {}}),
+            [],
+        )
 
 
 if __name__ == "__main__":

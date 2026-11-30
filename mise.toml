@@ -80,6 +80,15 @@ description = "Add a course by URL or slug to data/sources.json"
 dir = "pipeline"
 run = "python -m starisk.add"
 
+[tasks."pipeline:rekey"]
+description = "Move Guided Projects filed under learn/ to projects/ (report; --write to apply)"
+dir = "pipeline"
+# The shebang keeps `-- --check` and `-- --write` flowing to the command.
+run = """
+#!/bin/sh
+python -m starisk.rekey "$@"
+"""
+
 [tasks."pipeline:demand"]
 description = "Turn the Turso request inbox into crawl work and data/requests.json (dry run; --write to apply)"
 dir = "pipeline"

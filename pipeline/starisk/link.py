@@ -25,7 +25,7 @@ import time
 from pathlib import Path
 
 from .adapter import LANGUAGE_SUFFIX as _LANGUAGE_SUFFIX
-from .crawl import SCORES_PATH, SOURCES_PATH, normalize_source, write_atomic
+from .crawl import SCORES_PATH, SOURCES_PATH, canonical_source, normalize_source, write_atomic
 from .fetch import fetch_page
 from .paths import CACHE_DIR
 from .sitemap import load_slugs as load_cached_slugs
@@ -231,7 +231,9 @@ def write_back(entries: list[dict], results: list[dict], include_review: bool = 
     write_atomic(CALIBRATION_PATH, entries)
 
     existing = json.loads(SOURCES_PATH.read_text(encoding="utf-8")) if SOURCES_PATH.exists() else []
-    merged = list(dict.fromkeys([*existing, *(f"learn/{slug}" for slug in confirmed.values())]))
+    merged = list(
+        dict.fromkeys([*existing, *(canonical_source(f"learn/{slug}") for slug in confirmed.values())])
+    )
     write_atomic(SOURCES_PATH, merged)
     return len(confirmed)
 
