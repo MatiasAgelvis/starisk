@@ -49,6 +49,16 @@ class DiffSummaryTest(unittest.TestCase):
 
         self.assertEqual(summary["updated"], [])
 
+    def test_a_rekey_is_neither_added_nor_removed(self):
+        before = {"learn/chatgpt": record(), "learn/a": record()}
+        after = {"projects/chatgpt": record(), "learn/a": record()}
+
+        summary = nightly.diff_summary(before, after)
+
+        self.assertEqual(summary["added"], [])
+        self.assertEqual(summary["removed"], [])
+        self.assertEqual(summary["rekeyed"], [("learn/chatgpt", "projects/chatgpt")])
+
 
 class DecideTest(unittest.TestCase):
     def setUp(self):
@@ -94,6 +104,20 @@ class DecideTest(unittest.TestCase):
 
         self.assertEqual(decision.code, nightly.GATE)
         self.assertIn("disappeared", decision.reason)
+
+    def test_a_rekey_does_not_lose_the_night(self):
+        # The repair moves a key; that is not a record disappearing. Treating it as
+        # one would refuse the very run that fixes the corpus.
+        before = {"learn/chatgpt": record(), "learn/a": record()}
+        after = {"projects/chatgpt": record(), "learn/a": record()}
+
+        decision = nightly.decide(
+            DATA,
+            nightly.diff_summary(before, after),
+            nightly.crawl.summarize(before),
+        )
+
+        self.assertEqual(decision.code, nightly.OK)
 
     def test_a_score_drop_is_refused(self):
         before = {f"learn/{index}": record() for index in range(10)}
@@ -206,6 +230,22 @@ class MessageTest(unittest.TestCase):
             nightly.commit_message(self.summary()), "data(crawl): refresh course data"
         )
 
+    def test_a_rekey_only_run_says_so(self):
+        summary = self.summary()
+        summary["rekeyed"] = [("learn/x", "projects/x")]
+
+        self.assertEqual(
+            nightly.commit_message(summary), "fix(data): rekey 1 project key"
+        )
+
+    def test_a_rekey_is_named_in_the_pr_body(self):
+        summary = self.summary()
+        summary["rekeyed"] = [("learn/x", "projects/x"), ("learn/y", "projects/y")]
+
+        body = nightly.pr_body(summary, nightly.Decision(nightly.OK, "committed"), "2026-11-30")
+
+        self.assertIn("2 key(s) moved to their canonical family", body)
+
     def test_the_body_reports_the_delta(self):
         body = nightly.commit_body(self.summary(added=10, updated=2), nightly.Decision(nightly.OK, "committed"))
 
@@ -223,6 +263,27 @@ class MessageTest(unittest.TestCase):
 
         self.assertIn("2026-11-13", body)
         self.assertIn("committed", body)
+
+
+class CoverageTest(unittest.TestCase):
+    def test_a_family_per_line_with_its_share(self):
+        lines = nightly.coverage_lines(
+            {
+                "families": [
+                    {"label": "Courses", "have": 2489, "total": 22767, "scored": 1757},
+                    {"label": "MasterTrack", "have": 0, "total": 30},
+                ]
+            }
+        )
+
+        self.assertEqual(lines[0], "")
+        self.assertEqual(lines[1], "Corpus coverage:")
+        self.assertEqual(lines[2], "- Courses 2,489 / 22,767 · 10.9% · 1,757 scored")
+        # No scored figure at all: the family has no reviews to read.
+        self.assertEqual(lines[3], "- MasterTrack 0 / 30 · 0.0%")
+
+    def test_nothing_to_report_is_not_a_block(self):
+        self.assertEqual(nightly.coverage_lines(None), [])
 
 
 class EnvFileTest(unittest.TestCase):

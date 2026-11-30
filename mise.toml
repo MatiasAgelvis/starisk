@@ -31,7 +31,7 @@ dir = "pipeline"
 run = "python -m starisk.cache"
 
 [tasks."pipeline:completeness"]
-description = "Coverage per Coursera product family; --write to store it for /coverage"
+description = "Coverage per product family; the nightly puts this table in its pull request"
 dir = "pipeline"
 run = "python -m starisk.completeness"
 
@@ -79,6 +79,17 @@ mise run web:sync
 description = "Add a course by URL or slug to data/sources.json"
 dir = "pipeline"
 run = "python -m starisk.add"
+
+[tasks."pipeline:rekey"]
+description = "Move Guided Projects filed under learn/ to projects/ (report; --write to apply)"
+dir = "pipeline"
+# The shebang keeps `-- --check` and `-- --write` flowing to the command.
+run = """
+#!/bin/sh
+# The check is 40+ paced requests: stream them instead of buffering until exit.
+export PYTHONUNBUFFERED=1
+python -m starisk.rekey "$@"
+"""
 
 [tasks."pipeline:demand"]
 description = "Turn the Turso request inbox into crawl work and data/requests.json (dry run; --write to apply)"

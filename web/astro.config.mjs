@@ -11,13 +11,10 @@ export default defineConfig({
   site: process.env.SITE_URL ?? DEFAULT_SITE,
   integrations: [
     svelte(),
-    // ~1,700 pages and, until now, nothing pointing a crawler at them. Utility
-    // pages (/request, /coverage) are noindex and stay out of the map.
+    // ~1,700 pages and, until now, nothing pointing a crawler at them. The request
+    // landing is noindex and stays out of the map.
     sitemap({
-      filter: (page) => {
-        const path = new URL(page).pathname;
-        return !path.startsWith('/request') && !path.startsWith('/coverage');
-      },
+      filter: (page) => !new URL(page).pathname.startsWith('/request'),
     }),
   ],
   vite: {

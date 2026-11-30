@@ -38,7 +38,7 @@
 
   // The same three columns as the leaderboard: Coursera's number, ours, and the
   // badge that names the distance between them. Ours is the review-weighted
-  // average of the courses inside; Coursera's is the pooled rating it shows for
+  // average of the members inside; Coursera's is the pooled rating it shows for
   // the bundle. Both are bundle-level, from different populations.
   const COLUMNS = [
     { key: 'title', label: 'Program', align: 'text-left', width: 'w-auto' },
@@ -56,8 +56,8 @@
     { value: 'coursera:asc', label: 'Coursera: low → high' },
     { value: 'gap:desc', label: 'Gap: biggest first' },
     { value: 'gap:asc', label: 'Gap: smallest first' },
-    { value: 'total:desc', label: 'Most courses' },
-    { value: 'total:asc', label: 'Fewest courses' },
+    { value: 'total:desc', label: 'Most members' },
+    { value: 'total:asc', label: 'Fewest members' },
     { value: 'title:asc', label: 'Title: A → Z' },
     { value: 'title:desc', label: 'Title: Z → A' },
   ];
@@ -335,7 +335,7 @@
                 class="btn btn-ghost btn-xs btn-square shrink-0"
                 aria-expanded={isOpen}
                 aria-controls={isOpen ? id : null}
-                aria-label={`${isOpen ? 'Hide' : 'Show'} the courses in ${row.title}`}
+                aria-label={`${isOpen ? 'Hide' : 'Show'} what's inside ${row.title}`}
                 onclick={(event) => {
                   event.stopPropagation();
                   toggleRow(row.key);
@@ -379,7 +379,7 @@
                 <div class="flex items-center gap-2 text-xs text-base-content/50">
                   <span class="min-w-0 truncate">
                     {row.provider ?? 'Unknown provider'}{' · '}{row.total}{' '}
-                    {row.total === 1 ? 'course' : 'courses'}
+                    {row.total === 1 ? row.nounOne : row.noun}
                   </span>
                   {#if !row.complete}
                     <!-- The same badge at any level of coverage: a program with none
@@ -421,7 +421,7 @@
               <div class="py-2 sm:pl-16">
                 <div class="mb-2 space-y-1 px-3 text-xs text-base-content/60 sm:px-4">
                   <p>
-                    {row.scored} of {row.total} courses scored{#if row.unread}{` · ${row.unread} not read yet`}{/if}{#if row.noReviews}{` · ${row.noReviews} with no written reviews`}{/if}{` · ${row.reviews} reviews read`}{#if row.coursera != null && row.ratings != null}{` · Coursera ${row.coursera.toFixed(1)} from ${row.ratings.toLocaleString()} ratings`}{/if}
+                    {row.scored} of {row.total} {row.noun} scored{#if row.unread}{` · ${row.unread} not read yet`}{/if}{#if row.noReviews}{` · ${row.noReviews} with no written reviews`}{/if}{` · ${row.reviews} reviews read`}{#if row.coursera != null && row.ratings != null}{` · Coursera ${row.coursera.toFixed(1)} from ${row.ratings.toLocaleString()} ratings`}{/if}
                   </p>
                   {#if row.instructors.length > 0}
                     <p>
@@ -437,11 +437,12 @@
                     rows={row.courses.filter((course) => course.read)}
                     showFilters={false}
                     compact={true}
+                    showType={row.projectCount > 0}
                     defaultSortKey="starisk"
                   />
                 {:else}
                   <p class="px-3 pb-2 text-xs text-base-content/60 sm:px-4">
-                    None of these courses is read yet.
+                    None of these is read yet.
                   </p>
                 {/if}
               </div>

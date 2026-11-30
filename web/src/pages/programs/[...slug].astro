@@ -6,7 +6,7 @@ import ScoreGap from '../../components/ScoreGap.astro';
 import RatingBar from '../../components/RatingBar.astro';
 import Stars from '../../components/Stars.astro';
 import { verdictOf, VERDICT } from '../../lib/verdict.js';
-import { buildGroupings, typeLabel } from '../../lib/groupings.js';
+import { buildGroupings, memberNoun, typeLabel } from '../../lib/groupings.js';
 import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
 
@@ -20,6 +20,16 @@ export function getStaticPaths() {
 const { program } = Astro.props;
 const average = program.average;
 const type = typeLabel(program.type);
+// Most bundles are courses; a few are all Guided Projects, and some mix. The copy
+// follows the members instead of calling a two-hour project a course.
+const units = memberNoun(program);
+const unit = memberNoun(program, false);
+const heading =
+  program.projectCount === 0
+    ? `The ${program.total === 1 ? 'course' : 'courses'}`
+    : program.courseCount === 0
+      ? `The ${program.total === 1 ? 'project' : 'projects'}`
+      : 'Courses and projects';
 // A never-crawled member has no title or provider to draw, so the table lists the
 // members we have a record for and the rest become one counted line underneath.
 const listed = program.courses.filter((course) => course.read);
@@ -41,8 +51,8 @@ const verdicts = program.verdicts ?? { 'holds-up': 0, padded: 0, inflated: 0 };
 const inside = verdicts['holds-up'] + verdicts.padded + verdicts.inflated;
 const description =
   average == null
-    ? `${program.title}: ${program.total} courses, none with written reviews yet.`
-    : `${program.title}: ${program.scored} courses averaged at ${average.toFixed(1)} out of 5.`;
+    ? `${program.title}: ${program.total} ${units}, none with written reviews yet.`
+    : `${program.title}: ${program.scored} ${units} averaged at ${average.toFixed(1)} out of 5.`;
 ---
 
 <Base title={`${program.title} — Starisk`} description={description}>
@@ -86,7 +96,7 @@ const description =
         <div class="alert alert-warning mt-6 text-sm">
           <span>
             <strong>Partial set.</strong> {program.total - program.scored} of {program.total}{' '}
-            courses have no Starisk score, so this program is hidden from the default directory.
+            {units} have no Starisk score, so this program is hidden from the default directory.
           </span>
         </div>
       )
@@ -98,13 +108,13 @@ const description =
           <ScoreGap
             coursera={program.coursera}
             starisk={average}
-            verdict={`${verdict} · average of ${program.scored} courses`}
+            verdict={`${verdict} · average of ${program.scored} ${units}`}
           />
         </div>
       ) : (
         <div class="mt-6 rounded-box border border-base-300 bg-base-200/50 p-5">
           <div class="text-xs font-semibold uppercase tracking-wide text-base-content/50">
-            Course average
+            {unit[0].toUpperCase() + unit.slice(1)} average
           </div>
           <div class="mt-1 flex items-baseline gap-2">
             <span class="font-display text-3xl font-bold">
@@ -113,7 +123,7 @@ const description =
             {average == null ? null : <Stars value={average} size={16} />}
           </div>
           <div class="text-xs text-base-content/50">
-            across {program.scored} scored courses
+            across {program.scored} scored {units}
             {program.complete ? '' : ' · incomplete set, not compared'}
           </div>
         </div>
@@ -145,7 +155,7 @@ const description =
 
     <section class="mt-8">
       <h2 class="font-display text-xl font-bold">
-        The {program.total === 1 ? 'course' : 'courses'}
+        {heading}
       </h2>
       {
         listed.length > 0 && (
@@ -155,6 +165,7 @@ const description =
               rows={listed}
               showFilters={false}
               compact={true}
+              showType={program.projectCount > 0}
               defaultSortKey="starisk"
             />
           </div>
@@ -164,8 +175,8 @@ const description =
         folded > 0 && (
           <p class="mt-3 text-xs text-base-content/50">
             {folded === 1
-              ? 'One more course is not read yet; it joins this list as the crawl reaches it.'
-              : `${folded} more courses are not read yet; they join this list as the crawl reaches them.`}
+              ? `One more ${unit} is not read yet; it joins this list as the crawl reaches it.`
+              : `${folded} more ${units} are not read yet; they join this list as the crawl reaches them.`}
           </p>
         )
       }
@@ -173,16 +184,16 @@ const description =
 
     <section class="mt-10 space-y-3 text-sm text-base-content/60">
       <p>
-        {program.scored} of {program.total} courses are scored. The average weights each course by the
-        reviews we actually read, so a course with four readable reviews does not pull as hard as one
-        with twenty: {program.reviews} reviews across the course pages.
+        {program.scored} of {program.total} {units} are scored. The average weights each {unit} by the
+        reviews we actually read, so one with four readable reviews does not pull as hard as one with
+        twenty: {program.reviews} reviews across those {units}.
       </p>
       {
         program.coursera != null && (
           <p>
             Coursera rates the program itself at <strong>{program.coursera.toFixed(1)}</strong>
             {ratings == null ? '' : ` from ${ratings.toLocaleString()} ratings`}. That number is
-            pooled across the bundle's courses; ours is the written reviews of those same courses.
+            pooled across the bundle's {units}; ours is the written reviews of those same {units}.
             Same bundle, different population — there are no program-level written reviews to read.
           </p>
         )
@@ -190,14 +201,14 @@ const description =
       {
         !program.complete && (
           <p>
-            This set is incomplete, so the two numbers are not compared: {missing} of its courses
+            This set is incomplete, so the two numbers are not compared: {missing} of its {units}
             have no Starisk score yet{reasons.length ? ` — ${reasons.join(', ')}` : ''}.
           </p>
         )
       }
       <p>
-        A program is a grouping of courses — the same measurement as everywhere else on the site, cut
-        by the bundle that contains the course.
+        A program is a grouping of courses, sometimes with Guided Projects — the same measurement as
+        everywhere else on the site, cut by the bundle that contains it.
         <a class="link link-hover" href="/method">The method.</a>
       </p>
     </section>

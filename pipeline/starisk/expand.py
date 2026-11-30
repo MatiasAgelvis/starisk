@@ -35,9 +35,17 @@ from pathlib import Path
 
 from .adapter import extract_instructor_courses
 from .cache import CACHE_DIR, load_page, store_page
-from .crawl import SCORES_PATH, SOURCES_PATH, load_retired, normalize_source, write_atomic
+from .crawl import (
+    SCORES_PATH,
+    SOURCES_PATH,
+    canonical_source,
+    load_retired,
+    normalize_source,
+    write_atomic,
+)
 from .fetch import JITTER, fetch_page, jitter
 from .groupings import read_index
+from .sitemap import project_slug_set
 
 INSTRUCTOR_URL = "https://www.coursera.org/instructor/{slug}"
 
@@ -129,6 +137,7 @@ def instructor_courses(
     sleep=time.sleep,
     cache_dir: Path = CACHE_DIR,
     offline: bool = False,
+    projects: frozenset[str] = frozenset(),
 ) -> dict[str, list[str]]:
     """Course keys for these instructor profiles, keyed by instructor slug.
 
@@ -145,7 +154,10 @@ def instructor_courses(
         )
         if html is None:
             continue
-        found[slug] = [f"learn/{course}" for course in extract_instructor_courses(html)]
+        found[slug] = [
+            canonical_source(f"learn/{course}", projects)
+            for course in extract_instructor_courses(html)
+        ]
     return found
 
 
@@ -162,6 +174,7 @@ def plan(
     log=None,
     retired=(),
     program_index: dict | None = None,
+    projects: frozenset[str] = frozenset(),
 ) -> tuple[dict[str, list[str]], list[str]]:
     """Work out which courses to add, and why.
 
@@ -215,7 +228,9 @@ def plan(
             visited += 1
             courses = extract_instructor_courses(html)
             for course in courses:
-                found.setdefault(f"learn/{course}", []).append(f"instructor:{slug}")
+                found.setdefault(
+                    canonical_source(f"learn/{course}", projects), []
+                ).append(f"instructor:{slug}")
             line = f"  ok     {(person.get('name') or slug)[:52]:54} {len(courses)} courses"
             report(line, progress(index, len(people), line))
         report(f"  read {visited}/{len(people)} profiles")
@@ -226,7 +241,9 @@ def plan(
         for key, group in index.items():
             for course in group.get("courses") or []:
                 links += 1
-                found.setdefault(normalize_source(course), []).append(f"program:{key}")
+                found.setdefault(
+                    canonical_source(course, projects), []
+                ).append(f"program:{key}")
         report(f"programs: {len(index)} programs, {links} course links")
 
     new = {key: parents for key, parents in found.items() if key not in known}
@@ -289,6 +306,7 @@ def main(argv: list[str]) -> int:
         limit=options.limit,
         log=lambda line: print(line, flush=True),
         retired=load_retired(),
+        projects=project_slug_set(),
     )
 
     if not options.write:

@@ -54,6 +54,7 @@ from .engine import CALIBRATED, course_score, peer_spread, review_spread
 from .fetch import RateLimited, Retired, fetch_page, jitter
 from .naming import IMAGE_PREFIX, stem
 from .paths import DATA_DIR
+from .sitemap import project_slug_set
 
 SOURCES_PATH = DATA_DIR / "sources.json"
 SCORES_PATH = DATA_DIR / "scores.json"
@@ -110,9 +111,95 @@ def details_url(source: str) -> str:
     return f"https://www.coursera.org/{normalize_source(source)}"
 
 
-def unique_sources(sources: list[str]) -> list[str]:
-    """Normalise and dedupe: a full URL, a bare slug and `/learn/x` are one course."""
-    return list(dict.fromkeys(normalize_source(source) for source in sources))
+def unique_sources(
+    sources: list[str], projects: frozenset[str] | None = None
+) -> list[str]:
+    """Normalise and dedupe: a full URL, a bare slug and `/learn/x` are one course.
+
+    Canonicalising first is what makes the dedupe complete: `/learn/x` and
+    `/projects/x` are the same product, so they collapse to one key.
+    """
+    return list(dict.fromkeys(canonical_source(source, projects) for source in sources))
+
+
+def canonical_source(source: str, projects: frozenset[str] | None = None) -> str:
+    """The key a source must have: the family comes from the sitemap, not the link.
+
+    Coursera serves a Guided Project at `/projects/<slug>` and at `/learn/<slug>`
+    (which redirects), and bundle pages link project members under `/learn/`. So
+    the path a slug arrived on is not evidence of what it points at; membership in
+    the projects sitemap is. The two sitemaps do not overlap, so there is no
+    ambiguous case to resolve.
+
+    `projects` lets a caller pass the set once instead of reading it per source.
+    """
+    key = normalize_source(source)
+    kind, _, slug = key.partition("/")
+    if kind != "learn":
+        return key
+    known = project_slug_set() if projects is None else projects
+    return f"projects/{slug}" if slug in known else key
+
+
+def key_from_url(url: object) -> str | None:
+    """`https://www.coursera.org/projects/x` -> `projects/x`; None otherwise."""
+    if not isinstance(url, str):
+        return None
+    match = _SOURCE_PATTERN.search(url)
+    if not match or match.group(1) not in SCORED_TYPES:
+        return None
+    return f"{match.group(1)}/{match.group(2)}"
+
+
+def replace_source(sources: list[str], old: str, new: str) -> None:
+    """Rename a queued key in place, keeping its position.
+
+    Position is the staleness tiebreak and the "newest" index, so a re-key must
+    not append. If the canonical key is already queued, the old entry is the
+    duplicate and is dropped.
+    """
+    try:
+        index = sources.index(old)
+    except ValueError:
+        return
+    if new in sources:
+        sources.pop(index)
+    else:
+        sources[index] = new
+
+
+def migrate_family(
+    scores: dict, projects: frozenset[str], blocked: frozenset[str] = frozenset()
+) -> tuple[dict, list[tuple[str, str]]]:
+    """Move records whose key names the wrong family, keeping arrival order.
+
+    The queue can be canonicalised before a fetch, but a record already stored
+    under the alias would then read as a new product: the crawl would fetch it
+    again and leave two rows for one thing. So the scores move with the sources.
+
+    A product that somehow has both keys is merged into the first position, and
+    the fresher parse wins — two crawls of one product are a later look, not a
+    disagreement. `blocked` is for a caller that has decided not to move a key.
+    """
+    out: dict = {}
+    moved: list[tuple[str, str]] = []
+
+    for key, record in scores.items():
+        target = key if key in blocked else canonical_source(key, projects)
+        if target != key:
+            # The record names its key twice: the front trusts `type` over the
+            # prefix, and every page links `slug`.
+            record = {**record, "type": type_of(target), "slug": target}
+            moved.append((key, target))
+
+        existing = out.get(target)
+        fresher = existing is None or str(record.get("scrapedAt") or "") > str(
+            existing.get("scrapedAt") or ""
+        )
+        if fresher:
+            out[target] = record
+
+    return out, moved
 
 
 def is_fresh(record: dict | None, now: datetime, max_age_days: float) -> bool:
@@ -336,6 +423,7 @@ def crawl(
     progress=None,
     retired: dict | None = None,
     problems: list[str] | None = None,
+    projects: frozenset[str] | None = None,
 ) -> dict:
     """Fetch, score and merge. Returns the updated scores dict.
 
@@ -354,7 +442,14 @@ def crawl(
         if problems is not None:
             problems.append(line)
 
-    work = order_by_staleness(unique_sources(sources), scores)
+    # Canonicalise the caller's list too, not just the work list: a project filed
+    # under `/learn/` must leave `sources.json` under the key it is stored with.
+    # The records move with it, or a fresh alias record would look like a new
+    # product and be fetched a second time.
+    known = project_slug_set() if projects is None else projects
+    scores, _ = migrate_family(scores, known)
+    sources[:] = unique_sources(sources, known)
+    work = order_by_staleness(sources, scores)
     # Program pages have no written reviews of their own — Coursera renders the
     # widget of whichever course is selected — so fetching one as a course would
     # store that course's reviews under the program's key. Only the scored families
@@ -432,22 +527,37 @@ def crawl(
                 # the run, and let the next pass pick up the landing page.
                 rate_limited = error
 
+        # The family is a fact about the product, not about the link that led here:
+        # a Guided Project is also served at `/learn/<slug>`, and bundle pages link
+        # it that way. The landing page names the canonical path, so a disagreement
+        # with the key's prefix moves the record to where it belongs. The slug must
+        # match: only the family is corrected, so a stray JSON-LD node can never
+        # rename a record to a different product.
+        details = extract_details(landing) if landing else {}
+        target = key
+        canonical = key_from_url(details.get("url"))
+        if canonical:
+            kind, _, slug = canonical.partition("/")
+            key_kind, _, key_slug = key.partition("/")
+            if kind != key_kind and slug == key_slug:
+                target = canonical
+
         result = score_page(html)
         if rate_limited and result is not None:
             result["landing_error"] = f"rate limited: {rate_limited}"
-        previous = scores.get(key) or {}
+        previous = scores.get(target) or scores.get(key) or {}
         if result is None:
             # Never overwrite a good record with a failed parse.
-            previous["type"] = type_of(key)
+            previous["type"] = type_of(target)
             previous["error"] = "no reviews parsed (markup changed?)"
-            scores[key] = previous
+            scores[target] = previous
             note(f"error {key}: no reviews parsed (markup changed?)")
         elif result.get("no_reviews") and "starisk" in previous:
             # Fail safe: a course that once had readable reviews should not lose
             # its score because Coursera is showing the empty state today.
-            previous["type"] = type_of(key)
+            previous["type"] = type_of(target)
             previous["scrapedAt"] = previous.get("scrapedAt", stamp) if offline else stamp
-            scores[key] = previous
+            scores[target] = previous
         else:
             if landing:
                 landing_data = extract_landing(landing)
@@ -458,7 +568,6 @@ def crawl(
                 for field in ("instructors", "categories"):
                     if landing_data.get(field):
                         result[field] = landing_data[field]
-                details = extract_details(landing)
                 for field in ("title", "provider", "image", "description", "level", "enrollment"):
                     if not details.get(field):
                         continue
@@ -489,12 +598,23 @@ def crawl(
             # Re-parsing a cached page is not a fresh scrape: keep the old stamp.
             keep_local_image(result, previous)
             stamped = previous.get("scrapedAt", stamp) if offline else stamp
-            scores[key] = {
+            scores[target] = {
                 **result,
-                "type": type_of(key),
-                "slug": key,
+                "type": type_of(target),
+                "slug": target,
                 "scrapedAt": stamped,
             }
+
+        if target != key:
+            # One product, one key: drop the alias and remember the move. The pages
+            # are re-stored under the canonical key so the next run does not pay
+            # two requests to re-learn the same fact.
+            scores.pop(key, None)
+            replace_source(sources, key, target)
+            store_page(target, html, cache_dir)
+            if landing:
+                store_page(f"{target}.landing", landing, cache_dir)
+            note(f"rekey {key} -> {target} (the landing page's canonical path)")
 
         if rate_limited:
             break
@@ -559,6 +679,26 @@ def write_atomic(path: Path, data: dict | list) -> None:
             os.unlink(temporary)
 
 
+def renamed_keys(before: dict, after: dict) -> list[tuple[str, str]]:
+    """Keys that changed family during this run: a project filed as a course.
+
+    Only a move between scored families counts. A key that was never a record
+    before (a queued source that finally got crawled) is new, not renamed.
+    """
+    moved = []
+    for key in before:
+        if key in after or "/" not in key:
+            continue
+        kind, _, slug = key.partition("/")
+        if kind not in SCORED_TYPES:
+            continue
+        for other in SCORED_TYPES:
+            if other != kind and f"{other}/{slug}" in after:
+                moved.append((key, f"{other}/{slug}"))
+                break
+    return moved
+
+
 def build_stats(
     before: dict,
     after: dict,
@@ -574,10 +714,16 @@ def build_stats(
     crawl dashboard reads this file instead of the whole corpus and the crawl list.
     """
     counts = summarize(after)
+    moved = renamed_keys(before, after)
+    targets = {new for _, new in moved}
     return {
         "at": moment.isoformat(),
         "mode": "offline" if offline else "live",
-        "added": sum(1 for key in after if key not in before),
+        # A re-keyed product is not new; it was already in the corpus under a
+        # wrong key. Counting it as added would inflate every run that repairs one
+        # — and in a merge both keys were present, so the naive count is zero.
+        "added": sum(1 for key in after if key not in before and key not in targets),
+        "rekeyed": len(moved),
         "rescored": sum(
             1 for key in after if key in before and after[key] != before[key]
         ),
@@ -688,7 +834,9 @@ def main(argv: list[str]) -> int:
     else:
         sources = []
 
-    sources = unique_sources(sources)
+    listed = list(sources)
+    known = project_slug_set()
+    sources = unique_sources(sources, known)
     if not sources:
         print(f"no sources. add course slugs to {SOURCES_PATH}")
         return 1
@@ -702,8 +850,12 @@ def main(argv: list[str]) -> int:
     moment = datetime.now(timezone.utc)
     # Offline means "re-parse what we already have": freshness is irrelevant.
     max_age = 0.0 if options["offline"] else options["max_age"]
+    # The queue is canonicalised above, so freshness has to be read from the same
+    # keys: a product whose record is stored under its alias is not new work.
+    # `existing` stays untouched so the stats can report the move.
+    migrated, _ = migrate_family(existing, known)
     fresh = (
-        {key for key in sources if is_fresh(existing.get(key), moment, max_age)}
+        {key for key in sources if is_fresh(migrated.get(key), moment, max_age)}
         if max_age
         else set()
     )
@@ -766,6 +918,11 @@ def main(argv: list[str]) -> int:
     if state["drawn"] and interactive:
         sys.stdout.write("\n")
     write_atomic(SCORES_PATH, scores)
+    if sources != listed:
+        # Canonicalising is a data fix, not a side effect: a product filed under
+        # `/learn/` must leave the queue under the same key it is stored with, or
+        # the next run fetches the alias and re-learns the same fact forever.
+        write_atomic(SOURCES_PATH, sources)
     if len(retired) > known_retired:
         write_retired(retired)
     # A run that read nothing (everything fresh, or rate-limited before the first

@@ -56,7 +56,7 @@
   function subtitle(item) {
     if (item.kind === 'teacher') return 'Instructor';
     if (item.kind === 'program') {
-      return `${item.label} · ${item.scored} of ${item.total} courses scored`;
+      return `${item.label} · ${item.scored} of ${item.total} ${item.noun} scored`;
     }
     if (item.noReviews) {
       return item.provider ? `${item.provider} · No written reviews` : 'No written reviews';
@@ -337,14 +337,14 @@
             </div>
             <p class="mt-1 text-sm text-base-content/70">
               {result.program.average == null
-                ? 'No course in it has a score yet.'
-                : `Starisk ${result.program.average.toFixed(1)} · ${result.program.scored} of ${result.program.total} courses scored.`}
+                ? 'No member has a score yet.'
+                : `Starisk ${result.program.average.toFixed(1)} · ${result.program.scored} of ${result.program.total} ${result.program.noun} scored.`}
             </p>
             <a
               class="link link-hover mt-3 inline-block text-sm"
               href={`/programs/${result.program.key}`}
             >
-              The courses and how they hold up →
+              What's inside, and how it holds up →
             </a>
           </div>
         {:else}

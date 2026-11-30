@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GroupingTable from '../../components/GroupingTable.svelte';
-import { buildGroupings } from '../../lib/groupings.js';
+import { buildGroupings, memberNoun } from '../../lib/groupings.js';
 import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
 
@@ -27,6 +27,10 @@ const rows = programs.map((program) => ({
   average: program.average,
   scored: program.scored,
   total: program.total,
+  courseCount: program.courseCount,
+  projectCount: program.projectCount,
+  noun: memberNoun(program),
+  nounOne: memberNoun(program, false),
   complete: program.complete,
   reviews: program.reviews,
   noReviews: program.noReviews,
@@ -39,6 +43,7 @@ const rows = programs.map((program) => ({
     title: course.title,
     provider: course.provider,
     image: course.image,
+    type: course.type,
     coursera: course.coursera,
     starisk: course.starisk,
     low: course.low_sample === true,
@@ -50,22 +55,22 @@ const rows = programs.map((program) => ({
 
 <Base
   title="Programs — Starisk"
-  description="Specializations and Professional Certificates, with the courses they contain and the average score of those courses."
+  description="Specializations and Professional Certificates, with the courses and projects they contain and the average score of those members."
 >
   <article class="mx-auto max-w-4xl">
     <h1 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">Programs</h1>
     <p class="mt-3 max-w-2xl text-base-content/70">
-      A specialization or Professional Certificate is a bundle of courses. This page answers the
-      obvious next question: <strong>does the bundle hold up?</strong>
+      A specialization or Professional Certificate is a bundle of courses, sometimes with Guided
+      Projects. This page answers the obvious next question: <strong>does the bundle hold up?</strong>
     </p>
     <p class="mt-2 max-w-2xl text-sm text-base-content/60">
       A program has no written reviews of its own, so its Starisk score is the
-      <strong>review-weighted average of its courses</strong>: a course with twenty readable reviews pulls
-      harder than one with four. The <strong>Gap</strong> compares that against Coursera's bundled rating for
-      the program — two bundle-level numbers, from different populations.
+      <strong>review-weighted average of its members</strong>: a member with twenty readable reviews
+      pulls harder than one with four. The <strong>Gap</strong> compares that against Coursera's bundled
+      rating for the program — two bundle-level numbers, from different populations.
     </p>
     <p class="mt-2 max-w-2xl text-sm text-base-content/60">
-      Only <strong>complete sets</strong> are shown by default: every course in the program has a
+      Only <strong>complete sets</strong> are shown by default: every member of the program has a
       Starisk score. The toggle shows how many partial programs are hidden.
     </p>
 

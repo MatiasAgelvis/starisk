@@ -37,9 +37,9 @@ from .adapter import (
     extract_title,
 )
 from .cache import CACHE_DIR, load_page, store_page
-from .crawl import DATA_DIR, load_retired, write_atomic, write_retired
+from .crawl import DATA_DIR, canonical_source, load_retired, write_atomic, write_retired
 from .fetch import RateLimited, Retired, fetch_page, jitter
-from .sitemap import procert_slugs, program_slugs
+from .sitemap import procert_slugs, program_slugs, project_slug_set
 
 GROUPINGS_PATH = DATA_DIR / "groupings.json"
 PROGRAMS_PATH = DATA_DIR / "programs.json"
@@ -91,7 +91,9 @@ def grouping_key(path: Path) -> str | None:
     return f"{kind}/{slug}"
 
 
-def extract_grouping(html: str, key: str) -> dict | None:
+def extract_grouping(
+    html: str, key: str, projects: frozenset[str] = frozenset()
+) -> dict | None:
     """One program from its landing page, or None when the page has no courses.
 
     A program has no written reviews of its own — Coursera renders the review
@@ -99,10 +101,18 @@ def extract_grouping(html: str, key: str) -> dict | None:
     it does store is the page's own aggregate: the pooled rating Coursera shows
     for the bundle, and the population behind it. That is the one number a
     program has that is not derived from its courses.
+
+    Members are classified, not prefixed: a bundle can contain a Guided Project,
+    and the page links it under `/learn/` like any course. `projects` is the
+    sitemap index that tells the two apart; an empty set keeps every member a
+    course (the old behaviour, for callers with no sitemap).
     """
     kind = key.split("/", 1)[0]
     courses = list(
-        dict.fromkeys(f"learn/{slug}" for slug in extract_specialization_courses(html))
+        dict.fromkeys(
+            canonical_source(f"learn/{slug}", projects)
+            for slug in extract_specialization_courses(html)
+        )
     )
     if not courses:
         return None
@@ -147,6 +157,7 @@ def build_groupings(
     directory: Path = CACHE_DIR,
     previous: dict | None = None,
     retired: dict | None = None,
+    projects: frozenset[str] = frozenset(),
 ) -> dict[str, dict]:
     """The derived program index, keyed by `type/slug`.
 
@@ -164,7 +175,7 @@ def build_groupings(
             html = load_page(candidate, directory)
             if not html:
                 continue
-            grouping = extract_grouping(html, key)
+            grouping = extract_grouping(html, key, projects)
             if grouping:
                 groupings[key] = grouping
                 break
@@ -545,7 +556,7 @@ def main(argv: list[str], on_refusal: Callable[[str], None] | None = None) -> in
             write_retired(retired)
 
     published = read_index()
-    groupings = build_groupings(previous=published, retired=retired)
+    groupings = build_groupings(previous=published, retired=retired, projects=project_slug_set())
     links = sum(len(grouping["courses"]) for grouping in groupings.values())
 
     carried = len(set(published) - set(cached_grouping_keys()))

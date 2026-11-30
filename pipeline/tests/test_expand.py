@@ -84,6 +84,24 @@ class PlanTest(unittest.TestCase):
     def _scores(self):
         return {"learn/course-a": {"instructors": [{"name": "Ada", "slug": "ada"}]}}
 
+    def test_an_instructor_project_is_not_keyed_as_a_course(self):
+        profile = (
+            og("Ada")
+            + '<a href="/learn/short-project"><div data-e2e="course-card">P</div></a>'
+        )
+
+        with TemporaryDirectory() as tmp:
+            new, _lines = plan(
+                self._scores(),
+                fetch=lambda url: profile,
+                delay=0,
+                cache_dir=Path(tmp),
+                instructors=True,
+                projects=frozenset({"short-project"}),
+            )
+
+        self.assertEqual(list(new), ["projects/short-project"])
+
     def test_instructors_contribute_the_courses_they_teach(self):
         profile = (
             og("Ada, Instructor")

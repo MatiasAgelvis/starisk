@@ -19,8 +19,8 @@
     "@fontsource-variable/space-grotesk": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
-    "daisyui": "^5.8.2",
-    "svelte": "^5.59.1",
+    "daisyui": "^5.8.3",
+    "svelte": "^5.59.2",
     "tailwindcss": "^4.3.3"
   }
 }
