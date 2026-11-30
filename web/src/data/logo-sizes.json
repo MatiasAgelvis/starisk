@@ -530,5 +530,9 @@
   "hrci": {
     "tile": "/logos/tile/hrci.png",
     "full": "/logos/full/hrci.png"
+  },
+  "ashoka-university": {
+    "tile": "/logos/tile/ashoka-university.png",
+    "full": "/logos/full/ashoka-university.png"
   }
 }
