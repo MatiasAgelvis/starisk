@@ -49,7 +49,7 @@ from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
 
-from . import add, crawl, demand, expand, groupings, logo_hires, logos, smoke
+from . import add, completeness, crawl, demand, expand, groupings, logo_hires, logos, smoke
 from .paths import LOG_DIR
 
 REPO = Path(__file__).resolve().parents[2]
@@ -228,7 +228,31 @@ def commit_body(summary: dict, decision: Decision) -> str:
     return "\n".join(lines)
 
 
-def pr_body(summary: dict, decision: Decision, day: str) -> str:
+def coverage_lines(coverage: dict | None) -> list[str]:
+    """The corpus block for the pull request, or nothing when it could not be read.
+
+    This is where the coverage numbers live: the numbers move every night, the
+    denominators move yearly, and the person who reads them is the person who reads
+    this PR. Living here means no stored file to sync and no page to keep honest.
+    """
+    if not coverage:
+        return []
+    lines = ["", "Corpus coverage:"]
+    for row in coverage.get("families", []):
+        total = row.get("total") or 0
+        have = row.get("have") or 0
+        share = f"{have / total * 100:.1f}%" if total else "—"
+        scored = f" · {row['scored']:,} scored" if row.get("scored") else ""
+        lines.append(f"- {row['label']} {have:,} / {total:,} · {share}{scored}")
+    return lines
+
+
+def pr_body(
+    summary: dict,
+    decision: Decision,
+    day: str,
+    coverage: dict | None = None,
+) -> str:
     lines = [
         f"Nightly crawl, {day}.",
         "",
@@ -236,6 +260,9 @@ def pr_body(summary: dict, decision: Decision, day: str) -> str:
         f"- {summary['scored']} scored, {len(summary['added'])} added, "
         f"{len(summary['updated'])} rescored",
         f"- {summary['errors']} record(s) with errors",
+    ]
+    lines += coverage_lines(coverage)
+    lines += [
         "",
         "Merging this lands the data on `develop`; production still moves with the",
         "`develop → main` release merge.",
@@ -737,6 +764,14 @@ def run(options) -> int:
             return done(env, started, FAILED, "copying the data into the site failed")
 
         after = load_scores()
+        # Coverage is read from the sitemap caches and the files just written. An
+        # offline run may have no cache and must not fetch, so it goes without.
+        coverage = None
+        if not options.offline:
+            try:
+                coverage = completeness.build()
+            except Exception as error:  # noqa: BLE001 - a report must not fail a crawl
+                print(f"[nightly] coverage skipped: {error}")
         new_paths = [path for path in changed() if path not in baseline]
         summary = diff_summary(before, after)
         rate_limited = rate_limited or summary["rate_limited"]
@@ -793,7 +828,7 @@ def run(options) -> int:
                         env,
                         branch,
                         "Nightly crawl",
-                        pr_body(summary, decision, started[:10]),
+                        pr_body(summary, decision, started[:10], coverage),
                     )
                     for number in close_superseded(env, branch):
                         print(f"[nightly] closed #{number}, superseded by {branch}")

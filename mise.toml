@@ -31,7 +31,7 @@ dir = "pipeline"
 run = "python -m starisk.cache"
 
 [tasks."pipeline:completeness"]
-description = "Coverage per Coursera product family; --write to store it for /coverage"
+description = "Coverage per product family; the nightly puts this table in its pull request"
 dir = "pipeline"
 run = "python -m starisk.completeness"
 

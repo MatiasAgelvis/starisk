@@ -1,15 +1,14 @@
 """How much of each Coursera product family the corpus covers.
 
-Internal, not a product page. Two sources of truth:
+The nightly runs this after the crawl and writes the table into the pull request,
+which is where it is read: a per-run report rather than a page to keep honest. Run
+it by hand to see the same numbers in a terminal.
 
   - the sitemaps give each family's total (cached on disk)
   - `scores.json` and `groupings.json` give what we have read or published
 
-Writes `data/completeness.json`, which the site renders at `/coverage`.
-
     cd pipeline
     python3 -m starisk.completeness            # report only; no network if cached
-    python3 -m starisk.completeness --write    # write data/completeness.json
     python3 -m starisk.completeness --refresh  # re-download every sitemap first
 """
 
@@ -21,7 +20,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .crawl import DATA_DIR, SCORES_PATH
+from .crawl import SCORES_PATH
 from .groupings import GROUPINGS_PATH
 from .link import load_slugs as course_slugs
 from .paths import CACHE_DIR
@@ -32,8 +31,6 @@ from .sitemap import (
     procert_slugs,
     program_slugs,
 )
-
-COMPLETENESS_PATH = DATA_DIR / "completeness.json"
 
 # Families whose pages we can count from a sitemap we do not otherwise read.
 EXTRA_SITEMAPS = {
@@ -50,13 +47,16 @@ EXTRA_SITEMAPS = {
     ),
 }
 
+# `kind`, label, key prefix, and which file the *numerator* comes from. The two
+# scored families live in `scores.json`; programs are entries in the derived index;
+# MasterTrack and Degrees are counted from nothing, because nothing reads them.
 FAMILIES = [
-    ("courses", "Courses", "learn"),
-    ("specializations", "Specializations", "specializations"),
-    ("professional-certificates", "Professional Certificates", "professional-certificates"),
-    ("projects", "Guided Projects", "projects"),
-    ("mastertrack", "MasterTrack", "mastertrack"),
-    ("degrees", "Degrees", "degrees"),
+    ("courses", "Courses", "learn", "scores"),
+    ("specializations", "Specializations", "specializations", "groupings"),
+    ("professional-certificates", "Professional Certificates", "professional-certificates", "groupings"),
+    ("projects", "Guided Projects", "projects", "scores"),
+    ("mastertrack", "MasterTrack", "mastertrack", None),
+    ("degrees", "Degrees", "degrees", None),
 ]
 
 
@@ -102,13 +102,14 @@ def build(refresh: bool = False) -> dict:
     }
 
     rows = []
-    for kind, label, path in FAMILIES:
-        source = scores if kind == "courses" else groupings
-        have, scored = _count(source, path)
+    by_kind = {"scores": scores, "groupings": groupings, None: {}}
+    for kind, label, path, source in FAMILIES:
+        have, scored = _count(by_kind[source], path)
         row = {
             "kind": kind,
             "label": label,
             "path": path,
+            "source": source,
             "total": totals[kind],
             "have": have,
         }
@@ -137,7 +138,6 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         prog="python -m starisk.completeness",
         description="Report how much of each Coursera product family the corpus covers.",
     )
-    parser.add_argument("--write", action="store_true", help="write data/completeness.json")
     parser.add_argument(
         "--refresh", action="store_true", help="re-download every sitemap first"
     )
@@ -148,15 +148,8 @@ def main(argv: list[str]) -> int:
     options = parse_args(argv)
     data = build(refresh=options.refresh)
     report(data)
-
-    if options.write:
-        COMPLETENESS_PATH.parent.mkdir(parents=True, exist_ok=True)
-        COMPLETENESS_PATH.write_text(
-            json.dumps(data, indent=2) + "\n", encoding="utf-8"
-        )
-        print(f"\nwrote {COMPLETENESS_PATH}")
-    else:
-        print("\nreport only. re-run with --write to store it for the site.")
+    measured = data["generatedAt"][:10]
+    print(f"\nmeasured {measured}; the nightly writes this table into the next pull request.")
     return 0
 
 

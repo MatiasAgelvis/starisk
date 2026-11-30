@@ -124,13 +124,11 @@ incomparable things. Leaning: separate type, separate listing.
    instead of sharing `--limit`, because `expand` refills the course queue at
    roughly the crawl's own rate: a shared budget would never reach a project.
 3. **Data:** `scores.json` gains `projects/*` records with the same score model.
-   **In progress** — the first batch lands with the next run.
-4. **Site:** detail pages already render via `[type]/[slug]`. Build a separate
-   `/projects` leaderboard (reuse `ScoreTable`) plus a small link under the home
-   table — "We also read Guided Projects →". No top-nav tab until there is data.
-   `findings`, `contested` and `buildFindings` are already pinned to
-   `type === 'course'`. **Pending**; until then `/coverage` is the only place they
-   show up.
+   **Done** — 20 seeded, 14 with written reviews.
+4. **Site:** detail pages render via `[type]/[slug]`; the listing is `/projects`
+   (`ScoreTable` with `noun="project"`), linked from one line under the home table
+   and the footer. No top-nav tab until the list is in the hundreds. `findings`,
+   `contested` and `buildFindings` are pinned to `type === 'course'`. **Done.**
 
 Open: do project reviews join the calibration sample, or stay a separate
 population? They are short and may rate differently.
@@ -156,8 +154,9 @@ Open: include them at all? If yes, define the fields before coding.
 - Add a `product` field to every record, so the front never infers the family from
   the key prefix.
 - Decide the leaderboard shape for multi-product data (separate pages vs a filter).
-- Decide whether `/coverage` shows `listed` vs `scored` per family (courses already
-  carry both).
+- Coverage is now a table in the nightly PR (`completeness.build()`), not a page:
+  the `/coverage` route is gone, so `listed` vs `scored` per family is decided in
+  `nightly.coverage_lines()`.
 
 ## V2 / later
 
