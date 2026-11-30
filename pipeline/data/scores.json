@@ -163229,5 +163229,1904 @@
     "type": "project",
     "slug": "projects/diabetes-disease-detection-with-xg-boost-and-neural-networks",
     "scrapedAt": "2026-11-30T09:54:06.075724+00:00"
+  },
+  "learn/automate-financial-analysis-with-ai-pipelines": {
+    "title": "Automate Financial Analysis with AI Pipelines",
+    "provider": "Coursera",
+    "description": "Automate Financial Analysis with AI Pipelines is an intermediate-level course designed for finance and data professionals who want to integrate artificial intelligence into their analysis workflows. You’ll start by evaluating multiple AI models—such as Random Forest, XGBoost, and Neural Networks—for credit-risk classification using real financial datasets. Then, you’ll design an automated pipeline that retrieves SEC filings, retrains models, and updates dashboards with no manual intervention.\n\nThrough readings, videos, and hands-on labs, you’ll gain the practical skills to compare model performance using F1 and AUROC metrics and to deploy a continuously learning forecasting system. By the end, you’ll be able to build and explain AI-powered solutions that keep financial insights accurate, efficient, and up to date.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "This course provided an excellent learning experience in automating financial analysis using Python, SEC EDGAR data, financial forecasting models, and automated workflows. The hands-on assignments helped me strengthen my technical and analytical skills while gaining practical experience in building and validating financial models. I particularly appreciated learning how to integrate financial data retrieval, model retraining, and automated reporting into a complete workflow. The course was challenging but rewarding, and I highly recommend it to anyone interested in quantitative finance, financial modeling, and applying automation to financial analysis.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/automate-financial-analysis-with-ai-pipelines",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/build-and-evaluate-robust-financial-models": {
+    "title": "Build and Evaluate Robust Financial Models",
+    "provider": "Coursera",
+    "description": "Financial modeling is how analysts turn assumptions into insight. In this intermediate-level course, you’ll learn to design, link, and evaluate dynamic discounted cash flow (DCF) models that respond instantly to changing inputs. You’ll start by building a fully connected model that calculates enterprise value from free cash flow, incorporating sensitivity tables for WACC, growth, and terminal value. Then, you’ll shift into the reviewer’s seat—auditing formulas, tracing precedents, and identifying risks that affect accuracy and credibility.Through concise videos, practical readings, and hands-on Excel work, you’ll develop the habits of a professional modeler: clean linking, consistent logic, and transparent design. By the end, you’ll be able to build and evaluate financial models that are flexible, auditable, and decision-ready—core skills for analysts, finance managers, and anyone who relies on models to guide business strategy.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 7,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/build-and-evaluate-robust-financial-models",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/calculate-var-market-risk-measurement": {
+    "title": "Calculate VaR: Market Risk Measurement",
+    "provider": "Coursera",
+    "description": "Value at Risk (VaR) is one of the most widely used tools for measuring market risk; however, understanding what it truly represents is essential for making informed financial decisions. In this intermediate-level course, you’ll learn how to interpret, calculate, and communicate VaR results using real-world financial data. You’ll start by exploring the purpose and limitations of VaR, why it became the global standard for summarizing portfolio exposure, and where it can fall short during extreme market events. Then, you’ll apply the historical simulation method to estimate potential losses and identify meaningful outliers that shape weekly risk dashboards. Through short videos, guided readings, and hands-on labs, you’ll translate quantitative findings into clear, decision-ready insights. By the end, you’ll be able to compute VaR confidently, explain its meaning to diverse audiences, and use it responsibly as part of professional market risk analysis and reporting.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/calculate-var-market-risk-measurement",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/calculate-wacc-capital-costs": {
+    "title": "Calculate WACC: Capital Costs",
+    "provider": "Coursera",
+    "description": "This short, hands-on course helps you think like a financial analyst by mastering how to calculate, verify, and interpret the weighted average cost of capital (WACC) — one of the most important metrics in corporate finance. Through a blend of real-world case examples, guided dialogues, and interactive activities, you’ll learn to connect capital costs to business strategy. You’ll practice breaking down debt and equity components, apply the WACC formula step by step, and interpret what your results mean for risk and value creation. Designed for professionals with basic finance experience, this course moves beyond theory to practical application — giving you the confidence and tools to explain WACC results to leadership, evaluate project returns, and make smarter, data-driven funding recommendations. By the end, you’ll have a reusable WACC calculator, analytical insights, and the strategic mindset to support capital decision-making in any organization.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "1.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "\"Instructor\" just repeat the content on the slides. It's very doubtful that they even not major in thie field. I think Coursera should consider stopping include those low quality courses.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 4
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/calculate-wacc-capital-costs",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/capstone-project-ai-marketing-specalist": {
+    "title": "Capstone Project AI Marketing Specalist",
+    "provider": "Coursera",
+    "description": "Master the strategic integration of digital marketing channels to drive measurable business growth in competitive technology markets. You'll learn to orchestrate comprehensive omni-channel campaigns that seamlessly blend SEO optimization, social media engagement, email automation, paid advertising, and performance analytics into cohesive customer acquisition strategies. Through hands-on application with a B2B SaaS company scenario, you'll develop professional-grade marketing assets, create executive presentations that quantify ROI, and build portfolio-ready documentation that demonstrates strategic thinking and technical competency. \n\nThis programme prepares you to think like a marketing strategist who can coordinate complex campaigns across multiple touchpoints while maintaining a data-driven, optimization-focused approach to every campaign element. You'll emerge with the multi-channel orchestration skills that distinguish successful marketing professionals in today's fragmented digital landscape, plus comprehensive portfolio materials that showcase your ability to drive measurable business outcomes through sophisticated campaign management and stakeholder communication.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals from the Industry",
+        "slug": "~185939614",
+        "url": "https://www.coursera.org/instructor/~185939614",
+        "page": "professionals-from-the-industry",
+        "id": "185939614",
+        "role": null,
+        "department": null,
+        "learners": 190810,
+        "courses_taught": 522,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/83/b4728947fa4257a6dcdd56b36db0b1/Screenshot-2025-06-25-at-2.41.43-PM-1-.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/capstone-project-ai-marketing-specalist",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/career-development-for-ai-marketing-specialist": {
+    "title": "Career Development for AI Marketing Specialist",
+    "provider": "Coursera",
+    "description": "AI Marketing Specialist: Career Launch & Positioning is a beginner-level course designed to help aspiring digital marketers confidently transition into data-driven, AI-enabled marketing roles. As the marketing landscape evolves, employers seek professionals who can track performance, optimize campaigns, and clearly demonstrate ROI—not just execute tasks. In this course, you’ll learn practical strategies to build a results-focused portfolio, position your skills effectively, and communicate campaign insights with confidence. \n\nThrough guided readings, structured frameworks, real-world portfolio directions, and a 30-day action plan, you’ll develop the tools needed to stand out in entry-level marketing interviews. Whether you're entering the field for the first time or shifting from traditional marketing, this course will help you move from learning marketing concepts to launching your professional career with clarity and direction.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals from the Industry",
+        "slug": "~185939614",
+        "url": "https://www.coursera.org/instructor/~185939614",
+        "page": "professionals-from-the-industry",
+        "id": "185939614",
+        "role": null,
+        "department": null,
+        "learners": 190810,
+        "courses_taught": 522,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/83/b4728947fa4257a6dcdd56b36db0b1/Screenshot-2025-06-25-at-2.41.43-PM-1-.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/career-development-for-ai-marketing-specialist",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/chatgpt-for-creatives-ai-for-seo-marketing--workflow": {
+    "title": "ChatGPT for Creatives: AI for SEO, Marketing & Workflow",
+    "provider": "Skillshare",
+    "description": "Learn how to give the right prompts to ChatGPT with detailed examples, understand how you can reinforce the desired output, and build skills so you can correct the undesired output. Join me, Peggy Dean, as your instructor as I share the ins and outs of how to integrate AI into your workflow with examples of prompt engineering, commands and requests to use, as well as tips and best practices for using ChatGPT effectively so you actually get the results you want.\n\nIn this AI crash course, you'll learn:\n\n- How to craft ChatGPT prompts that are tailored to your specific needs and objectives\n- How to identify which prompts are most likely to be successful\n- How to evaluate the quality of prompts\n- How to pivot your prompts when you’re not getting the right results\n- And best of all, how to apply all of these tools to exactly what you need in your creative workflow.\n\nA common issue users encounter is having difficulty maintaining a clear purpose and focus throughout a ChatGPT conversation. This can lead to unproductive interactions and wasted time. This course will teach creatives of all kinds--artists, makers, bloggers, instructors, and content creators--how to craft the ideal prompt recipes that result in more productive conversations and a higher return. I’m an artist and fellow creative, myself, so I’m going to break this stuff down in a way that's easy to understand and even easier to implement.\n\nWe'll cover everything you need to know, from the basics of ChatGPT and how it works, to advanced techniques for crafting compelling prompts and troubleshooting common issues. With real-world examples and expert insights tailored specifically to the needs of creative entrepreneurs and artists, you'll gain the confidence and expertise you need to maximize the potential of ChatGPT as a tool for your creative business.\n\nI'm about to show you how AI can transform the way you work and bring your creative pursuits to new heights.\n\nAnd what I think you’ll find MOST exciting about this class: You’re getting a fully customizable template stack FILLED with formulas to use for high-quality results. Plus, I’ll show you the behind-the-scenes of how to AI will write for you so you know exactly how to use AI to craft content that sounds like you, in YOUR own voice.\n\nReady to join the AI revolution and take your creative workflow to an untapped level? If so, grab a notebook or 5 and let's dive in.\n\nA common issue users encounter is having difficulty maintaining a clear purpose and focus throughout a ChatGPT conversation. This can lead to unproductive interactions and wasted time. This course will teach you how to craft the ideal prompt recipes that result in more productive conversations and a higher return. I’m an artist and fellow creative, myself, so I’m going to break this stuff down in a way that's easy to understand and even easier to implement.\n\nWe'll cover everything you need to know, from the basics of ChatGPT and how it works, to advanced techniques for crafting compelling prompts and troubleshooting common issues. With real-world examples and expert insights tailored specifically to the needs of creative entrepreneurs and artists, you'll gain the confidence and expertise you need to maximize the potential of ChatGPT as a tool for your creative business.\n\nI'm about to show you how AI can transform the way you work and bring your creative pursuits to new heights.\n\nAnd what I think you’ll find MOST exciting about this class: You’re getting a fully customizable template stack FILLED with formulas to use for high-quality results. Plus, I’ll show you the behind-the-scenes of how to AI will write for you so you know exactly how to use AI to craft content that sounds like you, in YOUR own voice.\n\nInstructor bio:\nPeggy Dean is an artist, educator, and best-selling author with a passion for sparking creativity in others. Native to the Pacific Northwest, Peggy has explored nearly every artistic avenue—from ballet and fire dancing to calligraphy, hand lettering, painting, illustration, and beyond. Her curiosity and love for learning fuel her teaching, where she shares approachable techniques to help others find joy in the creative process.\nPeggy is the founder of The Pigeon Letters and the author of the best-selling books Nature Drawing & Watercolor, The Ultimate Brush Lettering Guide, and Botanical Line Drawing. Through her classes, blog, and social platforms, she continues to inspire a global community of artists and makers to embrace their own unique style and creative journey.",
+    "image": "/logos/skillshare.png",
+    "coursera": 4.4,
+    "starisk": 4.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 2,
+    "review_counts": {
+      "4.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Solid overview of the basics of prompting with some good resources to take with you afterward to inform future prompting. The quiz questions sometimes seemed irrelevant to the content that was previously covered, and weirdly technical when technical info was not included in the module. Instructions for the final assignment could also be more clear, seems like the submissions vary widely. Not a huge deal but something I noticed.",
+      "stars": 4.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 2,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 5,
+      "5": 12
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Skillshare",
+        "slug": "~186501695",
+        "url": "https://www.coursera.org/instructor/~186501695",
+        "page": "skillshare",
+        "id": "186501695",
+        "role": null,
+        "department": null,
+        "learners": 177638,
+        "courses_taught": 251,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/48/ff313a49fb4683a3700b7317ac68c4/skillshare-profile-image.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Computer Science"
+    ],
+    "level": "Mixed",
+    "enrollment": 2444,
+    "type": "course",
+    "slug": "learn/chatgpt-for-creatives-ai-for-seo-marketing--workflow",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/ci-slash-cd-deployment-and-observability": {
+    "title": "CI/CD, Deployment & Observability",
+    "provider": "Microsoft",
+    "description": "Getting generative AI into production and keeping it reliable requires engineering-grade deployment and monitoring systems. This course teaches you to build the infrastructure enterprise GenAI solutions depend on.\n\nYou'll design CI/CD pipelines using GitHub Actions or Azure DevOps with automated evaluation gates, environment promotion, and rollback triggers for prompt, model, and data updates. You'll implement rollout strategies, including blue/green deployments, A/B traffic splits, and canary releases using Azure API Management with per-team quotas and token-based rate limiting.\n\nThe course covers orchestrator deployment using managed online endpoints, Azure Container Apps, and Foundry Agent Service. You'll also build observability architectures with Foundry Observability, Azure Monitor, and Application Insights for distributed tracing, latency dashboards, and token tracking.\n\nFinally, you'll learn LLM monitoring techniques to detect hallucinations, groundedness degradation, and semantic drift, and investigate prompt drift, data staleness, and model regression.",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/ci-slash-cd-deployment-and-observability",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/computational-thinking-javascript-create-deploy": {
+    "title": "Computational Thinking with JavaScript 4: Create & Deploy",
+    "provider": "University of Glasgow",
+    "description": "This fourth and final course is the capstone of the Computational Thinking with JavaScript Specialization. It builds on everything you have learned so far and supports you in designing, implementing, deploying, and reflecting on a complete software project.\n\nYou will work through the stages of a small‑scale software development process, beginning with identifying requirements and assessing feasibility, and progressing through implementation, deployment, evaluation, and reflection. Using JavaScript, HTML, and a range of libraries, you will develop a larger application of your own choosing, while being encouraged to explore new tools where appropriate.\n\nThroughout the course, interaction with peers plays a key role. You will review others’ work, receive feedback on your own project, and reflect on how computational thinking supports effective software design and communication. This course emphasises synthesis, decision‑making, and reflection, bringing the series to a coherent and purposeful conclusion.",
+    "image": "/logos/university-of-glasgow.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Jeremy Singer",
+        "slug": "~1410396",
+        "url": "https://www.coursera.org/instructor/~1410396",
+        "page": "jeremy-singer",
+        "id": "1410396",
+        "role": "Dr",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/3dcf9197cb4338b5ad38a625ce4048/jsinger_headshot_22.jpg"
+      },
+      {
+        "name": "Quintin Cutts",
+        "slug": "~4660806",
+        "url": "https://www.coursera.org/instructor/~4660806",
+        "page": "quintin-cutts",
+        "id": "4660806",
+        "role": "Professor of Computer Science Education",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d9/22d2d78ffe45ed81c1d7c1a19b6b85/QC-Quintin-Head-Toronto-Mississauga.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/computational-thinking-javascript-create-deploy",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/computational-thinking-javascript-draw-animate": {
+    "title": "Computational Thinking with JavaScript 1: Draw & Animate",
+    "provider": "University of Glasgow",
+    "description": "This is the first course in a four‑course sequence that develops essential 21st‑century computational thinking skills, using JavaScript as a practical and accessible vehicle. The course introduces computational thinking as a way of approaching problems, learning new technologies, and working effectively with others.\n\nYou will be introduced to a shared framework for computational thinking that will guide your learning throughout the course and the wider Specialization. Using this framework, you will begin to read and write simple JavaScript programs that create drawings and animations with the help of a specialised graphics library. Along the way, you will reflect on how programs behave, how processes are expressed precisely, and how creative ideas can be turned into working computational artefacts.\n\nThis course is suitable for complete beginners, for learners with some prior programming experience who want to develop their thinking skills more deeply, and for anyone who wants to learn JavaScript in a supportive environment. Later courses in the sequence build on these foundations, extending your skills to data, the web, and larger software projects.",
+    "image": "/logos/university-of-glasgow.png",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Quintin Cutts",
+        "slug": "~4660806",
+        "url": "https://www.coursera.org/instructor/~4660806",
+        "page": "quintin-cutts",
+        "id": "4660806",
+        "role": "Professor of Computer Science Education",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d9/22d2d78ffe45ed81c1d7c1a19b6b85/QC-Quintin-Head-Toronto-Mississauga.jpg"
+      },
+      {
+        "name": "Jeremy Singer",
+        "slug": "~1410396",
+        "url": "https://www.coursera.org/instructor/~1410396",
+        "page": "jeremy-singer",
+        "id": "1410396",
+        "role": "Dr",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/3dcf9197cb4338b5ad38a625ce4048/jsinger_headshot_22.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/computational-thinking-javascript-draw-animate",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/computational-thinking-javascript-model-analyse": {
+    "title": "Computational Thinking with JavaScript 2: Model & Analyse",
+    "provider": "University of Glasgow",
+    "description": "This is the second course in the four‑course Computational Thinking with JavaScript Specialization. Building on the foundations from Course 1, the emphasis here is on modelling aspects of the real world using computational representations, particularly data.\n\nYou will deepen your understanding of computational thinking by working with abstract data structures and simple analytical processes. Using JavaScript and specialised libraries, you will write programs that process, analyse, and visualise data, supporting reasoning about patterns and behaviour. Throughout the course, attention is given to how data is represented, transformed, and interpreted, and to how these choices shape what a computational model can reveal.\n\nThis course is suitable for learners who have completed Computational Thinking with JavaScript 1: Draw & Animate, or who already have basic JavaScript experience and want to explore data and analysis in a structured and supportive setting. The skills developed here form an essential bridge between expressive programming and the interactive, web‑based systems explored in later courses.",
+    "image": "/logos/university-of-glasgow.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "1.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Could not complete module assignment, because the Grading Software does not pass the file. No it is not a technical problem with the file. Course cannot be completed without use of third-party IDE environment. This was not explained in the Course Description page, the page even suggests that the course can be completed without additional software, but it is not true. Contacted Support many times. Received only disconcerted ambivalence from Coursera Support. Disappointing waste of time and effort, discouraging the experience of learning online. Systematic failure of Coursera, both in regard to maintaining reasonable expectations of course content, as well as followup through Coursera Support seeking resolution. Very disappointed.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Quintin Cutts",
+        "slug": "~4660806",
+        "url": "https://www.coursera.org/instructor/~4660806",
+        "page": "quintin-cutts",
+        "id": "4660806",
+        "role": "Professor of Computer Science Education",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d9/22d2d78ffe45ed81c1d7c1a19b6b85/QC-Quintin-Head-Toronto-Mississauga.jpg"
+      },
+      {
+        "name": "Jeremy Singer",
+        "slug": "~1410396",
+        "url": "https://www.coursera.org/instructor/~1410396",
+        "page": "jeremy-singer",
+        "id": "1410396",
+        "role": "Dr",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/3dcf9197cb4338b5ad38a625ce4048/jsinger_headshot_22.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/computational-thinking-javascript-model-analyse",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/computational-thinking-javascript-organise-interact": {
+    "title": "Computational Thinking with JavaScript 3: Organise & Interact",
+    "provider": "University of Glasgow",
+    "description": "In this third course in the Computational Thinking with JavaScript Specialization, you apply your developing skills to the context of the web. You will explore how JavaScript and HTML work together to support the web pages and interactive experiences that are part of everyday life.\n\nThe focus of the course is on organisation and interaction. You will learn how interactive programs are structured, how they respond to user actions, and how behaviour changes over time. As your programs grow larger, you will increasingly focus on managing complexity through careful organisation, abstraction, and clear structure.\n\nYou will also move beyond the sheltered programming environment used earlier in the sequence, working with external tools, libraries, and environments. Throughout, the computational thinking frameworks introduced in the earlier courses are reinforced, with particular attention paid to maintaining a coherent understanding across multiple representations, technologies, and interacting components.",
+    "image": "/logos/university-of-glasgow.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Quintin Cutts",
+        "slug": "~4660806",
+        "url": "https://www.coursera.org/instructor/~4660806",
+        "page": "quintin-cutts",
+        "id": "4660806",
+        "role": "Professor of Computer Science Education",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d9/22d2d78ffe45ed81c1d7c1a19b6b85/QC-Quintin-Head-Toronto-Mississauga.jpg"
+      },
+      {
+        "name": "Jeremy Singer",
+        "slug": "~1410396",
+        "url": "https://www.coursera.org/instructor/~1410396",
+        "page": "jeremy-singer",
+        "id": "1410396",
+        "role": "Dr",
+        "department": "School of Computing Science",
+        "learners": 2633,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/3dcf9197cb4338b5ad38a625ce4048/jsinger_headshot_22.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/computational-thinking-javascript-organise-interact",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/content-design-and-seo-performance-optimization": {
+    "title": "Content Design and SEO Performance Optimization",
+    "provider": "Coursera",
+    "description": "You'll learn to create, optimize, and measure high-performing digital content that drives organic traffic and engagement. This course equips you with practical skills to audit websites for SEO issues, publish search-optimized content, and use analytics to continuously improve performance. You'll gain hands-on experience with industry-standard tools like SEMRush, Google Analytics 4, WordPress, and Canva to execute real marketing workflows. \n\nBy integrating content creation, technical SEO, performance analysis, and social media strategy, you'll develop the end-to-end capabilities that digital marketing teams need. Whether you're publishing blog articles, fixing on-page SEO errors, or creating viral social content, you'll learn to make data-driven decisions that improve search rankings and user engagement. This course bridges creative content skills with technical optimization and analytics, preparing you for roles in digital marketing, content strategy, and SEO.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals from the Industry",
+        "slug": "~185939614",
+        "url": "https://www.coursera.org/instructor/~185939614",
+        "page": "professionals-from-the-industry",
+        "id": "185939614",
+        "role": null,
+        "department": null,
+        "learners": 190810,
+        "courses_taught": 522,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/83/b4728947fa4257a6dcdd56b36db0b1/Screenshot-2025-06-25-at-2.41.43-PM-1-.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/content-design-and-seo-performance-optimization",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/continuous-learning-culture": {
+    "title": "Creating a Team Culture of Continuous Learning",
+    "provider": "University of Pennsylvania",
+    "description": "There is mounting concern that organizational groups and teams often fail to learn from their past experiences. It’s pertinent to address this issue as groups and teams are often the main ways that work gets done in organizations.  \n\nIn this course, we examine the main reasons that groups and teams are often ineffective, which include:\n•\tThe lack of organizational structures and support for teams and groups \n•\tThe lack of understanding and emphasis on learning\n•\tMisaligned reward structures\n\nSo, what can be done to create an enabling learning culture in teams? \n\nThis course emphasizes practical and impactful ways to begin to address this state of affairs. Through the use of stories, scenarios with actors simulating different team issues, examples and dialogue, you learn how to: \n•\tUnderstand teams in their larger organizational context\n•\tDiagnose the learning strengths and barriers to learning on teams\n•\tIdentify ways to develop a team and group that continually learns and impacts the larger organization positively\n•\tCreate an organizational environment that encourages learning and innovation",
+    "image": "/logos/university-of-pennsylvania.jpg",
+    "coursera": 4.6,
+    "starisk": 4.7,
+    "spread": 0.6,
+    "spread_weighted": 0.71,
+    "reviews": 20,
+    "review_counts": {
+      "3.0": 2,
+      "5.0": 18
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The content was interesting and I found it useful for my career. What prevents me from rating it five stars, is that the audio was terrible. The presenters were not wearing a microphone and therefore the audio levels were not to the caliber of the other courses of the University of Pennsylvania.",
+      "stars": 3.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 47,
+    "ratings_total": 209,
+    "rating_counts": {
+      "1": 3,
+      "2": 2,
+      "3": 14,
+      "4": 34,
+      "5": 156
+    },
+    "instructors": [
+      {
+        "name": "Alan Barstow, Ph.D.",
+        "slug": "alan-barstow",
+        "url": "https://www.coursera.org/instructor/alan-barstow",
+        "page": "alan-barstow",
+        "id": "1510929",
+        "role": "Director and Senior Scholar",
+        "department": "Organizational Dynamics",
+        "learners": 12775,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/f8/3af75058f311e690448f1082abb69d/AlanBarstow.jpg"
+      },
+      {
+        "name": "Dana Kaminstein, Ph.D.",
+        "slug": "dana-kaminstein",
+        "url": "https://www.coursera.org/instructor/dana-kaminstein",
+        "page": "dana-kaminstein",
+        "id": "20733000",
+        "role": "Affiliated Faculty",
+        "department": "Organizational Dynamics",
+        "learners": 12775,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/42/485fd058f511e69f56310140227bf8/DanaKamenstein.jpg"
+      },
+      {
+        "name": "Ramya Kumar, Ph.D.",
+        "slug": "ramyakumar",
+        "url": "https://www.coursera.org/instructor/ramyakumar",
+        "page": "ramyakumar",
+        "id": "22842894",
+        "role": "Organizational Psychologist, OD Consultant & Executive Coach",
+        "department": null,
+        "learners": 12775,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/09/e551303b5211e7983bbd2478244b72/FullSizeRender-_4_.jpg"
+      },
+      {
+        "name": "Amrita V. Subramanian",
+        "slug": "~22530882",
+        "url": "https://www.coursera.org/instructor/~22530882",
+        "page": "amrita-v-subramanian",
+        "id": "22530882",
+        "role": "Executive Coach & Senior Consultant, Doctoral candidate (Ph.D. 2019)",
+        "department": "Organizational Dynamics",
+        "learners": 12775,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/b6e310c0c611e682989b1dd446e424/linkDSC_1375.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Personal Development"
+    ],
+    "level": "Mixed",
+    "enrollment": 12775,
+    "type": "course",
+    "slug": "learn/continuous-learning-culture",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/data-analysis-with-spreadsheets-and-sql": {
+    "title": "Data Analysis with Spreadsheets and SQL",
+    "provider": "Meta",
+    "description": "This course introduces you to how to use spreadsheets and SQL queries to analyze and extract data. You will learn how to practically apply the OSEMN data analysis framework and spreadsheet functions to clean data, calculate summary statistics, evaluate correlations, and more. You’ll also dive into common data visualization techniques and learn how to use dashboards to tell a story with your data.\n\nBy the end of this course you will be able to:\n• Clean data with spreadsheets\n• Use common spreadsheet formulas to calculate summary statistics\n• Identify data trends and patterns\n• Write foundational SQL statements and queries to extract data in spreadsheets\n• Create charts in Google Sheets and use Tableau to visualize data\n• Use dashboards to create data visualizations\n\nYou don't need marketing or data analysis experience, but should have basic internet navigation skills and be eager to participate. Ideally you have already completed course 1: Marketing Analytics Foundation and course 2: Introduction to Data Analytics in this program.",
+    "image": "/logos/meta.png",
+    "coursera": 4.6,
+    "starisk": 3.7,
+    "spread": 1.47,
+    "spread_weighted": 1.68,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 3,
+      "3.0": 2,
+      "5.0": 15
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Its ok, very difficult at times to figure out which data set there are wanting you to work with, very basic explanations, and no way to ask questions when you get confused. They give examples, but the screen share is so small you can see what's going on half the time, and if I make it full screen the video tends to skip or glitch half the time.",
+      "stars": 3.0,
+      "likes": 6
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 66,
+    "ratings_total": 301,
+    "rating_counts": {
+      "1": 7,
+      "2": 8,
+      "3": 9,
+      "4": 50,
+      "5": 227
+    },
+    "instructors": [
+      {
+        "name": "Brandon Larkin",
+        "slug": "~115843034",
+        "url": "https://www.coursera.org/instructor/~115843034",
+        "page": "brandon-larkin",
+        "id": "115843034",
+        "role": "Deputy CIO",
+        "department": null,
+        "learners": 50286,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/cc/79b1daf23348d88fe09606cf0b4307/IMG_2521.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 38890,
+    "type": "course",
+    "slug": "learn/data-analysis-with-spreadsheets-and-sql",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/data-analytics-introduction": {
+    "title": "Introduction to Data Analytics",
+    "provider": "Meta",
+    "description": "This course provides a practical understanding and framework for basic analytics tasks, including data extraction, cleaning, manipulation, and analysis. It introduces the OSEMN cycle for managing analytics projects and you'll examine real-world examples of how companies use data insights to improve decision-making.\n\nBy the end of this course you will be able to:\n• Formulate business goals, KPIs and associated metrics\n• Apply a data analysis process using the OSEMN framework\n• Identify and define the relevant data to be collected for marketing\n• Compare and contrast various data formats and their applications across different scenarios\n• Identify data gaps and articulate the strengths and weaknesses of collected data\n\nYou don't need marketing or data analysis experience, but should have basic internet navigation skills and be eager to participate. Ideally you have already completed course 1: Marketing Analytics Foundation in this program.",
+    "image": "/logos/meta.png",
+    "coursera": 4.8,
+    "starisk": 4.7,
+    "spread": 0.89,
+    "spread_weighted": 1.03,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 1,
+      "4.0": 1,
+      "5.0": 18
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Peer assessment should not be made mandatory",
+      "stars": 1.0,
+      "likes": 3
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 219,
+    "ratings_total": 1117,
+    "rating_counts": {
+      "1": 10,
+      "2": 2,
+      "3": 31,
+      "4": 152,
+      "5": 922
+    },
+    "instructors": [
+      {
+        "name": "Anke Audenaert",
+        "slug": "anke",
+        "url": "https://www.coursera.org/instructor/anke",
+        "page": "anke",
+        "id": "44053421",
+        "role": "CEO & Co-Founder Aptly, Adj. Professor, UCLA Anderson School of Management",
+        "department": null,
+        "learners": 1161216,
+        "courses_taught": 43,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a7/561e27838d4067922edeb2eb243340/Aptly11-1-.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 128723,
+    "type": "course",
+    "slug": "learn/data-analytics-introduction",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/data-and-electronic-health-records": {
+    "title": "Data and Electronic Health Records",
+    "provider": "Johns Hopkins University",
+    "description": "Welcome to the Data and EHRs in Ambulatory Healthcare Management course! In this course, you will explore the crucial role of data and electronic health records (EHRs) in the realm of ambulatory healthcare management. This course provides you with a comprehensive understanding of healthcare data basics, data integrity and management, HIPAA regulations, and the utilization of EHRs in various aspects of healthcare operations. This course is designed for those with little to no background in healthcare, and is perfect for beginners and those interested in learning more about this field.\n\nBy the end of this course, you will have a comprehensive understanding of healthcare data fundamentals, data integrity and management principles, HIPAA regulations, and the utilization of EHRs in ambulatory healthcare management. Start your journey to enhancing your knowledge and skills in leveraging data and EHRs to drive improved patient care, operational efficiency, and data-driven decision-making in ambulatory healthcare settings.",
+    "image": "/logos/johns-hopkins-university.jpg",
+    "coursera": 4.5,
+    "starisk": 4.2,
+    "spread": 1.48,
+    "spread_weighted": 1.48,
+    "reviews": 13,
+    "review_counts": {
+      "1.0": 2,
+      "3.0": 1,
+      "5.0": 10
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Hard to get module to close since one assignment can't be AI graded",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 13,
+    "ratings_total": 52,
+    "rating_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 4,
+      "4": 3,
+      "5": 41
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Maura McGuire, MD, CPC, FACP",
+        "slug": "~36923802",
+        "url": "https://www.coursera.org/instructor/~36923802",
+        "page": "maura-mcguire-md-cpc-facp",
+        "id": "36923802",
+        "role": null,
+        "department": null,
+        "learners": 47499,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/83/84b52603304626a948d8c0fe0cb6df/image004.jpg"
+      },
+      {
+        "name": "Michelle J. Campbell",
+        "slug": "~145177945",
+        "url": "https://www.coursera.org/instructor/~145177945",
+        "page": "michelle-j-campbell",
+        "id": "145177945",
+        "role": null,
+        "department": null,
+        "learners": 47499,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/fc/a63267340448cb9f6ef30caee0dffb/image002.jpg"
+      }
+    ],
+    "categories": [
+      "Health",
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 9172,
+    "type": "course",
+    "slug": "learn/data-and-electronic-health-records",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/data-cleaning-with-python-for-finance": {
+    "title": "Data Cleaning with Python for Finance",
+    "provider": "Coursera",
+    "description": "This course guides you through the process of transforming raw financial data into a clean, trustworthy dataset using Python and pandas. You’ll begin by exploring how to load data into a notebook environment and conduct quick inspections to identify structural issues, formatting inconsistencies, unusual numeric patterns, and missing values. Building on these observations, you’ll apply essential cleaning techniques used by analysts every day—fixing data types, standardizing text categories, resolving or documenting missingness, and removing duplicates. Through guided walkthroughs, hands-on practice, and interactive reflection, you’ll develop a repeatable workflow you can apply to budgeting, forecasting, reporting, or any analysis that relies on sound financial information. By the end of the course, you’ll confidently prepare analysis-ready datasets, make informed cleaning decisions, and communicate your process clearly to colleagues and stakeholders.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/data-cleaning-with-python-for-finance",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/design-ab-tests-for-financial-impact": {
+    "title": "Design A/B Tests for Financial Impact",
+    "provider": "Coursera",
+    "description": "Design robust A/B tests for finance: define null vs alternative hypotheses, plan experiments, and measure an algorithm’s impact on Sharpe ratio. Draft test framing in chat and share an experiment plan in Google Sheets for quant lead approval.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "ansrource-instructors",
+        "url": "https://www.coursera.org/instructor/ansrource-instructors",
+        "page": "ansrource-instructors",
+        "id": "200011885",
+        "role": "ansrsource instructors",
+        "department": "IT",
+        "learners": 38779,
+        "courses_taught": 279,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/cfb2d0d6ac44debf72b69b45ee2c77/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/design-ab-tests-for-financial-impact",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "learn/designing-for-user-experience": {
+    "title": "Designing for User Experience",
+    "provider": "Microsoft",
+    "description": "In this course, learners will analyze user needs and research and use those insights to make design choices. They will review design ideation techniques and use Design Thinking to generate create storyboards, user flow diagrams, and journey maps. Last, they will use information architecture principles to organize content for intuitive navigation.",
+    "image": "/logos/microsoft.jpg",
+    "coursera": 4.6,
+    "starisk": 4.9,
+    "spread": 0.22,
+    "spread_weighted": 0.25,
+    "reviews": 20,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Great course but the reading lessons seem to disadvantage people with ADHD of various levels. Consider reducing the walls of text, adding more visual aids, and some mini quizzes in between to retain attention. Also, the text is a bit too small and not ideal for those with visual impairments.",
+      "stars": 4.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 31,
+    "ratings_total": 124,
+    "rating_counts": {
+      "1": 3,
+      "2": 3,
+      "3": 7,
+      "4": 19,
+      "5": 92
+    },
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3096674,
+        "courses_taught": 502,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "level": "Mixed",
+    "enrollment": 14713,
+    "type": "course",
+    "slug": "learn/designing-for-user-experience",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/disena-historias-instagram-facebook-easil": {
+    "title": "Diseña historias para Instagram y Facebook con Easil",
+    "provider": "Coursera",
+    "description": "Al final de este proyecto, aprenderás a crear y diseñar historias para las redes sociales usando la versión gratis de Easil.\n\nNo importa si quieres crear tu propia marca o optimizar una marca existente:  los contenidos visuales te ayudarán a establecer tu identidad online.\n\nLos consumidores hoy en día están constantemente saturados  con información e imágenes en las redes sociales. Una parte esencial del marketing en redes sociales es aprender maneras creativas de atraer la atención a productos y servicios, muchas veces con un presupuesto mínimo. La plataforma de diseño gráfico Easil ofrece una variedad de posibilidades para crear contenido llamativo para Instagram y Facebook.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Michelle Flores",
+        "slug": "michelle-flores",
+        "url": "https://www.coursera.org/instructor/michelle-flores",
+        "page": "michelle-flores",
+        "id": "74149180",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 169072,
+        "courses_taught": 96,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/77/da1829bd0443d28ac0ae4d72faa262/michelle-profile.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Arts and Humanities"
+    ],
+    "type": "project",
+    "slug": "projects/disena-historias-instagram-facebook-easil",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/write-basic-ansible-playbooks": {
+    "title": "Write basic ansible playbooks",
+    "provider": "Coursera",
+    "description": "In this 1-hour long project-based course, you will learn how to setup an inventory of hosts which, for our case here, will only contain one hosts, which is the local host. You will learn how to run Ansible ad-hoc commands. Then you will learn what an Ansible playbook looks like, and how to write a playbook to perform basic operations. You will write playbooks to run file tasks and to setup software.\n\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 4.7,
+    "spread": 0.47,
+    "spread_weighted": 0.47,
+    "reviews": 3,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 2
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 26,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 12,
+      "5": 13
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Sherif A. Tawfik Abbas",
+        "slug": "sherif-tawfik-abbas",
+        "url": "https://www.coursera.org/instructor/sherif-tawfik-abbas",
+        "page": "sherif-tawfik-abbas",
+        "id": "68355864",
+        "role": "Research Fellow",
+        "department": "School of Science",
+        "learners": 6407,
+        "courses_taught": 3,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a2/8372672a86458e8d9a68805ce5cf71/MyPhotot_new_square.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/write-basic-ansible-playbooks",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/actively-learn": {
+    "title": "Increase Reading Comprehension with Actively Learn",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will be ready to use Actively Learn to bring meaningful nonfiction texts to your class. Whether you teach elementary or secondary students, Actively Learn has Science, Social Studies, and more texts that align with what your students are learning. With Actively Learn, students build stamina and comprehension as they interact with each text. Teachers benefit from the evidence they gather as their students skills grow. Throughout each task, we will work together to learn how to use Actively Learn to help your students thrive.\n\n\n\n*You will need a Google or Microsoft account in order to access Flipgrid. Sign up for free before starting our project and you’ll be good to go!",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 20,
+    "review_counts": {
+      "5.0": 20
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Actively Learn is a Great Platform for Learning and Reading Skills Development. R.S",
+      "stars": 5.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 28,
+    "ratings_total": 156,
+    "rating_counts": {
+      "1": 12,
+      "2": 2,
+      "3": 9,
+      "4": 23,
+      "5": 110
+    },
+    "instructors": [
+      {
+        "name": "Rachel Lindsay",
+        "slug": "rachel-",
+        "url": "https://www.coursera.org/instructor/rachel-",
+        "page": "rachel-",
+        "id": "68195363",
+        "role": "Educator",
+        "department": null,
+        "learners": 112398,
+        "courses_taught": 44,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ab/579aa485ea45f69404e4f1ce481fb6/me.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences",
+      "Personal Development"
+    ],
+    "type": "project",
+    "slug": "projects/actively-learn",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/scikit-learn-to-solve-regression-ml-problems": {
+    "title": "Scikit-Learn to Solve Regression Machine Learning Problems",
+    "provider": "Coursera",
+    "description": "Hello everyone and welcome to this new hands-on project on Scikit-Learn for solving machine learning regression problems. In this project, we will learn how to build and train regression models using Scikit-Learn library. Scikit-learn is a free machine learning library developed for python. Scikit-learn offers several algorithms for classification, regression, and clustering. Several famous machine learning models are included such as support vector machines, random forests, gradient boosting, and k-means.\nThis project is practical and directly applicable to many industries. You can add this project to your portfolio of projects which is essential for your next job interview.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 9
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Dr. Ryan Ahmed",
+        "slug": "~48777395",
+        "url": "https://www.coursera.org/instructor/~48777395",
+        "page": "ryan-ahmed",
+        "id": "48777395",
+        "role": "Professor & AI Expert (1M+ Students)",
+        "department": null,
+        "learners": 143934,
+        "courses_taught": 44,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/0f/8af4a501964eb58b75f4484a0e35b3/AI-AGENTS-24-.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/scikit-learn-to-solve-regression-ml-problems",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/using-javascript-with-ai-enhancing-development-workflows": {
+    "title": "Using JavaScript with AI: Enhancing Development Workflows",
+    "provider": "Coursera",
+    "description": "In this immersive guided project, learners will dive deep into JavaScript mastery through the development of a sophisticated Currency Converter App, leveraging the capabilities of ChatGPT for accelerated code creation. The project's central objective revolves around crafting a seamless tool for international financial transactions, catering to real-world currency conversion needs.\n\nThe project's focal point is to expedite the creation of this Currency Converter App, empowering learners with practical skills extending beyond conventional coding paradigms. Leveraging ChatGPT's assistance, learners will efficiently architect code, enhancing their ability to address real-world challenges effectively.\n\nThe intended outcome goes beyond JavaScript proficiency; learners will cultivate problem-solving acumen essential for navigating the complexities of modern web development. This guided project facilitates a comprehensive understanding of leveraging ChatGPT to streamline data handling, augment productivity, and excel in web application development.\n\nEmphasizing practical application, learners will not only build an efficient Currency Converter App but also refine user experiences, empowering them with skills tailored for success in professional endeavors.\n\nPrerequisites: Learners should be proficient in using JavaScript, Additionally, they should know web development concepts such as HTML/CSS for front-end design and API integrations in JavaScript. They should have the ability to write prompts on AI tools like ChatGPT.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Roshni",
+        "slug": "~143478449",
+        "url": "https://www.coursera.org/instructor/~143478449",
+        "page": "roshni",
+        "id": "143478449",
+        "role": null,
+        "department": null,
+        "learners": 791,
+        "courses_taught": 1,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/using-javascript-with-ai-enhancing-development-workflows",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/kayfiat-bina-dimughrafiat-jumhurik-almustahdaf-ealaa-facebook": {
+    "title": "كيفية بناء ديموغرافية جمهورك المستهدف على فيسبوك",
+    "provider": "Coursera",
+    "description": "في هذه الدورة التدريبية القائمة على المشروع و التي تستغرق ساعة واحدة ، ستتعلم أهم النصائح لإستغلال الإعلانات بهدف تحقيق الربح و ستتعرف على كيفية تنمية نشاطك التجاري و إنشاء و جدولة منشور  بإستخدام مجموعة أدوات الأعمال ،و أخيرا ستتعرف على أداة رؤى جمهور فيسبوك و كيفية إنشاء جمهورك المستهدف الديموغرافي من خلالها.\nفي نهاية هذه الدورة ستصبح قادراً على بناء جمهورك المستهدف الديموغرافي باستخدام رؤى جمهور فيسبوك.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Fatima Hussein",
+        "slug": "fatima-hussein",
+        "url": "https://www.coursera.org/instructor/fatima-hussein",
+        "page": "fatima-hussein",
+        "id": "95802843",
+        "role": null,
+        "department": null,
+        "learners": 1013,
+        "courses_taught": 7,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/89/51cf48d1e6426db2dfc988ae4b3dec/IMG_20220120_185506.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/kayfiat-bina-dimughrafiat-jumhurik-almustahdaf-ealaa-facebook",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/perplexityai-for-beginners-ai-powered-search": {
+    "title": "Perplexity.AI for Beginners: AI-Powered Search",
+    "provider": "Coursera",
+    "description": "In this 1-hour long project-based course, you will learn how to Navigate and Utilize AI Tools Efficiently, Enhance Research with Advanced AI Features, and Organize and Summarize Research Findings.\n\nBy the end of this project, you will have learned how to use Perplexity.AI to make your searches better with text prompts and attached files. You will learn to navigate the site, use special features for detailed searches, and organize and show your findings in a clear way, helping you explore your topics more deeply.",
+    "image": "/logos/coursera.png",
+    "coursera": 3.6,
+    "starisk": 2.8,
+    "spread": 1.79,
+    "spread_weighted": 1.79,
+    "reviews": 4,
+    "review_counts": {
+      "1.0": 2,
+      "4.0": 1,
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "While the subject matter of Perplexity is intriguing, the execution of this course was subpar. The instructor's language barrier and lack of clear explanations detracted from the learning experience. It would be beneficial for future iterations of this course to prioritize clear communication and a more structured approach to teaching the material.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 21,
+    "rating_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 2,
+      "4": 6,
+      "5": 8
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Mo Rebaie",
+        "slug": "morebaie",
+        "url": "https://www.coursera.org/instructor/morebaie",
+        "page": "morebaie",
+        "id": "31239514",
+        "role": "Instructor",
+        "department": "Data Science",
+        "learners": 24777,
+        "courses_taught": 13,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/88/4e8a0b53ee4b56b217bef61810a32a/IMG_20191230_105858_2.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/perplexityai-for-beginners-ai-powered-search",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/build-an-ai-travel-agent-app-with-openai": {
+    "title": "Build an AI Travel Agent App with OpenAI",
+    "provider": "Scrimba",
+    "description": "The AI Travel Agent is a project where learners create an interactive app to help users plan trips.\n\nUsers can input preferences such as budget, destination type, and travel dates through a simple interface. Based on this information, the AI suggests destinations, builds detailed itineraries, and provides real-time updates on flights, weather, and hotels. The app pulls data from the OpenAI and Weather APIs to ensure the information is accurate and up-to-date.\n\nCompleting this project will give you hands-on experience in developing both front-end and back-end features. By the end, you'll know how to create a dynamic, user-friendly app that integrates real-time data— perfect for showcasing in your portfolio!",
+    "image": "/logos/scrimba.jpg",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Rafid Hoda",
+        "slug": "~140543294",
+        "url": "https://www.coursera.org/instructor/~140543294",
+        "page": "rafid-hoda",
+        "id": "140543294",
+        "role": null,
+        "department": null,
+        "learners": 7113,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/99/d1d50377e1469fa9ee427546c8ea0e/rafid.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/build-an-ai-travel-agent-app-with-openai",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/canva-for-teachers": {
+    "title": "Canva for teachers",
+    "provider": "Coursera",
+    "description": "In this guided project the learner will learn how to take advantage of Canva as a teacher. Canva is a graphic design online software that allows you to design many things, if offers templates, and many other tools to allow you to create everything you need, from presentations, assignments, schedules and much more. Canva has an Education Program that will give access to teachers to Canva Pro totally free. In this guided project you will explore the home page in Canva and learn how to access Canva for teachers, you will set up engaging experiences for your digital classroom, you will learn how to develop personal relationships with your students using Canva, and you will create a schedule for you and for your student, find the perfect classroom kit for you and finally customize your assignments to have the same style as your classroom.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 4.4,
+    "spread": 0.96,
+    "spread_weighted": 0.94,
+    "reviews": 9,
+    "review_counts": {
+      "2.0": 1,
+      "4.0": 2,
+      "5.0": 6
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The content is absolutely basic. Not really worth the money",
+      "stars": 2.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 9,
+    "ratings_total": 34,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 5,
+      "5": 24
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Monica I. Heredia Rodriguez",
+        "slug": "monicaines",
+        "url": "https://www.coursera.org/instructor/monicaines",
+        "page": "monicaines",
+        "id": "94500564",
+        "role": "Social Media Manager",
+        "department": "Marketing",
+        "learners": 144200,
+        "courses_taught": 24,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/702c48403f4a76a2eb0965c4486527/216366067_3945162365595874_5196097662514363387_n.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Personal Development"
+    ],
+    "type": "project",
+    "slug": "projects/canva-for-teachers",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/kayfiat-astiemal-survey-monkey": {
+    "title": "كيفية استعمال سيرفي مونكي",
+    "provider": "Coursera",
+    "description": "عند الانتهاء من هذه الدورة التدريبية ستكون قد تعرفت بالإجمال على سيرفي مونكي وكيفية استخدامها. ستصبح قادرا على إنشاء استبيانات، وجمع الردود، وتحليل النتائج الواردة من زبنائك عبر الإنترنت لفهم الملاحظات بشكل أفضل.\nستتضمن هذه الدورة التدريبية إرشادات تدريجية ومهارات المستوى المتوسط إلى المتقدم باستخدام الإصدار المجاني.\n.ستصبح قادرًا على جمع التعليقات عبر رابط الويب أو وسائل التواصل الاجتماعي الخاصة بك",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "كانت تجربة رائعة فعلا إستفدت كثيرا من التدريب شكرا لكم",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Lamia Labello",
+        "slug": "fr-lamia-labello",
+        "url": "https://www.coursera.org/instructor/fr-lamia-labello",
+        "page": "fr-lamia-labello",
+        "id": "76377122",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 94383,
+        "courses_taught": 31,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ab/0d1239bbb948d3bf694092f4bfca79/Screen-Shot-2020-11-21-at-22.45.54.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/kayfiat-astiemal-survey-monkey",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/googlecloud-redacting-sensitive-data-with-the-dlp-api-6x45v": {
+    "title": "Redacting Sensitive Data with the DLP API",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. Redacting Sensitive Data with the DLP API",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-redacting-sensitive-data-with-the-dlp-api-6x45v",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/material-design-3-for-beginners--customizing-components": {
+    "title": "Material Design 3 for Beginners : Customizing Components",
+    "provider": "Coursera",
+    "description": "This guided project \"Material Design 3 for Beginners : Customizing Components\" is for UX/UI designers looking to enhance their skills in modern design principles. In this 1-hour long project-based course, you will learn core principles of Material Design 3, the structure and components of the Material Design 3 design system as a design system and learning where and how to locate the components you need from the ready-to-use design system. Finally, you will learn how to customize versatile buttons, flexible cards, and efficient tabs. To achieve this, we will work through a series of hands-on exercises that guide you in building and implementing these components step-by-step to create a profile page for an app. This project provides you with practical experience, allowing you to apply what you have learned directly to your projects. By customizing these key components, you will be able to create cohesive and simple user interfaces that enhance the user experience. To be successful in this project, you will need a basic understanding of UX/UI design principles and familiarity with Figma's layers,  properties and tools. .",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Parastou Saba",
+        "slug": "~157295905",
+        "url": "https://www.coursera.org/instructor/~157295905",
+        "page": "parastou-saba",
+        "id": "157295905",
+        "role": null,
+        "department": null,
+        "learners": 249,
+        "courses_taught": 1,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/material-design-3-for-beginners--customizing-components",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/vision-computacional-sagemaker": {
+    "title": "Implementando modelo Computer Vision en Amazon Sagemaker",
+    "provider": "Coursera",
+    "description": "En este proyecto vamos a utilizar un modelo disponible en Amazon SageMaker Studio para temas de visión computacional.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 4.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "4.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Nestor Nicolas Campos Rojas",
+        "slug": "nestornicolascamposrojas",
+        "url": "https://www.coursera.org/instructor/nestornicolascamposrojas",
+        "page": "nestornicolascamposrojas",
+        "id": "546565",
+        "role": "Senior Architect",
+        "department": "Analytics, Big Data and Data Science",
+        "learners": 4428,
+        "courses_taught": 8,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/bc/14f932282c47b882b52d1ae16ba654/0.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/vision-computacional-sagemaker",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/googlecloud-migrating-to-alloydb-from-postgresql-using-database-migration-qqwg3": {
+    "title": "Migrating to AlloyDB from PostgreSQL Using Database Migration Service",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab, you migrate a stand-alone PostgreSQL database (running on a virtual machine) to AlloyDB for PostgreSQL using a continuous Database Migration Service job with VPC peering for connectivity.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-migrating-to-alloydb-from-postgresql-using-database-migration-qqwg3",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/getting-started-microsoft-word": {
+    "title": "Getting Started with Microsoft Word",
+    "provider": "Coursera",
+    "description": "In this project, you will learn to use the basic features of Microsoft Word. Using the free version of Office 365’s Microsoft Word, you will generate a document that contains formatted text, an image, and a table. MS Word, a powerful word processing application, is used for creating and updating letters, handouts, resumes and many other types of documents for business and personal use. Enhancing your communication skills by mastering basic MS Word increases your marketability in almost any profession.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.7,
+    "starisk": 4.8,
+    "spread": 0.87,
+    "spread_weighted": 0.94,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "dont know what to say. For me it wasn't useful at all. waste of money",
+      "stars": 1.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 165,
+    "ratings_total": 820,
+    "rating_counts": {
+      "1": 17,
+      "2": 7,
+      "3": 22,
+      "4": 154,
+      "5": 620
+    },
+    "instructors": [
+      {
+        "name": "Judy Richardson",
+        "slug": "judyrichardson",
+        "url": "https://www.coursera.org/instructor/judyrichardson",
+        "page": "judyrichardson",
+        "id": "56217608",
+        "role": "Subject Matter Expert",
+        "department": null,
+        "learners": 378970,
+        "courses_taught": 28,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/78/c90ab0e965485ab40cd6a1ffc29fce/Judy2.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Personal Development"
+    ],
+    "type": "project",
+    "slug": "projects/getting-started-microsoft-word",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/intro-kumu": {
+    "title": "Introdução a Mapas de Relação com Kumu",
+    "provider": "Coursera",
+    "description": "Neste curso de aproximadamente 1 hora, com base em projeto, você aprenderá a criar mapas de relações interativos na plataforma Kumu. Essa jornada de aprendizagem vai desde criar uma conta no Kumu e escolher os templates de mapa mais apropriados às suas necessidades, até adicionar e decorar elementos, conexões e loops. Além disso, várias dicas e truques também são compartilhados ao longo do caminho.\n\nA arte e ciência de criar e comunicar mapas de relações é aplicável a uma ampla gama de áreas, desde design e engenharia de software até consultoria organizacional e construção de comunidades. E este projeto é uma oportunidade acessível para qualquer pessoa adquirir experiência prática nesse assunto. Então, vamos mapear!\n\nNota: Este curso funciona melhor para aprendizes da região da América do Norte. No momento, estamos trabalhando para proporcionar a mesma experiência em outras regiões.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 7,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Danilo Oliveira Vaz",
+        "slug": "~38848227",
+        "url": "https://www.coursera.org/instructor/~38848227",
+        "page": "danilo-oliveira-vaz",
+        "id": "38848227",
+        "role": "Complexity Researcher and Practitioner",
+        "department": null,
+        "learners": 69117,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/0f/0f35fb972945a893fb44b4c6d0e117/WhatsApp-Image-2019-06-20-at-11.01.43-PM-copy.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/intro-kumu",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/game-theoretic-solution-concept-with-spreadsheets": {
+    "title": "Game-Theoretic Solution Concept with Spreadsheets",
+    "provider": "Coursera",
+    "description": "In this 2-hour long project-based course, you will learn how to use 2 Game-theoretic decision rules: Maximin strategy, Minimax strategy, and the solution concept, Nash Equilibrium. You will be familiarized with key terminologies in Game Theory and learn the underlying computation mechanism of each method to solve problems. Also, you will be solving higher order payoff matrices using custom spreadsheet based solution template (one for each method) and learn to interpret the results.\n\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.6,
+    "starisk": 4.2,
+    "spread": 1.6,
+    "spread_weighted": 1.6,
+    "reviews": 5,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 4
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "In quiz I answered all the questions correctly but still it showing only 75%",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 5,
+    "ratings_total": 67,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 5,
+      "4": 6,
+      "5": 53
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Barsha Saha",
+        "slug": "barsha-saha",
+        "url": "https://www.coursera.org/instructor/barsha-saha",
+        "page": "barsha-saha",
+        "id": "30263169",
+        "role": "PhD Scholar, Game Theorist",
+        "department": null,
+        "learners": 5726,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/92/e7f5d95eca4ce8ac7db6f0835bd47c/IMG_20200118_204354-Resize.jpg"
+      }
+    ],
+    "categories": [
+      "Math and Logic",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/game-theoretic-solution-concept-with-spreadsheets",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/googlecloud-vpc-networking-cloud-ha-vpn-u9z7x": {
+    "title": "VPC Networking: Cloud HA-VPN",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. Set up two VPCs and add a cloud HA-VPN gateway in each, then run two tunnels from each VPN gateway to demonstrate the HA-VPN gateway configuration for 99.99% SLA.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4900050,
+        "courses_taught": 2352,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-vpc-networking-cloud-ha-vpn-u9z7x",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/build-social-awareness-content-for-instagram-with-canva": {
+    "title": "Build social awareness content for Instagram with Canva",
+    "provider": "Coursera",
+    "description": "At the end of this project, you will have all the basic skills to create Instagram content to educate and inform your audience using the Canva platform, an online tool for creating and editing Marketing visuals. You will be able to create customizable graphic content using the various design tools, colors and graphics offered by Canva. This project is for beginners, people who have no knowledge of graphic design and would like to contribute to a better world. It is ideal for creating professional graphic content for Instagram using different templates offered by Canva.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.6,
+    "starisk": 4.8,
+    "spread": 0.37,
+    "spread_weighted": 0.37,
+    "reviews": 6,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 5
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I recommend them for those who are starting out with Canva. Very practical and easy to do.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 6,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 2,
+      "5": 12
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Sara Nefzaoui",
+        "slug": "sara-nefzaoui",
+        "url": "https://www.coursera.org/instructor/sara-nefzaoui",
+        "page": "sara-nefzaoui",
+        "id": "26958800",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 67372,
+        "courses_taught": 115,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/73/27e3380e874e978efb86d5431e203c/sara.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/build-social-awareness-content-for-instagram-with-canva",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
+  },
+  "projects/demand-forecasting": {
+    "title": "Demand Planning in RStudio: Create Demand Forecast",
+    "provider": "Coursera",
+    "description": "This Guided Project Demand Planning in RStudio: Create Demand Forecast is for Supply Chain and/or Operations Analysts. In this 2-hour long project-based course, you will learn how:\n\n- Analyse demand data and cateogorise products based on trend and seasonality\n- Model demand data and create demand forecast for a given number of forecasting periods.\n- Diagnose the demand model; evaluate the forecast; plot and export the output.\n\nBenefit: Creating reasonably accurate forecasts enables businesses to make efficient production plans, determine optimal inventory policies, make effective pricing decisions, and achieve better customer satisfaction.\n\nPrerequisites:\n1. Basic R language (variables, vectors, data frames)\n2. Familiarity with RStudio interface\n3. Basic overview of Supply Chains / Operations",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Moses Gummadi",
+        "slug": "mosesgummadi",
+        "url": "https://www.coursera.org/instructor/mosesgummadi",
+        "page": "mosesgummadi",
+        "id": "1695792",
+        "role": "Consultant & Educator",
+        "department": "Operational Excellence, Data Science",
+        "learners": 13052,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/1b/8b44aee3314ca4b487bfbf8f9e6405/Moses-Gummadi-Profile-Pic.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/demand-forecasting",
+    "scrapedAt": "2026-11-30T17:06:27.742814+00:00"
   }
 }

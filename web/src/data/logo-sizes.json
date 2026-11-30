@@ -522,5 +522,9 @@
   "fundacao-instituto-de-administracao": {
     "tile": "/logos/tile/fundacao-instituto-de-administracao.png",
     "full": "/logos/full/fundacao-instituto-de-administracao.png"
+  },
+  "university-of-pennsylvania": {
+    "tile": "/logos/tile/university-of-pennsylvania.png",
+    "full": "/logos/full/university-of-pennsylvania.png"
   }
 }
