@@ -563,6 +563,30 @@
       "5": 12805
     }
   },
+  "professional-certificates/google-ai-hi": {
+    "key": "professional-certificates/google-ai-hi",
+    "type": "professional-certificate",
+    "title": "Google एआई",
+    "url": "https://www.coursera.org/professional-certificates/google-ai-hi",
+    "courses": [
+      "learn/google-ai-fundamentals-hi",
+      "learn/google-ai-for-brainstorming-and-planning-hi",
+      "learn/google-ai-for-research-and-insights-hi",
+      "learn/google-ai-for-writing-and-communicating-hi",
+      "learn/google-ai-for-content-creation-hi",
+      "learn/google-ai-for-data-analysis-hi",
+      "learn/google-ai-for-app-building-hi"
+    ],
+    "provider": "Google",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
   "professional-certificates/google-cloud-cybersecurity-certificate": {
     "key": "professional-certificates/google-cloud-cybersecurity-certificate",
     "type": "professional-certificate",
@@ -701,13 +725,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 306437,
+    "ratings_total": 306449,
     "rating_counts": {
       "1": 1653,
       "2": 1498,
       "3": 6500,
-      "4": 41410,
-      "5": 255376
+      "4": 41411,
+      "5": 255387
     }
   },
   "professional-certificates/google-project-management": {
@@ -1000,6 +1024,30 @@
       "5": 8
     }
   },
+  "professional-certificates/ibm-ethical-hacking-with-open-source-tools": {
+    "key": "professional-certificates/ibm-ethical-hacking-with-open-source-tools",
+    "type": "professional-certificate",
+    "title": "IBM Ethical Hacking with Open Source Tools",
+    "url": "https://www.coursera.org/professional-certificates/ibm-ethical-hacking-with-open-source-tools",
+    "courses": [
+      "learn/introduction-to-ethical-hacking-principles",
+      "learn/ethical-hacking-with-kali-linux",
+      "learn/exploitation-and-penetration-testing-with-metasploit",
+      "learn/network-traffic-analysis-with-wireshark",
+      "learn/incident-response-and-defense-with-openvas",
+      "learn/ethical-hacking-capstone-project-breach-response-ai"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 290,
+    "rating_counts": {
+      "1": 14,
+      "2": 2,
+      "3": 9,
+      "4": 36,
+      "5": 229
+    }
+  },
   "professional-certificates/ibm-full-stack-cloud-developer": {
     "key": "professional-certificates/ibm-full-stack-cloud-developer",
     "type": "professional-certificate",
@@ -1031,6 +1079,33 @@
       "3": 2758,
       "4": 12840,
       "5": 47742
+    }
+  },
+  "professional-certificates/ibm-hybrid-cloud-architect": {
+    "key": "professional-certificates/ibm-hybrid-cloud-architect",
+    "type": "professional-certificate",
+    "title": "IBM Hybrid Cloud Architect",
+    "url": "https://www.coursera.org/professional-certificates/ibm-hybrid-cloud-architect",
+    "courses": [
+      "learn/introduction-to-cloud",
+      "learn/cloud-native-microservices-containers-devops-agile",
+      "learn/it-systems-design-and-analysis",
+      "learn/project-stakeholder-and-requirements-management-fundamentals",
+      "learn/business-process-modeling-analysis-and-improvement",
+      "learn/hybrid-cloud-networking-storage-systems-and-data-management",
+      "learn/cloud-operations-monitoring-security-and-compliance",
+      "learn/designing-hybrid-and-multicloud-architectures",
+      "learn/hybrid-cloud-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 7915,
+    "rating_counts": {
+      "1": 129,
+      "2": 97,
+      "3": 308,
+      "4": 1553,
+      "5": 5828
     }
   },
   "professional-certificates/ibm-it-project-manager": {
@@ -1169,6 +1244,35 @@
       "5": 3890
     }
   },
+  "professional-certificates/ibm-systems-and-solutions-architect": {
+    "key": "professional-certificates/ibm-systems-and-solutions-architect",
+    "type": "professional-certificate",
+    "title": "IBM Systems and Solutions Architect",
+    "url": "https://www.coursera.org/professional-certificates/ibm-systems-and-solutions-architect",
+    "courses": [
+      "learn/introduction-to-systems-architecture",
+      "learn/it-systems-design-and-analysis",
+      "learn/project-stakeholder-and-requirements-management-fundamentals",
+      "learn/business-process-modeling-analysis-and-improvement",
+      "learn/cloud-native-microservices-containers-devops-agile",
+      "learn/enterprise-data-architecture-and-operations",
+      "learn/data-integration-storage-migration-strategies",
+      "learn/software-testing-deployment-and-maintenance-strategies",
+      "learn/cybersecurity-architecture",
+      "learn/generative-ai-advancing-systems-analysis-and-architecture",
+      "learn/systems-and-solutions-architect-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 468,
+    "rating_counts": {
+      "1": 11,
+      "2": 8,
+      "3": 14,
+      "4": 41,
+      "5": 394
+    }
+  },
   "professional-certificates/ibm-technical-support": {
     "key": "professional-certificates/ibm-technical-support",
     "type": "professional-certificate",
@@ -1239,6 +1343,30 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "professional-certificates/johns-hopkins-medical-office-manager": {
+    "key": "professional-certificates/johns-hopkins-medical-office-manager",
+    "type": "professional-certificate",
+    "title": "Johns Hopkins Medical Office Manager",
+    "url": "https://www.coursera.org/professional-certificates/johns-hopkins-medical-office-manager",
+    "courses": [
+      "learn/ambulatory-healthcare-management",
+      "learn/human-resources-management-essentials",
+      "learn/quality-and-safety-ambulatory-healthcare-management",
+      "learn/healthcare-delivery-for-medical-practice-managers",
+      "learn/data-and-electronic-health-records",
+      "learn/revenue-cycle-billing-and-coding"
+    ],
+    "provider": "Johns Hopkins University",
+    "coursera": 4.7,
+    "ratings_total": 533,
+    "rating_counts": {
+      "1": 13,
+      "2": 4,
+      "3": 13,
+      "4": 56,
+      "5": 447
     }
   },
   "professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai": {
@@ -1336,6 +1464,39 @@
       "5": 36
     }
   },
+  "professional-certificates/market-reseach-analyst": {
+    "key": "professional-certificates/market-reseach-analyst",
+    "type": "professional-certificate",
+    "title": "Marketing Specialist",
+    "url": "https://www.coursera.org/professional-certificates/market-reseach-analyst",
+    "courses": [
+      "learn/digital-campaign-tracking-and-optimization-fundamentals",
+      "learn/performance-marketing-and-multichannel-campaign-optimization",
+      "learn/market-research-crm-and-social-media-management",
+      "learn/seo-and-content-optimization-for-digital-marketing",
+      "learn/content-design-and-seo-performance-optimization",
+      "learn/marketing-automation-analytics-and-brand-compliance",
+      "learn/marketing-project-management-and-strategy-fundamentals",
+      "learn/social-media-analytics-and-sentiment-insights",
+      "learn/marketing-planning-audience-insights-and-kpi-measurement",
+      "learn/marketing-data-analysis-and-visualization-fundamentals",
+      "learn/advanced-marketing-analytics-funnels-and-dashboarding",
+      "learn/career-development-for-ai-marketing-specialist",
+      "learn/capstone-project-ai-marketing-specalist",
+      "learn/advanced-marketing--strategic-communication-mastery",
+      "learn/align-brand-goals"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.3,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    }
+  },
   "professional-certificates/marketing-digital-e-e-commerce-do-google": {
     "key": "professional-certificates/marketing-digital-e-e-commerce-do-google",
     "type": "professional-certificate",
@@ -1359,6 +1520,29 @@
       "3": 3,
       "4": 27,
       "5": 418
+    }
+  },
+  "professional-certificates/meta-data-analyst": {
+    "key": "professional-certificates/meta-data-analyst",
+    "type": "professional-certificate",
+    "title": "Meta Data Analyst",
+    "url": "https://www.coursera.org/professional-certificates/meta-data-analyst",
+    "courses": [
+      "learn/data-analytics-introduction",
+      "learn/data-analysis-with-spreadsheets-and-sql",
+      "learn/python-data-analytics",
+      "learn/statistics-for-marketing",
+      "learn/introduction-to-data-management"
+    ],
+    "provider": "Meta",
+    "coursera": 4.7,
+    "ratings_total": 2221,
+    "rating_counts": {
+      "1": 33,
+      "2": 21,
+      "3": 78,
+      "4": 320,
+      "5": 1769
     }
   },
   "professional-certificates/microsoft-account-manager-with-generative-ai": {
@@ -1567,6 +1751,20 @@
       "4": 0,
       "5": 4
     }
+  },
+  "professional-certificates/microsoft-generative-ai-operations": {
+    "key": "professional-certificates/microsoft-generative-ai-operations",
+    "type": "professional-certificate",
+    "title": "Microsoft Generative AI Operations (GenAIOps)",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-generative-ai-operations",
+    "courses": [
+      "learn/genaiops-foundations-and-data-operations",
+      "learn/prompt-rag-and-evaluation-operations",
+      "learn/ci-slash-cd-deployment-and-observability",
+      "learn/governance-cost-management-and-production-excellence",
+      "learn/launching-your-genaiops-career"
+    ],
+    "provider": "Microsoft"
   },
   "professional-certificates/microsoft-go-to-market-strategy": {
     "key": "professional-certificates/microsoft-go-to-market-strategy",
@@ -1805,6 +2003,28 @@
       "3": 9,
       "4": 49,
       "5": 245
+    }
+  },
+  "professional-certificates/ux-design": {
+    "key": "professional-certificates/ux-design",
+    "type": "professional-certificate",
+    "title": "Microsoft UX Design",
+    "url": "https://www.coursera.org/professional-certificates/ux-design",
+    "courses": [
+      "learn/fundamentals-of-uiux-design",
+      "learn/designing-for-user-experience",
+      "learn/user-interface-design-and-prototyping",
+      "learn/ux-design-in-practice-accessibility-and-collaboration"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 850,
+    "rating_counts": {
+      "1": 17,
+      "2": 14,
+      "3": 32,
+      "4": 115,
+      "5": 672
     }
   },
   "professional-certificates/xbox-graphic-designer": {
@@ -4271,6 +4491,29 @@
       "5": 2
     }
   },
+  "specializations/ai-powered-seo-content-marketing": {
+    "key": "specializations/ai-powered-seo-content-marketing",
+    "type": "specialization",
+    "title": "AI-Powered SEO Content Marketing",
+    "url": "https://www.coursera.org/specializations/ai-powered-seo-content-marketing",
+    "courses": [
+      "learn/strategic-seo-a-quick-start-to-reach-a-wider-audience",
+      "learn/seo-copywriting-for-digital-marketing-success",
+      "learn/seo-audits-find--fix-common-website-seo-issues",
+      "learn/using-ai--chatgpt-for-content-research--planning",
+      "learn/chatgpt-for-creatives-ai-for-seo-marketing--workflow"
+    ],
+    "provider": "Skillshare",
+    "coursera": 4.4,
+    "ratings_total": 42,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 5,
+      "4": 7,
+      "5": 28
+    }
+  },
   "specializations/aimachinelearninginfinance": {
     "key": "specializations/aimachinelearninginfinance",
     "type": "specialization",
@@ -4571,6 +4814,30 @@
       "5": 1030
     }
   },
+  "specializations/building-diverse-inclusive-and-safe-workplaces": {
+    "key": "specializations/building-diverse-inclusive-and-safe-workplaces",
+    "type": "specialization",
+    "title": "Building Diverse, Inclusive, and Safe Workplaces",
+    "url": "https://www.coursera.org/specializations/building-diverse-inclusive-and-safe-workplaces",
+    "courses": [
+      "learn/managing-diversity-in-a-multicultural-workplace",
+      "learn/fundamentals-of-diversity-equity-inclusion-and-belonging",
+      "learn/inclusive-communication-and-behavior-in-the-workplace",
+      "learn/unpacking-unconscious-bias-in-the-workplace",
+      "learn/psychological-safety",
+      "learn/creating-a-healthy-culture-addressing-workplace-bullying"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.7,
+    "ratings_total": 220,
+    "rating_counts": {
+      "1": 5,
+      "2": 2,
+      "3": 6,
+      "4": 33,
+      "5": 174
+    }
+  },
   "specializations/business-analysis-excel-tools-and-ccba-training": {
     "key": "specializations/business-analysis-excel-tools-and-ccba-training",
     "type": "specialization",
@@ -4698,6 +4965,27 @@
       "learn/secure-architecture-risk-governance"
     ],
     "provider": "KodeKloud"
+  },
+  "specializations/computational-thinking-javascript": {
+    "key": "specializations/computational-thinking-javascript",
+    "type": "specialization",
+    "title": "Computational Thinking with JavaScript",
+    "url": "https://www.coursera.org/specializations/computational-thinking-javascript",
+    "courses": [
+      "learn/computational-thinking-javascript-draw-animate",
+      "learn/computational-thinking-javascript-model-analyse",
+      "learn/computational-thinking-javascript-organise-interact",
+      "learn/computational-thinking-javascript-create-deploy"
+    ],
+    "provider": "University of Glasgow",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    }
   },
   "specializations/computer-fundamentals": {
     "key": "specializations/computer-fundamentals",
@@ -5390,6 +5678,36 @@
       "5": 0
     }
   },
+  "specializations/generative-ai-for-sales": {
+    "key": "specializations/generative-ai-for-sales",
+    "type": "specialization",
+    "title": "Generative AI for Sales",
+    "url": "https://www.coursera.org/specializations/generative-ai-for-sales",
+    "courses": [
+      "learn/genai-for-lead-scoring-and-identification",
+      "learn/genai-for-sales-ops-automating-workflow-efficiency",
+      "learn/genai-for-sales-reps-streamlining-lead-qualification",
+      "learn/genai-for-sales-operations-specialists",
+      "learn/genai-for-sales-development-representatives",
+      "learn/genai-for-sales-analytics",
+      "learn/genai-for-sales-proposals-and-presentations",
+      "learn/genai-for-sales-managers-data-driven-sales-forecasting",
+      "learn/genai-for-account-executives",
+      "learn/genai-for-sales-teams",
+      "learn/genai-for-biz-dev-identifying-growth-opportunities",
+      "learn/sales-analysis-with-claude"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.0,
+    "ratings_total": 49,
+    "rating_counts": {
+      "1": 5,
+      "2": 5,
+      "3": 4,
+      "4": 6,
+      "5": 29
+    }
+  },
   "specializations/generative-ai-for-software-developers": {
     "key": "specializations/generative-ai-for-software-developers",
     "type": "specialization",
@@ -6076,6 +6394,27 @@
       "5": 79
     }
   },
+  "specializations/lean-management-and-six-sigma-green-belt-program": {
+    "key": "specializations/lean-management-and-six-sigma-green-belt-program",
+    "type": "specialization",
+    "title": "Lean Management and Six Sigma Green Belt Program",
+    "url": "https://www.coursera.org/specializations/lean-management-and-six-sigma-green-belt-program",
+    "courses": [
+      "learn/lean-management-course",
+      "learn/introduction-to-six-sigma-training",
+      "learn/lean-six-sigma-green-belt-training"
+    ],
+    "provider": "Simplilearn",
+    "coursera": 4.3,
+    "ratings_total": 53,
+    "rating_counts": {
+      "1": 2,
+      "2": 2,
+      "3": 4,
+      "4": 16,
+      "5": 29
+    }
+  },
   "specializations/lean-manufacturing-operations-ai": {
     "key": "specializations/lean-manufacturing-operations-ai",
     "type": "specialization",
@@ -6152,6 +6491,28 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "specializations/lideranca-fora-da-caixa": {
+    "key": "specializations/lideranca-fora-da-caixa",
+    "type": "specialization",
+    "title": "Liderança Fora da Caixa",
+    "url": "https://www.coursera.org/specializations/lideranca-fora-da-caixa",
+    "courses": [
+      "learn/lideranca-positiva-e-desenvolvimento-de-talentos",
+      "learn/lideranca-de-equipes-na-era-digital",
+      "learn/o-lider-na-era-do-digital-e-da-complexidade",
+      "learn/as-competencias-do-lider-exponencial"
+    ],
+    "provider": "Fundação Instituto de Administração",
+    "coursera": 4.9,
+    "ratings_total": 134,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 13,
+      "5": 119
     }
   },
   "specializations/liderando-equipos-de-trabajo": {
@@ -6296,6 +6657,26 @@
       "3": 52,
       "4": 208,
       "5": 1717
+    }
+  },
+  "specializations/meta-react-specialization": {
+    "key": "specializations/meta-react-specialization",
+    "type": "specialization",
+    "title": "Meta React",
+    "url": "https://www.coursera.org/specializations/meta-react-specialization",
+    "courses": [
+      "learn/react-basics",
+      "learn/advanced-react"
+    ],
+    "provider": "Meta",
+    "coursera": 4.7,
+    "ratings_total": 4139,
+    "rating_counts": {
+      "1": 65,
+      "2": 55,
+      "3": 140,
+      "4": 673,
+      "5": 3206
     }
   },
   "specializations/microsoft-generative-and-agentic-ai-basics": {
@@ -7200,6 +7581,40 @@
       "5": 351281
     }
   },
+  "specializations/quantitative-finance-risk-modeling": {
+    "key": "specializations/quantitative-finance-risk-modeling",
+    "type": "specialization",
+    "title": "Quantitative Finance & Risk Modeling",
+    "url": "https://www.coursera.org/specializations/quantitative-finance-risk-modeling",
+    "courses": [
+      "learn/calculate-wacc-capital-costs",
+      "learn/build-and-evaluate-robust-financial-models",
+      "learn/project-and-stress-test-financial-plans",
+      "learn/analyze-financial-data-reconciliation-fast",
+      "learn/interpret-alpha--beta-with-regression",
+      "learn/automate-financial-analysis-with-ai-pipelines",
+      "learn/regression-identify-assumptions--apply-models",
+      "learn/uncover-datas-true-story-statistics-unveiled",
+      "learn/design-ab-tests-for-financial-impact",
+      "learn/predictive-models-for-financial-risk",
+      "learn/data-cleaning-with-python-for-finance",
+      "learn/analyze-data-visualize-summarize-and-r",
+      "learn/transform-financial-data-recall--import",
+      "learn/automate-excel-data-with-power-query-and-lookups",
+      "learn/calculate-var-market-risk-measurement",
+      "learn/assess-financial-deals--manage-risk"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.2,
+    "ratings_total": 31,
+    "rating_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 23
+    }
+  },
   "specializations/r-data-analytics-statistical-modeling-specialization": {
     "key": "specializations/r-data-analytics-statistical-modeling-specialization",
     "type": "specialization",
@@ -7318,6 +7733,18 @@
       "4": 3,
       "5": 82
     }
+  },
+  "specializations/sage-marketing-for-tourism-hospitality-and-events": {
+    "key": "specializations/sage-marketing-for-tourism-hospitality-and-events",
+    "type": "specialization",
+    "title": "Marketing for Tourism, Hospitality & Events",
+    "url": "https://www.coursera.org/specializations/sage-marketing-for-tourism-hospitality-and-events",
+    "courses": [
+      "learn/sage-foundations-of-marketing-in-tourism-hospitality-and-events",
+      "learn/sage-strategic-marketing-and-product-development-in-tourism",
+      "learn/sage-promotions-service-and-ethics-in-tourism-marketing"
+    ],
+    "provider": "Sage Publications"
   },
   "specializations/sage-the-sage-handbook-responsible-management-education": {
     "key": "specializations/sage-the-sage-handbook-responsible-management-education",
@@ -7759,6 +8186,29 @@
       "3": 0,
       "4": 2,
       "5": 4
+    }
+  },
+  "specializations/team-building": {
+    "key": "specializations/team-building",
+    "type": "specialization",
+    "title": "Culture-Driven Team Building",
+    "url": "https://www.coursera.org/specializations/team-building",
+    "courses": [
+      "learn/team-culture",
+      "learn/high-performing-teams",
+      "learn/diverse-teams",
+      "learn/continuous-learning-culture",
+      "learn/team-building-capstone"
+    ],
+    "provider": "University of Pennsylvania",
+    "coursera": 4.7,
+    "ratings_total": 1571,
+    "rating_counts": {
+      "1": 21,
+      "2": 22,
+      "3": 69,
+      "4": 280,
+      "5": 1179
     }
   },
   "specializations/test-driven-development": {
