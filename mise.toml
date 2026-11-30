@@ -86,6 +86,8 @@ dir = "pipeline"
 # The shebang keeps `-- --check` and `-- --write` flowing to the command.
 run = """
 #!/bin/sh
+# The check is 40+ paced requests: stream them instead of buffering until exit.
+export PYTHONUNBUFFERED=1
 python -m starisk.rekey "$@"
 """
 

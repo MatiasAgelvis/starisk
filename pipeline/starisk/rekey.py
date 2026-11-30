@@ -198,17 +198,18 @@ def main(argv: list[str]) -> int:
         # A person ran this command, so one request is fair; the crawl never
         # downloads the index on its own. This is also what makes the repair
         # usable on a laptop, where the cache lives somewhere else entirely.
-        print(f"no projects sitemap cached at {PROJECT_SITEMAP_CACHE}; downloading it ...")
+        print(f"no projects sitemap cached at {PROJECT_SITEMAP_CACHE}; downloading it ...", flush=True)
         try:
             projects = frozenset(
                 project_slugs(max_age_days=PROJECT_SLUGS_MAX_AGE_DAYS)
             )
         except Exception as error:  # noqa: BLE001 - report it, do not traceback
-            print(f"could not read the projects sitemap: {error}")
+            print(f"could not read the projects sitemap: {error}", flush=True)
             return 1
         if not projects:
-            print("the projects sitemap is empty; nothing to compare against.")
+            print("the projects sitemap is empty; nothing to compare against.", flush=True)
             return 1
+        print(f"  {len(projects):,} project slug(s) read", flush=True)
 
     sources = _read(SOURCES_PATH, [])
     scores = _read(SCORES_PATH, {})
@@ -222,10 +223,24 @@ def main(argv: list[str]) -> int:
 
     blocked: set[str] = set()
     if options.check:
-        for move in moves:
+        # One request per alias, paced like the crawl. The loop is the long part
+        # of this command, so it says where it is instead of looking hung.
+        total = len(moves)
+        print(
+            f"checking {total} alias(es), {options.delay:g}s + jitter apart "
+            f"(~{total * options.delay * 1.25:.0f}s) ...",
+            flush=True,
+        )
+        for index, move in enumerate(moves, 1):
             slug = move.old.split("/", 1)[1]
-            if not redirects_to_project(slug):
+            ok = redirects_to_project(slug)
+            if not ok:
                 blocked.add(move.old)
+            print(
+                f"  check  {index}/{total}  {move.old}  "
+                f"{'ok' if ok else 'no redirect'}",
+                flush=True,
+            )
             if options.delay:
                 time.sleep(jitter(options.delay))
 
@@ -235,21 +250,22 @@ def main(argv: list[str]) -> int:
 
     for move in moves:
         note = " (merged)" if move.merged else ""
-        print(f"  move   {move.old} -> {move.new}{note}")
+        print(f"  move   {move.old} -> {move.new}{note}", flush=True)
     for key in sorted(blocked):
-        print(f"  keep   {key}  (Coursera no longer redirects it)")
+        print(f"  keep   {key}  (Coursera no longer redirects it)", flush=True)
 
     print(
         f"\n{len(moves)} key(s) to move, {len(blocked)} unverified, "
-        f"{len(scores)} records, {len(sources)} sources."
+        f"{len(scores)} records, {len(sources)} sources.",
+        flush=True,
     )
 
     if not moves:
-        print("nothing to move: every candidate was unverified.")
+        print("nothing to move: every candidate was unverified.", flush=True)
         return 0
 
     if not options.write:
-        print("report only. re-run with --write to repair the data files.")
+        print("report only. re-run with --write to repair the data files.", flush=True)
         return 0
 
     write_atomic(SCORES_PATH, new_scores)
