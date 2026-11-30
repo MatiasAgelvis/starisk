@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { buildGroupings, buildMemberships, buildProgramLookup, typeLabel } from '../src/lib/groupings.js';
+import { buildGroupings, buildMemberships, buildProgramLookup, memberNoun, typeLabel } from '../src/lib/groupings.js';
 
 const groupings = {
   'specializations/a': {
@@ -38,6 +38,51 @@ test('the lookup payload keeps only what the island draws', () => {
   assert.equal(program.scored, 2);
   assert.equal(program.total, 3);
   assert.equal(program.reviews, 40);
+  assert.equal(program.noun, 'courses');
+  assert.equal(program.courseCount, 3);
+  assert.equal(program.projectCount, 0);
+});
+
+test('names each member’s family and counts them', () => {
+  const [program] = buildGroupings(
+    {
+      'specializations/mixed': {
+        title: 'Mixed',
+        courses: ['learn/a', 'projects/p', 'projects/q'],
+      },
+    },
+    {
+      'learn/a': { title: 'A', starisk: 4.0 },
+      'projects/p': { title: 'P', starisk: 4.5, type: 'project' },
+    },
+  );
+
+  assert.equal(program.courseCount, 1);
+  assert.equal(program.projectCount, 2);
+  assert.equal(program.courses.find((course) => course.key === 'projects/q').type, 'project');
+  assert.equal(memberNoun(program), 'members');
+  assert.equal(memberNoun(program, false), 'member');
+});
+
+test('calls an all-project bundle projects', () => {
+  const [program] = buildGroupings(
+    { 'professional-certificates/p': { title: 'P', courses: ['projects/a', 'projects/b'] } },
+    {},
+  );
+
+  assert.equal(program.courseCount, 0);
+  assert.equal(program.projectCount, 2);
+  assert.equal(memberNoun(program), 'projects');
+});
+
+test('calls an all-course bundle courses', () => {
+  const [program] = buildGroupings(
+    { 'specializations/c': { title: 'C', courses: ['learn/a'] } },
+    {},
+  );
+
+  assert.equal(memberNoun(program), 'courses');
+  assert.equal(memberNoun(program, false), 'course');
 });
 
 test('maps each course to the programs that contain it', () => {
