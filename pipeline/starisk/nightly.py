@@ -41,6 +41,7 @@ import math
 import os
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from contextlib import contextmanager
@@ -460,12 +461,19 @@ def notify(env: dict, title: str, message: str, priority: str = "default") -> No
     }
     if env.get("NTFY_TOKEN"):
         headers["Authorization"] = f"Bearer {env['NTFY_TOKEN']}"
-    request = urllib.request.Request(url, data=message.encode(), headers=headers, method="POST")
-    try:
-        with urllib.request.urlopen(request, timeout=15):
-            pass
-    except Exception as error:  # noqa: BLE001 - notification is best effort
-        print(f"notify failed: {error}")
+    # Best effort, but one reset should not lose the digest. A delivery whose
+    # response was lost can repeat the notification; that is better than losing it.
+    last_error: Exception | None = None
+    for attempt in range(3):
+        request = urllib.request.Request(url, data=message.encode(), headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(request, timeout=15):
+                return
+        except Exception as error:  # noqa: BLE001 - notification is best effort
+            last_error = error
+            if attempt < 2:
+                time.sleep(1 + attempt)
+    print(f"notify failed: {last_error}")
 
 
 # --- bookkeeping ----------------------------------------------------------
