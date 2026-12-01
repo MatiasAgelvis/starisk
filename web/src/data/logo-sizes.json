@@ -538,5 +538,21 @@
   "ec-council": {
     "tile": "/logos/tile/ec-council.png",
     "full": "/logos/full/ec-council.png"
+  },
+  "indian-school-of-business": {
+    "tile": "/logos/tile/indian-school-of-business.jpg",
+    "full": "/logos/full/indian-school-of-business.jpg"
+  },
+  "isc2": {
+    "tile": "/logos/tile/isc2.png",
+    "full": "/logos/full/isc2.png"
+  },
+  "unilever": {
+    "tile": "/logos/tile/unilever.jpg",
+    "full": "/logos/full/unilever.jpg"
+  },
+  "lecturio": {
+    "tile": "/logos/tile/lecturio.png",
+    "full": "/logos/full/lecturio.png"
   }
 }
