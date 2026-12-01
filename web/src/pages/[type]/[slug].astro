@@ -172,7 +172,7 @@ const about = splitDescription(aboutText);
               </p>
               <!-- A phone does not: three tags, then the rest one tap away. -->
               <details class="group mt-2 sm:hidden">
-                <summary class="flex cursor-pointer list-none flex-wrap items-center gap-1 [&::-webkit-details-marker]:hidden">
+                <summary class="flex cursor-pointer list-none flex-wrap items-center gap-1 py-1 [&::-webkit-details-marker]:hidden">
                   {categories.slice(0, 3).map((category) => (
                     <span class="badge badge-ghost badge-sm">{category}</span>
                   ))}
