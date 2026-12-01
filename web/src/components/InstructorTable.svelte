@@ -158,7 +158,7 @@
   </div>
   <div class="flex items-center gap-3">
     <input
-      class="input input-sm w-full sm:w-64"
+      class="input input-sm w-full max-sm:text-base sm:w-64"
       value={query}
       oninput={search}
       placeholder="Filter by name or department…"

@@ -298,7 +298,7 @@
       </div>
 
       <input
-        class="input input-sm w-full sm:w-56"
+        class="input input-sm w-full max-sm:text-base sm:w-56"
         value={query}
         oninput={search}
         placeholder={`Filter by ${noun}, provider…`}
@@ -342,8 +342,8 @@
           <input
             id="topic-fold"
             type="checkbox"
-            class="topic-fold sr-only sm:hidden"
-            aria-label="Show all topics"
+            class="topic-fold peer sr-only sm:hidden"
+            aria-label="All topics"
           />
         {/if}
         <span class="mr-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
@@ -402,7 +402,7 @@
             Sort
           </span>
           <select
-            class="select select-xs"
+            class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
             aria-label={`Sort ${noun}s`}
             value={sortMode}
             onchange={pickSort}

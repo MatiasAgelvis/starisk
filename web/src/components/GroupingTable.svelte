@@ -285,7 +285,7 @@
       {/each}
     </div>
     <input
-      class="input input-sm w-full sm:w-64"
+      class="input input-sm w-full max-sm:text-base sm:w-64"
       value={query}
       oninput={search}
       placeholder="Filter by program or provider…"
@@ -298,7 +298,7 @@
         Provider
       </span>
       <select
-        class="select select-xs"
+        class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
         value={provider}
         onchange={pickProvider}
         aria-label="Filter by provider"
@@ -313,7 +313,12 @@
       <span class="text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
         Sort
       </span>
-      <select class="select select-xs" value={sortMode} onchange={pickSort} aria-label="Sort programs">
+      <select
+        class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
+        value={sortMode}
+        onchange={pickSort}
+        aria-label="Sort programs"
+      >
         {#each SORTS as option (option.value)}
           <option value={option.value}>{option.label}</option>
         {/each}
@@ -324,7 +329,7 @@
         Show
       </span>
       <select
-        class="select select-xs"
+        class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
         value={scope}
         onchange={pickScope}
         aria-label="Which programs to list"
