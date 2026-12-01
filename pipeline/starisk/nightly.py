@@ -189,13 +189,14 @@ def decide(
         return Decision(GATE, f"{errors} of {batch} fetched records have errors")
     if summary["rate_limited"]:
         return Decision(PARTIAL, "Coursera rate-limited the crawl")
-    # A rehearsal publishes nothing, so its verdict must not claim it committed.
+    # The delta can be negative: a run that fixes records which errored before is
+    # an improvement, not a partial night. Only new breakage counts.
     if rehearsal:
         verdict = "rehearsal: nothing published"
-        if errors:
+        if errors > 0:
             verdict += f"; {errors} record(s) with errors"
-        return Decision(PARTIAL if errors else OK, verdict)
-    if errors:
+        return Decision(PARTIAL if errors > 0 else OK, verdict)
+    if errors > 0:
         return Decision(PARTIAL, f"committed with {errors} record(s) with errors")
     return Decision(OK, "committed")
 
