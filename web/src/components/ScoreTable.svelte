@@ -46,10 +46,19 @@
   ];
 
   const COLUMNS = [
-    { key: 'title', label: 'Course', align: 'text-left', width: 'w-[56%]' },
+    { key: 'title', label: 'Course', align: 'text-left', width: 'w-[72%] sm:w-[56%]' },
     { key: 'coursera', label: 'Coursera', align: 'text-right', width: 'w-[14%]', hide: true },
-    { key: 'starisk', label: 'Starisk', align: 'text-right', width: 'w-[18%] sm:w-[14%]' },
-    { key: 'verdict', label: 'Gap', align: 'text-left', width: 'w-[26%] sm:w-[16%]', sortKey: 'inflation' },
+    { key: 'starisk', label: 'Starisk', align: 'text-right', width: 'w-[28%] sm:w-[18%] md:w-[14%]' },
+    {
+      key: 'verdict',
+      label: 'Gap',
+      align: 'text-left',
+      width: 'w-[26%] md:w-[16%]',
+      sortKey: 'inflation',
+      // "Consensus good" needs more room than a phone gives a fourth column, so it
+      // moves under the title there and returns as a column from md.
+      hideSmall: true,
+    },
   ];
 
   // Every sort the dropdown offers. Column headers are shortcuts into the same
@@ -99,9 +108,11 @@
   }
 
   // A phone only has room for the course and its score; the rest of the columns
-  // return at sm.
+  // return at sm. The gap badge returns later still, drawn under the title.
   function hiddenClass(column) {
-    return column.hide || (compact && column.compactHide) ? 'hidden sm:table-cell' : '';
+    if (column.hide || (compact && column.compactHide)) return 'hidden sm:table-cell';
+    if (column.hideSmall) return 'hidden md:table-cell';
+    return '';
   }
 
   /** Leaderboard rows use `slug`; the per-person and per-program rows use `key`. */
@@ -379,7 +390,7 @@
      anything wider than the viewport would be a bug — and a nested scroller
      swallows vertical drags on phones. -->
 <div>
-  <table class="table table-zebra w-full table-fixed">
+  <table class="table table-tight table-zebra w-full table-fixed">
     <thead>
       <tr>
         {#each columns as column (column.key)}
@@ -410,7 +421,7 @@
           <td>
             <div class="flex items-center gap-3">
               <span
-                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 {darkChip
+                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[400px]:hidden {darkChip
                   ? 'bg-base-content ring-base-content/20'
                   : 'bg-white ring-base-300/60'}"
               >
@@ -438,6 +449,11 @@
                   {row.provider ?? 'Unknown provider'}{#if row.low}{' '}<span class="text-warning/80"
                       >· low sample</span
                     >{/if}
+                </div>
+                <!-- The Gap column folds onto its own line on phones; "Consensus
+                     good" is wider than a third of the screen. -->
+                <div class="mt-1 flex flex-wrap items-center gap-1.5 md:hidden">
+                  <span class="badge badge-sm whitespace-nowrap {style.badge}">{style.label}</span>
                 </div>
                 {#if showCoTeachers && row.co?.length}
                   <div class="truncate text-xs text-base-content/60">
@@ -471,7 +487,7 @@
               <span class="badge badge-ghost badge-sm whitespace-nowrap">No score</span>
             {/if}
           </td>
-          <td>
+          <td class="hidden md:table-cell">
             <span class="badge whitespace-nowrap {style.badge}">{style.label}</span>
           </td>
         </tr>

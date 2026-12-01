@@ -4,7 +4,7 @@
   import logoTones from '../data/logo-tones.json';
   import { logoTile } from '../lib/logos.js';
   import { verdictOf, VERDICT } from '../lib/verdict.js';
-  import { ariaSortFor, compareValues, paginate, toggleSort } from '../lib/table.js';
+  import { ariaSortFor, compareValues, paginate, toggleSort, visibleColumnCount } from '../lib/table.js';
   import { typeLabel } from '../lib/groupings.js';
 
   let { rows = [], pageSize = 25 } = $props();
@@ -22,6 +22,34 @@
   let sortKey = $state('starisk');
   let sortDir = $state('desc');
   let page = $state(1);
+
+  // The drawer spans the table, and how many columns that is depends on the
+  // viewport (`hide` columns return at sm, `hideSmall` ones at md). A colspan
+  // that counted the hidden columns made the browser add phantom ones when the
+  // drawer opened, and `table-fixed` redistributed every width — the whole table
+  // jumped. This mirrors the same two breakpoints as the column classes.
+  const breakpointOf = () =>
+    typeof window === 'undefined'
+      ? 'md'
+      : window.matchMedia('(min-width: 768px)').matches
+        ? 'md'
+        : window.matchMedia('(min-width: 640px)').matches
+          ? 'sm'
+          : 'base';
+  let breakpoint = $state(breakpointOf());
+
+  $effect(() => {
+    const sm = window.matchMedia('(min-width: 640px)');
+    const md = window.matchMedia('(min-width: 768px)');
+    const sync = () => (breakpoint = md.matches ? 'md' : sm.matches ? 'sm' : 'base');
+    sync();
+    sm.addEventListener('change', sync);
+    md.addEventListener('change', sync);
+    return () => {
+      sm.removeEventListener('change', sync);
+      md.removeEventListener('change', sync);
+    };
+  });
 
   const TYPES = [
     { id: 'all', label: 'All' },
@@ -44,8 +72,18 @@
     { key: 'title', label: 'Program', align: 'text-left', width: 'w-auto' },
     { key: 'coursera', label: 'Coursera', align: 'text-right', width: 'w-[6rem]', hide: true },
     { key: 'starisk', label: 'Starisk', align: 'text-right', width: 'w-[6rem]', hint: 'avg' },
-    { key: 'gap', label: 'Gap', align: 'text-left', width: 'w-[7rem]' },
+    {
+      key: 'gap',
+      label: 'Gap',
+      align: 'text-left',
+      width: 'w-[7rem]',
+      // The badge needs more than a phone gives a fourth column; it moves under
+      // the program name below md and returns as a column above it.
+      hideSmall: true,
+    },
   ];
+
+  const columnSpan = $derived(visibleColumnCount(COLUMNS, breakpoint));
 
   // Every order the dropdown offers. Column headers are shortcuts into the same
   // keys, so the select always shows the current order.
@@ -123,6 +161,12 @@
 
   function ariaSort(key) {
     return ariaSortFor(key, sortKey, sortDir);
+  }
+
+  function hiddenClass(column) {
+    if (column.hide) return 'hidden sm:table-cell';
+    if (column.hideSmall) return 'hidden md:table-cell';
+    return '';
   }
 
   function panelId(key) {
@@ -294,12 +338,12 @@
 </div>
 
 <div>
-  <table class="table table-zebra w-full table-fixed">
+  <table class="table table-tight table-zebra w-full table-fixed">
     <thead>
       <tr>
         {#each COLUMNS as column (column.key)}
           <th
-            class="{column.align} {column.width} {column.hide ? 'hidden sm:table-cell' : ''}"
+            class="{column.align} {column.width} {hiddenClass(column)}"
             aria-sort={ariaSort(column.key)}
           >
             <button
@@ -355,7 +399,7 @@
                 </svg>
               </button>
               <span
-                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 {darkChip
+                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[400px]:hidden {darkChip
                   ? 'bg-base-content ring-base-content/20'
                   : 'bg-white ring-base-300/60'}"
               >
@@ -376,7 +420,7 @@
                     onclick={(event) => event.stopPropagation()}>{row.title}</a
                   >
                 </div>
-                <div class="flex items-center gap-2 text-xs text-base-content/50">
+                <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
                   <span class="min-w-0 truncate">
                     {row.provider ?? 'Unknown provider'}{' · '}{row.total}{' '}
                     {row.total === 1 ? row.nounOne : row.noun}
@@ -389,6 +433,11 @@
                     </span>
                   {/if}
                 </div>
+                {#if style}
+                  <div class="mt-1 flex flex-wrap items-center gap-1.5 md:hidden">
+                    <span class="badge badge-sm whitespace-nowrap {style.badge}">{style.label}</span>
+                  </div>
+                {/if}
               </div>
             </div>
           </td>
@@ -402,7 +451,7 @@
               <span class="badge badge-ghost badge-sm whitespace-nowrap">No score</span>
             {/if}
           </td>
-          <td>
+          <td class="hidden md:table-cell">
             {#if style}
               <span class="badge whitespace-nowrap {style.badge}">{style.label}</span>
             {:else}
@@ -414,7 +463,7 @@
           <tr id={id} class="hover:bg-transparent">
             <!-- Clicks inside the drawer are for its links, not for toggling the row. -->
             <td
-              colspan={COLUMNS.length}
+              colspan={columnSpan}
               class="bg-base-200/50 px-0"
               onclick={(event) => event.stopPropagation()}
             >

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { ariaSortFor, compareValues, paginate, toggleSort } from '../src/lib/table.js';
+import { ariaSortFor, compareValues, paginate, toggleSort, visibleColumnCount } from '../src/lib/table.js';
 
 test('nulls sort last in both directions', () => {
   assert.ok(compareValues(null, 3, 'asc') > 0);
@@ -35,6 +35,21 @@ test('ariaSortFor reports only the active column', () => {
   assert.equal(ariaSortFor('title', 'title', 'asc'), 'ascending');
   assert.equal(ariaSortFor('title', 'title', 'desc'), 'descending');
   assert.equal(ariaSortFor('title', 'other', 'asc'), 'none');
+});
+
+test('visibleColumnCount matches the responsive column classes', () => {
+  const columns = [
+    { key: 'title' },
+    { key: 'coursera', hide: true },
+    { key: 'starisk' },
+    { key: 'gap', hideSmall: true },
+  ];
+
+  assert.equal(visibleColumnCount(columns, 'base'), 2);
+  assert.equal(visibleColumnCount(columns, 'sm'), 3);
+  assert.equal(visibleColumnCount(columns, 'md'), 4);
+  // Default is the widest layout.
+  assert.equal(visibleColumnCount(columns), 4);
 });
 
 test('paginate clamps the page and reports the window', () => {
