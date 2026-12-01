@@ -68,6 +68,30 @@
       "5": 2882
     }
   },
+  "professional-certificates/advanced-personal-trainer": {
+    "key": "professional-certificates/advanced-personal-trainer",
+    "type": "professional-certificate",
+    "title": "Niel Asher Education Advanced Personal Trainer",
+    "url": "https://www.coursera.org/professional-certificates/advanced-personal-trainer",
+    "courses": [
+      "learn/principles-of-resistance-training-practical-application",
+      "learn/strength-and-conditioning-for-injury-prevention-and-recovery",
+      "learn/groundwork-positions-for-movement-restoration",
+      "learn/kettlebell-training-methodology",
+      "learn/running-mechanics-and-injury-prevention-strategies",
+      "learn/sports-nutrition-principles-for-performance-and-recovery"
+    ],
+    "provider": "Niel Asher Education",
+    "coursera": 4.5,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 3,
+      "5": 11
+    }
+  },
   "professional-certificates/ai-seo-and-geo-boost-ai-visibility": {
     "key": "professional-certificates/ai-seo-and-geo-boost-ai-visibility",
     "type": "professional-certificate",
@@ -1052,6 +1076,38 @@
       "5": 40128
     }
   },
+  "professional-certificates/google-cloud-security": {
+    "key": "professional-certificates/google-cloud-security",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Security Engineer",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-security",
+    "courses": [
+      "learn/preparing-for-your-professional-cloud-security-engineer-journey",
+      "learn/gcp-fundamentals",
+      "learn/networking-gcp-defining-implementing-networks",
+      "learn/networking-gcp-hybrid-connectivity-network-management",
+      "learn/networking-in-google-cloud-network-architecture",
+      "learn/networking-in-google-cloud-network-security",
+      "learn/networking-in-google-cloud-load-balancing",
+      "learn/networking-in-google-cloud-hybrid-and-multicloud",
+      "learn/managing-security-in-google-cloud-platform",
+      "learn/security-best-practices-in-google-cloud",
+      "learn/mitigating-security-vulnerabilites-gcp",
+      "learn/logging-monitoring-observability-google-cloud",
+      "learn/observability-in-google-cloud",
+      "learn/hands-on-labs-google-cloud-security-engineer"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 54417,
+    "rating_counts": {
+      "1": 291,
+      "2": 221,
+      "3": 1340,
+      "4": 10660,
+      "5": 41905
+    }
+  },
   "professional-certificates/google-data-analytics": {
     "key": "professional-certificates/google-data-analytics",
     "type": "professional-certificate",
@@ -1070,13 +1126,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 250825,
+    "ratings_total": 250860,
     "rating_counts": {
-      "1": 1588,
-      "2": 1583,
+      "1": 1589,
+      "2": 1584,
       "3": 5798,
-      "4": 34996,
-      "5": 206860
+      "4": 34998,
+      "5": 206891
     }
   },
   "professional-certificates/google-digital-marketing-ecommerce": {
@@ -1240,6 +1296,33 @@
       "3": 0,
       "4": 0,
       "5": 11
+    }
+  },
+  "professional-certificates/ibm-applied-devops-engineering": {
+    "key": "professional-certificates/ibm-applied-devops-engineering",
+    "type": "professional-certificate",
+    "title": "IBM Applied DevOps Engineering",
+    "url": "https://www.coursera.org/professional-certificates/ibm-applied-devops-engineering",
+    "courses": [
+      "learn/intro-to-devops",
+      "learn/agile-development-and-scrum",
+      "learn/ibm-containers-docker-kubernetes-openshift",
+      "learn/applications-development-microservices-serverless-openshift",
+      "learn/test-and-behavior-driven-development-tdd-bdd",
+      "learn/continuous-integration-and-continuous-delivery-ci-cd",
+      "learn/application-security-for-developers-devops",
+      "learn/monitoring-and-observability-for-development-and-devops",
+      "learn/devops-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 9600,
+    "rating_counts": {
+      "1": 130,
+      "2": 93,
+      "3": 201,
+      "4": 1283,
+      "5": 7893
     }
   },
   "professional-certificates/ibm-building-and-managing-agentic-teams": {
@@ -1821,6 +1904,38 @@
       "5": 7331
     }
   },
+  "professional-certificates/java-developer": {
+    "key": "professional-certificates/java-developer",
+    "type": "professional-certificate",
+    "title": "IBM Java Developer",
+    "url": "https://www.coursera.org/professional-certificates/java-developer",
+    "courses": [
+      "learn/introduction-to-software-engineering",
+      "learn/java-for-programming-beginners",
+      "learn/object-oriented-program-in-java",
+      "learn/java-app-development-project-fundamentals-oop-fileio",
+      "learn/introduction-html-css-javascript",
+      "learn/getting-started-with-git-and-github",
+      "learn/spring-framework-for-java-development",
+      "learn/java-development-with-databases",
+      "learn/cloud-native-microservices-containers-devops-agile",
+      "learn/java-design-patterns-testing-and-deployment",
+      "learn/java-development-capstone-project",
+      "learn/generative-ai-elevate-software-development-career",
+      "learn/generative-ai-for-java-and-spring-development",
+      "learn/software-developer-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 8903,
+    "rating_counts": {
+      "1": 189,
+      "2": 130,
+      "3": 311,
+      "4": 1482,
+      "5": 6791
+    }
+  },
   "professional-certificates/jira-essentials-beginner-intermediate-mastery": {
     "key": "professional-certificates/jira-essentials-beginner-intermediate-mastery",
     "type": "professional-certificate",
@@ -2046,6 +2161,33 @@
       "3": 6,
       "4": 59,
       "5": 398
+    }
+  },
+  "professional-certificates/meta-back-end-developer": {
+    "key": "professional-certificates/meta-back-end-developer",
+    "type": "professional-certificate",
+    "title": "Meta Back-End Developer",
+    "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+    "courses": [
+      "learn/introduction-to-back-end-development",
+      "learn/programming-in-python",
+      "learn/introduction-to-version-control",
+      "learn/intro-to-databases-back-end-development",
+      "learn/django-web-framework",
+      "learn/apis",
+      "learn/the-full-stack",
+      "learn/back-end-developer-capstone",
+      "learn/coding-interview-preparation"
+    ],
+    "provider": "Meta",
+    "coursera": 4.6,
+    "ratings_total": 12515,
+    "rating_counts": {
+      "1": 197,
+      "2": 173,
+      "3": 535,
+      "4": 2119,
+      "5": 9491
     }
   },
   "professional-certificates/meta-data-analyst": {
@@ -2611,6 +2753,29 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "professional-certificates/microsoft-visio-workflow-design-and-automation": {
+    "key": "professional-certificates/microsoft-visio-workflow-design-and-automation",
+    "type": "professional-certificate",
+    "title": "Microsoft Visio Workflow Design and Automation",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-visio-workflow-design-and-automation",
+    "courses": [
+      "learn/automation--customization",
+      "learn/collaboration-and-sharing",
+      "learn/data-driven-visualization",
+      "learn/diagram-design-excellence",
+      "learn/process-modeling",
+      "learn/start-your-business-diagramming-and-visualization-career"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
     }
   },
   "professional-certificates/multimodal-intelligence-vision-audio-and-language-in-action": {
@@ -5358,6 +5523,29 @@
       "5": 3
     }
   },
+  "specializations/ai-powered-content-creation-for-social-media-success": {
+    "key": "specializations/ai-powered-content-creation-for-social-media-success",
+    "type": "specialization",
+    "title": "AI-Powered Content Creation for Social Media Success",
+    "url": "https://www.coursera.org/specializations/ai-powered-content-creation-for-social-media-success",
+    "courses": [
+      "learn/ai-essentials-for-social-media",
+      "learn/campaign-foundations-and-ai-enhanced-planning",
+      "learn/ai-assisted-content-creation-and-refinement",
+      "learn/ai-driven-micro-influencer-strategy-and-execution",
+      "learn/analytics-and-optimization-workshop-linkedin-focus"
+    ],
+    "provider": "University of California, Davis",
+    "coursera": 4.2,
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/ai-powered-cybersecurity-mqcsa": {
     "key": "specializations/ai-powered-cybersecurity-mqcsa",
     "type": "specialization",
@@ -5675,6 +5863,27 @@
       "5": 32
     }
   },
+  "specializations/bank-credit-analysis-portfolio-management": {
+    "key": "specializations/bank-credit-analysis-portfolio-management",
+    "type": "specialization",
+    "title": "Bank Credit Analysis & Portfolio Management",
+    "url": "https://www.coursera.org/specializations/bank-credit-analysis-portfolio-management",
+    "courses": [
+      "learn/analyze-banking-credit-loan-appraisal",
+      "learn/analyze-manage-banking-credit-portfolios",
+      "learn/analyze-credit-risk-npa-recovery-frameworks"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.9,
+    "ratings_total": 57,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 53
+    }
+  },
   "specializations/basics-of-healthcare-data-analytics-boost-patient-outcomes": {
     "key": "specializations/basics-of-healthcare-data-analytics-boost-patient-outcomes",
     "type": "specialization",
@@ -5892,6 +6101,27 @@
       "5": 46
     }
   },
+  "specializations/climate-leadership-environment-research": {
+    "key": "specializations/climate-leadership-environment-research",
+    "type": "specialization",
+    "title": "Climate Leadership in Environmental Research",
+    "url": "https://www.coursera.org/specializations/climate-leadership-environment-research",
+    "courses": [
+      "learn/climate-science-everyone",
+      "learn/drones-for-environmental-science",
+      "learn/climate-change-community-solutions"
+    ],
+    "provider": "Duke University",
+    "coursera": 4.9,
+    "ratings_total": 137,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 11,
+      "5": 122
+    }
+  },
   "specializations/cloud": {
     "key": "specializations/cloud",
     "type": "specialization",
@@ -6076,6 +6306,29 @@
       "learn/romanticizing-your-life-create-youtube-vlogs-for-beginners"
     ],
     "provider": "Skillshare"
+  },
+  "specializations/corporate-entrepreneurship": {
+    "key": "specializations/corporate-entrepreneurship",
+    "type": "specialization",
+    "title": "Corporate Entrepreneurship: Innovating within Corporations",
+    "url": "https://www.coursera.org/specializations/corporate-entrepreneurship",
+    "courses": [
+      "learn/corporate-entrepreneurs-opportunity",
+      "learn/corporate-entrepreneurs-business-model",
+      "learn/corporate-entrepreneurs-innovation-strategy",
+      "learn/corporate-entrepreneurs-financing",
+      "learn/corporate-entrepreneurship-project"
+    ],
+    "provider": "University of Maryland, College Park",
+    "coursera": 4.6,
+    "ratings_total": 398,
+    "rating_counts": {
+      "1": 13,
+      "2": 5,
+      "3": 16,
+      "4": 56,
+      "5": 308
+    }
   },
   "specializations/creatividad-diseno-innovacion": {
     "key": "specializations/creatividad-diseno-innovacion",
@@ -6513,6 +6766,19 @@
       "4": 0,
       "5": 4
     }
+  },
+  "specializations/digital-marketing-paid-search-specialist": {
+    "key": "specializations/digital-marketing-paid-search-specialist",
+    "type": "specialization",
+    "title": "Digital Marketing & Paid Search Specialist",
+    "url": "https://www.coursera.org/specializations/digital-marketing-paid-search-specialist",
+    "courses": [
+      "learn/analyze-and-apply-core-marketing-concepts-for-beginners",
+      "learn/analyze-and-apply-digital-marketing-fundamentals",
+      "learn/apply-google-ads-for-campaign-setup-and-optimization",
+      "learn/master-advanced-google-ads-optimization-strategies"
+    ],
+    "provider": "EDUCBA"
   },
   "specializations/digital-marketing-social-media-ads": {
     "key": "specializations/digital-marketing-social-media-ads",
@@ -7998,6 +8264,27 @@
       "5": 1717
     }
   },
+  "specializations/medicalterminology": {
+    "key": "specializations/medicalterminology",
+    "type": "specialization",
+    "title": "Medical Terminology",
+    "url": "https://www.coursera.org/specializations/medicalterminology",
+    "courses": [
+      "learn/medical-terminology-1",
+      "learn/medicalterminology-2",
+      "learn/medical-terminology-iii"
+    ],
+    "provider": "Rice University",
+    "coursera": 4.9,
+    "ratings_total": 1224,
+    "rating_counts": {
+      "1": 8,
+      "2": 4,
+      "3": 12,
+      "4": 79,
+      "5": 1121
+    }
+  },
   "specializations/meta-react-specialization": {
     "key": "specializations/meta-react-specialization",
     "type": "specialization",
@@ -8265,6 +8552,28 @@
       "5": 292
     }
   },
+  "specializations/organizational-leadership-in-diversity-equity-and-inclusion": {
+    "key": "specializations/organizational-leadership-in-diversity-equity-and-inclusion",
+    "type": "specialization",
+    "title": "Organizational Leadership in Diversity, Equity & Inclusion",
+    "url": "https://www.coursera.org/specializations/organizational-leadership-in-diversity-equity-and-inclusion",
+    "courses": [
+      "learn/defining-diversity-equity-and-inclusion-in-organizations",
+      "learn/key-concepts-in-organizational-dei",
+      "learn/best-practices-in-planning-dei-interventions",
+      "learn/assessing-cultural-climate"
+    ],
+    "provider": "Rice University",
+    "coursera": 4.8,
+    "ratings_total": 408,
+    "rating_counts": {
+      "1": 3,
+      "2": 2,
+      "3": 8,
+      "4": 49,
+      "5": 346
+    }
+  },
   "specializations/oss-development-linux-git": {
     "key": "specializations/oss-development-linux-git",
     "type": "specialization",
@@ -8506,6 +8815,26 @@
       "5": 4
     }
   },
+  "specializations/packt-javascript-masterclass-zero-to-job-ready-with-10-projects": {
+    "key": "specializations/packt-javascript-masterclass-zero-to-job-ready-with-10-projects",
+    "type": "specialization",
+    "title": "JavaScript Masterclass - Zero To Job Ready With 10 Projects",
+    "url": "https://www.coursera.org/specializations/packt-javascript-masterclass-zero-to-job-ready-with-10-projects",
+    "courses": [
+      "learn/packt-javascript-foundations-and-essential-concepts-86wc7",
+      "learn/packt-intermediate-javascript-oop-and-concepts-nye6e",
+      "learn/packt-advanced-javascript-and-full-stack-concepts-c8izr"
+    ],
+    "provider": "Packt",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "specializations/packt-kubernetes-an-enterprise-guide": {
     "key": "specializations/packt-kubernetes-an-enterprise-guide",
     "type": "specialization",
@@ -8666,6 +8995,18 @@
       "4": 4,
       "5": 41
     }
+  },
+  "specializations/packt-modern-cmake-for-c": {
+    "key": "specializations/packt-modern-cmake-for-c",
+    "type": "specialization",
+    "title": "Modern CMake for C++",
+    "url": "https://www.coursera.org/specializations/packt-modern-cmake-for-c",
+    "courses": [
+      "learn/packt-foundations-of-modern-cmake-language-tools-and-ides",
+      "learn/packt-building-and-managing-c-projects-with-modern-cmake",
+      "learn/packt-testing-analysis-and-professional-cmake-delivery"
+    ],
+    "provider": "Packt"
   },
   "specializations/packt-nist-cybersecurity-and-risk-management-frameworks": {
     "key": "specializations/packt-nist-cybersecurity-and-risk-management-frameworks",
@@ -10131,6 +10472,36 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "specializations/workplace-conduct-and-culture": {
+    "key": "specializations/workplace-conduct-and-culture",
+    "type": "specialization",
+    "title": "Workplace Conduct and Culture",
+    "url": "https://www.coursera.org/specializations/workplace-conduct-and-culture",
+    "courses": [
+      "learn/prevention-of-harassment-in-the-workplace-us",
+      "learn/workplace-harassment-prevention-training-for-managers",
+      "learn/code--of-conduct",
+      "learn/diversity-equity-inclusion-and-belonging-in-the-workplace",
+      "learn/neurodiversity-in-the-workplace",
+      "learn/growth-mindset-",
+      "learn/leadership-in-the-new-ai-landscape",
+      "learn/hiring-and-interviewing",
+      "learn/performance-review-and-management",
+      "learn/employment-law-for-managers",
+      "learn/americans-with-disabilities-act-ada-awareness",
+      "learn/occupational-safety-and-health-administration-osha-basics"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.7,
+    "ratings_total": 112,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 1,
+      "4": 13,
+      "5": 96
     }
   },
   "specializations/wphs": {
