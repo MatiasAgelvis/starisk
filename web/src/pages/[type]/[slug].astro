@@ -153,12 +153,42 @@ const about = splitDescription(aboutText);
           )
         }
         {
-          categories.length > 0 && (
+          categories.length > 0 && categories.length <= 3 && (
             <p class="mt-2 flex flex-wrap gap-1">
               {categories.map((category) => (
                 <span class="badge badge-ghost badge-sm">{category}</span>
               ))}
             </p>
+          )
+        }
+        {
+          categories.length > 3 && (
+            <>
+              <!-- Wide screens have room for the whole set. -->
+              <p class="mt-2 hidden flex-wrap gap-1 sm:flex">
+                {categories.map((category) => (
+                  <span class="badge badge-ghost badge-sm">{category}</span>
+                ))}
+              </p>
+              <!-- A phone does not: three tags, then the rest one tap away. -->
+              <details class="group mt-2 sm:hidden">
+                <summary class="flex cursor-pointer list-none flex-wrap items-center gap-1 py-1 [&::-webkit-details-marker]:hidden">
+                  {categories.slice(0, 3).map((category) => (
+                    <span class="badge badge-ghost badge-sm">{category}</span>
+                  ))}
+                  <span class="badge badge-ghost badge-sm text-base-content/55 group-open:hidden">
+                    +{categories.length - 3}
+                  </span>
+                  <span class="sr-only group-open:hidden">Show all topics</span>
+                  <span class="sr-only hidden group-open:inline">Hide extra topics</span>
+                </summary>
+                <p class="mt-1 flex flex-wrap gap-1">
+                  {categories.slice(3).map((category) => (
+                    <span class="badge badge-ghost badge-sm">{category}</span>
+                  ))}
+                </p>
+              </details>
+            </>
           )
         }
       </div>

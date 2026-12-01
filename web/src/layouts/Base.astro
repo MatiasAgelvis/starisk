@@ -41,6 +41,19 @@ const isFindings = path.startsWith('/findings');
 const isMethod = path.startsWith('/method');
 const isEvidence = isFindings || isMethod;
 
+// The top-level links, drawn twice: as a row on wide screens and inside the
+// phone menu. Below `lg` the five controls do not fit beside the brand, and
+// letting them shrink is what made them overlap.
+const primaryNav = [
+  { href: '/', label: 'Courses', active: isCourses },
+  { href: '/programs', label: 'Programs', active: isPrograms },
+  { href: '/instructors', label: 'Teachers', active: isTeachers },
+];
+const evidenceNav = [
+  { href: '/findings', label: 'Findings', active: isFindings },
+  { href: '/method', label: 'Method', active: isMethod },
+];
+
 // The footer's freshness line comes from the data itself: the newest
 // `scrapedAt` in the corpus. A build with stale data should say so rather than
 // pretend the site is live.
@@ -136,72 +149,120 @@ const lastCrawlDate = lastCrawl
         </a>
       </div>
       <div class="navbar-end gap-1">
-        <a
-          href="/"
-          class={`btn btn-ghost btn-sm px-2 text-sm sm:px-3 ${isCourses ? 'btn-active' : ''}`}
-          aria-current={isCourses ? 'page' : undefined}>Courses</a
-        >
-        <a
-          href="/programs"
-          class={`btn btn-ghost btn-sm px-2 text-sm sm:px-3 ${isPrograms ? 'btn-active' : ''}`}
-          aria-current={isPrograms ? 'page' : undefined}>Programs</a
-        >
-        <a
-          href="/instructors"
-          class={`btn btn-ghost btn-sm px-2 text-sm sm:px-3 ${isTeachers ? 'btn-active' : ''}`}
-          aria-current={isTeachers ? 'page' : undefined}>Teachers</a
-        >
-        <!-- A <details> dropdown, so the menu still works with JavaScript off and
-             the links stay in the HTML for crawlers. The inline script at the end
-             of the body only adds the dismissal behaviour a popover would give us:
-             click outside or press Escape. -->
-        <details class="dropdown dropdown-end group nav-menu">
-          <summary
-            class={`btn btn-ghost btn-sm list-none gap-1 px-2 text-sm sm:px-3 ${isEvidence
-              ? 'btn-active'
-              : ''}`}
-          >
-            Evidence
+        <!-- Wide screens: the full row. -->
+        <div class="hidden items-center gap-1 lg:flex">
+          {
+            primaryNav.map((item) => (
+              <a
+                href={item.href}
+                class={`btn btn-ghost btn-sm px-3 text-sm ${item.active ? 'btn-active' : ''}`}
+                aria-current={item.active ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            ))
+          }
+          <!-- A <details> dropdown, so the menu still works with JavaScript off and
+               the links stay in the HTML for crawlers. The inline script at the end
+               of the body only adds the dismissal behaviour a popover would give us:
+               click outside or press Escape. -->
+          <details class="dropdown dropdown-end group nav-menu">
+            <summary
+              class={`btn btn-ghost btn-sm list-none gap-1 px-3 text-sm ${isEvidence
+                ? 'btn-active'
+                : ''}`}
+            >
+              Evidence
+              <svg
+                class="h-3 w-3 opacity-60 transition-transform duration-200 group-open:rotate-180"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg
+              >
+            </summary>
+            <ul
+              class="menu dropdown-content z-50 mt-2.5 w-60 rounded-box border border-base-300/70 bg-base-100 p-1.5 shadow-xl"
+            >
+              <li>
+                <a
+                  href="/findings"
+                  class={`gap-2 py-2 pr-3${isFindings ? ' font-medium' : ''}`}
+                  aria-current={isFindings ? 'page' : undefined}
+                >
+                  <span class="flex flex-col gap-0.5">
+                    <span>Findings</span>
+                    <span class="text-xs font-normal opacity-60">Where our scores diverge</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/method"
+                  class={`gap-2 py-2 pr-3${isMethod ? ' font-medium' : ''}`}
+                  aria-current={isMethod ? 'page' : undefined}
+                >
+                  <span class="flex flex-col gap-0.5">
+                    <span>Method</span>
+                    <span class="text-xs font-normal opacity-60">How a course gets its score</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </div>
+
+        <!-- Phones and tablets: one menu holding the same links. -->
+        <details class="dropdown dropdown-end nav-menu lg:hidden">
+          <summary class="btn btn-ghost btn-sm btn-square list-none" aria-label="Menu">
             <svg
-              class="h-3 w-3 opacity-60 transition-transform duration-200 group-open:rotate-180"
+              class="h-5 w-5"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="2.5"
+              stroke-width="2"
               stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg
+              aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg
             >
           </summary>
           <ul
-            class="menu dropdown-content z-50 mt-2.5 w-60 rounded-box border border-base-300/70 bg-base-100 p-1.5 shadow-xl"
+            class="menu dropdown-content z-50 mt-2.5 w-52 rounded-box border border-base-300/70 bg-base-100 p-1.5 shadow-xl"
           >
-            <li>
-              <a
-                href="/findings"
-                class={`gap-2 py-2 pr-3${isFindings ? ' font-medium' : ''}`}
-                aria-current={isFindings ? 'page' : undefined}
-              >
-                <span class="flex flex-col gap-0.5">
-                  <span>Findings</span>
-                  <span class="text-xs font-normal opacity-60">Where our scores diverge</span>
-                </span>
-              </a>
+            {
+              primaryNav.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    class={item.active ? 'font-medium' : ''}
+                    aria-current={item.active ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+            <li class="menu-title">
+              <span class="text-xs font-semibold uppercase tracking-wide">Evidence</span>
             </li>
-            <li>
-              <a
-                href="/method"
-                class={`gap-2 py-2 pr-3${isMethod ? ' font-medium' : ''}`}
-                aria-current={isMethod ? 'page' : undefined}
-              >
-                <span class="flex flex-col gap-0.5">
-                  <span>Method</span>
-                  <span class="text-xs font-normal opacity-60">How a course gets its score</span>
-                </span>
-              </a>
-            </li>
+            {
+              evidenceNav.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    class={item.active ? 'font-medium' : ''}
+                    aria-current={item.active ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
           </ul>
         </details>
+
         <label class="btn btn-ghost btn-sm px-2 sm:px-3" title="Toggle theme">
           <span class="swap swap-rotate">
             <input type="checkbox" data-theme-toggle aria-label="Toggle dark mode" />
@@ -311,21 +372,23 @@ const lastCrawlDate = lastCrawl
 
     <!-- A <details> menu stays open until its summary is clicked again, which is
          fine for a menu but not for a popover. Close it the way people expect:
-         click anywhere else, or press Escape (returning focus to the trigger). -->
+         click anywhere else, or press Escape (returning focus to the trigger).
+         Both the wide-screen Evidence menu and the phone menu use this. -->
     <script>
-      const menu = document.querySelector('details.nav-menu');
-      const trigger = menu?.querySelector('summary');
-      if (menu && trigger) {
-        document.addEventListener('click', (event) => {
+      const menus = document.querySelectorAll<HTMLDetailsElement>('details.nav-menu');
+      document.addEventListener('click', (event) => {
+        for (const menu of menus) {
           if (menu.open && !menu.contains(event.target as Node)) menu.open = false;
-        });
-        document.addEventListener('keydown', (event) => {
-          if (event.key === 'Escape' && menu.open) {
-            menu.open = false;
-            trigger.focus();
-          }
-        });
-      }
+        }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        for (const menu of menus) {
+          if (!menu.open) continue;
+          menu.open = false;
+          menu.querySelector('summary')?.focus();
+        }
+      });
     </script>
 
     <script>

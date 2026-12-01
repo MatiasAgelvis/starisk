@@ -33,3 +33,22 @@ export function paginate(rows, page, pageSize) {
     last: Math.min(start + pageSize, rows.length),
   };
 }
+
+/**
+ * How many columns are actually drawn at a breakpoint.
+ *
+ * A drawer cell uses this for its `colspan`. Spanning more columns than the
+ * table has makes the browser add empty ones, and with `table-fixed` that
+ * redistributes every column's width — so opening the drawer shifted the table.
+ * `hide` columns return at sm, `hideSmall` ones at md, matching the
+ * `hidden sm:table-cell` / `hidden md:table-cell` classes on the cells.
+ */
+export function visibleColumnCount(columns, breakpoint = 'md') {
+  const belowSm = breakpoint === 'base';
+  const belowMd = breakpoint !== 'md';
+  return columns.filter((column) => {
+    if (column.hide && belowSm) return false;
+    if (column.hideSmall && belowMd) return false;
+    return true;
+  }).length;
+}

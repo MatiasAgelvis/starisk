@@ -16,14 +16,14 @@ const tone = VERDICT[verdictOf(coursera, starisk)].text;
 ---
 
 <div
-  class="grid gap-4 rounded-box border border-base-300 bg-base-200/50 p-5 sm:grid-cols-[1fr_auto_1fr] sm:items-start"
+  class="grid gap-4 rounded-box border border-base-300 bg-base-200/50 p-5 max-sm:text-center sm:grid-cols-[1fr_auto_1fr] sm:items-start"
 >
   <div>
-    <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-base-content/50">
+    <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-base-content/50 max-sm:justify-center">
       <span class="inline-block h-2.5 w-2.5 rounded-full bg-[var(--chart-theirs)]"></span>
       Coursera
     </div>
-    <div class="mt-1 flex items-baseline gap-2">
+    <div class="mt-1 flex items-baseline gap-2 max-sm:justify-center">
       <span class="font-display text-3xl font-bold">
         {coursera == null ? '—' : coursera.toFixed(1)}
       </span>
@@ -36,25 +36,43 @@ const tone = VERDICT[verdictOf(coursera, starisk)].text;
     gap == null ? (
       <div />
     ) : (
-      <div class="flex flex-col items-center">
-        <div class="flex h-4 items-center text-base leading-none text-base-content/30">
-          <span class="sm:hidden">↓</span>
-          <span class="hidden sm:inline">→</span>
+      <div>
+        <!-- Phone: the gap rides a rule between the two scores. A bare arrow
+             over a number floated between them with nothing to hold it. -->
+        <div class="flex w-full items-center gap-2 py-1 sm:hidden">
+          <span class="h-px flex-1 bg-base-300" aria-hidden="true" />
+          <span class="flex items-baseline gap-1 whitespace-nowrap">
+            <span class={`font-display text-lg font-bold ${tone}`}>{gap.toFixed(1)}</span>
+            <span class="text-[0.65rem] font-semibold uppercase tracking-wide text-base-content/50">
+              gap
+            </span>
+          </span>
+          <span class="h-px flex-1 bg-base-300" aria-hidden="true" />
         </div>
-        <div class="mt-1 flex min-h-9 items-center">
-          <span class={`font-display text-xl font-bold ${tone}`}>{gap.toFixed(1)}</span>
+
+        <!-- Wide screens keep the middle column and its direction arrow. -->
+        <div class="hidden flex-col items-center sm:flex">
+          <div
+            class="flex h-4 items-center text-base leading-none text-base-content/30"
+            aria-hidden="true"
+          >
+            →
+          </div>
+          <div class="mt-1 flex min-h-9 items-center">
+            <span class={`font-display text-xl font-bold ${tone}`}>{gap.toFixed(1)}</span>
+          </div>
+          <div class="text-xs text-base-content/50">gap</div>
         </div>
-        <div class="text-xs text-base-content/50">gap</div>
       </div>
     )
   }
 
   <div class="sm:text-right">
-    <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-base-content/50 sm:justify-end">
+    <div class="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-base-content/50 max-sm:justify-center sm:justify-end">
       <BrandMark />
       Starisk
     </div>
-    <div class="mt-1 flex items-baseline gap-2 sm:justify-end">
+    <div class="mt-1 flex items-baseline gap-2 max-sm:justify-center sm:justify-end">
       <span class="font-display text-3xl font-bold text-[var(--chart-ours)]">
         {starisk.toFixed(1)}
       </span>

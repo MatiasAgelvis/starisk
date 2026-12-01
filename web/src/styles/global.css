@@ -144,6 +144,15 @@
   fill-opacity: 0.55;
 }
 
+/* The data tables stay fluid on phones, and daisyUI's 1rem inline cell padding
+   eats most of a 320px row before any content is drawn. The verdict moves under
+   the title there (see the tables), so the cells can breathe less. */
+@media (max-width: 639px) {
+  .table-tight :where(th, td) {
+    padding-inline: 0.5rem;
+  }
+}
+
 /* Star glyphs reference one shared <symbol> (see Base.astro). Styling them by
    class keeps each glyph to a few bytes: inline presentation attributes cost
    ~190 bytes each, and a leaderboard row renders twenty of them. */
@@ -168,4 +177,31 @@
 .star-glyph--filled {
   fill: currentColor;
   stroke: currentColor;
+}
+
+/* The leaderboard's topic filter is a dozen chips on a phone. The first five
+   stay visible; the rest open from one control, and everything shows again at
+   sm. A selected topic below the fold is never given `.topic-extra`, so an
+   active filter cannot hide itself. */
+.topic-less {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .topic-fold:not(:checked) ~ .topic-extra {
+    display: none;
+  }
+  .topic-fold:checked ~ .topic-more {
+    display: none;
+  }
+  .topic-fold:checked ~ .topic-less {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 640px) {
+  .topic-more,
+  .topic-less {
+    display: none;
+  }
 }
