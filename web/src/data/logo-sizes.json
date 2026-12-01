@@ -534,5 +534,9 @@
   "ashoka-university": {
     "tile": "/logos/tile/ashoka-university.png",
     "full": "/logos/full/ashoka-university.png"
+  },
+  "ec-council": {
+    "tile": "/logos/tile/ec-council.png",
+    "full": "/logos/full/ec-council.png"
   }
 }
