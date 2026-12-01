@@ -281,29 +281,44 @@
 
 {#if showFilters}
   <div class="mb-4 flex flex-col gap-3">
-    <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-      <div class="flex flex-wrap gap-2">
-        <span class="mr-0.5 self-center text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
-          Gap
-        </span>
-        {#each VERDICTS as option (option.id)}
-          <button
-            class="btn btn-sm whitespace-nowrap {verdict === option.id ? 'btn-neutral' : 'btn-ghost'}"
-            aria-pressed={verdict === option.id}
-            onclick={() => pickVerdict(option.id)}
-          >
-            {option.label}
-          </button>
-        {/each}
-      </div>
-
+    <!-- The text filter is not a facet, so it starts at the panel edge rather
+         than sharing a label column with them. The icon and placeholder are
+         enough to identify it. -->
+    <div class="relative sm:max-w-sm">
+      <svg
+        class="pointer-events-none absolute left-2 top-1/2 z-10 h-3.5 w-3.5 -translate-y-1/2 text-base-content/40"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5" />
+      </svg>
       <input
-        class="input input-sm w-full max-sm:text-base sm:w-56"
+        class="input input-sm w-full pl-7 max-sm:text-base"
         value={query}
         oninput={search}
         placeholder={`Filter by ${noun}, provider…`}
-        aria-label={`Filter ${noun}s`}
+        aria-label={`Search ${noun}s`}
       />
+    </div>
+
+    <div class="flex flex-wrap gap-2">
+      <span class="mr-0.5 self-center text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
+        Gap
+      </span>
+      {#each VERDICTS as option (option.id)}
+        <button
+          class="btn btn-sm whitespace-nowrap {verdict === option.id ? 'btn-neutral' : 'btn-ghost'}"
+          aria-pressed={verdict === option.id}
+          onclick={() => pickVerdict(option.id)}
+        >
+          {option.label}
+        </button>
+      {/each}
     </div>
 
     {#if hasSpread}
