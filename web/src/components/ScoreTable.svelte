@@ -80,6 +80,10 @@
 
   const sortKeyOf = (column) => column.sortKey ?? column.key;
 
+  // Topics kept visible before the fold on a phone. The selected one is never
+  // folded, so an active filter cannot hide itself.
+  const TOPIC_FOLD = 5;
+
   // The first column names the row itself, so it follows the noun: "Course" on the
   // leaderboard, "Project" on the Guided Projects listing.
   const columns = $derived(
@@ -260,6 +264,10 @@
     return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   });
 
+  const hiddenTopicCount = $derived(
+    topics.filter(([name], index) => index >= TOPIC_FOLD && name !== topic).length,
+  );
+
   const ordered = $derived.by(() => [...filtered].sort(compare));
   const paging = $derived(paginate(ordered, page, pageSize));
   const pageCount = $derived(paging.pageCount);
@@ -326,6 +334,18 @@
 
     {#if topics.length > 0}
       <div class="flex flex-wrap items-center gap-1.5">
+        <!-- Folds the topic chips below sm. The CSS keys off this checkbox, so the
+             list is server-rendered once and nothing flashes while hydrating. It
+             only exists when something is folded, so there is no invisible control
+             to tab to on a desktop or when every topic is visible. -->
+        {#if hiddenTopicCount > 0}
+          <input
+            id="topic-fold"
+            type="checkbox"
+            class="topic-fold sr-only sm:hidden"
+            aria-label="Show all topics"
+          />
+        {/if}
         <span class="mr-0.5 text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
           Topic
         </span>
@@ -336,15 +356,31 @@
         >
           Any
         </button>
-        {#each topics as [name, count] (name)}
+        {#each topics as [name, count], index (name)}
           <button
-            class="btn btn-xs whitespace-nowrap {topic === name ? 'btn-neutral' : 'btn-ghost'}"
+            class="btn btn-xs whitespace-nowrap {topic === name
+              ? 'btn-neutral'
+              : 'btn-ghost'} {index >= TOPIC_FOLD && name !== topic ? 'topic-extra' : ''}"
             aria-pressed={topic === name}
             onclick={() => pickTopic(name)}
           >
             {name} <span class="opacity-50">{count}</span>
           </button>
         {/each}
+        {#if hiddenTopicCount > 0}
+          <label
+            for="topic-fold"
+            class="topic-more btn btn-xs btn-ghost whitespace-nowrap peer-focus-visible:ring-2 peer-focus-visible:ring-primary"
+          >
+            +{hiddenTopicCount} more
+          </label>
+          <label
+            for="topic-fold"
+            class="topic-less btn btn-xs btn-ghost whitespace-nowrap peer-focus-visible:ring-2 peer-focus-visible:ring-primary"
+          >
+            Show fewer
+          </label>
+        {/if}
       </div>
     {/if}
 

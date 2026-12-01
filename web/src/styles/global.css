@@ -178,3 +178,30 @@
   fill: currentColor;
   stroke: currentColor;
 }
+
+/* The leaderboard's topic filter is a dozen chips on a phone. The first five
+   stay visible; the rest open from one control, and everything shows again at
+   sm. A selected topic below the fold is never given `.topic-extra`, so an
+   active filter cannot hide itself. */
+.topic-less {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .topic-fold:not(:checked) ~ .topic-extra {
+    display: none;
+  }
+  .topic-fold:checked ~ .topic-more {
+    display: none;
+  }
+  .topic-fold:checked ~ .topic-less {
+    display: inline-flex;
+  }
+}
+
+@media (min-width: 640px) {
+  .topic-more,
+  .topic-less {
+    display: none;
+  }
+}
