@@ -2,7 +2,7 @@
   import Stars from './Stars.svelte';
   import ScoreTable from './ScoreTable.svelte';
   import { initials } from '../lib/instructors.js';
-  import { ariaSortFor, compareValues, paginate, toggleSort } from '../lib/table.js';
+  import { ariaSortFor, compareValues, paginate, toggleSort, visibleColumnCount } from '../lib/table.js';
 
   let { rows = [], pageSize = 25 } = $props();
 
@@ -18,15 +18,57 @@
   let open = $state(null);
   let page = $state(1);
 
+  // The drawer spans the table, and the number of columns on screen changes at
+  // sm and md. Counting hidden columns in its `colspan` made the browser add
+  // phantom ones and redistribute the widths, shifting the table on open.
+  const breakpointOf = () =>
+    typeof window === 'undefined'
+      ? 'md'
+      : window.matchMedia('(min-width: 768px)').matches
+        ? 'md'
+        : window.matchMedia('(min-width: 640px)').matches
+          ? 'sm'
+          : 'base';
+  let breakpoint = $state(breakpointOf());
+
+  $effect(() => {
+    const sm = window.matchMedia('(min-width: 640px)');
+    const md = window.matchMedia('(min-width: 768px)');
+    const sync = () => (breakpoint = md.matches ? 'md' : sm.matches ? 'sm' : 'base');
+    sync();
+    sm.addEventListener('change', sync);
+    md.addEventListener('change', sync);
+    return () => {
+      sm.removeEventListener('change', sync);
+      md.removeEventListener('change', sync);
+    };
+  });
+
   // Default order is "most courses first" — a directory, not a podium. The
   // average is sortable because a visitor will want it, and pretending otherwise
   // would just be a table that fights its reader.
   const COLUMNS = [
     { key: 'name', label: 'Teacher', align: 'text-left', width: 'w-auto' },
-    { key: 'courseCount', label: 'Courses', align: 'text-right', width: 'w-20' },
-    { key: 'average', label: 'Avg', align: 'text-right', width: 'w-[6rem] md:w-[9.5rem]' },
+    {
+      key: 'courseCount',
+      label: 'Courses',
+      align: 'text-right',
+      width: 'w-20',
+      // The teacher's count moves into the subtitle on phones, where a fourth
+      // column would leave the name too narrow to read.
+      hideSmall: true,
+    },
+    { key: 'average', label: 'Avg', align: 'text-right', width: 'w-20 sm:w-[6rem] md:w-[9.5rem]' },
     { key: 'reviews', label: 'Reviews read', align: 'text-right', width: 'w-[8rem]', hide: true },
   ];
+
+  const columnSpan = $derived(visibleColumnCount(COLUMNS, breakpoint));
+
+  function hiddenClass(column) {
+    if (column.hide) return 'hidden sm:table-cell';
+    if (column.hideSmall) return 'hidden sm:table-cell';
+    return '';
+  }
 
   function value(row, key) {
     if (key === 'name') return (row.name ?? row.page).toLowerCase();
@@ -116,7 +158,7 @@
   </div>
   <div class="flex items-center gap-3">
     <input
-      class="input input-sm w-full sm:w-64"
+      class="input input-sm w-full max-sm:text-base sm:w-64"
       value={query}
       oninput={search}
       placeholder="Filter by name or department…"
@@ -126,12 +168,12 @@
 </div>
 
 <div>
-  <table class="table table-zebra w-full table-fixed">
+  <table class="table table-tight table-zebra w-full table-fixed">
     <thead>
       <tr>
         {#each COLUMNS as column (column.key)}
           <th
-            class="{column.align} {column.width} {column.hide ? 'hidden sm:table-cell' : ''}"
+            class="{column.align} {column.width} {hiddenClass(column)}"
             aria-sort={ariaSort(column.key)}
           >
             <button
@@ -178,7 +220,7 @@
                 </svg>
               </button>
               <span
-                class="relative inline-flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-base-300 text-[0.65rem] font-semibold text-base-content/70"
+                class="relative inline-flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-base-300 text-[0.65rem] font-semibold text-base-content/70 max-[400px]:hidden"
                 aria-hidden="true"
               >
                 {initials(row.name)}
@@ -205,12 +247,12 @@
                 <div class="truncate text-xs text-base-content/50">
                   {row.publisher ? 'Publisher' : row.role ?? 'Instructor'}{row.department
                     ? ` · ${row.department}`
-                    : ''}
+                    : ''}<span class="sm:hidden">{` · ${row.courseCount} ${row.courseCount === 1 ? 'course' : 'courses'}`}</span>
                 </div>
               </div>
             </div>
           </td>
-          <td class="text-right font-mono text-sm">{row.courseCount}</td>
+          <td class="hidden text-right font-mono text-sm sm:table-cell">{row.courseCount}</td>
           <td class="text-right">
             <div class="flex items-center justify-end gap-2">
               <span class="font-bold">{row.average.toFixed(1)}</span>
@@ -223,7 +265,7 @@
           <tr id={id} class="hover:bg-transparent">
             <!-- Clicks inside the drawer are for its links, not for toggling the row. -->
             <td
-              colspan={COLUMNS.length}
+              colspan={columnSpan}
               class="bg-base-200/50 px-0"
               onclick={(event) => event.stopPropagation()}
             >

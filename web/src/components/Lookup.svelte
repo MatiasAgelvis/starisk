@@ -186,7 +186,7 @@
       }}
     >
       <input
-        class="input join-item w-full"
+        class="input join-item w-full min-w-0 max-sm:text-base"
         bind:value={query}
         placeholder="Search courses, teachers and programs"
         aria-label="Search Coursera courses, teachers and programs"
@@ -220,7 +220,7 @@
            clicked; otherwise the blur handler removes the row before the click. -->
       <div
         id="lookup-suggestions"
-        class="absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-box border border-base-300 bg-base-100 p-1 shadow-xl"
+        class="absolute inset-x-0 top-full z-50 mt-2 max-h-[60vh] overflow-y-auto rounded-box border border-base-300 bg-base-100 p-1 shadow-xl"
         onmousedown={(event) => event.preventDefault()}
       >
         {#if suggestions.length > 0}

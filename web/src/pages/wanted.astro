@@ -119,7 +119,7 @@ const asks = (count: number) => `${count} ${count === 1 ? 'ask' : 'asks'}`;
                   {row.external ? ' ↗' : ''}
                 </a>
                 {row.showKey ? (
-                  <span class="font-mono text-xs text-base-content/50">{row.key}</span>
+                  <span class="break-all font-mono text-xs text-base-content/50">{row.key}</span>
                 ) : null}
                 <span class="ml-auto flex flex-wrap items-baseline gap-x-3 text-sm text-base-content/60">
                   <span>{asks(row.requests)}</span>
