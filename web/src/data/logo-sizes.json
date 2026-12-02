@@ -554,5 +554,21 @@
   "lecturio": {
     "tile": "/logos/tile/lecturio.png",
     "full": "/logos/full/lecturio.png"
+  },
+  "real-madrid-graduate-school-universidad-europea": {
+    "tile": "/logos/tile/real-madrid-graduate-school-universidad-europea.png",
+    "full": "/logos/full/real-madrid-graduate-school-universidad-europea.png"
+  },
+  "the-careertrek-company": {
+    "tile": "/logos/tile/the-careertrek-company.jpg",
+    "full": "/logos/full/the-careertrek-company.jpg"
+  },
+  "automatic-data-processing-inc-adp": {
+    "tile": "/logos/tile/automatic-data-processing-inc-adp.png",
+    "full": "/logos/full/automatic-data-processing-inc-adp.png"
+  },
+  "universidad-de-los-andes": {
+    "tile": "/logos/tile/universidad-de-los-andes.jpg",
+    "full": "/logos/full/universidad-de-los-andes.jpg"
   }
 }
