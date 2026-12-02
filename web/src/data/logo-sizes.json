@@ -538,5 +538,37 @@
   "ec-council": {
     "tile": "/logos/tile/ec-council.png",
     "full": "/logos/full/ec-council.png"
+  },
+  "indian-school-of-business": {
+    "tile": "/logos/tile/indian-school-of-business.jpg",
+    "full": "/logos/full/indian-school-of-business.jpg"
+  },
+  "isc2": {
+    "tile": "/logos/tile/isc2.png",
+    "full": "/logos/full/isc2.png"
+  },
+  "unilever": {
+    "tile": "/logos/tile/unilever.jpg",
+    "full": "/logos/full/unilever.jpg"
+  },
+  "lecturio": {
+    "tile": "/logos/tile/lecturio.png",
+    "full": "/logos/full/lecturio.png"
+  },
+  "real-madrid-graduate-school-universidad-europea": {
+    "tile": "/logos/tile/real-madrid-graduate-school-universidad-europea.png",
+    "full": "/logos/full/real-madrid-graduate-school-universidad-europea.png"
+  },
+  "the-careertrek-company": {
+    "tile": "/logos/tile/the-careertrek-company.jpg",
+    "full": "/logos/full/the-careertrek-company.jpg"
+  },
+  "automatic-data-processing-inc-adp": {
+    "tile": "/logos/tile/automatic-data-processing-inc-adp.png",
+    "full": "/logos/full/automatic-data-processing-inc-adp.png"
+  },
+  "universidad-de-los-andes": {
+    "tile": "/logos/tile/universidad-de-los-andes.jpg",
+    "full": "/logos/full/universidad-de-los-andes.jpg"
   }
 }

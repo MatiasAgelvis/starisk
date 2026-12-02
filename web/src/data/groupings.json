@@ -68,6 +68,31 @@
       "5": 2882
     }
   },
+  "professional-certificates/adp-airs-entry-level-recruiter": {
+    "key": "professional-certificates/adp-airs-entry-level-recruiter",
+    "type": "professional-certificate",
+    "title": "ADP AIRS® Entry-Level Recruiter",
+    "url": "https://www.coursera.org/professional-certificates/adp-airs-entry-level-recruiter",
+    "courses": [
+      "learn/airs-certificate-overview-and-intro-to-recruiting",
+      "learn/airs-recruiting-fundamentals",
+      "learn/airs-analyzing-job-needs-and-creating-job-postings",
+      "learn/airs-sourcing-and-screening-applicants",
+      "learn/airs-coordinating-and-conducting-interviews",
+      "learn/airs-evaluating-candidates-and-managing-the-offer-process",
+      "learn/airs-tracking-and-reporting"
+    ],
+    "provider": "Automatic Data Processing, Inc. (ADP)",
+    "coursera": 4.7,
+    "ratings_total": 97,
+    "rating_counts": {
+      "1": 5,
+      "2": 2,
+      "3": 0,
+      "4": 2,
+      "5": 88
+    }
+  },
   "professional-certificates/advanced-personal-trainer": {
     "key": "professional-certificates/advanced-personal-trainer",
     "type": "professional-certificate",
@@ -90,6 +115,37 @@
       "3": 1,
       "4": 3,
       "5": 11
+    }
+  },
+  "professional-certificates/ai-engineer": {
+    "key": "professional-certificates/ai-engineer",
+    "type": "professional-certificate",
+    "title": "IBM AI Engineering",
+    "url": "https://www.coursera.org/professional-certificates/ai-engineer",
+    "courses": [
+      "learn/machine-learning-with-python",
+      "learn/introduction-to-deep-learning-with-keras",
+      "learn/building-deep-learning-models-with-tensorflow",
+      "learn/deep-neural-networks-with-pytorch",
+      "learn/advanced-deep-learning-with-pytorch",
+      "learn/ai-deep-learning-capstone",
+      "learn/generative-ai-llm-architecture-data-preparation",
+      "learn/gen-ai-foundational-models-for-nlp-and-language-understanding",
+      "learn/generative-ai-language-modeling-with-transformers",
+      "learn/generative-ai-engineering-and-fine-tuning-transformers",
+      "learn/generative-ai-advanced-fine-tuning-for-llms",
+      "learn/fundamentals-of-ai-agents-using-rag-and-langchain",
+      "learn/project-generative-ai-applications-with-rag-and-langchain"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 26126,
+    "rating_counts": {
+      "1": 403,
+      "2": 370,
+      "3": 1023,
+      "4": 4809,
+      "5": 19521
     }
   },
   "professional-certificates/ai-seo-and-geo-boost-ai-visibility": {
@@ -295,6 +351,19 @@
       "4": 0,
       "5": 1
     }
+  },
+  "professional-certificates/aws-tech-sales-representative": {
+    "key": "professional-certificates/aws-tech-sales-representative",
+    "type": "professional-certificate",
+    "title": "AWS Tech Sales Representative",
+    "url": "https://www.coursera.org/professional-certificates/aws-tech-sales-representative",
+    "courses": [
+      "learn/aws-sales-foundations-and-customer-engagement",
+      "learn/consultative-selling-and-solution-alignment",
+      "learn/value-selling-demonstration-and-ai-assisted-sales-execution",
+      "learn/pipeline-management-forecasting-and-account-growth"
+    ],
+    "provider": "Amazon Web Services"
   },
   "professional-certificates/azure-data-scientist": {
     "key": "professional-certificates/azure-data-scientist",
@@ -542,6 +611,30 @@
       "3": 3,
       "4": 17,
       "5": 79
+    }
+  },
+  "professional-certificates/certified-ethical-emerging-technologist": {
+    "key": "professional-certificates/certified-ethical-emerging-technologist",
+    "type": "professional-certificate",
+    "title": "CertNexus Certified Ethical Emerging Technologist",
+    "url": "https://www.coursera.org/professional-certificates/certified-ethical-emerging-technologist",
+    "courses": [
+      "learn/promote-ethical-data-driven-technologies",
+      "learn/ethical-frameworks-action",
+      "learn/detect-mitigate-ethical-risks",
+      "learn/ethical-communication-data-driven-technologies",
+      "learn/ethical-data-driven-technology-leader",
+      "learn/preparing-for-your-certnexus-certification-exam"
+    ],
+    "provider": "CertNexus",
+    "coursera": 4.7,
+    "ratings_total": 978,
+    "rating_counts": {
+      "1": 44,
+      "2": 10,
+      "3": 13,
+      "4": 76,
+      "5": 835
     }
   },
   "professional-certificates/data-engineering": {
@@ -808,6 +901,33 @@
       "5": 84
     }
   },
+  "professional-certificates/genai-and-research-skills-for-market-intelligence": {
+    "key": "professional-certificates/genai-and-research-skills-for-market-intelligence",
+    "type": "professional-certificate",
+    "title": "Market Research Methods and Data Analysis Certificate",
+    "url": "https://www.coursera.org/professional-certificates/genai-and-research-skills-for-market-intelligence",
+    "courses": [
+      "learn/introduction-to-market-research",
+      "learn/qualitative-research-methods-capturing-rich-insights",
+      "learn/quantitative-research-methods-tools-for-data-analysis",
+      "learn/mixed-methods-research-bridging-qualitative--quantitative",
+      "projects/brand-awareness-survey-qualtrics",
+      "projects/chatgpt-for-beginners-market-research-ai",
+      "learn/genai-for-market-research-analysts",
+      "learn/research-and-draft-a-competitive-analysis",
+      "learn/unlocking-business-insights-through-storytelling-with-data"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.5,
+    "ratings_total": 278,
+    "rating_counts": {
+      "1": 6,
+      "2": 7,
+      "3": 13,
+      "4": 60,
+      "5": 192
+    }
+  },
   "professional-certificates/generative-ai-for-leaders": {
     "key": "professional-certificates/generative-ai-for-leaders",
     "type": "professional-certificate",
@@ -948,6 +1068,36 @@
       "3": 194,
       "4": 1274,
       "5": 9234
+    }
+  },
+  "professional-certificates/google-cloud-ai-agents-foundations-enterprise-scale": {
+    "key": "professional-certificates/google-cloud-ai-agents-foundations-enterprise-scale",
+    "type": "professional-certificate",
+    "title": "Google Cloud AI Agents: From Foundations to Enterprise Scale",
+    "url": "https://www.coursera.org/professional-certificates/google-cloud-ai-agents-foundations-enterprise-scale",
+    "courses": [
+      "learn/introduction-to-ai-agents",
+      "learn/agent-fundamentals",
+      "learn/enterprise-agents-and-use-cases",
+      "learn/build-agents-with-gemini-enterprise",
+      "learn/build-your-first-agent-with-gemini-enterprise",
+      "learn/optimize-agent-behavior",
+      "learn/add-agent-capabilities-with-tools",
+      "learn/manage-agent-memory-and-state",
+      "learn/build-and-deploy-agents-in-production",
+      "learn/deploy-your-first-agent",
+      "learn/gen-ai-agents-transform-your-organization",
+      "learn/human-centered-ai"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 558,
+    "rating_counts": {
+      "1": 7,
+      "2": 3,
+      "3": 15,
+      "4": 107,
+      "5": 426
     }
   },
   "professional-certificates/google-cloud-cybersecurity-certificate": {
@@ -1126,13 +1276,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 250860,
+    "ratings_total": 250872,
     "rating_counts": {
-      "1": 1589,
+      "1": 1590,
       "2": 1584,
-      "3": 5798,
-      "4": 34998,
-      "5": 206891
+      "3": 5799,
+      "4": 35000,
+      "5": 206899
     }
   },
   "professional-certificates/google-digital-marketing-ecommerce": {
@@ -1159,6 +1309,31 @@
       "3": 1150,
       "4": 7477,
       "5": 54617
+    }
+  },
+  "professional-certificates/google-it-automation": {
+    "key": "professional-certificates/google-it-automation",
+    "type": "professional-certificate",
+    "title": "Google IT Automation with Python",
+    "url": "https://www.coursera.org/professional-certificates/google-it-automation",
+    "courses": [
+      "learn/python-crash-course",
+      "learn/python-operating-system",
+      "learn/introduction-git-github",
+      "learn/troubleshooting-debugging-techniques",
+      "learn/configuration-management-cloud",
+      "learn/automating-real-world-tasks-python",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 70680,
+    "rating_counts": {
+      "1": 632,
+      "2": 436,
+      "3": 1482,
+      "4": 10069,
+      "5": 58061
     }
   },
   "professional-certificates/google-it-support": {
@@ -1432,6 +1607,35 @@
       "5": 30726
     }
   },
+  "professional-certificates/ibm-data-analyst": {
+    "key": "professional-certificates/ibm-data-analyst",
+    "type": "professional-certificate",
+    "title": "IBM Data Analyst",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-analyst",
+    "courses": [
+      "learn/introduction-to-data-analytics",
+      "learn/excel-basics-data-analysis-ibm",
+      "learn/data-visualization-dashboards-excel-cognos",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-data-science",
+      "learn/sql-data-science",
+      "learn/data-analysis-with-python",
+      "learn/python-for-data-visualization",
+      "learn/ibm-data-analyst-capstone-project",
+      "learn/generative-ai-enhance-your-data-analytics-career",
+      "learn/career-guide-and-interview-prep-for-data-analyst"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 142677,
+    "rating_counts": {
+      "1": 1872,
+      "2": 1780,
+      "3": 5452,
+      "4": 26338,
+      "5": 107235
+    }
+  },
   "professional-certificates/ibm-data-architect": {
     "key": "professional-certificates/ibm-data-architect",
     "type": "professional-certificate",
@@ -1557,6 +1761,29 @@
       "5": 192188
     }
   },
+  "professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow": {
+    "key": "professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow",
+    "type": "professional-certificate",
+    "title": "IBM Deep Learning with PyTorch, Keras and Tensorflow",
+    "url": "https://www.coursera.org/professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow",
+    "courses": [
+      "learn/introduction-to-deep-learning-with-keras",
+      "learn/building-deep-learning-models-with-tensorflow",
+      "learn/deep-neural-networks-with-pytorch",
+      "learn/advanced-deep-learning-with-pytorch",
+      "learn/ai-deep-learning-capstone"
+    ],
+    "provider": "IBM",
+    "coursera": 4.5,
+    "ratings_total": 5951,
+    "rating_counts": {
+      "1": 148,
+      "2": 149,
+      "3": 325,
+      "4": 1160,
+      "5": 4169
+    }
+  },
   "professional-certificates/ibm-enterprise-ai-transformation-and-consulting": {
     "key": "professional-certificates/ibm-enterprise-ai-transformation-and-consulting",
     "type": "professional-certificate",
@@ -1604,6 +1831,31 @@
       "3": 9,
       "4": 36,
       "5": 229
+    }
+  },
+  "professional-certificates/ibm-financial-planning-analysis-ai-skills": {
+    "key": "professional-certificates/ibm-financial-planning-analysis-ai-skills",
+    "type": "professional-certificate",
+    "title": "IBM Financial Planning and Analysis (FP&A) with AI Skills",
+    "url": "https://www.coursera.org/professional-certificates/ibm-financial-planning-analysis-ai-skills",
+    "courses": [
+      "learn/financial-planning-analysis-fpa-foundations",
+      "learn/budgeting-and-driver-based-planning",
+      "learn/fpa-modeling-variance-analysis--forecasting",
+      "learn/ai-for-fpa-automation-modeling",
+      "learn/forecasting--scenario-development-with-ai",
+      "learn/fp--a-executive-storytelling--governance",
+      "learn/ibm-fpa-with-ai-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 22,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 16
     }
   },
   "professional-certificates/ibm-full-stack-cloud-developer": {
@@ -1666,6 +1918,36 @@
       "5": 5828
     }
   },
+  "professional-certificates/ibm-isc2-cybersecurity-specialist": {
+    "key": "professional-certificates/ibm-isc2-cybersecurity-specialist",
+    "type": "professional-certificate",
+    "title": "IBM and ISC2 Cybersecurity Specialist",
+    "url": "https://www.coursera.org/professional-certificates/ibm-isc2-cybersecurity-specialist",
+    "courses": [
+      "learn/introduction-to-cybersecurity-careers",
+      "learn/introduction-to-hardware-and-operating-systems",
+      "learn/introduction-software-programming-and-databases",
+      "learn/introduction-to-networking-and-storage",
+      "learn/introduction-to-cloud",
+      "learn/introduction-to-cybersecurity-essentials",
+      "learn/-security-principles",
+      "learn/incident-response-bc-and-dr-concepts",
+      "learn/access-control-concepts",
+      "learn/-network-security",
+      "learn/security-operations",
+      "learn/cybersecurity-case-studies-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 17424,
+    "rating_counts": {
+      "1": 246,
+      "2": 165,
+      "3": 507,
+      "4": 2782,
+      "5": 13724
+    }
+  },
   "professional-certificates/ibm-it-project-manager": {
     "key": "professional-certificates/ibm-it-project-manager",
     "type": "professional-certificate",
@@ -1717,6 +1999,31 @@
       "3": 0,
       "4": 0,
       "5": 7
+    }
+  },
+  "professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution": {
+    "key": "professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution",
+    "type": "professional-certificate",
+    "title": "IBM Lead AI Transformation: Strategy, Governance & Execution",
+    "url": "https://www.coursera.org/professional-certificates/ibm-lead-ai-transformation-strategy-governance-execution",
+    "courses": [
+      "learn/ibm-ai-literacy-business-leaders",
+      "learn/ibm-ai-leadership-strategy",
+      "learn/ibm-ai-operating-models-organizational-design",
+      "learn/ibm-ai-governance-risk-responsible-deployment",
+      "learn/ibm-ai-workforce-enablement-adoption",
+      "learn/ibm-measure-ai-value-scaling",
+      "learn/ibm-ai-transformation-capstone"
+    ],
+    "provider": "IBM",
+    "coursera": 4.1,
+    "ratings_total": 25,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 19
     }
   },
   "professional-certificates/ibm-machine-learning": {
@@ -1983,6 +2290,29 @@
       "5": 447
     }
   },
+  "professional-certificates/keller-williams-real-estate-agent": {
+    "key": "professional-certificates/keller-williams-real-estate-agent",
+    "type": "professional-certificate",
+    "title": "Keller Williams Real Estate Agent",
+    "url": "https://www.coursera.org/professional-certificates/keller-williams-real-estate-agent",
+    "courses": [
+      "learn/the-principles-of-real-estate",
+      "learn/sales-fundamentals",
+      "learn/establish-clients-for-life-with-buyers",
+      "learn/establish-clients-for-life-with-sellers",
+      "learn/manage-a-real-estate-business"
+    ],
+    "provider": "Keller Williams",
+    "coursera": 4.7,
+    "ratings_total": 277,
+    "rating_counts": {
+      "1": 6,
+      "2": 2,
+      "3": 7,
+      "4": 31,
+      "5": 231
+    }
+  },
   "professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai": {
     "key": "professional-certificates/kpmg-india-business-analyst-in-the-age-of-ai",
     "type": "professional-certificate",
@@ -2163,6 +2493,20 @@
       "5": 398
     }
   },
+  "professional-certificates/medical-school-anatomy-and-physiology-ii": {
+    "key": "professional-certificates/medical-school-anatomy-and-physiology-ii",
+    "type": "professional-certificate",
+    "title": "Medical School Anatomy and Physiology II",
+    "url": "https://www.coursera.org/professional-certificates/medical-school-anatomy-and-physiology-ii",
+    "courses": [
+      "learn/lecturio-anatomy-and-physiology-abdomen-and-gastrointestinal-system",
+      "learn/lecturio-anatomy-and-physiology-urinary-system",
+      "learn/lecturio-anatomy-and-physiology-pelvis-and-reproductive-systems",
+      "learn/lecturio-anatomy-upper-limb",
+      "learn/lecturio-anatomy-and-physiology-lower-limb"
+    ],
+    "provider": "Lecturio"
+  },
   "professional-certificates/meta-back-end-developer": {
     "key": "professional-certificates/meta-back-end-developer",
     "type": "professional-certificate",
@@ -2211,6 +2555,33 @@
       "3": 78,
       "4": 320,
       "5": 1769
+    }
+  },
+  "professional-certificates/meta-front-end-developer": {
+    "key": "professional-certificates/meta-front-end-developer",
+    "type": "professional-certificate",
+    "title": "Meta Front-End Developer",
+    "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+    "courses": [
+      "learn/introduction-to-front-end-development",
+      "learn/programming-with-javascript",
+      "learn/introduction-to-version-control",
+      "learn/html-and-css-in-depth",
+      "learn/react-basics",
+      "learn/advanced-react",
+      "learn/principles-of-ux-ui-design",
+      "learn/meta-front-end-developer-capstone",
+      "learn/coding-interview-preparation"
+    ],
+    "provider": "Meta",
+    "coursera": 4.7,
+    "ratings_total": 31312,
+    "rating_counts": {
+      "1": 390,
+      "2": 302,
+      "3": 998,
+      "4": 5037,
+      "5": 24585
     }
   },
   "professional-certificates/microsoft-account-manager-with-generative-ai": {
@@ -2345,6 +2716,29 @@
       "3": 1,
       "4": 0,
       "5": 9
+    }
+  },
+  "professional-certificates/microsoft-cybersecurity-architecture": {
+    "key": "professional-certificates/microsoft-cybersecurity-architecture",
+    "type": "professional-certificate",
+    "title": "Microsoft Cybersecurity Architecture SC-100",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-cybersecurity-architecture",
+    "courses": [
+      "learn/security-strategy-and-compliance",
+      "learn/identity-and-zero-trust-architecture",
+      "learn/infrastructure-and-network-protection",
+      "learn/application-and-devsecops",
+      "learn/threat-detection-and-security-engineering"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.4,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 5
     }
   },
   "professional-certificates/microsoft-data-architecture-for-modern-data-stacks": {
@@ -2693,6 +3087,29 @@
       "3": 7,
       "4": 33,
       "5": 290
+    }
+  },
+  "professional-certificates/microsoft-purpose-driven-leadership": {
+    "key": "professional-certificates/microsoft-purpose-driven-leadership",
+    "type": "professional-certificate",
+    "title": "Microsoft Purpose Driven Leadership",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-purpose-driven-leadership",
+    "courses": [
+      "learn/purpose-strategy-and-vision",
+      "learn/ethics-and-responsible-change",
+      "learn/esg-and-sustainability-analytics",
+      "learn/culture-inclusion-and-engagement",
+      "learn/advancing-your-purpose-driven-leadership-career"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 9
     }
   },
   "professional-certificates/microsoft-python-developer": {
@@ -3099,6 +3516,29 @@
       "3": 5,
       "4": 13,
       "5": 111
+    }
+  },
+  "professional-certificates/xbox-product-manager": {
+    "key": "professional-certificates/xbox-product-manager",
+    "type": "professional-certificate",
+    "title": "Xbox Product Manager",
+    "url": "https://www.coursera.org/professional-certificates/xbox-product-manager",
+    "courses": [
+      "learn/xbox-product-management-fundamentals",
+      "learn/xbox-market-research-and-competitive-analysis",
+      "learn/xbox-product-strategy-and-roadmapping",
+      "learn/xbox-product-design-and-uxui-fundamentals",
+      "learn/xbox-product-launch-and-post-launch-management"
+    ],
+    "provider": "Xbox",
+    "coursera": 4.7,
+    "ratings_total": 96,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 3,
+      "4": 13,
+      "5": 77
     }
   },
   "specializations/-finance": {
@@ -6029,6 +6469,20 @@
       "5": 46
     }
   },
+  "specializations/business-analytics-data-preparation": {
+    "key": "specializations/business-analytics-data-preparation",
+    "type": "specialization",
+    "title": "Business Analytics and Data Preparation",
+    "url": "https://www.coursera.org/specializations/business-analytics-data-preparation",
+    "courses": [
+      "learn/programming-fundamentals-business-analytics",
+      "learn/data-programming-management-fundamentals",
+      "learn/data-preparation-processing-fundamentals",
+      "learn/data-manipulation-functions-reporting",
+      "learn/data-transformation-reporting-techniques"
+    ],
+    "provider": "The Skill Valley"
+  },
   "specializations/business-english": {
     "key": "specializations/business-english",
     "type": "specialization",
@@ -6375,6 +6829,35 @@
       "3": 1,
       "4": 1,
       "5": 7
+    }
+  },
+  "specializations/customer-service": {
+    "key": "specializations/customer-service",
+    "type": "specialization",
+    "title": "Customer Service, Customer Support, Customer Experience",
+    "url": "https://www.coursera.org/specializations/customer-service",
+    "courses": [
+      "learn/introduction-to-customer-service-customer-supprt",
+      "learn/customer-service-with-ai",
+      "learn/dealing-with-angry-customers",
+      "learn/advanced-emotional-intelligence",
+      "learn/empathy-in-customer-service",
+      "learn/brand-champions",
+      "learn/active-listening-at-work",
+      "learn/non-verbal-communication-body-language",
+      "learn/delivering-bad-news-to-customers",
+      "learn/customer-experience-delight-customers",
+      "learn/using-surveys-to-improve-your-customer-service"
+    ],
+    "provider": "Alex Genadinik",
+    "coursera": 4.6,
+    "ratings_total": 290,
+    "rating_counts": {
+      "1": 8,
+      "2": 4,
+      "3": 12,
+      "4": 32,
+      "5": 234
     }
   },
   "specializations/cyberhealthcare": {
@@ -7035,6 +7518,26 @@
       "5": 16
     }
   },
+  "specializations/excel-para-negocios-from-0-to-expert": {
+    "key": "specializations/excel-para-negocios-from-0-to-expert",
+    "type": "specialization",
+    "title": "Excel para los negocios",
+    "url": "https://www.coursera.org/specializations/excel-para-negocios-from-0-to-expert",
+    "courses": [
+      "learn/excel-1",
+      "learn/excel-gestin-de-datos",
+      "learn/excel-avanzado-importacin-y-anlisis-de-datos"
+    ],
+    "provider": "Universitat Politècnica de València",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 1,
+      "2": 3,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    }
+  },
   "specializations/excel": {
     "key": "specializations/excel",
     "type": "specialization",
@@ -7055,6 +7558,27 @@
       "3": 844,
       "4": 8800,
       "5": 73802
+    }
+  },
+  "specializations/fashionasdesign": {
+    "key": "specializations/fashionasdesign",
+    "type": "specialization",
+    "title": "Fashion As Design",
+    "url": "https://www.coursera.org/specializations/fashionasdesign",
+    "courses": [
+      "learn/fashion-silhouettes-icons",
+      "learn/fashion-craft-sustainability",
+      "learn/fashion-expression-community"
+    ],
+    "provider": "The Museum of Modern Art",
+    "coursera": 4.8,
+    "ratings_total": 42,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 3,
+      "4": 2,
+      "5": 36
     }
   },
   "specializations/financial-analysis-reporting": {
@@ -7134,6 +7658,28 @@
       "learn/demystify-the-cloud-amazon-web-services-basics"
     ],
     "provider": "Madecraft"
+  },
+  "specializations/genaileader-ptbr": {
+    "key": "specializations/genaileader-ptbr",
+    "type": "specialization",
+    "title": "Generative AI Leader",
+    "url": "https://www.coursera.org/specializations/genaileader-ptbr",
+    "courses": [
+      "learn/gen-ai-beyond-the-chatbot-ptbr",
+      "learn/gen-ai-unlock-foundational-concepts-ptbr",
+      "learn/ia-generativa-encare-o-cenrio-atual-ptbr",
+      "learn/gen-ai-apps-transform-your-work-ptbr",
+      "learn/gen-ai-agents-transform-your-organization-ptbr"
+    ],
+    "provider": "Google Cloud",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 3
+    }
   },
   "specializations/general-psychology": {
     "key": "specializations/general-psychology",
@@ -7569,6 +8115,29 @@
       "5": 254
     }
   },
+  "specializations/impact-investing-capital": {
+    "key": "specializations/impact-investing-capital",
+    "type": "specialization",
+    "title": "Raising Impact Investment Capital",
+    "url": "https://www.coursera.org/specializations/impact-investing-capital",
+    "courses": [
+      "learn/impact-investment-finance",
+      "learn/impact-investable-growth",
+      "learn/impact-financial-models",
+      "learn/impact-investment-capital",
+      "learn/impact-investor-outreach"
+    ],
+    "provider": "Duke University",
+    "coursera": 4.9,
+    "ratings_total": 88,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 8,
+      "5": 79
+    }
+  },
   "specializations/impact-investing": {
     "key": "specializations/impact-investing",
     "type": "specialization",
@@ -7812,6 +8381,28 @@
       "5": 82
     }
   },
+  "specializations/investment-banking-operations-fixed-income-fx": {
+    "key": "specializations/investment-banking-operations-fixed-income-fx",
+    "type": "specialization",
+    "title": "Analyze Investment Banking Operations: Fixed Income & FX",
+    "url": "https://www.coursera.org/specializations/investment-banking-operations-fixed-income-fx",
+    "courses": [
+      "learn/analyze-mortgage-backed-securities-credit-risk",
+      "learn/analyze-evaluate-bond-markets-fixed-income-investing",
+      "learn/analyze-apply-foreign-exchange-market-concepts",
+      "learn/analyze-money-markets-short-term-financial-instruments"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 31,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 29
+    }
+  },
   "specializations/investment-management-python-machine-learning": {
     "key": "specializations/investment-management-python-machine-learning",
     "type": "specialization",
@@ -7919,6 +8510,28 @@
       "3": 3,
       "4": 28,
       "5": 40
+    }
+  },
+  "specializations/keras-deep-learning-projects-with-tensorflow": {
+    "key": "specializations/keras-deep-learning-projects-with-tensorflow",
+    "type": "specialization",
+    "title": "Keras Deep Learning Projects with TensorFlow",
+    "url": "https://www.coursera.org/specializations/keras-deep-learning-projects-with-tensorflow",
+    "courses": [
+      "learn/chatbots-keras-nlp-build-evaluate",
+      "learn/sentiment-analysis-rnns-keras",
+      "learn/image-classification-keras-build-optimize",
+      "learn/face-recognition-keras-detect-classify"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 24,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 24
     }
   },
   "specializations/kotlin-android-app-development-specialization": {
@@ -8185,6 +8798,64 @@
       "5": 26
     }
   },
+  "specializations/market-research-statistical-analysis-data-visualization": {
+    "key": "specializations/market-research-statistical-analysis-data-visualization",
+    "type": "specialization",
+    "title": "Market Research Statistical Analysis & Data Visualization",
+    "url": "https://www.coursera.org/specializations/market-research-statistical-analysis-data-visualization",
+    "courses": [
+      "learn/charts-visualize-data-like-a-pro",
+      "learn/insightful-reports-and-presentations",
+      "learn/statistical-tests-for-market-research",
+      "learn/visualize-and-analyze-survey-data-with-power-bi",
+      "learn/design-impactful-dashboards-visualize-and-evaluate-data",
+      "learn/craft-compelling-slides-tell-your-story",
+      "learn/craft-compelling-narratives-impactful-storytelling",
+      "learn/r-code-import-transform-data",
+      "learn/transform-analyze-and-report-data-with-r",
+      "learn/predict--validate-regression-models-in-r",
+      "learn/automate-validate--deliver-insightful-reports"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.1,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 5,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 6
+    }
+  },
+  "specializations/marketing-psychology": {
+    "key": "specializations/marketing-psychology",
+    "type": "specialization",
+    "title": "Marketing Psychology & Neuromarketing - 2026",
+    "url": "https://www.coursera.org/specializations/marketing-psychology",
+    "courses": [
+      "learn/market-research-marketing-psychology",
+      "learn/marketing-psychology",
+      "learn/viral-marketing",
+      "learn/innovative-thinking",
+      "learn/pricing-strategies-and-negotiation",
+      "learn/negotiation-skills-with-ai",
+      "learn/ai-for-storytelling",
+      "learn/empathy-for-sales",
+      "learn/sales-questions",
+      "learn/buying-signals",
+      "learn/sales-copywriting"
+    ],
+    "provider": "Alex Genadinik",
+    "coursera": 4.4,
+    "ratings_total": 29,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 24
+    }
+  },
   "specializations/master-go-programming-concurrency": {
     "key": "specializations/master-go-programming-concurrency",
     "type": "specialization",
@@ -8413,6 +9084,27 @@
       "5": 11003
     }
   },
+  "specializations/modern-data-strategy-enterprise-generative-ai": {
+    "key": "specializations/modern-data-strategy-enterprise-generative-ai",
+    "type": "specialization",
+    "title": "Modern Data Strategy for Enterprise Generative AI",
+    "url": "https://www.coursera.org/specializations/modern-data-strategy-enterprise-generative-ai",
+    "courses": [
+      "learn/data-frameworks-for-generative-ai",
+      "learn/advanced-data-techniques-for-enterprise-ai-systems",
+      "learn/data-lineage-ethical-frameworks-responsible-ai"
+    ],
+    "provider": "Fractal Analytics",
+    "coursera": 4.6,
+    "ratings_total": 20,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 4,
+      "5": 14
+    }
+  },
   "specializations/moving-to-rust-from-python-and-bash": {
     "key": "specializations/moving-to-rust-from-python-and-bash",
     "type": "specialization",
@@ -8432,6 +9124,30 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "specializations/mprofit-wealth-management-risk-analytics": {
+    "key": "specializations/mprofit-wealth-management-risk-analytics",
+    "type": "specialization",
+    "title": "MProfit Wealth Management and Risk Analytics",
+    "url": "https://www.coursera.org/specializations/mprofit-wealth-management-risk-analytics",
+    "courses": [
+      "learn/investment-portfolio-management-strategies",
+      "learn/equity-valuation-portfolio-analysis",
+      "learn/investment-portfolio-analytics-risk-management",
+      "learn/physical-asset-investment-financial-planning",
+      "learn/ulip-investment-insurance-planning",
+      "learn/derivatives-trading-hedging-strategies"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 24,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 24
     }
   },
   "specializations/music-production": {
@@ -8527,6 +9243,28 @@
       "3": 6,
       "4": 13,
       "5": 33
+    }
+  },
+  "specializations/nutrition-mastery-for-fitness-and-wellness": {
+    "key": "specializations/nutrition-mastery-for-fitness-and-wellness",
+    "type": "specialization",
+    "title": "Nutrition Mastery for Fitness and Wellness",
+    "url": "https://www.coursera.org/specializations/nutrition-mastery-for-fitness-and-wellness",
+    "courses": [
+      "learn/decoding-nutrition-labels",
+      "learn/smart-grocery-shopping-choices-for-optimal-nutrition",
+      "learn/popular-fitness-supplements",
+      "learn/pre--and-post-workout-supplements-for-the-beginner"
+    ],
+    "provider": "National Academy of Sports Medicine",
+    "coursera": 4.8,
+    "ratings_total": 50,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 8,
+      "5": 42
     }
   },
   "specializations/object-oriented-programming-s12n": {
@@ -9243,6 +9981,27 @@
     ],
     "provider": "Madecraft"
   },
+  "specializations/planificacion-marketing-digital": {
+    "key": "specializations/planificacion-marketing-digital",
+    "type": "specialization",
+    "title": "Planificación y estrategia de marketing digital",
+    "url": "https://www.coursera.org/specializations/planificacion-marketing-digital",
+    "courses": [
+      "learn/planificacion-marketing-digital-first-course-1",
+      "learn/conformando-tu-estrategia-digital",
+      "learn/impulsando-la-transformacin-del-marketing-digital"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.8,
+    "ratings_total": 338,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 5,
+      "4": 45,
+      "5": 288
+    }
+  },
   "specializations/principles-microeconomics": {
     "key": "specializations/principles-microeconomics",
     "type": "specialization",
@@ -9659,6 +10418,18 @@
     ],
     "provider": "Federico Garay"
   },
+  "specializations/revenue-intelligence-and-ai-in-sales": {
+    "key": "specializations/revenue-intelligence-and-ai-in-sales",
+    "type": "specialization",
+    "title": "Revenue Intelligence & AI in Sales (CRM + Analytics)",
+    "url": "https://www.coursera.org/specializations/revenue-intelligence-and-ai-in-sales",
+    "courses": [
+      "learn/ai-for-pipeline-forecasting--lead-scoring",
+      "learn/building-ai-driven-revenue-growth-engines",
+      "learn/revenue-intelligence--sales-analytics-foundations"
+    ],
+    "provider": "The CareerTrek Company"
+  },
   "specializations/rutadeemprendimiento": {
     "key": "specializations/rutadeemprendimiento",
     "type": "specialization",
@@ -9878,6 +10649,18 @@
       "5": 156
     }
   },
+  "specializations/sex-as-a-biological-variable-conduct-of-research": {
+    "key": "specializations/sex-as-a-biological-variable-conduct-of-research",
+    "type": "specialization",
+    "title": "Sex as a Biological Variable in the Conduct of Research",
+    "url": "https://www.coursera.org/specializations/sex-as-a-biological-variable-conduct-of-research",
+    "courses": [
+      "learn/the-importance-and-challenges-of-considering-sabv-in-research",
+      "learn/experimental-design-considerations-in-sabv-research",
+      "learn/statistics-bioinformatics-and-ai-in-sabv-research"
+    ],
+    "provider": "University of Colorado System"
+  },
   "specializations/shoulder-rehabilitation": {
     "key": "specializations/shoulder-rehabilitation",
     "type": "specialization",
@@ -10039,6 +10822,28 @@
       "3": 0,
       "4": 7,
       "5": 33
+    }
+  },
+  "specializations/sports-nutrition-and-training-innovation-assets": {
+    "key": "specializations/sports-nutrition-and-training-innovation-assets",
+    "type": "specialization",
+    "title": "Sports Nutrition and Training: Innovation Assets",
+    "url": "https://www.coursera.org/specializations/sports-nutrition-and-training-innovation-assets",
+    "courses": [
+      "learn/power--performance-foundations-of-nutrition-and-training",
+      "learn/fueling-champions-applied-sport-nutrition-for-football",
+      "learn/building-champions-applied-sport-training-for-football",
+      "learn/ahead-of-the-game-the-future-of-nutrition-and-training"
+    ],
+    "provider": "Real Madrid Graduate School Universidad Europea",
+    "coursera": 5.0,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 6
     }
   },
   "specializations/statistical-methods-for-computer-science": {
@@ -10223,6 +11028,28 @@
       "3": 69,
       "4": 280,
       "5": 1179
+    }
+  },
+  "specializations/telesalud-telemedicina": {
+    "key": "specializations/telesalud-telemedicina",
+    "type": "specialization",
+    "title": "La telesalud y telemedicina enfocadas a la atención en salud",
+    "url": "https://www.coursera.org/specializations/telesalud-telemedicina",
+    "courses": [
+      "learn/competencias-en-telesalud-para-el-profesional-de-la-salud",
+      "learn/asp-conceptuales-operativos-telesalud",
+      "learn/tecnologa-como-facilitador-en-soluciones-de-telemedicina",
+      "learn/exploracin-centrada-en-el-paciente"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.5,
+    "ratings_total": 76,
+    "rating_counts": {
+      "1": 5,
+      "2": 2,
+      "3": 2,
+      "4": 7,
+      "5": 60
     }
   },
   "specializations/test-driven-development": {
@@ -10440,6 +11267,18 @@
       "4": 4,
       "5": 29
     }
+  },
+  "specializations/vibe-coding-agentic-engineering": {
+    "key": "specializations/vibe-coding-agentic-engineering",
+    "type": "specialization",
+    "title": "Vibe Coding and Agentic Engineering",
+    "url": "https://www.coursera.org/specializations/vibe-coding-agentic-engineering",
+    "courses": [
+      "learn/vibe-coding-foundations-of-ai-assisted-web-development",
+      "learn/build-real-world-applications-with-ai",
+      "learn/scale-and-professionalize-ai-built-projects"
+    ],
+    "provider": "LearnQuest"
   },
   "specializations/wiley-cost-accounting-for-dummies": {
     "key": "specializations/wiley-cost-accounting-for-dummies",

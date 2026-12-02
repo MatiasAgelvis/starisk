@@ -187,6 +187,44 @@ class DecideTest(unittest.TestCase):
         self.assertIn("1 record(s) with errors", decision.reason)
         self.assertNotIn("committed", decision.reason)
 
+    def test_fixing_errors_is_a_clean_run(self):
+        # The delta is against the previous count, so recovering a record that
+        # errored last night makes it negative. That is an improvement, not a
+        # partial night with "-1 record(s) with errors".
+        before = {
+            "learn/a": {"error": "fetch: timeout"},
+            "learn/b": record(),
+        }
+        after = {"learn/a": record(score=4.4), "learn/b": record()}
+
+        decision = nightly.decide(
+            DATA,
+            nightly.diff_summary(before, after),
+            nightly.crawl.summarize(before),
+        )
+
+        self.assertEqual(decision.code, nightly.OK)
+        self.assertNotIn("record(s) with errors", decision.reason)
+
+
+class NotifyTest(unittest.TestCase):
+    def test_a_connection_reset_is_retried(self):
+        attempts = []
+
+        def flaky(request, timeout=15):
+            attempts.append(request)
+            if len(attempts) < 3:
+                raise OSError("connection reset")
+            return mock.MagicMock()
+
+        with (
+            mock.patch("starisk.nightly.urllib.request.urlopen", side_effect=flaky),
+            mock.patch("starisk.nightly.time.sleep"),
+        ):
+            nightly.notify({"NTFY_URL": "https://ntfy.example/topic"}, "title", "message")
+
+        self.assertEqual(len(attempts), 3)
+
 
 class MessageTest(unittest.TestCase):
     def summary(self, added=0, updated=0):
