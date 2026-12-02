@@ -570,5 +570,33 @@
   "universidad-de-los-andes": {
     "tile": "/logos/tile/universidad-de-los-andes.jpg",
     "full": "/logos/full/universidad-de-los-andes.jpg"
+  },
+  "keller-williams": {
+    "tile": "/logos/tile/keller-williams.jpg",
+    "full": "/logos/full/keller-williams.jpg"
+  },
+  "universitat-politecnica-de-valencia": {
+    "tile": "/logos/tile/universitat-politecnica-de-valencia.jpg",
+    "full": "/logos/full/universitat-politecnica-de-valencia.jpg"
+  },
+  "airbus-beyond": {
+    "tile": "/logos/tile/airbus-beyond.png",
+    "full": "/logos/full/airbus-beyond.png"
+  },
+  "akamai-technologies-inc": {
+    "tile": "/logos/tile/akamai-technologies-inc.png",
+    "full": "/logos/full/akamai-technologies-inc.png"
+  },
+  "snowflake": {
+    "tile": "/logos/tile/snowflake.png",
+    "full": "/logos/full/snowflake.png"
+  },
+  "asana": {
+    "tile": "/logos/tile/asana.jpg",
+    "full": "/logos/full/asana.jpg"
+  },
+  "codio": {
+    "tile": "/logos/tile/codio.png",
+    "full": "/logos/full/codio.png"
   }
 }
