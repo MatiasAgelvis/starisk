@@ -73,7 +73,7 @@
     { value: 'inflation:asc', label: 'Gap: smallest first' },
     { value: 'ratings:desc', label: 'Most rated' },
     { value: 'spread:desc', label: 'Most contested' },
-    { value: 'added:desc', label: 'Newest' },
+    { value: 'added:desc', label: 'Recently added' },
     { value: 'title:asc', label: 'Title: A → Z' },
     { value: 'title:desc', label: 'Title: Z → A' },
   ];
@@ -210,7 +210,7 @@
   const sortMode = $derived(`${sortKey}:${sortDir}`);
 
   const lowCount = $derived(rows.filter((row) => row.low).length);
-  // Only pages whose rows carry an arrival rank get the "Newest" sort.
+  // Only pages whose rows carry an arrival rank get the "Recently added" sort.
   const hasArrival = $derived(rows.some((row) => row.added != null));
   // Only the leaderboard rows carry spread; instructor and program tables do not.
   const hasSpread = $derived(rows.some((row) => typeof row.spread === 'number'));
