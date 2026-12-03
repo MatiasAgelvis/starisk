@@ -570,5 +570,13 @@
   "universidad-de-los-andes": {
     "tile": "/logos/tile/universidad-de-los-andes.jpg",
     "full": "/logos/full/universidad-de-los-andes.jpg"
+  },
+  "keller-williams": {
+    "tile": "/logos/tile/keller-williams.jpg",
+    "full": "/logos/full/keller-williams.jpg"
+  },
+  "universitat-politecnica-de-valencia": {
+    "tile": "/logos/tile/universitat-politecnica-de-valencia.jpg",
+    "full": "/logos/full/universitat-politecnica-de-valencia.jpg"
   }
 }
