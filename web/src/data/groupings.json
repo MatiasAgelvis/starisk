@@ -351,6 +351,28 @@
       "5": 3
     }
   },
+  "professional-certificates/aws-cloud-solutions-architect": {
+    "key": "professional-certificates/aws-cloud-solutions-architect",
+    "type": "professional-certificate",
+    "title": "AWS Cloud Solutions Architect",
+    "url": "https://www.coursera.org/professional-certificates/aws-cloud-solutions-architect",
+    "courses": [
+      "learn/aws-cloud-technical-essentials",
+      "learn/architecting-solutions-on-aws",
+      "learn/introduction-to-designing-data-lakes-in-aws",
+      "learn/aws-certified-solutions-architect-associate"
+    ],
+    "provider": "Amazon Web Services",
+    "coursera": 4.8,
+    "ratings_total": 7521,
+    "rating_counts": {
+      "1": 70,
+      "2": 36,
+      "3": 149,
+      "4": 1130,
+      "5": 6136
+    }
+  },
   "professional-certificates/aws-cloud-support-associate": {
     "key": "professional-certificates/aws-cloud-support-associate",
     "type": "professional-certificate",
@@ -518,6 +540,42 @@
       "3": 3,
       "4": 24,
       "5": 104
+    }
+  },
+  "professional-certificates/aws-ml-engineer-associate": {
+    "key": "professional-certificates/aws-ml-engineer-associate",
+    "type": "professional-certificate",
+    "title": "AWS ML Engineer Associate",
+    "url": "https://www.coursera.org/professional-certificates/aws-ml-engineer-associate",
+    "courses": [
+      "learn/ml-engineer-associate-curriculum-overview",
+      "learn/ml-engineer-associate-collect-ingest-and-store-data",
+      "learn/ml-engineer-associate-transform-data",
+      "learn/ml-engineer-associate-validate-data-and-prepare-for-modeling",
+      "learn/lab-configure-data-pipelines-with-aws-glue",
+      "learn/choose-modeling-approaches",
+      "learn/ml-engineer-associate-train-models",
+      "learn/customize-and-fine-tune-models",
+      "learn/analyze-and-evaluate-performance",
+      "learn/lab-train-a-model-with-amazon-sagemaker",
+      "learn/manage-deployment-infrastructure",
+      "learn/provision-and-configure-resources",
+      "learn/automated-orchestration-and-ci-cd",
+      "learn/lab-build-production-ready-generative-ai-applications-on-aws",
+      "learn/monitor-model-inference",
+      "learn/optimize-costs-and-performance",
+      "learn/secure-ml-and-ai-workloads",
+      "learn/lab-secure-your-agentic-applications-using-amazon-bedrock-guardrails",
+      "learn/ml-engineer-associate-curriculum-conclusion"
+    ],
+    "provider": "Amazon Web Services",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
     }
   },
   "professional-certificates/aws-security-engineer-advanced": {
@@ -883,6 +941,65 @@
     ],
     "provider": "Asana"
   },
+  "professional-certificates/coursera-social-media-marketing": {
+    "key": "professional-certificates/coursera-social-media-marketing",
+    "type": "professional-certificate",
+    "title": "Social Media Marketing",
+    "url": "https://www.coursera.org/professional-certificates/coursera-social-media-marketing",
+    "courses": [
+      "learn/genai-for-social-media-marketing-specialists",
+      "learn/social-listening",
+      "learn/measure-and-monitor-brand-presence-online",
+      "learn/brand-management-strategies-for-a-strong-brand",
+      "projects/rudi-hinds-ai-copywriting-with-chatgpt-produce-compelling-copy-that-sell",
+      "learn/use-social-tools",
+      "projects/using-canva-create-social-media-marketing-design",
+      "learn/design-engaging-social-media-visuals-fast",
+      "projects/use-canva-to-create-social-media-visuals-for-business",
+      "learn/facebook-content-creation-essentials",
+      "learn/instagram-content-creation-essentials",
+      "learn/tiktok-content-creation-essentials",
+      "projects/marketing-with-pictory-ai-create-and-edit-videos",
+      "projects/how-to-set-up-a-facebook-ads-campaign",
+      "projects/social-media-campaigns-with-ai-from-strategy-to-design",
+      "projects/rudi-hinds-manychat-for-beginners-automate-instagram-lead-generation",
+      "learn/social-media-schedule-and-respond-like-a-pro",
+      "learn/socialmedia-data-analytics",
+      "learn/optimize-social-media-with-data-driven-insights"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.5,
+    "ratings_total": 3822,
+    "rating_counts": {
+      "1": 93,
+      "2": 63,
+      "3": 210,
+      "4": 803,
+      "5": 2653
+    }
+  },
+  "professional-certificates/cvshealth-retail-customer-service": {
+    "key": "professional-certificates/cvshealth-retail-customer-service",
+    "type": "professional-certificate",
+    "title": "CVS Health Retail Customer Service",
+    "url": "https://www.coursera.org/professional-certificates/cvshealth-retail-customer-service",
+    "courses": [
+      "learn/introduction-to-customer-service",
+      "learn/interacting-with-customers",
+      "learn/retail-customer-service",
+      "learn/preparing-retail-customer-service-role"
+    ],
+    "provider": "CVS Health",
+    "coursera": 4.6,
+    "ratings_total": 560,
+    "rating_counts": {
+      "1": 24,
+      "2": 6,
+      "3": 23,
+      "4": 53,
+      "5": 454
+    }
+  },
   "professional-certificates/data-engineering": {
     "key": "professional-certificates/data-engineering",
     "type": "professional-certificate",
@@ -998,6 +1115,30 @@
       "3": 0,
       "4": 6,
       "5": 64
+    }
+  },
+  "professional-certificates/electrified-systems-design-engineer": {
+    "key": "professional-certificates/electrified-systems-design-engineer",
+    "type": "professional-certificate",
+    "title": "Electrified Systems Design Engineer",
+    "url": "https://www.coursera.org/professional-certificates/electrified-systems-design-engineer",
+    "courses": [
+      "learn/electrification",
+      "learn/modeling-with-simulink",
+      "learn/physical-modeling-with-simscape",
+      "learn/electronic-device-power-conversion",
+      "learn/electric-motor-modeling-and-control",
+      "learn/battery-design-and-management"
+    ],
+    "provider": "MathWorks",
+    "coursera": 4.8,
+    "ratings_total": 125,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 15,
+      "5": 108
     }
   },
   "professional-certificates/epic-games-game-design-professional-certificate": {
@@ -1551,6 +1692,33 @@
       "5": 41905
     }
   },
+  "professional-certificates/google-cybersecurity": {
+    "key": "professional-certificates/google-cybersecurity",
+    "type": "professional-certificate",
+    "title": "Google Cybersecurity",
+    "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+    "courses": [
+      "learn/foundations-of-cybersecurity",
+      "learn/manage-security-risks",
+      "learn/networks-and-network-security",
+      "learn/linux-and-sql",
+      "learn/assets-threats-and-vulnerabilities",
+      "learn/detection-and-response",
+      "learn/automate-cybersecurity-tasks-with-python",
+      "learn/prepare-for-cybersecurity-jobs",
+      "learn/accelerate-your-job-search-with-ai"
+    ],
+    "provider": "Google",
+    "coursera": 4.8,
+    "ratings_total": 92409,
+    "rating_counts": {
+      "1": 576,
+      "2": 399,
+      "3": 1456,
+      "4": 9831,
+      "5": 80147
+    }
+  },
   "professional-certificates/google-data-analytics": {
     "key": "professional-certificates/google-data-analytics",
     "type": "professional-certificate",
@@ -1819,6 +1987,35 @@
       "3": 201,
       "4": 1283,
       "5": 7893
+    }
+  },
+  "professional-certificates/ibm-backend-development": {
+    "key": "professional-certificates/ibm-backend-development",
+    "type": "professional-certificate",
+    "title": "IBM Back-End Development",
+    "url": "https://www.coursera.org/professional-certificates/ibm-backend-development",
+    "courses": [
+      "learn/introduction-to-software-engineering",
+      "learn/getting-started-with-git-and-github",
+      "learn/hands-on-introduction-to-linux-commands-and-shell-scripting",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-ai-application-development",
+      "learn/developing-applications-with-sql-databases-and-django",
+      "learn/ibm-containers-docker-kubernetes-openshift",
+      "learn/applications-development-microservices-serverless-openshift",
+      "learn/application-security-for-developers-devops",
+      "learn/monitoring-and-observability-for-development-and-devops",
+      "learn/backend-development-capstone-project"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 56242,
+    "rating_counts": {
+      "1": 811,
+      "2": 850,
+      "3": 2365,
+      "4": 11124,
+      "5": 41092
     }
   },
   "professional-certificates/ibm-building-and-managing-agentic-teams": {
@@ -3152,6 +3349,29 @@
       "5": 6
     }
   },
+  "professional-certificates/microsoft-ai-and-ml-engineering": {
+    "key": "professional-certificates/microsoft-ai-and-ml-engineering",
+    "type": "professional-certificate",
+    "title": "Microsoft AI & ML Engineering",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-ai-and-ml-engineering",
+    "courses": [
+      "learn/foundations-of-ai-and-machine-learning",
+      "learn/ai-and-machine-learning-algorithms-and-techniques",
+      "learn/building-intelligent-troubleshooting-agents",
+      "learn/microsoft-azure-for-ai-and-machine-learning",
+      "learn/advanced-ai-and-machine-learning-techniques-and-capstone"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 481,
+    "rating_counts": {
+      "1": 20,
+      "2": 9,
+      "3": 18,
+      "4": 64,
+      "5": 370
+    }
+  },
   "professional-certificates/microsoft-aspnet-core-developer": {
     "key": "professional-certificates/microsoft-aspnet-core-developer",
     "type": "professional-certificate",
@@ -3259,6 +3479,36 @@
       "3": 0,
       "4": 0,
       "5": 4
+    }
+  },
+  "professional-certificates/microsoft-cloud-support-associate": {
+    "key": "professional-certificates/microsoft-cloud-support-associate",
+    "type": "professional-certificate",
+    "title": "Microsoft Cloud Support Associate",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-cloud-support-associate",
+    "courses": [
+      "learn/introduction-to-computers",
+      "learn/introduction-to-secure-networking",
+      "learn/essential-aspects-of-software-hardware-and-data-backup",
+      "learn/cybersecurity-and-privacy",
+      "learn/the-microsoft-365-ecosystem",
+      "learn/technical-diagnostics-and-troubleshooting-techniques",
+      "learn/cloud-computing-essentials-with-azure-management",
+      "learn/azure-cloud-services",
+      "learn/azure-identity-and-networking-essentials",
+      "learn/azure-network-configuration",
+      "learn/azure-monitoring-and-analytics-fundamentals",
+      "learn/azure-backup-security-and-compliance-administration"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.7,
+    "ratings_total": 2260,
+    "rating_counts": {
+      "1": 39,
+      "2": 22,
+      "3": 48,
+      "4": 240,
+      "5": 1911
     }
   },
   "professional-certificates/microsoft-customer-service-with-ai": {
@@ -3450,6 +3700,27 @@
       "3": 1,
       "4": 0,
       "5": 2
+    }
+  },
+  "professional-certificates/microsoft-fabric-data-engineer": {
+    "key": "professional-certificates/microsoft-fabric-data-engineer",
+    "type": "professional-certificate",
+    "title": "Microsoft Fabric Data Engineer DP-700",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-fabric-data-engineer",
+    "courses": [
+      "learn/fabric-foundations-and-environment-management",
+      "learn/preparing-data-for-analytics-in-microsoft-fabric",
+      "learn/orchestrating-data-pipelines-in-microsoft-fabric",
+      "learn/operating-and-governing-data-platforms-in-microsoft-fabric"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 7,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 0,
+      "5": 1
     }
   },
   "professional-certificates/microsoft-foundry-for-medical-imaging-and-multimodal-data": {
@@ -7375,6 +7646,27 @@
       "5": 36
     }
   },
+  "specializations/blenderforbeginners": {
+    "key": "specializations/blenderforbeginners",
+    "type": "specialization",
+    "title": "Blender for Beginners",
+    "url": "https://www.coursera.org/specializations/blenderforbeginners",
+    "courses": [
+      "learn/complete-beginners-guide-to-blender-3d",
+      "learn/blender-3d-for-beginners-learn-to-model-a-balloon-dog",
+      "learn/blender-3d-for-beginners-create-a-3d-vaporwave-animation"
+    ],
+    "provider": "Skillshare",
+    "coursera": 4.2,
+    "ratings_total": 37,
+    "rating_counts": {
+      "1": 3,
+      "2": 2,
+      "3": 2,
+      "4": 5,
+      "5": 25
+    }
+  },
   "specializations/blockchain-financial-services": {
     "key": "specializations/blockchain-financial-services",
     "type": "specialization",
@@ -7815,6 +8107,29 @@
       "5": 9
     }
   },
+  "specializations/consumer-behavior-service-marketing": {
+    "key": "specializations/consumer-behavior-service-marketing",
+    "type": "specialization",
+    "title": "Consumer Behavior & Service Marketing",
+    "url": "https://www.coursera.org/specializations/consumer-behavior-service-marketing",
+    "courses": [
+      "learn/marketing-psychology-consumer-behavior",
+      "learn/foundations-mass-communication-media",
+      "learn/business-communication-branding-strategies",
+      "learn/master-8ps-service-marketing",
+      "learn/service-marketing-relationship-strategies"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.9,
+    "ratings_total": 23,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 20
+    }
+  },
   "specializations/content-creation-and-copywriting": {
     "key": "specializations/content-creation-and-copywriting",
     "type": "specialization",
@@ -7920,6 +8235,33 @@
       "3": 1,
       "4": 1,
       "5": 7
+    }
+  },
+  "specializations/customer-analytics-and-intelligence": {
+    "key": "specializations/customer-analytics-and-intelligence",
+    "type": "specialization",
+    "title": "Customer Analytics & Intelligence",
+    "url": "https://www.coursera.org/specializations/customer-analytics-and-intelligence",
+    "courses": [
+      "learn/analyze-and-respond-to-customer-sentiment",
+      "learn/segment-customers-boost-profitability",
+      "learn/manage-customer-journeys-in-hubspot",
+      "learn/target-demographics-boost-purchase-velocity",
+      "learn/analyze-and-act-on-audience-insights",
+      "projects/analyze-visitors-google-analytics-segments",
+      "learn/segment-and-retain-customers",
+      "learn/genai-customer-analytics-and-insights-with-june",
+      "learn/track--grow-brand-mentions"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.5,
+    "ratings_total": 133,
+    "rating_counts": {
+      "1": 6,
+      "2": 2,
+      "3": 9,
+      "4": 22,
+      "5": 94
     }
   },
   "specializations/customer-service": {
@@ -8488,6 +8830,19 @@
       "4": 2,
       "5": 14
     }
+  },
+  "specializations/drawing-for-beginners-shape-design": {
+    "key": "specializations/drawing-for-beginners-shape-design",
+    "type": "specialization",
+    "title": "Drawing for Beginners: Shape Design",
+    "url": "https://www.coursera.org/specializations/drawing-for-beginners-shape-design",
+    "courses": [
+      "learn/drawing-for-beginners-shape-design-part-1",
+      "learn/drawing-proportions",
+      "learn/drawing-dynamic-shapes",
+      "learn/drawing-rhythms"
+    ],
+    "provider": "Proko"
   },
   "specializations/e-commerce-y-marketing-digital-con-ia-para-crecimiento-comercial": {
     "key": "specializations/e-commerce-y-marketing-digital-con-ia-para-crecimiento-comercial",
@@ -9426,6 +9781,28 @@
       "5": 57
     }
   },
+  "specializations/ia-en-el-deporte-el-enfoque-de-un-club": {
+    "key": "specializations/ia-en-el-deporte-el-enfoque-de-un-club",
+    "type": "specialization",
+    "title": "IA en el Deporte: El Enfoque de un Club",
+    "url": "https://www.coursera.org/specializations/ia-en-el-deporte-el-enfoque-de-un-club",
+    "courses": [
+      "learn/introduccin-a-la-ia-y-la-tecnologa-en-el-deporte",
+      "learn/ia-para-el-rendimiento-y-entrenamiento-de-jugadores",
+      "learn/ia-en-la-participacin-de-los-aficionados",
+      "learn/el-futuro-de-la-inteligencia-artificial-en-el-deporte"
+    ],
+    "provider": "Real Madrid Graduate School Universidad Europea",
+    "coursera": 4.4,
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 6
+    }
+  },
   "specializations/image-processing": {
     "key": "specializations/image-processing",
     "type": "specialization",
@@ -9888,6 +10265,29 @@
       "5": 24
     }
   },
+  "specializations/korean-philosophy-electives": {
+    "key": "specializations/korean-philosophy-electives",
+    "type": "specialization",
+    "title": "Korean Philosophy Electives",
+    "url": "https://www.coursera.org/specializations/korean-philosophy-electives",
+    "courses": [
+      "learn/korean-music-a-philosophical-exploration",
+      "learn/how-to-understand-our-emotions-seonghos-new-proposal-1",
+      "learn/how-to-tune-our-emotions-seonghos-new-proposal-2",
+      "learn/korean-political-thought-in-the-past-and-present",
+      "learn/zhu-xi-and-jeong-yak-yong-in-comparative-perspective"
+    ],
+    "provider": "Sungkyunkwan University",
+    "coursera": 4.8,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 10
+    }
+  },
   "specializations/kotlin-android-app-development-specialization": {
     "key": "specializations/kotlin-android-app-development-specialization",
     "type": "specialization",
@@ -9908,6 +10308,28 @@
       "3": 1,
       "4": 4,
       "5": 35
+    }
+  },
+  "specializations/lead-for-results-from-planning-to-execution": {
+    "key": "specializations/lead-for-results-from-planning-to-execution",
+    "type": "specialization",
+    "title": "Lead for Results: From Planning to Execution",
+    "url": "https://www.coursera.org/specializations/lead-for-results-from-planning-to-execution",
+    "courses": [
+      "learn/set-and-implement-goals",
+      "learn/optimize-projects-and-processes",
+      "learn/execute-with-focus-and-discipline",
+      "learn/gain-alignment-to-achieve-results"
+    ],
+    "provider": "Harvard Business Review",
+    "coursera": 4.9,
+    "ratings_total": 21,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 20
     }
   },
   "specializations/leadership-management-essentials": {
@@ -10209,6 +10631,33 @@
       "3": 0,
       "4": 0,
       "5": 6
+    }
+  },
+  "specializations/marketing-data-reporting-essentials": {
+    "key": "specializations/marketing-data-reporting-essentials",
+    "type": "specialization",
+    "title": "Marketing Data & Reporting Essentials",
+    "url": "https://www.coursera.org/specializations/marketing-data-reporting-essentials",
+    "courses": [
+      "learn/track-and-digital-marketing-channels",
+      "learn/excel-for-data-analysis",
+      "learn/apply-data-cleaning-basics",
+      "learn/profile-data-quality",
+      "learn/query-your-data-sql-for-the-ai-era",
+      "learn/create-data-models",
+      "learn/analyze-marketing-data-drive-campaign-success",
+      "learn/visualize-and-chart-marketing-data-fast",
+      "learn/visualize-marketing-data-with-looker-studio"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.8,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 3
     }
   },
   "specializations/marketing-psychology": {
@@ -11597,6 +12046,27 @@
       "3": 173,
       "4": 1092,
       "5": 7748
+    }
+  },
+  "specializations/prompt-engineering": {
+    "key": "specializations/prompt-engineering",
+    "type": "specialization",
+    "title": "Prompt Engineering",
+    "url": "https://www.coursera.org/specializations/prompt-engineering",
+    "courses": [
+      "learn/prompt-engineering",
+      "learn/chatgpt-advanced-data-analysis",
+      "learn/trustworthy-generative-ai"
+    ],
+    "provider": "Vanderbilt University",
+    "coursera": 4.8,
+    "ratings_total": 10499,
+    "rating_counts": {
+      "1": 108,
+      "2": 64,
+      "3": 207,
+      "4": 1276,
+      "5": 8844
     }
   },
   "specializations/psychology-of-substance-use-depressive-disorders-and-trauma": {

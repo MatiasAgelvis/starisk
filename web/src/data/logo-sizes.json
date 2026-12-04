@@ -618,5 +618,9 @@
   "anmol-test-institution": {
     "tile": "/logos/tile/anmol-test-institution.jpg",
     "full": "/logos/full/anmol-test-institution.jpg"
+  },
+  "issa-international-sports-sciences-association": {
+    "tile": "/logos/tile/issa-international-sports-sciences-association.png",
+    "full": "/logos/full/issa-international-sports-sciences-association.png"
   }
 }
