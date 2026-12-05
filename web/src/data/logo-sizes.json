@@ -578,5 +578,61 @@
   "universitat-politecnica-de-valencia": {
     "tile": "/logos/tile/universitat-politecnica-de-valencia.jpg",
     "full": "/logos/full/universitat-politecnica-de-valencia.jpg"
+  },
+  "airbus-beyond": {
+    "tile": "/logos/tile/airbus-beyond.png",
+    "full": "/logos/full/airbus-beyond.png"
+  },
+  "akamai-technologies-inc": {
+    "tile": "/logos/tile/akamai-technologies-inc.png",
+    "full": "/logos/full/akamai-technologies-inc.png"
+  },
+  "chris-croft-training": {
+    "tile": "/logos/tile/chris-croft-training.jpg",
+    "full": "/logos/full/chris-croft-training.jpg"
+  },
+  "snowflake": {
+    "tile": "/logos/tile/snowflake.png",
+    "full": "/logos/full/snowflake.png"
+  },
+  "asana": {
+    "tile": "/logos/tile/asana.jpg",
+    "full": "/logos/full/asana.jpg"
+  },
+  "codio": {
+    "tile": "/logos/tile/codio.png",
+    "full": "/logos/full/codio.png"
+  },
+  "ecole-polytechnique-federale-de-lausanne": {
+    "tile": "/logos/tile/ecole-polytechnique-federale-de-lausanne.png",
+    "full": "/logos/full/ecole-polytechnique-federale-de-lausanne.png"
+  },
+  "icahn-school-of-medicine-at-mount-sinai": {
+    "tile": "/logos/tile/icahn-school-of-medicine-at-mount-sinai.jpg",
+    "full": "/logos/full/icahn-school-of-medicine-at-mount-sinai.jpg"
+  },
+  "northeastern-university": {
+    "tile": "/logos/tile/northeastern-university.jpg",
+    "full": "/logos/full/northeastern-university.jpg"
+  },
+  "anmol-test-institution": {
+    "tile": "/logos/tile/anmol-test-institution.jpg",
+    "full": "/logos/full/anmol-test-institution.jpg"
+  },
+  "issa-international-sports-sciences-association": {
+    "tile": "/logos/tile/issa-international-sports-sciences-association.png",
+    "full": "/logos/full/issa-international-sports-sciences-association.png"
+  },
+  "salesforce": {
+    "tile": "/logos/tile/salesforce.png",
+    "full": "/logos/full/salesforce.png"
+  },
+  "proko": {
+    "tile": "/logos/tile/proko.jpg",
+    "full": "/logos/full/proko.jpg"
+  },
+  "harvard-business-review": {
+    "tile": "/logos/tile/harvard-business-review.jpg",
+    "full": "/logos/full/harvard-business-review.jpg"
   }
 }
