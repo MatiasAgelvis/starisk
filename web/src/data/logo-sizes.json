@@ -622,5 +622,17 @@
   "issa-international-sports-sciences-association": {
     "tile": "/logos/tile/issa-international-sports-sciences-association.png",
     "full": "/logos/full/issa-international-sports-sciences-association.png"
+  },
+  "salesforce": {
+    "tile": "/logos/tile/salesforce.png",
+    "full": "/logos/full/salesforce.png"
+  },
+  "proko": {
+    "tile": "/logos/tile/proko.jpg",
+    "full": "/logos/full/proko.jpg"
+  },
+  "harvard-business-review": {
+    "tile": "/logos/tile/harvard-business-review.jpg",
+    "full": "/logos/full/harvard-business-review.jpg"
   }
 }
