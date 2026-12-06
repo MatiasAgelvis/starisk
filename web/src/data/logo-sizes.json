@@ -634,5 +634,13 @@
   "harvard-business-review": {
     "tile": "/logos/tile/harvard-business-review.jpg",
     "full": "/logos/full/harvard-business-review.jpg"
+  },
+  "sungkyunkwan-university": {
+    "tile": "/logos/tile/sungkyunkwan-university.jpg",
+    "full": "/logos/full/sungkyunkwan-university.jpg"
+  },
+  "cvs-health": {
+    "tile": "/logos/tile/cvs-health.png",
+    "full": "/logos/full/cvs-health.png"
   }
 }
