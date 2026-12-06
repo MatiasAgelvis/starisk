@@ -642,5 +642,21 @@
   "cvs-health": {
     "tile": "/logos/tile/cvs-health.png",
     "full": "/logos/full/cvs-health.png"
+  },
+  "zoho-corporation": {
+    "tile": "/logos/tile/zoho-corporation.png",
+    "full": "/logos/full/zoho-corporation.png"
+  },
+  "university-of-california-santa-cruz": {
+    "tile": "/logos/tile/university-of-california-santa-cruz.jpg",
+    "full": "/logos/full/university-of-california-santa-cruz.jpg"
+  },
+  "fair-institute": {
+    "tile": "/logos/tile/fair-institute.jpg",
+    "full": "/logos/full/fair-institute.jpg"
+  },
+  "scrum-org": {
+    "tile": "/logos/tile/scrum-org.png",
+    "full": "/logos/full/scrum-org.png"
   }
 }
