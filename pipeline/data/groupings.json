@@ -762,6 +762,37 @@
       "5": 1
     }
   },
+  "professional-certificates/backend-javascript-developer": {
+    "key": "professional-certificates/backend-javascript-developer",
+    "type": "professional-certificate",
+    "title": "IBM JavaScript Backend Developer",
+    "url": "https://www.coursera.org/professional-certificates/backend-javascript-developer",
+    "courses": [
+      "learn/introduction-to-software-engineering",
+      "learn/introduction-html-css-javascript",
+      "learn/getting-started-with-git-and-github",
+      "learn/javascript-programming-essentials",
+      "learn/developing-backend-apps-with-nodejs-and-express",
+      "learn/cloud-native-devops-agile-nosql",
+      "learn/ibm-containers-docker-kubernetes-openshift",
+      "learn/applications-development-microservices-serverless-openshift",
+      "learn/intermediate-back-end-development-with-node-js-mongodb",
+      "learn/application-security-for-developers-devops",
+      "learn/monitoring-and-observability-for-development-and-devops",
+      "learn/javascript-backend-capstone-project",
+      "learn/software-developer-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 11000,
+    "rating_counts": {
+      "1": 288,
+      "2": 197,
+      "3": 426,
+      "4": 1847,
+      "5": 8242
+    }
+  },
   "professional-certificates/beginners-guide-to-c-sharp-fundamentals": {
     "key": "professional-certificates/beginners-guide-to-c-sharp-fundamentals",
     "type": "professional-certificate",
@@ -961,6 +992,30 @@
       "5": 835
     }
   },
+  "professional-certificates/cloud-engineering-gcp": {
+    "key": "professional-certificates/cloud-engineering-gcp",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Engineer",
+    "url": "https://www.coursera.org/professional-certificates/cloud-engineering-gcp",
+    "courses": [
+      "learn/preparing-cloud-associate-cloud-engineer-exam",
+      "learn/gcp-fundamentals",
+      "learn/gcp-infrastructure-foundation",
+      "learn/gcp-infrastructure-core-services",
+      "learn/gcp-infrastructure-scaling-automation",
+      "learn/foundations-google-kubernetes-engine-gke"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 92151,
+    "rating_counts": {
+      "1": 429,
+      "2": 372,
+      "3": 2305,
+      "4": 18298,
+      "5": 70747
+    }
+  },
   "professional-certificates/course-asana-ai-driven-campaign-content-workflow-management": {
     "key": "professional-certificates/course-asana-ai-driven-campaign-content-workflow-management",
     "type": "professional-certificate",
@@ -1032,6 +1087,29 @@
       "3": 23,
       "4": 53,
       "5": 454
+    }
+  },
+  "professional-certificates/data-analytics": {
+    "key": "professional-certificates/data-analytics",
+    "type": "professional-certificate",
+    "title": "DeepLearning.AI Data Analytics",
+    "url": "https://www.coursera.org/professional-certificates/data-analytics",
+    "courses": [
+      "learn/data-analytics-foundations",
+      "learn/applied-statistics-for-data-analytics",
+      "learn/python-for-data-analytics",
+      "learn/data-io-and-preprocessing-with-python-and-sql",
+      "learn/dlai-data-storytelling"
+    ],
+    "provider": "DeepLearning.AI",
+    "coursera": 4.7,
+    "ratings_total": 381,
+    "rating_counts": {
+      "1": 8,
+      "2": 7,
+      "3": 8,
+      "4": 33,
+      "5": 325
     }
   },
   "professional-certificates/data-engineering": {
@@ -1857,13 +1935,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 92409,
+    "ratings_total": 92444,
     "rating_counts": {
       "1": 576,
       "2": 399,
-      "3": 1456,
-      "4": 9831,
-      "5": 80147
+      "3": 1457,
+      "4": 9838,
+      "5": 80174
     }
   },
   "professional-certificates/google-data-analytics": {
@@ -3692,6 +3770,36 @@
       "5": 24585
     }
   },
+  "professional-certificates/meta-ios-developer": {
+    "key": "professional-certificates/meta-ios-developer",
+    "type": "professional-certificate",
+    "title": "Meta iOS Developer",
+    "url": "https://www.coursera.org/professional-certificates/meta-ios-developer",
+    "courses": [
+      "learn/introduction-to-ios-mobile-application-development",
+      "learn/introduction-to-version-control",
+      "learn/programming-fundamentals-swift",
+      "learn/principles-of-ux-ui-design",
+      "learn/create-the-user-interface-with-swiftui",
+      "learn/advanced-programming-in-swift",
+      "learn/working-with-data-in-ios",
+      "learn/mobile-development-and-javascript",
+      "learn/react-basics",
+      "learn/react-native-course",
+      "learn/ios-app-capstone",
+      "learn/coding-interview-preparation"
+    ],
+    "provider": "Meta",
+    "coursera": 4.6,
+    "ratings_total": 10572,
+    "rating_counts": {
+      "1": 187,
+      "2": 174,
+      "3": 481,
+      "4": 1687,
+      "5": 8043
+    }
+  },
   "professional-certificates/microsoft-365-and-agent-administration": {
     "key": "professional-certificates/microsoft-365-and-agent-administration",
     "type": "professional-certificate",
@@ -3844,6 +3952,31 @@
       "3": 0,
       "4": 0,
       "5": 0
+    }
+  },
+  "professional-certificates/microsoft-azure-security-engineer-associate": {
+    "key": "professional-certificates/microsoft-azure-security-engineer-associate",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure Security Engineer Associate (AZ-500)",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-azure-security-engineer-associate",
+    "courses": [
+      "learn/secure-access-with-azure-active-directory",
+      "learn/identity-protection-and-governance",
+      "learn/implement-platform-protection-azure",
+      "learn/secure-your-applications-azure",
+      "learn/secure-your-data-at-rest",
+      "learn/manage-security-operations",
+      "learn/az-500-capstone-and-practice-exam"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.5,
+    "ratings_total": 215,
+    "rating_counts": {
+      "1": 8,
+      "2": 11,
+      "3": 9,
+      "4": 22,
+      "5": 165
     }
   },
   "professional-certificates/microsoft-big-data-management-and-analytics": {
@@ -4251,6 +4384,36 @@
       "3": 14,
       "4": 37,
       "5": 277
+    }
+  },
+  "professional-certificates/microsoft-full-stack-developer": {
+    "key": "professional-certificates/microsoft-full-stack-developer",
+    "type": "professional-certificate",
+    "title": "Microsoft Full-Stack Developer",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-full-stack-developer",
+    "courses": [
+      "learn/foundations-of-coding-full-stack",
+      "learn/introduction-to-programming-with-c-sharp",
+      "learn/introduction-to-web-development",
+      "learn/blazor-for-front-end-development",
+      "learn/back-end-development-with-dotnet",
+      "learn/database-integration-and-management",
+      "learn/full-stack-integration",
+      "learn/security-and-authentication",
+      "learn/performance-optimization-and-scalability",
+      "learn/msft-data-structures-and-algorithms",
+      "learn/deployment-and-devops",
+      "learn/full-stack-developer-capstone-project"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 718,
+    "rating_counts": {
+      "1": 34,
+      "2": 19,
+      "3": 26,
+      "4": 86,
+      "5": 553
     }
   },
   "professional-certificates/microsoft-generative-ai-engineering": {
@@ -4746,6 +4909,27 @@
       "5": 4
     }
   },
+  "professional-certificates/microsoft-team-management": {
+    "key": "professional-certificates/microsoft-team-management",
+    "type": "professional-certificate",
+    "title": "Microsoft Team Management",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-team-management",
+    "courses": [
+      "learn/leading-through-communication-coaching-and-trust",
+      "learn/driving-performance-alignment-and-accountability",
+      "learn/change-innovation-and-sustainable-team-culture",
+      "learn/operational-planning-and-problem-solving"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 7,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 7
+    }
+  },
   "professional-certificates/microsoft-visio-workflow-design-and-automation": {
     "key": "professional-certificates/microsoft-visio-workflow-design-and-automation",
     "type": "professional-certificate",
@@ -4849,6 +5033,30 @@
       "3": 0,
       "4": 1,
       "5": 1
+    }
+  },
+  "professional-certificates/procurement-essentials-streamline-and-boost-success": {
+    "key": "professional-certificates/procurement-essentials-streamline-and-boost-success",
+    "type": "professional-certificate",
+    "title": "Procurement Essentials: Streamline and Boost Success",
+    "url": "https://www.coursera.org/professional-certificates/procurement-essentials-streamline-and-boost-success",
+    "courses": [
+      "learn/supplier-sourcing-and-rfi-rfq-rfp-execution",
+      "learn/strategic-sourcing-and-prioritization",
+      "learn/procurement-negotiation-and-contract-execution",
+      "learn/supplier-inventory-and-spend-management",
+      "learn/supplier-quality-risk-and-process-improvement",
+      "learn/advanced-supplier-quality-risk-and-process-improvement",
+      "learn/launch-into-procurement"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
     }
   },
   "professional-certificates/product-marketing-manager-with-ai": {
@@ -8550,6 +8758,30 @@
       "5": 5
     }
   },
+  "specializations/certified-kubernetes-administrator": {
+    "key": "specializations/certified-kubernetes-administrator",
+    "type": "specialization",
+    "title": "Certified Kubernetes Administrator (CKA)",
+    "url": "https://www.coursera.org/specializations/certified-kubernetes-administrator",
+    "courses": [
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-1-u78f0",
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-2-v6vwv",
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-3-adxyc",
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-4-5xaxl",
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-5-g84xb",
+      "learn/pearson-certified-kubernetes-administrator-cka-4th-edition-video-course-6-kjzoo"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.3,
+    "ratings_total": 21,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 7,
+      "5": 12
+    }
+  },
   "specializations/chatgpt-project-management": {
     "key": "specializations/chatgpt-project-management",
     "type": "specialization",
@@ -9230,6 +9462,27 @@
       "3": 170,
       "4": 455,
       "5": 1166
+    }
+  },
+  "specializations/data-mining-foundations-practice": {
+    "key": "specializations/data-mining-foundations-practice",
+    "type": "specialization",
+    "title": "Data Mining Foundations and Practice",
+    "url": "https://www.coursera.org/specializations/data-mining-foundations-practice",
+    "courses": [
+      "learn/data-mining-pipeline",
+      "learn/data-mining-methods",
+      "learn/data-mining-theory-practice-project"
+    ],
+    "provider": "University of Colorado Boulder",
+    "coursera": 4.1,
+    "ratings_total": 236,
+    "rating_counts": {
+      "1": 29,
+      "2": 15,
+      "3": 8,
+      "4": 34,
+      "5": 150
     }
   },
   "specializations/data-science-fundamentals": {
@@ -9930,6 +10183,28 @@
       "5": 73802
     }
   },
+  "specializations/fair": {
+    "key": "specializations/fair",
+    "type": "specialization",
+    "title": "Cyber Risk Management for Executives",
+    "url": "https://www.coursera.org/specializations/fair",
+    "courses": [
+      "learn/foundations-of-cyber-risk-management-with-fair",
+      "learn/practical-applications-of-fair-for-cyber-risk-management",
+      "learn/executive-crm-communication-and-governance",
+      "learn/advancing-fair-within-risk-management-programs"
+    ],
+    "provider": "FAIR Institute",
+    "coursera": 4.7,
+    "ratings_total": 38,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 7,
+      "5": 30
+    }
+  },
   "specializations/fashionasdesign": {
     "key": "specializations/fashionasdesign",
     "type": "specialization",
@@ -10345,6 +10620,25 @@
       "5": 5657
     }
   },
+  "specializations/getting-started-with-google-workspace-es": {
+    "key": "specializations/getting-started-with-google-workspace-es",
+    "type": "specialization",
+    "title": "Getting Started with Google Workspace en Español",
+    "url": "https://www.coursera.org/specializations/getting-started-with-google-workspace-es",
+    "courses": [
+      "learn/google-chat-espanol"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 864,
+    "rating_counts": {
+      "1": 7,
+      "2": 2,
+      "3": 25,
+      "4": 103,
+      "5": 727
+    }
+  },
   "specializations/global-challenges-business": {
     "key": "specializations/global-challenges-business",
     "type": "specialization",
@@ -10497,6 +10791,26 @@
       "3": 1,
       "4": 8,
       "5": 18
+    }
+  },
+  "specializations/high-impact-leadership": {
+    "key": "specializations/high-impact-leadership",
+    "type": "specialization",
+    "title": "High-Impact Leadership",
+    "url": "https://www.coursera.org/specializations/high-impact-leadership",
+    "courses": [
+      "learn/creating-winning-teams",
+      "learn/how-to-inspire-and-motivate-others",
+      "learn/leadership-skills-for-the-future"
+    ],
+    "provider": "Madecraft",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
     }
   },
   "specializations/holistic-mobile-app-design-and-development-cross-platform-excellence": {
@@ -10963,6 +11277,18 @@
       "4": 93,
       "5": 537
     }
+  },
+  "specializations/introduction-to-the-sikhs": {
+    "key": "specializations/introduction-to-the-sikhs",
+    "type": "specialization",
+    "title": "Introduction to the Sikhs",
+    "url": "https://www.coursera.org/specializations/introduction-to-the-sikhs",
+    "courses": [
+      "learn/introduction-to-the-sikhs-beliefs-and-origins",
+      "learn/introduction-to-the-sikhs-history-culture-and-society",
+      "learn/introduction-to-the-sikhs-diaspora-and-us-perspectives"
+    ],
+    "provider": "University of California, Santa Cruz"
   },
   "specializations/investment-and-corporate-finance": {
     "key": "specializations/investment-and-corporate-finance",
@@ -13026,6 +13352,26 @@
       "5": 66
     }
   },
+  "specializations/professional-scrum-product-ownership": {
+    "key": "specializations/professional-scrum-product-ownership",
+    "type": "specialization",
+    "title": "Professional Scrum Product Ownership",
+    "url": "https://www.coursera.org/specializations/professional-scrum-product-ownership",
+    "courses": [
+      "learn/professional-scrum-product-owner-fundamentals",
+      "learn/professional-scrum-product-backlog-management-skills",
+      "learn/effective-stakeholder-collaboration-for-scrum-teams"
+    ],
+    "provider": "Scrum.org",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 3
+    }
+  },
   "specializations/project-management-exam-preparation-practice": {
     "key": "specializations/project-management-exam-preparation-practice",
     "type": "specialization",
@@ -13962,6 +14308,49 @@
       "5": 33
     }
   },
+  "specializations/software-development-lifecycle": {
+    "key": "specializations/software-development-lifecycle",
+    "type": "specialization",
+    "title": "Software Development Lifecycle",
+    "url": "https://www.coursera.org/specializations/software-development-lifecycle",
+    "courses": [
+      "learn/software-processes",
+      "learn/agile-software-development",
+      "learn/lean-software-development",
+      "learn/engineering-practices-secure-software-quality"
+    ],
+    "provider": "University of Minnesota",
+    "coursera": 4.7,
+    "ratings_total": 10532,
+    "rating_counts": {
+      "1": 93,
+      "2": 62,
+      "3": 160,
+      "4": 2176,
+      "5": 8041
+    }
+  },
+  "specializations/software-engineering": {
+    "key": "specializations/software-engineering",
+    "type": "specialization",
+    "title": "Software Engineering",
+    "url": "https://www.coursera.org/specializations/software-engineering",
+    "courses": [
+      "learn/software-engineering-modeling-software-systems-using-uml",
+      "learn/software-engineering-implementation-and-testing",
+      "learn/software-engineering-software-design-and-project-management"
+    ],
+    "provider": "The Hong Kong University of Science and Technology",
+    "coursera": 4.6,
+    "ratings_total": 782,
+    "rating_counts": {
+      "1": 20,
+      "2": 11,
+      "3": 30,
+      "4": 146,
+      "5": 575
+    }
+  },
   "specializations/songwriting-craft-and-practice": {
     "key": "specializations/songwriting-craft-and-practice",
     "type": "specialization",
@@ -14016,6 +14405,27 @@
       "3": 94,
       "4": 478,
       "5": 2184
+    }
+  },
+  "specializations/statistical-learning-for-data-science": {
+    "key": "specializations/statistical-learning-for-data-science",
+    "type": "specialization",
+    "title": "Statistical Learning for Data Science",
+    "url": "https://www.coursera.org/specializations/statistical-learning-for-data-science",
+    "courses": [
+      "learn/regression-and-classification",
+      "learn/resampling-selection-and-splines",
+      "learn/trees-svm-and-unsupervised-learning"
+    ],
+    "provider": "University of Colorado Boulder",
+    "coursera": 4.1,
+    "ratings_total": 39,
+    "rating_counts": {
+      "1": 6,
+      "2": 1,
+      "3": 0,
+      "4": 3,
+      "5": 29
     }
   },
   "specializations/statistical-methods-for-computer-science": {
