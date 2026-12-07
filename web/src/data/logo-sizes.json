@@ -658,5 +658,13 @@
   "scrum-org": {
     "tile": "/logos/tile/scrum-org.png",
     "full": "/logos/full/scrum-org.png"
+  },
+  "california-institute-of-the-arts": {
+    "tile": "/logos/tile/california-institute-of-the-arts.jpg",
+    "full": "/logos/full/california-institute-of-the-arts.jpg"
+  },
+  "github": {
+    "tile": "/logos/tile/github.png",
+    "full": "/logos/full/github.png"
   }
 }
