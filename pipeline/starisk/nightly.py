@@ -67,9 +67,9 @@ DEFAULT_LIMIT = 100
 # The sitemap sampler fills that queue instead, and the cap keeps the split honest.
 DEFAULT_NEW_COURSES = 80
 # Guided Projects have their own quota, discovered and read at the same rate. There
-# are ~2,200 of them against a course catalogue of ~23,000, so 20 a night is roughly
-# proportional; the quota exists because a shared budget would never reach one.
-DEFAULT_PROJECT_LIMIT = 20
+# are ~2,200 of them, so 20 a night was ~90 nights of work; 60 clears the family in
+# about a month, and the quota exists because a shared budget would never reach one.
+DEFAULT_PROJECT_LIMIT = 60
 
 OK = 0
 NOTHING = 10
