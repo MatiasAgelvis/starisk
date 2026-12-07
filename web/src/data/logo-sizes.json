@@ -842,5 +842,33 @@
   "siemens": {
     "tile": "/logos/tile/siemens.png",
     "full": "/logos/full/siemens.png"
+  },
+  "alibaba-cloud-academy": {
+    "tile": "/logos/tile/alibaba-cloud-academy.jpg",
+    "full": "/logos/full/alibaba-cloud-academy.jpg"
+  },
+  "technion-israel-institute-of-technology": {
+    "tile": "/logos/tile/technion-israel-institute-of-technology.png",
+    "full": "/logos/full/technion-israel-institute-of-technology.png"
+  },
+  "erasmus-university-rotterdam": {
+    "tile": "/logos/tile/erasmus-university-rotterdam.png",
+    "full": "/logos/full/erasmus-university-rotterdam.png"
+  },
+  "peking-university": {
+    "tile": "/logos/tile/peking-university.png",
+    "full": "/logos/full/peking-university.png"
+  },
+  "grammy-go": {
+    "tile": "/logos/tile/grammy-go.jpg",
+    "full": "/logos/full/grammy-go.jpg"
+  },
+  "national-taiwan-university": {
+    "tile": "/logos/tile/national-taiwan-university.jpg",
+    "full": "/logos/full/national-taiwan-university.jpg"
+  },
+  "korea-advanced-institute-of-science-and-technology-kaist": {
+    "tile": "/logos/tile/korea-advanced-institute-of-science-and-technology-kaist.png",
+    "full": "/logos/full/korea-advanced-institute-of-science-and-technology-kaist.png"
   }
 }

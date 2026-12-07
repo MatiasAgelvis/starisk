@@ -39,6 +39,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/the-economy-and-politics/reviews",
     "had_score": false
   },
+  "learn/torts-crimes-and-intellectual-property": {
+    "at": "2026-12-07T20:10:18.014102+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/torts-crimes-and-intellectual-property/reviews",
+    "had_score": false
+  },
   "learn/ultimate-seo-course": {
     "at": "2026-11-24",
     "reason": "HTTP 404",
