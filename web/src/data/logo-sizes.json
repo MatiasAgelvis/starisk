@@ -642,5 +642,205 @@
   "cvs-health": {
     "tile": "/logos/tile/cvs-health.png",
     "full": "/logos/full/cvs-health.png"
+  },
+  "zoho-corporation": {
+    "tile": "/logos/tile/zoho-corporation.png",
+    "full": "/logos/full/zoho-corporation.png"
+  },
+  "university-of-california-santa-cruz": {
+    "tile": "/logos/tile/university-of-california-santa-cruz.jpg",
+    "full": "/logos/full/university-of-california-santa-cruz.jpg"
+  },
+  "fair-institute": {
+    "tile": "/logos/tile/fair-institute.jpg",
+    "full": "/logos/full/fair-institute.jpg"
+  },
+  "scrum-org": {
+    "tile": "/logos/tile/scrum-org.png",
+    "full": "/logos/full/scrum-org.png"
+  },
+  "california-institute-of-the-arts": {
+    "tile": "/logos/tile/california-institute-of-the-arts.jpg",
+    "full": "/logos/full/california-institute-of-the-arts.jpg"
+  },
+  "github": {
+    "tile": "/logos/tile/github.png",
+    "full": "/logos/full/github.png"
+  },
+  "lund-university": {
+    "tile": "/logos/tile/lund-university.png",
+    "full": "/logos/full/lund-university.png"
+  },
+  "said-business-school-university-of-oxford": {
+    "tile": "/logos/tile/said-business-school-university-of-oxford.jpg",
+    "full": "/logos/full/said-business-school-university-of-oxford.jpg"
+  },
+  "technical-university-of-denmark-dtu": {
+    "tile": "/logos/tile/technical-university-of-denmark-dtu.png",
+    "full": "/logos/full/technical-university-of-denmark-dtu.png"
+  },
+  "red-hat": {
+    "tile": "/logos/tile/red-hat.png",
+    "full": "/logos/full/red-hat.png"
+  },
+  "birla-institute-of-technology-science-pilani": {
+    "tile": "/logos/tile/birla-institute-of-technology-science-pilani.png",
+    "full": "/logos/full/birla-institute-of-technology-science-pilani.png"
+  },
+  "measure-what-matters": {
+    "tile": "/logos/tile/measure-what-matters.png",
+    "full": "/logos/full/measure-what-matters.png"
+  },
+  "rutgers-the-state-university-of-new-jersey": {
+    "tile": "/logos/tile/rutgers-the-state-university-of-new-jersey.png",
+    "full": "/logos/full/rutgers-the-state-university-of-new-jersey.png"
+  },
+  "universidade-de-sao-paulo": {
+    "tile": "/logos/tile/universidade-de-sao-paulo.png",
+    "full": "/logos/full/universidade-de-sao-paulo.png"
+  },
+  "fundacao-lemann": {
+    "tile": "/logos/tile/fundacao-lemann.jpg",
+    "full": "/logos/full/fundacao-lemann.jpg"
+  },
+  "cisco-learning-and-certifications": {
+    "tile": "/logos/tile/cisco-learning-and-certifications.jpg",
+    "full": "/logos/full/cisco-learning-and-certifications.jpg"
+  },
+  "university-of-arizona": {
+    "tile": "/logos/tile/university-of-arizona.jpg",
+    "full": "/logos/full/university-of-arizona.jpg"
+  },
+  "interactive-brokers": {
+    "tile": "/logos/tile/interactive-brokers.jpg",
+    "full": "/logos/full/interactive-brokers.jpg"
+  },
+  "universidad-de-chile": {
+    "tile": "/logos/tile/universidad-de-chile.jpg",
+    "full": "/logos/full/universidad-de-chile.jpg"
+  },
+  "universita-bocconi": {
+    "tile": "/logos/tile/universita-bocconi.png",
+    "full": "/logos/full/universita-bocconi.png"
+  },
+  "alfaisal-university-kld": {
+    "tile": "/logos/tile/alfaisal-university-kld.png",
+    "full": "/logos/full/alfaisal-university-kld.png"
+  },
+  "ludwig-maximilians-universitat-munchen-lmu": {
+    "tile": "/logos/tile/ludwig-maximilians-universitat-munchen-lmu.jpg",
+    "full": "/logos/full/ludwig-maximilians-universitat-munchen-lmu.jpg"
+  },
+  "total-seminars": {
+    "tile": "/logos/tile/total-seminars.jpg",
+    "full": "/logos/full/total-seminars.jpg"
+  },
+  "university-of-the-arts-london": {
+    "tile": "/logos/tile/university-of-the-arts-london.png",
+    "full": "/logos/full/university-of-the-arts-london.png"
+  },
+  "universidade-estadual-de-campinas": {
+    "tile": "/logos/tile/universidade-estadual-de-campinas.png",
+    "full": "/logos/full/universidade-estadual-de-campinas.png"
+  },
+  "fortinet-inc": {
+    "tile": "/logos/tile/fortinet-inc.jpg",
+    "full": "/logos/full/fortinet-inc.jpg"
+  },
+  "university-of-manchester": {
+    "tile": "/logos/tile/university-of-manchester.jpg",
+    "full": "/logos/full/university-of-manchester.jpg"
+  },
+  "empower-school-of-health": {
+    "tile": "/logos/tile/empower-school-of-health.jpg",
+    "full": "/logos/full/empower-school-of-health.jpg"
+  },
+  "council-on-foreign-relations": {
+    "tile": "/logos/tile/council-on-foreign-relations.jpg",
+    "full": "/logos/full/council-on-foreign-relations.jpg"
+  },
+  "university-of-cambridge": {
+    "tile": "/logos/tile/university-of-cambridge.jpg",
+    "full": "/logos/full/university-of-cambridge.jpg"
+  },
+  "university-of-virginia": {
+    "tile": "/logos/tile/university-of-virginia.jpg",
+    "full": "/logos/full/university-of-virginia.jpg"
+  },
+  "rocketseat": {
+    "tile": "/logos/tile/rocketseat.jpg",
+    "full": "/logos/full/rocketseat.jpg"
+  },
+  "university-of-rochester": {
+    "tile": "/logos/tile/university-of-rochester.png",
+    "full": "/logos/full/university-of-rochester.png"
+  },
+  "politecnico-di-milano": {
+    "tile": "/logos/tile/politecnico-di-milano.png",
+    "full": "/logos/full/politecnico-di-milano.png"
+  },
+  "pohang-university-of-science-and-technology-postech": {
+    "tile": "/logos/tile/pohang-university-of-science-and-technology-postech.png",
+    "full": "/logos/full/pohang-university-of-science-and-technology-postech.png"
+  },
+  "ubits": {
+    "tile": "/logos/tile/ubits.jpg",
+    "full": "/logos/full/ubits.jpg"
+  },
+  "columbia-university": {
+    "tile": "/logos/tile/columbia-university.jpg",
+    "full": "/logos/full/columbia-university.jpg"
+  },
+  "association-of-international-certified-professional-accountants": {
+    "tile": "/logos/tile/association-of-international-certified-professional-accountants.jpg",
+    "full": "/logos/full/association-of-international-certified-professional-accountants.jpg"
+  },
+  "goldman-sachs": {
+    "tile": "/logos/tile/goldman-sachs.png",
+    "full": "/logos/full/goldman-sachs.png"
+  },
+  "university-of-florida": {
+    "tile": "/logos/tile/university-of-florida.jpg",
+    "full": "/logos/full/university-of-florida.jpg"
+  },
+  "uipath": {
+    "tile": "/logos/tile/uipath.png",
+    "full": "/logos/full/uipath.png"
+  },
+  "oracle": {
+    "tile": "/logos/tile/oracle.jpg",
+    "full": "/logos/full/oracle.jpg"
+  },
+  "interplay-learning": {
+    "tile": "/logos/tile/interplay-learning.png",
+    "full": "/logos/full/interplay-learning.png"
+  },
+  "workday": {
+    "tile": "/logos/tile/workday.jpg",
+    "full": "/logos/full/workday.jpg"
+  },
+  "university-of-lausanne": {
+    "tile": "/logos/tile/university-of-lausanne.png",
+    "full": "/logos/full/university-of-lausanne.png"
+  },
+  "maven-analytics": {
+    "tile": "/logos/tile/maven-analytics.png",
+    "full": "/logos/full/maven-analytics.png"
+  },
+  "university-of-copenhagen": {
+    "tile": "/logos/tile/university-of-copenhagen.png",
+    "full": "/logos/full/university-of-copenhagen.png"
+  },
+  "immersify": {
+    "tile": "/logos/tile/immersify.png",
+    "full": "/logos/full/immersify.png"
+  },
+  "university-of-toronto": {
+    "tile": "/logos/tile/university-of-toronto.jpg",
+    "full": "/logos/full/university-of-toronto.jpg"
+  },
+  "siemens": {
+    "tile": "/logos/tile/siemens.png",
+    "full": "/logos/full/siemens.png"
   }
 }

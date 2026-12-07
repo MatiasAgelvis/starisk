@@ -17,7 +17,8 @@ Design notes:
 - Idempotent: sources are normalised and deduped, and records younger than
   `--max-age` are skipped without a request. So re-running is cheap.
 - Ordered by staleness (never-scraped first, then oldest), so `--limit` makes
-  progress across runs instead of re-doing the top of the list.
+  progress across runs instead of re-doing the top of the list. `--new-limit`
+  caps the never-read share, so a growth push still re-reads the oldest records.
 - Retired courses (404/410) are recorded in `data/retired.json` and skipped from
   then on. A dead slug left in the queue is what makes a run spend its budget on
   the same missing courses forever; a course we already scored keeps its record,
@@ -237,6 +238,32 @@ def order_by_staleness(keys: list[str], scores: dict) -> list[str]:
     return sorted(keys, key=rank)
 
 
+def prioritize_new(
+    work: list[str],
+    scores: dict,
+    new_limit: int | None,
+) -> list[str]:
+    """Keep at most `new_limit` never-read courses at the head of the order.
+
+    Growth and freshness compete for one budget: a deep queue of never-read keys
+    otherwise wins every slot and no score is ever re-read. The cap makes the
+    split a dial instead of a side effect of how much discovery happened to find.
+
+    Projects are left where they are — they have their own quota, and counting
+    them here would let the project queue shrink the course intake.
+    """
+    if new_limit is None:
+        return work
+
+    new, rest = [], []
+    for key in work:
+        never_read = not key.startswith("projects/") and not (scores.get(key) or {}).get(
+            "scrapedAt"
+        )
+        (new if never_read else rest).append(key)
+    return new[:new_limit] + rest + new[new_limit:]
+
+
 def apply_budget(
     work: list[str],
     limit: int | None,
@@ -244,11 +271,10 @@ def apply_budget(
 ) -> list[str]:
     """Take the budget, keeping Guided Projects on their own quota.
 
-    `expand` adds on the order of a hundred course links a night and the crawl reads
-    a hundred, so the course queue is roughly break-even. A single shared budget
-    would therefore never reach a project: every slot would go to a course. With
-    `project_limit=None` the old behaviour is unchanged — one slice of the staleness
-    order, whatever the family.
+    The sitemap sampler and `expand` together queue more courses than the budget
+    reads, so a single shared budget would never reach a project: every slot would
+    go to a course. With `project_limit=None` the old behaviour is unchanged — one
+    slice of the staleness order, whatever the family.
     """
     if project_limit is None:
         return work if limit is None else work[:limit]
@@ -418,6 +444,7 @@ def crawl(
     max_age_days: float | None = None,
     limit: int | None = None,
     project_limit: int | None = None,
+    new_limit: int | None = None,
     offline: bool = False,
     cache_dir: Path = CACHE_DIR,
     progress=None,
@@ -469,6 +496,7 @@ def crawl(
     # last, so this does not change which courses a `--limit` run picks.
     if max_age_days is not None:
         work = [key for key in work if not is_fresh(scores.get(key), moment, max_age_days)]
+    work = prioritize_new(work, scores, new_limit)
     work = apply_budget(work, limit, project_limit)
 
     total = len(work)
@@ -791,6 +819,15 @@ def parse_args(argv: list[str]) -> dict:
         help="fetch at most this many Guided Projects, on top of --limit",
     )
     parser.add_argument(
+        "--new-limit",
+        type=int,
+        dest="new_limit",
+        help=(
+            "read at most this many never-read courses; the rest of --limit "
+            "refreshes the oldest records"
+        ),
+    )
+    parser.add_argument(
         "--force",
         action="store_true",
         help="ignore freshness and refetch everything",
@@ -807,6 +844,7 @@ def parse_args(argv: list[str]) -> dict:
         "max_age": 0.0 if options.force else options.max_age,
         "limit": options.limit,
         "project_limit": options.project_limit,
+        "new_limit": options.new_limit,
         "offline": options.offline,
         "sources": options.sources or None,
     }
@@ -910,6 +948,7 @@ def main(argv: list[str]) -> int:
         max_age_days=max_age,
         limit=options["limit"],
         project_limit=options["project_limit"],
+        new_limit=options["new_limit"],
         offline=options["offline"],
         progress=report,
         retired=retired,

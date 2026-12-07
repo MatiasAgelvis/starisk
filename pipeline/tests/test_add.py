@@ -2,7 +2,14 @@ import io
 import unittest
 from contextlib import redirect_stderr
 
-from starisk.add import classify, merge, next_projects, parse_args, sources_from_text
+from starisk.add import (
+    classify,
+    merge,
+    next_courses,
+    next_projects,
+    parse_args,
+    sources_from_text,
+)
 
 
 class ParseArgsTest(unittest.TestCase):
@@ -25,6 +32,13 @@ class ParseArgsTest(unittest.TestCase):
         options = parse_args(["--projects", "20"])
 
         self.assertEqual(options.projects, 20)
+        self.assertEqual(options.sources, [])
+
+    def test_courses_discovery_flag(self):
+        options = parse_args(["--courses", "80", "--refresh"])
+
+        self.assertEqual(options.courses, 80)
+        self.assertTrue(options.refresh)
         self.assertEqual(options.sources, [])
 
 
@@ -114,6 +128,29 @@ class NextProjectsTest(unittest.TestCase):
         self.assertEqual(picked, next_projects(slugs, [], 3))
         # Not the alphabetical head, which is where a nightly walk would stall.
         self.assertNotEqual(picked, ["projects/p0", "projects/p1", "projects/p2"])
+
+
+class NextCoursesTest(unittest.TestCase):
+    def test_skips_listed_retired_and_project_slugs(self):
+        picked = next_courses(
+            ["a", "b", "c", "p"],
+            ["learn/a"],
+            limit=5,
+            projects=frozenset({"p"}),
+            retired=frozenset({"learn/b"}),
+        )
+
+        self.assertEqual(picked, ["learn/c"])
+
+    def test_takes_the_requested_number_in_a_stable_spread_order(self):
+        slugs = [f"c{index}" for index in range(50)]
+
+        picked = next_courses(slugs, [], 3)
+
+        self.assertEqual(len(picked), 3)
+        # Same answer on every run, and not the alphabetical head the sitemap starts at.
+        self.assertEqual(picked, next_courses(slugs, [], 3))
+        self.assertNotEqual(picked, ["learn/c0", "learn/c1", "learn/c2"])
 
 
 if __name__ == "__main__":
