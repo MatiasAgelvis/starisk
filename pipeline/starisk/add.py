@@ -7,6 +7,7 @@
     cat links.txt | python3 -m starisk.add --from -
     python3 -m starisk.add --check https://www.coursera.org/learn/typo   # ask Coursera first
     python3 -m starisk.add --dry-run learn/one learn/two
+    python3 -m starisk.add --courses 80    # sample the sitemap for unseen courses
 
 Adding is all this does: it writes `data/sources.json`, and the next
 `pipeline:crawl` scores whatever is missing. Duplicates, wrong URL shapes and
@@ -23,9 +24,10 @@ import sys
 import time
 from pathlib import Path
 
-from .crawl import SOURCES_PATH, canonical_source, reviews_url, write_atomic
+from .crawl import SOURCES_PATH, canonical_source, load_retired, reviews_url, write_atomic
 from .fetch import fetch_page
 from .groupings import spread
+from .link import load_slugs as load_course_slugs
 from .sitemap import PROJECT_SLUGS_MAX_AGE_DAYS, project_slug_set, project_slugs
 
 _SLUG = re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -87,15 +89,40 @@ def reachable(key: str, fetch=fetch_page) -> bool:
         return False
 
 
-def next_projects(slugs: list[str], existing: list[str], limit: int) -> list[str]:
+def next_projects(
+    slugs: list[str],
+    existing: list[str],
+    limit: int,
+    retired: frozenset[str] = frozenset(),
+) -> list[str]:
     """The next `limit` Guided Project keys the crawl list does not have yet.
 
     The sitemap is sorted, so taking from the top would spend the first months of
     the budget on `a` and `b`. The spread order gives every project an equal place
-    in line, and it never reorders what is already queued.
+    in line, and it never reorders what is already queued. A retired project is
+    skipped: Coursera does not serve it, so it would never leave the queue.
     """
-    seen = set(existing)
+    seen = set(existing) | set(retired)
     keys = spread([f"projects/{slug}" for slug in slugs])
+    return [key for key in keys if key not in seen][:limit]
+
+
+def next_courses(
+    slugs: list[str],
+    existing: list[str],
+    limit: int,
+    projects: frozenset[str] = frozenset(),
+    retired: frozenset[str] = frozenset(),
+) -> list[str]:
+    """The next `limit` course keys the crawl list does not have yet.
+
+    The course sitemap is ~23,000 slugs and sorted, so this uses the same stable
+    spread as projects: taking from the top would spend months inside `a`. A slug
+    that is also a Guided Project is skipped because it belongs to the other
+    queue, and a retired course is skipped because Coursera will not serve it.
+    """
+    seen = set(existing) | set(retired)
+    keys = spread([f"learn/{slug}" for slug in slugs if slug not in projects])
     return [key for key in keys if key not in seen][:limit]
 
 
@@ -132,6 +159,17 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         metavar="N",
         help="discover the next N Guided Projects from Coursera's sitemap",
     )
+    parser.add_argument(
+        "--courses",
+        type=int,
+        metavar="N",
+        help="discover the next N unseen courses from Coursera's sitemap",
+    )
+    parser.add_argument(
+        "--refresh",
+        action="store_true",
+        help="re-download the course sitemap instead of reading the cache",
+    )
     return parser.parse_args(argv)
 
 
@@ -140,9 +178,23 @@ def main(argv: list[str]) -> int:
 
     existing = json.loads(SOURCES_PATH.read_text(encoding="utf-8")) if SOURCES_PATH.exists() else []
 
-    if options.projects:
+    if options.courses:
+        raw = next_courses(
+            load_course_slugs(refresh=options.refresh),
+            existing,
+            options.courses,
+            projects=project_slug_set(),
+            retired=frozenset(load_retired()),
+        )
+        if not raw:
+            print("nothing to add: every course in the sitemap is already listed.")
+            return 0
+    elif options.projects:
         raw = next_projects(
-            project_slugs(max_age_days=PROJECT_SLUGS_MAX_AGE_DAYS), existing, options.projects
+            project_slugs(max_age_days=PROJECT_SLUGS_MAX_AGE_DAYS),
+            existing,
+            options.projects,
+            retired=frozenset(load_retired()),
         )
         if not raw:
             print("nothing to add: every project in the sitemap is already listed.")
@@ -160,7 +212,7 @@ def main(argv: list[str]) -> int:
         if not raw:
             print(
                 "usage: python3 -m starisk.add <url|slug> [more...] "
-                "[--from file|-] [--check] [--dry-run] | --projects N"
+                "[--from file|-] [--check] [--dry-run] | --projects N | --courses N"
             )
             return 1
 
