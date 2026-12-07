@@ -149,12 +149,18 @@ def _page_slug(coursera_slug: str | None, name: str) -> str:
     Coursera's slug is the identity, but several are anonymous numeric refs
     (`~219741545`), so those fall back to the person's name. A readable URL also
     survives Coursera assigning a vanity slug later.
+
+    A name with no ASCII letters (김선희) folds to nothing. The numeric ref is then
+    the only stable, unique segment left: an empty one merges every such person
+    onto a single page and leaves the route with nothing to render.
     """
+    key = identity_key(name)
     if coursera_slug:
         bare = coursera_slug.rsplit("/", 1)[-1]
         if not bare.lstrip("~").isdigit():
             return bare
-    return identity_key(name)
+        return key or bare
+    return key
 
 
 def _instructor(name: str, slug: str | None) -> dict:
@@ -217,7 +223,7 @@ def _instructor_from_record(ident: str, data: dict) -> dict | None:
         "name": " ".join(str(name).split()),
         "slug": slug,
         "url": f"https://www.coursera.org/instructor/{slug}",
-        "page": short or identity_key(str(name)),
+        "page": short or identity_key(str(name)) or slug,
         "id": ident,
         "role": (data.get("title") or "").strip() or None,
         "department": (data.get("department") or "").strip() or None,
