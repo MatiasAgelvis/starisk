@@ -866,6 +866,21 @@
       "5": 10
     }
   },
+  "professional-certificates/building-agentic-ai-apps-with-github-copilot-sdk": {
+    "key": "professional-certificates/building-agentic-ai-apps-with-github-copilot-sdk",
+    "type": "professional-certificate",
+    "title": "Building Agentic AI Apps with GitHub Copilot SDK",
+    "url": "https://www.coursera.org/professional-certificates/building-agentic-ai-apps-with-github-copilot-sdk",
+    "courses": [
+      "learn/foundations-of-agentic-ai-and-github-copilot-sdk",
+      "learn/sessions-context-conversational-agents",
+      "learn/tools-mcp-servers-and-external-integrations",
+      "learn/multi-agent-orchestration-and-application-integration",
+      "learn/production-readiness-testing-security-and-deployment",
+      "learn/launching-your-ai-agent-engineering-career"
+    ],
+    "provider": "GitHub"
+  },
   "professional-certificates/canva-essentials": {
     "key": "professional-certificates/canva-essentials",
     "type": "professional-certificate",
@@ -990,6 +1005,28 @@
       "3": 13,
       "4": 76,
       "5": 835
+    }
+  },
+  "professional-certificates/clinical-trials-programming": {
+    "key": "professional-certificates/clinical-trials-programming",
+    "type": "professional-certificate",
+    "title": "Clinical Trials Programmer",
+    "url": "https://www.coursera.org/professional-certificates/clinical-trials-programming",
+    "courses": [
+      "learn/clinical-trials-overview",
+      "learn/preparing-clinical-trial-data",
+      "learn/creating-analysis-datasets",
+      "learn/sas-programming-basics"
+    ],
+    "provider": "SAS",
+    "coursera": 4.8,
+    "ratings_total": 3188,
+    "rating_counts": {
+      "1": 30,
+      "2": 10,
+      "3": 43,
+      "4": 399,
+      "5": 2706
     }
   },
   "professional-certificates/cloud-engineering-gcp": {
@@ -1238,6 +1275,19 @@
       "4": 13579,
       "5": 53122
     }
+  },
+  "professional-certificates/ec-council-cyber-resilience": {
+    "key": "professional-certificates/ec-council-cyber-resilience",
+    "type": "professional-certificate",
+    "title": "Cyber Resilience",
+    "url": "https://www.coursera.org/professional-certificates/ec-council-cyber-resilience",
+    "courses": [
+      "learn/ec-council-business-continuity-disaster-recovery-and-risk-foundations",
+      "learn/ec-council-business-impact-analysis-and-continuity-planning",
+      "learn/ec-council-data-backup-recovery-and-disaster-recovery-planning",
+      "learn/ec-council-bcdr-plan-activation-testing-and-continuous-improvement"
+    ],
+    "provider": "EC-Council"
   },
   "professional-certificates/ec-council-information-security-analyst": {
     "key": "professional-certificates/ec-council-information-security-analyst",
@@ -1506,6 +1556,29 @@
       "5": 84
     }
   },
+  "professional-certificates/gcp-data-engineering": {
+    "key": "professional-certificates/gcp-data-engineering",
+    "type": "professional-certificate",
+    "title": "Preparing for Google Cloud Certification: Cloud Data Engr",
+    "url": "https://www.coursera.org/professional-certificates/gcp-data-engineering",
+    "courses": [
+      "learn/data-lakes-data-warehouses-gcp",
+      "learn/batch-data-pipelines-gcp",
+      "learn/streaming-analytics-systems-gcp",
+      "learn/smart-analytics-machine-learning-ai-gcp",
+      "learn/preparing-cloud-professional-data-engineer-exam"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.6,
+    "ratings_total": 8185,
+    "rating_counts": {
+      "1": 69,
+      "2": 86,
+      "3": 360,
+      "4": 1924,
+      "5": 5746
+    }
+  },
   "professional-certificates/genai-and-research-skills-for-market-intelligence": {
     "key": "professional-certificates/genai-and-research-skills-for-market-intelligence",
     "type": "professional-certificate",
@@ -1608,6 +1681,27 @@
       "3": 56,
       "4": 249,
       "5": 1269
+    }
+  },
+  "professional-certificates/generative-ai-for-software-development": {
+    "key": "professional-certificates/generative-ai-for-software-development",
+    "type": "professional-certificate",
+    "title": "Generative AI for Software Development",
+    "url": "https://www.coursera.org/professional-certificates/generative-ai-for-software-development",
+    "courses": [
+      "learn/introduction-to-generative-ai-for-software-development",
+      "learn/team-software-engineering-with-ai",
+      "learn/ai-powered-software-and-system-design"
+    ],
+    "provider": "DeepLearning.AI",
+    "coursera": 4.6,
+    "ratings_total": 1063,
+    "rating_counts": {
+      "1": 29,
+      "2": 27,
+      "3": 34,
+      "4": 137,
+      "5": 836
     }
   },
   "professional-certificates/goodwill-career-coach-and-navigator": {
@@ -2062,13 +2156,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 187506,
+    "ratings_total": 187516,
     "rating_counts": {
       "1": 746,
       "2": 511,
       "3": 2318,
-      "4": 20062,
-      "5": 163869
+      "4": 20063,
+      "5": 163878
     }
   },
   "professional-certificates/google-ux-design": {
@@ -2366,6 +2460,20 @@
       "4": 7352,
       "5": 30458
     }
+  },
+  "professional-certificates/ibm-cybersecurity-engineering-and-zero-trust": {
+    "key": "professional-certificates/ibm-cybersecurity-engineering-and-zero-trust",
+    "type": "professional-certificate",
+    "title": "IBM Cybersecurity Engineering and Zero Trust",
+    "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-engineering-and-zero-trust",
+    "courses": [
+      "learn/security-engineering-foundations-and-zero-trust-architecture",
+      "learn/threat-detection-and-siem-engineering-with-ibm-qradar",
+      "learn/threat-response-hunting-and-security-operations",
+      "learn/identity-data-security-and-secure-cloud-engineering",
+      "learn/security-governance-emerging-risk-and-capstone-defense"
+    ],
+    "provider": "IBM"
   },
   "professional-certificates/ibm-data-analyst-r-excel": {
     "key": "professional-certificates/ibm-data-analyst-r-excel",
@@ -2760,6 +2868,20 @@
       "4": 1921,
       "5": 8518
     }
+  },
+  "professional-certificates/ibm-generative-ai-operations-and-llmops": {
+    "key": "professional-certificates/ibm-generative-ai-operations-and-llmops",
+    "type": "professional-certificate",
+    "title": "IBM Generative AI Operations and LLMOps",
+    "url": "https://www.coursera.org/professional-certificates/ibm-generative-ai-operations-and-llmops",
+    "courses": [
+      "learn/llmops-foundations-deploying-llm-systems-and-rag-pipelines",
+      "learn/prompt-and-model-versioning-releases-and-evaluation",
+      "learn/monitoring-observability-and-drift-detection",
+      "learn/optimizing-cost-latency-and-performance",
+      "learn/incident-management-governance-and-capstone-operations"
+    ],
+    "provider": "IBM"
   },
   "professional-certificates/ibm-hybrid-cloud-architect": {
     "key": "professional-certificates/ibm-hybrid-cloud-architect",
@@ -5190,6 +5312,31 @@
       "3": 7,
       "4": 25,
       "5": 198
+    }
+  },
+  "professional-certificates/sap-technology-consultant": {
+    "key": "professional-certificates/sap-technology-consultant",
+    "type": "professional-certificate",
+    "title": "SAP Technology Consultant",
+    "url": "https://www.coursera.org/professional-certificates/sap-technology-consultant",
+    "courses": [
+      "learn/sap-professional-fundamentals",
+      "learn/understanding-the-enterprise-systems-environment",
+      "learn/sap-customer-engagement-and-discovery",
+      "learn/designing-an-sap-solution",
+      "learn/implementing-an-sap-solution",
+      "learn/sap-technology-consultant-hands-on-project",
+      "learn/becoming-an-sap-professional"
+    ],
+    "provider": "SAP",
+    "coursera": 4.6,
+    "ratings_total": 2136,
+    "rating_counts": {
+      "1": 59,
+      "2": 27,
+      "3": 54,
+      "4": 299,
+      "5": 1697
     }
   },
   "professional-certificates/sas-advanced-programmer": {
@@ -7871,6 +8018,28 @@
     ],
     "provider": "AI Business School"
   },
+  "specializations/ai-for-supply-chain-management-and-optimization": {
+    "key": "specializations/ai-for-supply-chain-management-and-optimization",
+    "type": "specialization",
+    "title": "AI for Supply Chain Management and Optimization",
+    "url": "https://www.coursera.org/specializations/ai-for-supply-chain-management-and-optimization",
+    "courses": [
+      "learn/ai-powered-demand-forecasting-inventory",
+      "learn/ai-warehouse-supply-chain-optimization",
+      "learn/build-resilient-supply-chains-ai",
+      "learn/ai-circular-supply-chains-green-operations"
+    ],
+    "provider": "The Skill Valley",
+    "coursera": 4.9,
+    "ratings_total": 18,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 16
+    }
+  },
   "specializations/ai-healthcare": {
     "key": "specializations/ai-healthcare",
     "type": "specialization",
@@ -8352,6 +8521,28 @@
       "3": 2,
       "4": 3,
       "5": 13
+    }
+  },
+  "specializations/aws-certified-solutions-architect-associate-course": {
+    "key": "specializations/aws-certified-solutions-architect-associate-course",
+    "type": "specialization",
+    "title": "AWS Solutions Architect Associate Exam Prep",
+    "url": "https://www.coursera.org/specializations/aws-certified-solutions-architect-associate-course",
+    "courses": [
+      "learn/aws-architect-associate-cloud-and-aws-basics",
+      "learn/aws-architect-associate-aws-services",
+      "learn/aws-architect-associate-aws-advanced",
+      "learn/aws-architect-associate-architecting-in-aws"
+    ],
+    "provider": "LearnKartS",
+    "coursera": 3.9,
+    "ratings_total": 64,
+    "rating_counts": {
+      "1": 6,
+      "2": 7,
+      "3": 3,
+      "4": 15,
+      "5": 33
     }
   },
   "specializations/az700-exam-prep-and-certification": {
@@ -9916,6 +10107,20 @@
       "5": 671
     }
   },
+  "specializations/ec-council-ai-cybersecurity": {
+    "key": "specializations/ec-council-ai-cybersecurity",
+    "type": "specialization",
+    "title": "AI Cybersecurity",
+    "url": "https://www.coursera.org/specializations/ec-council-ai-cybersecurity",
+    "courses": [
+      "learn/ec-council-artificial-intelligence-essentials",
+      "learn/ec-council-applying-generative-ai-to-cybersecurity",
+      "learn/ec-council-threat-modeling-with-ai-assistance",
+      "learn/ec-council-securing-llms-against-prompt-injection",
+      "learn/ec-council-applying-ai-to-network-defense"
+    ],
+    "provider": "EC-Council"
+  },
   "specializations/editorial--creative-writing-for-digital-publications": {
     "key": "specializations/editorial--creative-writing-for-digital-publications",
     "type": "specialization",
@@ -10076,6 +10281,30 @@
     ],
     "provider": "EDUCBA"
   },
+  "specializations/evaluating-large-scale-health-programs": {
+    "key": "specializations/evaluating-large-scale-health-programs",
+    "type": "specialization",
+    "title": "Evaluating Large-Scale Health Programs",
+    "url": "https://www.coursera.org/specializations/evaluating-large-scale-health-programs",
+    "courses": [
+      "learn/evaluating-public-health-programs-at-scale",
+      "learn/program-design-and-evaluation-for-health-systems-strengthening",
+      "learn/assessing-health-program-delivery",
+      "learn/household-surveys-for-program-evaluation",
+      "learn/measuring-and-modeling-impact",
+      "learn/analysis-and-interpretation-of-large-scale-programs"
+    ],
+    "provider": "Johns Hopkins University",
+    "coursera": 4.7,
+    "ratings_total": 195,
+    "rating_counts": {
+      "1": 2,
+      "2": 2,
+      "3": 8,
+      "4": 31,
+      "5": 152
+    }
+  },
   "specializations/exam-prep-az-500-microsoft-azure-security-engineer-associate": {
     "key": "specializations/exam-prep-az-500-microsoft-azure-security-engineer-associate",
     "type": "specialization",
@@ -10118,6 +10347,27 @@
       "3": 0,
       "4": 1,
       "5": 8
+    }
+  },
+  "specializations/excel-for-finance-professionals": {
+    "key": "specializations/excel-for-finance-professionals",
+    "type": "specialization",
+    "title": "Excel for Finance Professionals",
+    "url": "https://www.coursera.org/specializations/excel-for-finance-professionals",
+    "courses": [
+      "learn/using-excel-for-finance",
+      "learn/using-excel-for-accounting",
+      "learn/visualizing-data-in-excel"
+    ],
+    "provider": "Madecraft",
+    "coursera": 4.8,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 10
     }
   },
   "specializations/excel-para-negocios-from-0-to-expert": {
@@ -10361,6 +10611,27 @@
       "5": 1277
     }
   },
+  "specializations/foundations-of-psychology-and-human-behaviour": {
+    "key": "specializations/foundations-of-psychology-and-human-behaviour",
+    "type": "specialization",
+    "title": "Foundations of Psychology and Human Behaviour",
+    "url": "https://www.coursera.org/specializations/foundations-of-psychology-and-human-behaviour",
+    "courses": [
+      "learn/intro-to-psych",
+      "learn/cognitive-psychology",
+      "learn/psychology-of-personality1"
+    ],
+    "provider": "O.P. Jindal Global University",
+    "coursera": 4.5,
+    "ratings_total": 47,
+    "rating_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 0,
+      "4": 6,
+      "5": 37
+    }
+  },
   "specializations/foundations-of-web-and-cloud-development": {
     "key": "specializations/foundations-of-web-and-cloud-development",
     "type": "specialization",
@@ -10372,6 +10643,29 @@
       "learn/demystify-the-cloud-amazon-web-services-basics"
     ],
     "provider": "Madecraft"
+  },
+  "specializations/freelancing": {
+    "key": "specializations/freelancing",
+    "type": "specialization",
+    "title": "Building Your Freelancing Career",
+    "url": "https://www.coursera.org/specializations/freelancing",
+    "courses": [
+      "learn/freelancing-business",
+      "learn/making-money-freelancing",
+      "learn/launching-your-freelancing-business",
+      "learn/protect-and-grow-your-business",
+      "learn/building-your-freelancing-career"
+    ],
+    "provider": "California Institute of the Arts",
+    "coursera": 4.7,
+    "ratings_total": 628,
+    "rating_counts": {
+      "1": 11,
+      "2": 6,
+      "3": 22,
+      "4": 56,
+      "5": 533
+    }
   },
   "specializations/fullstack-web-development-espanol": {
     "key": "specializations/fullstack-web-development-espanol",
@@ -11576,6 +11870,27 @@
       "3": 0,
       "4": 1,
       "5": 20
+    }
+  },
+  "specializations/leadership-for-healthcare-professionals": {
+    "key": "specializations/leadership-for-healthcare-professionals",
+    "type": "specialization",
+    "title": "Leadership for Healthcare Professionals",
+    "url": "https://www.coursera.org/specializations/leadership-for-healthcare-professionals",
+    "courses": [
+      "learn/healthcare-leadership-principles",
+      "learn/healthcare-strategy-and-innovation",
+      "learn/healthcare-quality-improvement-and-decision-making"
+    ],
+    "provider": "University of Michigan",
+    "coursera": 4.6,
+    "ratings_total": 33,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 10,
+      "5": 22
     }
   },
   "specializations/leadership-management-essentials": {
@@ -13970,6 +14285,27 @@
       "5": 14
     }
   },
+  "specializations/salesforce-starterkit": {
+    "key": "specializations/salesforce-starterkit",
+    "type": "specialization",
+    "title": "Salesforce Starter Kit",
+    "url": "https://www.coursera.org/specializations/salesforce-starterkit",
+    "courses": [
+      "learn/supercharge-with-salesforce-einstein-gpt",
+      "learn/salesforce-clm--cpq-streamlining-contract-operations-",
+      "learn/salesforce-design-mastery-crm-customization",
+      "learn/seamless-salesforce-integration"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 2
+    }
+  },
   "specializations/school-health-for-children-and-adolescents": {
     "key": "specializations/school-health-for-children-and-adolescents",
     "type": "specialization",
@@ -15056,6 +15392,18 @@
       "learn/wiley-cost-accounting-fundamentals-analysis-and-budgeting",
       "learn/wiley-advanced-cost-allocation-and-decision-making-strategies",
       "learn/wiley-specialized-costing-techniques-and-profit-optimization"
+    ],
+    "provider": "John Wiley & Sons"
+  },
+  "specializations/wiley-microsoft-365-excel-vba-programming-for-dummies": {
+    "key": "specializations/wiley-microsoft-365-excel-vba-programming-for-dummies",
+    "type": "specialization",
+    "title": "Microsoft 365 Excel VBA Programming For Dummies",
+    "url": "https://www.coursera.org/specializations/wiley-microsoft-365-excel-vba-programming-for-dummies",
+    "courses": [
+      "learn/wiley-excel-vba-foundations-and-object-model",
+      "learn/wiley-excel-vba-programming-advanced-automation",
+      "learn/wiley-excel-vba-user-interfaces-custom-functions-and-add-ins"
     ],
     "provider": "John Wiley & Sons"
   },
