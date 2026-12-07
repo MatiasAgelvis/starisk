@@ -182,6 +182,33 @@
       "5": 11
     }
   },
+  "professional-certificates/advanced-project-management-asana-jira-confluence-and-ai": {
+    "key": "professional-certificates/advanced-project-management-asana-jira-confluence-and-ai",
+    "type": "professional-certificate",
+    "title": "Advanced Project Management: Asana, Jira, Confluence, and AI",
+    "url": "https://www.coursera.org/professional-certificates/advanced-project-management-asana-jira-confluence-and-ai",
+    "courses": [
+      "learn/project-phases-and-methods-from-initiation-to-execution",
+      "learn/plan-projects-better-tools-time-and-agile-estimation",
+      "learn/build-project-timelines-and-track-milestones-fast",
+      "learn/manage-project-resources-changes-and-performance",
+      "learn/automate-agile-workflows-and-project-backlogs",
+      "learn/ai-for-project-reporting-dashboards-and-risk",
+      "learn/drive-project-success-with-clear-communication",
+      "learn/collaborate-and-communicate-for-project-excellence",
+      "learn/portfolio-interview-and-job-strategy"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.3,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    }
+  },
   "professional-certificates/ai-engineer": {
     "key": "professional-certificates/ai-engineer",
     "type": "professional-certificate",
@@ -307,6 +334,34 @@
       "learn/security-and-quality-assurance"
     ],
     "provider": "Coursera"
+  },
+  "professional-certificates/applied-artifical-intelligence-ibm-watson-ai": {
+    "key": "professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+    "type": "professional-certificate",
+    "title": "IBM AI Developer",
+    "url": "https://www.coursera.org/professional-certificates/applied-artifical-intelligence-ibm-watson-ai",
+    "courses": [
+      "learn/introduction-to-software-engineering",
+      "learn/introduction-to-ai",
+      "learn/generative-ai-introduction-and-applications",
+      "learn/generative-ai-prompt-engineering-for-everyone",
+      "learn/introduction-html-css-javascript",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-ai-application-development",
+      "learn/building-gen-ai-powered-applications",
+      "learn/generative-ai-elevate-software-development-career",
+      "learn/software-developer-career-guide-and-interview-preparation"
+    ],
+    "provider": "IBM",
+    "coursera": 4.6,
+    "ratings_total": 88669,
+    "rating_counts": {
+      "1": 1160,
+      "2": 1064,
+      "3": 3248,
+      "4": 16526,
+      "5": 66671
+    }
   },
   "professional-certificates/arizona-state-university-tesol": {
     "key": "professional-certificates/arizona-state-university-tesol",
@@ -1053,6 +1108,28 @@
       "5": 70747
     }
   },
+  "professional-certificates/content-creation-tiktok-youtube-instagram-facebook": {
+    "key": "professional-certificates/content-creation-tiktok-youtube-instagram-facebook",
+    "type": "professional-certificate",
+    "title": "Content Creation for TikTok, YouTube, Instagram, Facebook",
+    "url": "https://www.coursera.org/professional-certificates/content-creation-tiktok-youtube-instagram-facebook",
+    "courses": [
+      "learn/creating-engaging-content-for-instagram",
+      "learn/creating-engaging-content-for-facebook",
+      "learn/creating-engaging-content-for-youtube",
+      "learn/creating-engaging-content-for-tiktok"
+    ],
+    "provider": "Coursera",
+    "coursera": 3.8,
+    "ratings_total": 70,
+    "rating_counts": {
+      "1": 10,
+      "2": 7,
+      "3": 3,
+      "4": 10,
+      "5": 40
+    }
+  },
   "professional-certificates/course-asana-ai-driven-campaign-content-workflow-management": {
     "key": "professional-certificates/course-asana-ai-driven-campaign-content-workflow-management",
     "type": "professional-certificate",
@@ -1274,6 +1351,28 @@
       "3": 2763,
       "4": 13579,
       "5": 53122
+    }
+  },
+  "professional-certificates/devops-engineering": {
+    "key": "professional-certificates/devops-engineering",
+    "type": "professional-certificate",
+    "title": "Microsoft DevOps Engineering AZ-400",
+    "url": "https://www.coursera.org/professional-certificates/devops-engineering",
+    "courses": [
+      "learn/devops-platforms-and-source-control",
+      "learn/pipeline-engineering-and-automation",
+      "learn/cloud-native-and-iac-management",
+      "learn/observability-and-metrics",
+      "learn/launch-your-devops-engineering-career"
+    ],
+    "provider": "Microsoft",
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 7
     }
   },
   "professional-certificates/ec-council-cyber-resilience": {
@@ -2056,13 +2155,13 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 250903,
+    "ratings_total": 250956,
     "rating_counts": {
-      "1": 1590,
-      "2": 1586,
-      "3": 5799,
-      "4": 35002,
-      "5": 206926
+      "1": 1596,
+      "2": 1587,
+      "3": 5801,
+      "4": 35007,
+      "5": 206965
     }
   },
   "professional-certificates/google-digital-marketing-ecommerce": {
@@ -2182,13 +2281,35 @@
     ],
     "provider": "Google",
     "coursera": 4.8,
-    "ratings_total": 129271,
+    "ratings_total": 129322,
     "rating_counts": {
-      "1": 587,
+      "1": 588,
       "2": 468,
-      "3": 1982,
-      "4": 15147,
-      "5": 111087
+      "3": 1983,
+      "4": 15150,
+      "5": 111133
+    }
+  },
+  "professional-certificates/hrci-human-resource-associate-international": {
+    "key": "professional-certificates/hrci-human-resource-associate-international",
+    "type": "professional-certificate",
+    "title": "HRCI Associate Professional in Human Resources-International",
+    "url": "https://www.coursera.org/professional-certificates/hrci-human-resource-associate-international",
+    "courses": [
+      "learn/aphri-foundations-of-hr-operations",
+      "learn/aphri-talent-acquisition-and-onboarding",
+      "learn/aphri-total-rewards-and-employee-development",
+      "learn/aphri-employee-relations-safety-and-compliance"
+    ],
+    "provider": "HRCI",
+    "coursera": 4.9,
+    "ratings_total": 41,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 39
     }
   },
   "professional-certificates/hrci-human-resource-associate": {
@@ -2999,6 +3120,32 @@
       "3": 307,
       "4": 1755,
       "5": 10065
+    }
+  },
+  "professional-certificates/ibm-it-scrum-master": {
+    "key": "professional-certificates/ibm-it-scrum-master",
+    "type": "professional-certificate",
+    "title": "IBM IT Scrum Master",
+    "url": "https://www.coursera.org/professional-certificates/ibm-it-scrum-master",
+    "courses": [
+      "learn/introduction-to-scrum-master-profession",
+      "learn/information-technology-it-fundamentals-for-everyone",
+      "learn/introduction-to-software-engineering",
+      "learn/intro-to-devops",
+      "learn/agile-development-and-scrum",
+      "learn/working-as-a-scrum-master",
+      "learn/scrum-master-capstone",
+      "learn/practice-exam-for-scrum-alliance-csm-certification"
+    ],
+    "provider": "IBM",
+    "coursera": 4.7,
+    "ratings_total": 12902,
+    "rating_counts": {
+      "1": 132,
+      "2": 87,
+      "3": 279,
+      "4": 1833,
+      "5": 10571
     }
   },
   "professional-certificates/ibm-it-systems-administration-and-cloud-operations": {
@@ -3892,6 +4039,34 @@
       "5": 24585
     }
   },
+  "professional-certificates/meta-full-stack-developer": {
+    "key": "professional-certificates/meta-full-stack-developer",
+    "type": "professional-certificate",
+    "title": "Meta Full Stack Developer: Front-End & Back-End from Scratch",
+    "url": "https://www.coursera.org/professional-certificates/meta-full-stack-developer",
+    "courses": [
+      "learn/introduction-to-front-end-development",
+      "learn/programming-with-javascript",
+      "learn/introduction-to-version-control",
+      "learn/html-and-css-in-depth",
+      "learn/react-basics",
+      "learn/advanced-react",
+      "learn/programming-in-python",
+      "learn/intro-to-databases-back-end-development",
+      "learn/django-web-framework",
+      "learn/apis"
+    ],
+    "provider": "Meta",
+    "coursera": 4.7,
+    "ratings_total": 32577,
+    "rating_counts": {
+      "1": 394,
+      "2": 320,
+      "3": 1061,
+      "4": 5358,
+      "5": 25444
+    }
+  },
   "professional-certificates/meta-ios-developer": {
     "key": "professional-certificates/meta-ios-developer",
     "type": "professional-certificate",
@@ -4620,6 +4795,32 @@
       "3": 0,
       "4": 0,
       "5": 5
+    }
+  },
+  "professional-certificates/microsoft-healthcare-it-support-specialist": {
+    "key": "professional-certificates/microsoft-healthcare-it-support-specialist",
+    "type": "professional-certificate",
+    "title": "Microsoft Healthcare IT Support Specialist",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-healthcare-it-support-specialist",
+    "courses": [
+      "learn/help-desk-and-support",
+      "learn/microsoft-365-platform-support",
+      "learn/microsoft-core-and-cloud-management",
+      "learn/advanced-tools-and-communication-in-healthcare-support",
+      "learn/cloud-security-and-data-privacy",
+      "learn/healthcare-systems-and-applications-support",
+      "learn/launch-your-healthcare-it-support-career",
+      "learn/the-3-ticket-shift-queue-simulation"
+    ],
+    "provider": "Microsoft",
+    "coursera": 3.2,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 13
     }
   },
   "professional-certificates/microsoft-hr-manager": {
@@ -8367,6 +8568,18 @@
       "5": 965
     }
   },
+  "specializations/angular-development-course": {
+    "key": "specializations/angular-development-course",
+    "type": "specialization",
+    "title": "Angular From Basics to Advanced Development",
+    "url": "https://www.coursera.org/specializations/angular-development-course",
+    "courses": [
+      "learn/angular-basics",
+      "learn/building-angular-applications",
+      "learn/reactive-angular-rxjs-signals"
+    ],
+    "provider": "LearnKartS"
+  },
   "specializations/ansible-automation": {
     "key": "specializations/ansible-automation",
     "type": "specialization",
@@ -9020,6 +9233,27 @@
       "3": 71,
       "4": 325,
       "5": 1415
+    }
+  },
+  "specializations/climate-business-leadership": {
+    "key": "specializations/climate-business-leadership",
+    "type": "specialization",
+    "title": "Applied Climate Leadership in Business",
+    "url": "https://www.coursera.org/specializations/climate-business-leadership",
+    "courses": [
+      "learn/climate-science-everyone",
+      "learn/impact-for-sdgs",
+      "learn/climate-change-community-solutions"
+    ],
+    "provider": "Duke University",
+    "coursera": 4.8,
+    "ratings_total": 695,
+    "rating_counts": {
+      "1": 4,
+      "2": 2,
+      "3": 10,
+      "4": 102,
+      "5": 577
     }
   },
   "specializations/climate-change-leadership-community-resilience": {
@@ -9798,6 +10032,27 @@
       "5": 6
     }
   },
+  "specializations/decision-making-and-problem-solving": {
+    "key": "specializations/decision-making-and-problem-solving",
+    "type": "specialization",
+    "title": "Professional Skills: Decision-Making and Problem-Solving",
+    "url": "https://www.coursera.org/specializations/decision-making-and-problem-solving",
+    "courses": [
+      "learn/ps-creative-thinking",
+      "learn/ps-decision-making",
+      "learn/ps-problem-solving"
+    ],
+    "provider": "Arizona State University",
+    "coursera": 4.3,
+    "ratings_total": 9,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 6
+    }
+  },
   "specializations/deep-learning": {
     "key": "specializations/deep-learning",
     "type": "specialization",
@@ -10496,6 +10751,27 @@
       "3": 742,
       "4": 2911,
       "5": 12588
+    }
+  },
+  "specializations/finance-sustainability-strategy": {
+    "key": "specializations/finance-sustainability-strategy",
+    "type": "specialization",
+    "title": "The Intersection of Finance, Strategy, and Sustainability",
+    "url": "https://www.coursera.org/specializations/finance-sustainability-strategy",
+    "courses": [
+      "learn/introduction-to-sustainable-finance",
+      "learn/the-business-case-for-esg",
+      "learn/sustainable-finance-oxford"
+    ],
+    "provider": "Saïd Business School, University of Oxford",
+    "coursera": 4.7,
+    "ratings_total": 198,
+    "rating_counts": {
+      "1": 3,
+      "2": 2,
+      "3": 7,
+      "4": 22,
+      "5": 164
     }
   },
   "specializations/financial-analysis-reporting": {
@@ -12165,6 +12441,27 @@
       "5": 26
     }
   },
+  "specializations/management-excellence-for-supervisors-and-leaders": {
+    "key": "specializations/management-excellence-for-supervisors-and-leaders",
+    "type": "specialization",
+    "title": "Management Excellence for Supervisors and Leaders",
+    "url": "https://www.coursera.org/specializations/management-excellence-for-supervisors-and-leaders",
+    "courses": [
+      "learn/understanding-management-and-leadership",
+      "learn/how-to-build-credibility-and-trust",
+      "learn/critical-communication-and-leadership-skills"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.9,
+    "ratings_total": 51,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 47
+    }
+  },
   "specializations/market-research-statistical-analysis-data-visualization": {
     "key": "specializations/market-research-statistical-analysis-data-visualization",
     "type": "specialization",
@@ -12262,6 +12559,28 @@
       "learn/manage-concurrent-state-go-utilities"
     ],
     "provider": "EDUCBA"
+  },
+  "specializations/master-productivity-and-data-skills-certification": {
+    "key": "specializations/master-productivity-and-data-skills-certification",
+    "type": "specialization",
+    "title": "Master Productivity and Data Skills Certification",
+    "url": "https://www.coursera.org/specializations/master-productivity-and-data-skills-certification",
+    "courses": [
+      "learn/ms-word-and-google-docs-training-for-beginners",
+      "learn/ms-powerpoint-and-google-slides-training-for-beginners",
+      "learn/ms-excel-and-spreadsheet-training-for-beginners",
+      "learn/excel-and-google-sheets-for-data-analysis-training"
+    ],
+    "provider": "Simplilearn",
+    "coursera": 4.2,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    }
   },
   "specializations/mathematics-machine-learning": {
     "key": "specializations/mathematics-machine-learning",
@@ -12917,6 +13236,27 @@
       "3": 0,
       "4": 3,
       "5": 37
+    }
+  },
+  "specializations/packt-capm-exam-prep-master-pmbok-and-project-management-skills": {
+    "key": "specializations/packt-capm-exam-prep-master-pmbok-and-project-management-skills",
+    "type": "specialization",
+    "title": "CAPM Exam Prep: Master PMBOK and Project Management Skills",
+    "url": "https://www.coursera.org/specializations/packt-capm-exam-prep-master-pmbok-and-project-management-skills",
+    "courses": [
+      "learn/packt-capm-exam-training-project-management-foundations-dxanm",
+      "learn/packt-introduction-to-capm-and-project-management-fundamentals-bwgvq",
+      "learn/packt-in-depth-knowledge-areas-of-project-management-bwgvq",
+      "learn/packt-agile-methodology-professional-ethics-and-exam-preparation-bwgvq"
+    ],
+    "provider": "Packt",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
     }
   },
   "specializations/packt-complete-dapp-solidity-and-react-blockchain-development": {
@@ -14523,6 +14863,28 @@
       "5": 3808
     }
   },
+  "specializations/skills-for-new-manager-success": {
+    "key": "specializations/skills-for-new-manager-success",
+    "type": "specialization",
+    "title": "Skills for New Manager Success",
+    "url": "https://www.coursera.org/specializations/skills-for-new-manager-success",
+    "courses": [
+      "learn/foundations-of-leadership-and-management",
+      "learn/communication-and-relationship-building",
+      "learn/managing-and-motivating-teams",
+      "learn/performance-management-and-talent-development"
+    ],
+    "provider": "Minnesota State University, Mankato",
+    "coursera": 4.9,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 15
+    }
+  },
   "specializations/skillup-build-foundations-in-healthcare-systems-technology": {
     "key": "specializations/skillup-build-foundations-in-healthcare-systems-technology",
     "type": "specialization",
@@ -14968,6 +15330,27 @@
       "5": 49
     }
   },
+  "specializations/sustainable-cities": {
+    "key": "specializations/sustainable-cities",
+    "type": "specialization",
+    "title": "Sustainable Cities and Communities",
+    "url": "https://www.coursera.org/specializations/sustainable-cities",
+    "courses": [
+      "learn/gte-sustainable-cities",
+      "learn/urban-nature",
+      "learn/sharing-cities"
+    ],
+    "provider": "Lund University",
+    "coursera": 4.7,
+    "ratings_total": 3162,
+    "rating_counts": {
+      "1": 21,
+      "2": 27,
+      "3": 143,
+      "4": 578,
+      "5": 2393
+    }
+  },
   "specializations/systems-biology": {
     "key": "specializations/systems-biology",
     "type": "specialization",
@@ -15326,6 +15709,18 @@
       "4": 4,
       "5": 29
     }
+  },
+  "specializations/vector-databases-retrieval-augmented-generation": {
+    "key": "specializations/vector-databases-retrieval-augmented-generation",
+    "type": "specialization",
+    "title": "Vector Databases and Retrieval-Augmented Generation (RAG)",
+    "url": "https://www.coursera.org/specializations/vector-databases-retrieval-augmented-generation",
+    "courses": [
+      "learn/vector-database-foundations-chromadb",
+      "learn/vector-search-semantic-retrieval-pinecone",
+      "learn/building-rag-applications-vector-databases"
+    ],
+    "provider": "Edureka"
   },
   "specializations/vibe-coding-agentic-engineering": {
     "key": "specializations/vibe-coding-agentic-engineering",
