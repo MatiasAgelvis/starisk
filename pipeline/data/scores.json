@@ -268277,5 +268277,1923 @@
     "type": "project",
     "slug": "projects/ui-design-using-figma-create-a-weather-app-interface",
     "scrapedAt": "2026-12-07T17:05:10.065221+00:00"
+  },
+  "learn/project-management-foundations-initiation": {
+    "title": "Project Management: Foundations and Initiation",
+    "provider": "University of Colorado Boulder",
+    "description": "Project Management: Foundations and Initiation provides learners with the foundational knowledge and practical tools to manage and initiate projects in real organizational settings. Project managers are responsible for more than schedules and task lists, they drive clarity on scope, align stakeholders, communicate effectively, and lead teams through constraints, change, and competing priorities. In this course, learners will build the core skills needed to launch and manage traditional projects with confidence and practice the habits that prevent common project failures. \n\nThis course can be taken for academic credit as part of CU Boulder’s Master of Engineering in Engineering Management (ME-EM) degree offered on the Coursera platform. The ME-EM is designed to help engineers, scientists, and technical professionals move into leadership and management roles in the engineering and technical sectors. With performance-based admissions and no traditional application process, the ME-EM is ideal for individuals with a broad range of undergraduate education and/or professional experience. Learn more about the ME-EM program at https://www.coursera.org/degrees/me-engineering-management-boulder.\n\nLogo image courtesy of Jehyun Sung, available on Unsplash at https://unsplash.com/photos/6U5AEmQIajg?utm_source=email&utm_medium=referral&utm_content=photos-page-share",
+    "image": "/logos/university-of-colorado-boulder.png",
+    "coursera": 4.7,
+    "starisk": 4.4,
+    "spread": 0.97,
+    "spread_weighted": 1.16,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 2,
+      "3.0": 1,
+      "5.0": 17
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The first problem was that the estimated time for completing each task was not precise; for example, a task that was mentioned would be done in 8 minutes contained one 6-minute video plus a 15-page article to read, which there is no way can be done in 2 minutes. The second problem was that the total content of the course that was created by the lecturer was not so much, and most of the course and its elements were links to other lectures on YouTube or articles on websites. If someone wants to learn from YouTube, the lecturer would not register for the course in Coursera. The reason we registered for this course is our trust in Coursera, the mentioned university, and the lecturer. These are the problems that, from the second week, I got disappointed by the course but continued to finish and get the degree. However, some of the referenced articles were pretty useful, and I thank the lecturer for putting the link for these articles.",
+      "stars": 2.0,
+      "likes": 8
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 236,
+    "ratings_total": 1002,
+    "rating_counts": {
+      "1": 6,
+      "2": 6,
+      "3": 24,
+      "4": 164,
+      "5": 802
+    },
+    "instructors": [
+      {
+        "name": "Christy Bozic, PhD, PMP",
+        "slug": "christy-bozic",
+        "url": "https://www.coursera.org/instructor/christy-bozic",
+        "page": "christy-bozic",
+        "id": "84656060",
+        "role": "Lockheed Martin Professor of Engineering Management",
+        "department": "Engineering Management Program",
+        "learners": 82856,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/33/785b78b7e54d77801f0d0db010270a/BlackBack21.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 60542,
+    "type": "course",
+    "slug": "learn/project-management-foundations-initiation",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/ai-for-e-commerce-no-code-tools-for-sales-and-marketing": {
+    "title": "AI for E-Commerce: No-Code Tools for Sales & Marketing",
+    "provider": "Board Infinity",
+    "description": "This course is designed for marketers, e-commerce store owners, business analysts, product managers, and entrepreneurs who want to put AI to work—without writing any code. Over two hands-on modules, you'll learn to use popular tools like ChatGPT, Gemini, Shopify Sidekick, Landbot, Tidio, Akkio, and Canva AI to run a smarter online store. In Module 1, you'll generate ready-to-publish product listings, set up smart product recommendations, build a customer-service chatbot, and mine customer reviews for insight. In Module 2, you'll segment customers, create multi-channel marketing campaigns, forecast demand for better inventory planning, and use AI to spot fraud and shape pricing strategy. Every lesson is 100% practical, built around real e-commerce tasks you can complete on a demo store using free tiers and trials. No programming, data science, or prior AI experience is required—just a basic understanding of how online stores work. By the end, you won't just understand what AI can do for e-commerce; you'll have real, hands-on experience implementing it with tools you can keep using in your own business. Whether you run a small side-hustle store or manage marketing for a fast-growing brand, you'll walk away able to save hours of work, create better content, and make sharper, data-informed decisions—all powered by accessible, no-code AI you already have access to.\n\n\nDisclaimer: This is an independent educational resource created by Board Infinity for informational and educational purposes only. This course is not affiliated with, endorsed by, sponsored by, or officially associated with any company, organization, or certification body unless explicitly stated. The content provided is based on industry knowledge and best practices but does not constitute official training material for any specific employer or certification program. All company names, trademarks, service marks, and logos referenced are the property of their respective owners and are used solely for educational identification and comparison purposes.",
+    "image": "/logos/board-infinity.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Board Infinity",
+        "slug": "board-infinity",
+        "url": "https://www.coursera.org/instructor/board-infinity",
+        "page": "board-infinity",
+        "id": "128073001",
+        "role": "Instructor",
+        "department": null,
+        "learners": 497282,
+        "courses_taught": 291,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d4/d032cdf0024f2fbf886df6a5d39b23/Frame-4-2-.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/ai-for-e-commerce-no-code-tools-for-sales-and-marketing",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/pearson-comptia-linux-xk0-005-complete-video-course-3rd-edition-video-trai-9j6np": {
+    "title": "CompTIA Linux+ XK0-005: User and Group Management and Permissions",
+    "provider": "Pearson",
+    "description": "This course focuses on Linux system administration. You'll start by learning user and group management, a key skill for maintaining secure and efficient Linux systems. As you move forward, you'll understand Linux permission management, applying both basic and advanced permissions to protect your system. The course also covers storage management techniques, teaching you how to handle partitions, file systems, and mounting processes. Each lesson includes practical labs to help you apply your skills in real-world situations. By the end of the course, you'll be ready to manage Linux systems.",
+    "image": "/logos/pearson.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Pearson",
+        "slug": "~187262598",
+        "url": "https://www.coursera.org/instructor/~187262598",
+        "page": "pearson",
+        "id": "187262598",
+        "role": null,
+        "department": null,
+        "learners": 97777,
+        "courses_taught": 291,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a8/0442db435746e5bee684990cd10936/PEARSON_SHORTHAND-LOGO_PURPLE_RGB.jpg"
+      },
+      {
+        "name": "Sander van Vugt",
+        "slug": "~199733872",
+        "url": "https://www.coursera.org/instructor/~199733872",
+        "page": "sander-van-vugt",
+        "id": "199733872",
+        "role": null,
+        "department": null,
+        "learners": 13544,
+        "courses_taught": 51,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/4f/f0740376e1452cbbe3afe62e1b5331/Sander-van-Vugt-headshot-2025_Harry-Misthos.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/pearson-comptia-linux-xk0-005-complete-video-course-3rd-edition-video-trai-9j6np",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/normalize-relational-databases-for-peak-performance": {
+    "title": "Normalize Relational Databases for Peak Performance",
+    "provider": "Coursera",
+    "description": "Transform your database design skills with the critical balance between data integrity and performance optimization. This Short Course was created to help data management and engineering professionals accomplish systematic database normalization without sacrificing query speed.\n\nBy completing this course, you'll be able to restructure database schemas to eliminate redundancy, analyze performance impacts of normalized structures, and implement strategic optimization techniques that maintain sub-50ms query response times. You'll master the art of applying Third Normal Form principles while employing performance-tuning strategies like indexed views and strategic denormalization.\n\nBy the end of this course, you will be able to:\n\n- Apply third normal form normalization to relational tables while preserving query performance.\n- Analyze the performance impact of normalized database structures on critical business queries.\n - Implement strategic indexing and optimization techniques to maintain responsive database systems.\n\nThis course is unique because it bridges the often-conflicting demands of data normalization theory with real-world performance requirements, teaching you to make informed trade-offs that serve both data integrity and system responsiveness.\n\nTo be successful in this course, you should have a background in basic SQL, relational database concepts, and database table design fundamentals.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "~193200302",
+        "url": "https://www.coursera.org/instructor/~193200302",
+        "page": "professionals-in-the-industry",
+        "id": "193200302",
+        "role": null,
+        "department": null,
+        "learners": 110609,
+        "courses_taught": 491,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a7/dced089c9f4b6695470f62a3b8708a/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/normalize-relational-databases-for-peak-performance",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/packt-eu-general-data-protection-regulation-gdpr": {
+    "title": "EU General Data Protection Regulation (GDPR)",
+    "provider": "Packt",
+    "description": "This course provides a clear and practical guide to understanding and implementing the GDPR. It is designed for professionals who want to master the regulation’s core principles and compliance requirements. The course helps learners navigate the intricacies of data protection, focusing on actionable strategies for effective GDPR implementation.\n\nBy covering data subject rights, DPIAs, and compliance frameworks, this course equips learners with the knowledge and tools to apply GDPR principles in real-world situations. With practical examples and step-by-step guidance, learners can achieve full compliance within their organizations.\n\nWhat makes this course stand out is its combination of theory and real-world application. It doesn’t just cover compliance guidelines but also focuses on the strategic steps necessary for a successful GDPR implementation.\n\nThe course is beneficial for data protection officers, legal professionals, compliance officers, and IT staff in data governance roles. A basic understanding of data protection concepts is recommended, but no prior advanced knowledge of GDPR is required.\n\nThis course is based on a book published by IT Governance Publishing.\nCopyright © IT Governance Privacy Team 2016, 2017, 2019, 2020. The author has asserted the rights of the author under the Copyright, Designs and Patents Act, 1988, to be identified as the author of this work.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "starisk": 2.5,
+    "spread": 0.5,
+    "spread_weighted": 0.5,
+    "reviews": 2,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Price/value wise good. The content consists of an audio file and plain text to discuss the different topics. The information is there but it is extremely boring as the content is not provided in a presentation format to translate complex concepts into clear, visual stories. Poor multiple choice questions at the end of each module (you can instantly see the right answer as it is usually the longest one and the other answers are nonsense) which can be retaken undefinitely until it is 100% correct.",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 798726,
+        "courses_taught": 2790,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/packt-eu-general-data-protection-regulation-gdpr",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/packt-salesforce-devops-for-architects": {
+    "title": "Salesforce DevOps for Architects",
+    "provider": "Packt",
+    "description": "This course equips Salesforce professionals with essential DevOps strategies to enhance project efficiency and scalability. You'll learn how to implement these practices effectively to support modern development.\n\nThe course focuses on helping you develop skills to optimize Salesforce workflows through automation and integrate DevOps practices into your development cycle. It also covers cultural transformation and tool integration to make your projects more efficient.\n\nUnlike other courses, this program combines in-depth theoretical knowledge with practical, hands-on examples to help you build automated CI/CD pipelines for Salesforce environments.\n\nIdeal for experienced Salesforce architects and developers, this course is perfect for those looking to enhance their Salesforce project delivery through DevOps practices. A solid understanding of Salesforce development and metadata is recommended.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "starisk": 1.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "1.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 798726,
+        "courses_taught": 2790,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-salesforce-devops-for-architects",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/packt-unreal-engine-integration-and-cinematic-scene-ehnacement-ljujq": {
+    "title": "Unreal Engine Integration and Cinematic Scene Enhancement",
+    "provider": "Packt",
+    "description": "Bring your haunted street environment to life in Unreal Engine by mastering asset import, terrain creation, lighting, and cinematic presentation. Learn to optimize, enhance, and animate your scene for real-time rendering and compelling visual storytelling.\n\nThis course focuses on the seamless integration of Blender assets into Unreal Engine, covering essential workflows for asset preparation, import, and scene setup. You will explore terrain sculpting, procedural foliage, advanced lighting, atmospheric effects, and cinematic camera work. The course guides you through the creation of dynamic elements such as animated blueprints, vertex painting, and final cinematic rendering. By the end, you will be equipped to deliver polished, production-ready environments suitable for games or cinematic projects.\n\nAdopting a practical, workflow-oriented approach, the course leads learners through each stage of Unreal Engine integration and scene enhancement. Emphasis is placed on real-time optimization, visual storytelling, and the use of advanced engine features to achieve professional results.\n\nThis course is part three of a three-course Specialization designed to build a complete and cohesive understanding of the subject. While it offers valuable skills on its own, you'll gain the most benefit by progressing through all three courses as a structured learning journey.\n\nThis course is based on Blender 5 & UE5.7 - Stylized Haunted Street Kit, by 3D Tudor (Neil Ian Bettison).\n\nThis course is licensed and distributed by Packt. All rights reserved.\n\nPackt is one of the world's most prolific publishers of cutting-edge technical content. For over two decades we've made it our mission to curate and publish the knowledge of only the very best technical experts.\n\nWe focus on real-world courses that help our customers get the job done, with coverage that extends across a wide range of established and cutting-edge technical topics. If you're an individual or an organisation that embraces learning by doing, Packt is the perfect fit for you.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 798726,
+        "courses_taught": 2790,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-unreal-engine-integration-and-cinematic-scene-ehnacement-ljujq",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/design-of-transmission-line-modelling-and-performance": {
+    "title": "Design of Transmission Line: Modelling and Performance",
+    "provider": "L&T EduTech",
+    "description": "This course is designed to provide a detailed exploration of the critical elements involved in transmission lines' design, modeling, and performance assessment.\n\nBy enrolling in this course, participants will not only gain theoretical knowledge but also practical skills that are directly applicable in the field of transmission line engineering. Whether you're a student aspiring to enter the industry or a professional seeking to deepen your expertise, this course offers a unique blend of theoretical insights and hands-on applications, equipping you with the tools to excel in this dynamic field.\n\nBy the end of this course, you will be able to:\n•\tMaster the intricacies of transmission line parameters, including inductance, and capacitance, with different configurations.\n•\tEvaluate the performance of short, medium, and long transmission lines, and employ ABCD constants for accurate modeling.\n•\tInvestigate phenomena like corona discharge, electromagnetic interference, and corona loss measurements, essential for mitigating environmental impacts.\n•\tGain proficiency in MATLAB for calculating transmission line parameters, enabling practical application in real-world scenarios.\n\nThis course stands out for its hands-on MATLAB demonstrations, providing learners with practical skills for transmission line analysis. Additionally, it offers a specialized focus on corona discharge and its effects, addressing a critical aspect of high-voltage transmission. The inclusion of real-world case studies and environmental impact assessments further distinguishes this course as a holistic exploration of transmission line engineering.\n\nTo be successful in this course, you should have a background in basic electrical engineering principles, including knowledge of circuit analysis, electromagnetism, and mathematical modeling. Familiarity with MATLAB or similar programming languages will be beneficial for hands-on exercises.",
+    "image": "/logos/l-t-edutech.png",
+    "coursera": 4.7,
+    "starisk": 4.9,
+    "spread": 0.28,
+    "spread_weighted": 0.28,
+    "reviews": 12,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 11
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Design of Transmission Line: Modelling and Performance write a small review on this course The Design of Transmission Line: Modelling and Performance course is an excellent resource for anyone interested in the field of electrical engineering, particularly in transmission line design and analysis. Here are some key points about the course: Comprehensive Coverage: The course provides a detailed exploration of critical elements involved in transmission lines' design, modeling, and performance assessment. It covers both theoretical knowledge and practical skills, making it suitable for students and professionals alike. Hands-On MATLAB Demonstrations: One of the standout features of this course is its hands-on MATLAB demonstrations. These practical exercises help learners apply their knowledge to real-world scenarios, enhancing their understanding of transmission line analysis. Focus on Corona Discharge: The course offers a specialized focus on corona discharge and its effects, which is a critical aspect of high-voltage transmission. This includes investigating phenomena like corona loss measurements and electromagnetic interference. …",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 12,
+    "ratings_total": 48,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 11,
+      "5": 35
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Subject Matter Expert",
+        "slug": "~113266557",
+        "url": "https://www.coursera.org/instructor/~113266557",
+        "page": "subject-matter-expert",
+        "id": "113266557",
+        "role": "L&T Edutech",
+        "department": null,
+        "learners": 292184,
+        "courses_taught": 176,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/82/ee6cd549cd434595b1a261ec3bfdca/Logo-1200X1200-0209.jpg"
+      }
+    ],
+    "categories": [
+      "Physical Science and Engineering"
+    ],
+    "level": "Intermediate",
+    "enrollment": 5450,
+    "type": "course",
+    "slug": "learn/design-of-transmission-line-modelling-and-performance",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/philanthropie": {
+    "title": "La Philanthropie : Comprendre et Agir",
+    "provider": "ESSEC Business School",
+    "description": "Littéralement « amour de l’humanité », la philanthropie désigne aujourd’hui l'ensemble des dons librement consentis par des acteurs privés en faveur de l'intérêt général. Dans les médias, la philanthropie est incarnée aujourd’hui par les milliardaires américains Bill Gates et Warren Buffet qui ont donné une grande part de leur fortune à une fondation en faveur de la santé et de l’éducation. Mais cette vision est partielle : la philanthropie est très active dans la plupart des régions du monde, pas seulement aux Etats-Unis, et ce ne sont pas seulement les très riches qui donnent, puisque de nombreux particuliers et entreprises s’impliquent. \n\nEn ce début de XXIe siècle marqué par les crises économiques et politiques, la philanthropie joue un rôle croissant pour répondre aux grands défis de notre temps. Alternative au modèle marchand et à la redistribution publique via l’impôt, le don privé est activement recherché pour financer la lutte contre la pauvreté, l’éducation, la recherche médicale ou la culture… Partout dans le monde, les fondations se multiplient, les dons se développent et influencent la vie de très nombreuses personnes. Les besoins sont immenses et la concurrence pour trouver des fonds n’a jamais été aussi vive. \n\nMalgré son importance, la philanthropie reste mal connue notamment en France et en Europe. Plusieurs questions clés restent en suspens : De quoi parle-t-on exactement ? Qu’est-ce qui motive les philanthropes et favorise leur action ? Quelles sont les différentes façons d’agir en philanthropie ? Quel est son impact et comment l’évaluer? L’objectif de ce MOOC est de répondre à ces quatre grandes questions, en mobilisant les dernières avancées en matière de recherche et le point de vue d’experts reconnus dans leur domaine. \n\nQue vous soyez simplement curieux de découvrir le sujet, déjà donateur ou engagé dans une démarche philanthropique, ou un professionnel qui accompagne ou sollicite des philanthropes, ce MOOC est fait pour vous ! Chaque semaine, vous progresserez grâce à des vidéos alliant théorie et pratique, des lectures pour aller plus loin, des quiz pour renforcer vos acquis et des forums où vous pourrez échanger entre participants et avec l’équipe pédagogique. A l’issue de ce MOOC, vous aurez toutes les clés en main pour comprendre et agir en faveur d’un monde meilleur !\n\nCe MOOC est réalisé par la chaire Philanthropie de l’ESSEC, en collaboration avec la Fondation de France. \n\nLa chaire Philanthropie de l’ESSEC bénéficie du soutien de la Fondation de France, de la Fondation Daniel & Nina Carasso, des Fondations Edmond de Rothschild, de la Fondation Bettencourt Schueller et de la Fondation Caritas France.",
+    "image": "/logos/essec-business-school.png",
+    "coursera": 4.8,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 20,
+    "review_counts": {
+      "5.0": 20
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Merci pour ce MOOC très bien réalisé. En tant que fundraiser en transition j'ai apprécié revoir des têtes connues et enrichir mes connaissances sur le sujet. Victor",
+      "stars": 5.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 58,
+    "ratings_total": 133,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 28,
+      "5": 105
+    },
+    "instructors": [
+      {
+        "name": "Arthur Gautier",
+        "slug": "arthurgautier",
+        "url": "https://www.coursera.org/instructor/arthurgautier",
+        "page": "arthurgautier",
+        "id": "4451871",
+        "role": "Directeur exécutif de la Chaire Philanthropie - ESSEC Business School",
+        "department": "Chaire Philanthropie",
+        "learners": 8442,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/18/7f4d900d8f11e797ec897540283a98/GAUTIER-_1_.jpg"
+      },
+      {
+        "name": "Anne-Claire Pache",
+        "slug": "acpache",
+        "url": "https://www.coursera.org/instructor/acpache",
+        "page": "acpache",
+        "id": "9316988",
+        "role": "Professeur titulaire de la Chaire Philanthropie - ESSEC Business School",
+        "department": "Chaire Philanthropie",
+        "learners": 8442,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/e2/c865b03e7411e4bafa6d4ea74cb40b/pache09.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences",
+      "Business"
+    ],
+    "level": "Mixed",
+    "enrollment": 8442,
+    "type": "course",
+    "slug": "learn/philanthropie",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/cpanel-basics-configure-manage-optimize": {
+    "title": "cPanel Basics: Configure, Manage & Optimize",
+    "provider": "EDUCBA",
+    "description": "Build practical cPanel skills to configure, manage, and optimize a website hosting environment with confidence. Designed for beginners, aspiring web administrators, entrepreneurs, and students, this course provides a step-by-step introduction to the cPanel interface and essential website administration tasks.\n\nYou’ll begin by exploring the cPanel dashboard and learning to identify and interpret its key features. You’ll then configure domain registration, hosting accounts, and name server connections to establish a functional online presence. As you progress, you’ll customize dashboard settings, update account details, manage users securely, and use cPanel’s File Manager and Image tools to control website files and media.\n\nBy the end of the course, you’ll be able to navigate cPanel, connect domains to hosting accounts, maintain account settings, and manage files and images for smoother website deployment and maintenance. What makes this course distinctive is its structured progression from hosting fundamentals to practical account and file management. Theory, focused demonstrations, and lesson objectives based on Bloom’s Taxonomy help you understand not only how cPanel tools work, but also how to apply them to real-world hosting needs. Enroll to develop the practical skills needed to manage your hosting environment more independently and reduce reliance on technical support.",
+    "image": "/logos/educba.jpg",
+    "coursera": 5.0,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 17,
+    "review_counts": {
+      "5.0": 17
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "cPanel Basics: Configure, Manage & Optimize is an excellent beginner-friendly course that explains hosting and cPanel management in a very clear and structured way. The step-by-step approach makes learning easy and practical.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 17,
+    "ratings_total": 17,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 17
+    },
+    "instructors": [
+      {
+        "name": "EDUCBA",
+        "slug": "~136048342",
+        "url": "https://www.coursera.org/instructor/~136048342",
+        "page": "educba",
+        "id": "136048342",
+        "role": null,
+        "department": null,
+        "learners": 523537,
+        "courses_taught": 1786,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/9fb4dc67aa400684506807b78bf757/Educba-logo-Symbol-360-x-360-with-White-BG.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "level": "Mixed",
+    "type": "course",
+    "slug": "learn/cpanel-basics-configure-manage-optimize",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/3d-specialized-anatomy-physiology-systems-interactive-course": {
+    "title": "Integrating Specialized Body Functions",
+    "provider": "Immersify",
+    "description": "This course explores the urinary, nervous, endocrine, reproductive, and integumentary systems, focusing on how they integrate within the body and regulate homeostasis. \n\nLearners will understand how these systems function independently and collaboratively, while also studying common conditions such as hormonal imbalances and neurological disorders. \n\nDesigned for those curious to learn about systems of the human body, including medical, nursing, and allied health students, this course includes clear explanations, immersive 3D visuals, and practical case studies to provide a deeper understanding of the body's specialized processes.",
+    "image": "/logos/immersify.png",
+    "coursera": 4.1,
+    "starisk": 3.4,
+    "spread": 1.96,
+    "spread_weighted": 1.96,
+    "reviews": 5,
+    "review_counts": {
+      "1.0": 2,
+      "5.0": 3
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "super amazing but we need arbic subtitle please",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 5,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Hilary Gupte",
+        "slug": "~166856472",
+        "url": "https://www.coursera.org/instructor/~166856472",
+        "page": "hilary-gupte",
+        "id": "166856472",
+        "role": null,
+        "department": null,
+        "learners": 15529,
+        "courses_taught": 14,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a1/8598765f21458589f61680c11e74f8/professional-photo-2023-2-.jpg"
+      },
+      {
+        "name": "Olivia Bradbury",
+        "slug": "~166856442",
+        "url": "https://www.coursera.org/instructor/~166856442",
+        "page": "olivia-bradbury",
+        "id": "166856442",
+        "role": null,
+        "department": null,
+        "learners": 15529,
+        "courses_taught": 14,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/f5/39f2e2fb894fcb92e39430e807722c/Liv-Headshot-crop.jpg"
+      },
+      {
+        "name": "Maxwell Boardman",
+        "slug": "~166856230",
+        "url": "https://www.coursera.org/instructor/~166856230",
+        "page": "maxwell-boardman",
+        "id": "166856230",
+        "role": null,
+        "department": null,
+        "learners": 15529,
+        "courses_taught": 14,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/01/c7d248b06a40e5950488174f68d0b0/circle-profile-image.jpg"
+      },
+      {
+        "name": "Chloe Barrett",
+        "slug": "~167016541",
+        "url": "https://www.coursera.org/instructor/~167016541",
+        "page": "chloe-barrett",
+        "id": "167016541",
+        "role": null,
+        "department": null,
+        "learners": 15529,
+        "courses_taught": 14,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/96/23d41a2eee4e49893f72f647a89421/1676377720903.jpg"
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "level": "Beginner",
+    "enrollment": 2683,
+    "type": "course",
+    "slug": "learn/3d-specialized-anatomy-physiology-systems-interactive-course",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/desarrollo-de-aplicaciones": {
+    "title": "Desarrollo de aplicaciones con Android",
+    "provider": "Universidad Nacional Autónoma de México",
+    "description": "Este curso te permitirá construir tu primer aplicación móvil profesional. Serás capaz de crear y controlar la vida de tus Activities y aprovechar el espacio en pantalla de los diferentes dispositivos Android implementando Fragments en tus aplicaciones. \n\nDale persistencia a tu información utilizando todas las formas de almacenamiento que hay en Android desde un único archivo hasta una Base de Datos.\n\nPodrás evaluar lo aprendido por medio de ejercicios prácticos que te permitirán ir desarrollando tu aplicación.",
+    "image": "/logos/universidad-nacional-autonoma-de-mexico.jpg",
+    "coursera": 4.3,
+    "starisk": 2.9,
+    "spread": 1.67,
+    "spread_weighted": 1.65,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 5,
+      "2.0": 5,
+      "4.0": 3,
+      "5.0": 7
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "El curso está desactualizado y la mayoría de los ejercicios son imposibles de resolver con el material del curso.",
+      "stars": 1.0,
+      "likes": 5
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 133,
+    "ratings_total": 334,
+    "rating_counts": {
+      "1": 24,
+      "2": 10,
+      "3": 27,
+      "4": 52,
+      "5": 221
+    },
+    "instructors": [
+      {
+        "name": "Anahi Salgado",
+        "slug": "anahi-salgado",
+        "url": "https://www.coursera.org/instructor/anahi-salgado",
+        "page": "anahi-salgado",
+        "id": "14422666",
+        "role": "Anahi Salgado. Android Certified Application Developer, programadora, capacitadora y conferencista.",
+        "department": "Universidad Nacional Autónoma de México",
+        "learners": 107065,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/36/c58d00b87c11e59eaffdd1e3640396/Anahi3.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "level": "Intermediate",
+    "enrollment": 34083,
+    "type": "course",
+    "slug": "learn/desarrollo-de-aplicaciones",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/packt-system-design-masterclass-bniz4": {
+    "title": "System Design Masterclass",
+    "provider": "Packt",
+    "description": "This course features Coursera Coach!\nA smarter way to learn with interactive, real-time conversations that help you test your knowledge, challenge assumptions, and deepen your understanding as you progress through the course.\n\nIn this masterclass, you'll learn how to design large-scale systems used by top companies like Instagram, WhatsApp, and YouTube. You'll master system design principles, including defining requirements, estimating capacity, and creating scalable, reliable architectures. Through case studies and hands-on exercises, you'll develop a repeatable framework for approaching system design challenges, from API design to database selection.\n\nYou'll explore how to estimate storage, memory, throughput, and bandwidth, and design APIs for key actions like posting, liking, and messaging. The course will guide you through real-world scenarios, helping you make critical design decisions and ensuring your solutions are scalable, fault-tolerant, and efficient.\n\nThis course is ideal for experienced engineers, system architects, or developers with strong understanding of software architecture, and familiarity with cloud computing and databases.\n\nBy the end, you’ll be prepared to confidently design high-traffic, reliable systems and tackle system design interviews.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "starisk": 2.3,
+    "spread": 1.89,
+    "spread_weighted": 1.89,
+    "reviews": 3,
+    "review_counts": {
+      "1.0": 2,
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "trivial content, absolutely zero substance, poorly delivered. avoid at all cost. waste of time.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 798726,
+        "courses_taught": 2790,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-system-design-masterclass-bniz4",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/packt-quickbooks-focus-on-features-lmnuw": {
+    "title": "QuickBooks - Focus on Features",
+    "provider": "Packt",
+    "description": "This course features Coursera Coach!\nA smarter way to learn with interactive, real-time conversations that help you test your knowledge, challenge assumptions, and deepen your understanding as you progress through the course.\n\nIn this course, you will explore the essential features of QuickBooks that can streamline your business operations, from payment processing to budgeting and project management. You’ll gain an in-depth understanding of how QuickBooks tools like Payments Merchant Services, Checking, Envelopes, and more can improve your financial workflows. With the help of practical tutorials, you'll learn how to configure settings, manage transactions, and leverage features such as recurring transactions, progress invoicing, and job costing.\n\nThroughout the course, you will be guided through step-by-step processes for setting up QuickBooks for various business functions. From creating invoices and managing payments to forecasting cash flow and tracking project progress, this course covers all aspects of QuickBooks that can help you optimize your financial operations.\n\nThis course is ideal for individuals looking to manage their finances more effectively using QuickBooks. Small business owners, accountants, and financial professionals will benefit from the insights provided. While no prior experience with QuickBooks is required, a basic understanding of accounting principles is recommended.\n\nBy the end of the course, you will be able to configure QuickBooks Payments and Checking, manage job costing and progress invoicing, streamline budgeting, and utilize advanced forecasting features to optimize your financial workflows.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "ExpertEdge - Course Instructors",
+        "slug": "~203443267",
+        "url": "https://www.coursera.org/instructor/~203443267",
+        "page": "expertedge-course-instructors",
+        "id": "203443267",
+        "role": null,
+        "department": null,
+        "learners": 3643,
+        "courses_taught": 28,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/packt-quickbooks-focus-on-features-lmnuw",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/advanced-spreadsheet-skills-for-financial-analysis": {
+    "title": "Advanced Spreadsheet Skills for Financial Analysis",
+    "provider": "EDUCBA",
+    "description": "Master Advanced Excel skills to perform powerful financial analysis and build real-world financial models. Learn the tools used by top analysts to transform data into actionable insights.\n\nThis course is designed to bridge the gap between basic Excel knowledge and professional financial analysis. You will learn how to use advanced formulas, lookup functions, and data analysis tools to solve real business problems.\n\nThrough hands-on lessons, you will explore key Excel features such as VLOOKUP, INDEX-MATCH, data tables, Solver, and Pivot Tables. You will also learn how to clean, transform, and visualize data using advanced charts and dashboards.\n\nBy the end of this course, you will be able to build dynamic financial models, perform scenario analysis, and present insights effectively using Excel. Whether you are a student, finance professional, or aspiring analyst, this course will help you boost productivity and advance your career.",
+    "image": "/logos/educba.jpg",
+    "coursera": null,
+    "starisk": 4.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "4.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "EDUCBA",
+        "slug": "~136048342",
+        "url": "https://www.coursera.org/instructor/~136048342",
+        "page": "educba",
+        "id": "136048342",
+        "role": null,
+        "department": null,
+        "learners": 523537,
+        "courses_taught": 1786,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/9fb4dc67aa400684506807b78bf757/Educba-logo-Symbol-360-x-360-with-White-BG.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/advanced-spreadsheet-skills-for-financial-analysis",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/reclaiming-the-street": {
+    "title": "Reclaiming the Street for Livable Urban Spaces",
+    "provider": "University of Amsterdam",
+    "description": "In Reclaiming the Street, you will learn about the mechanisms of change and will be challenged to apply this knowledge to start creating vibrant streetscapes in your neighbourhood. This six week course will guide you through seminal academic work on the topics of transition management and street experiments while providing practical insights from practitioners from around the world. A final peer-reviewed project integrates key takeaways from each module of this course to help you write an actionable plan for change.\n\nThis online course is supported by the EIT Urban Mobility’s Competence Hub. EIT Urban Mobility is an initiative of the European Institute of Innovation and Technology (EIT) that has been working since January 2019 to encourage positive changes in the way people move around cities in order to make them more sustainable and liveable places.",
+    "image": "/logos/university-of-amsterdam.jpg",
+    "coursera": 4.7,
+    "starisk": 4.3,
+    "spread": 0.92,
+    "spread_weighted": 1.02,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 3,
+      "4.0": 1,
+      "5.0": 15
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "I have no complaint about course content but the way it was conducted is very impersonal despite it is about having communication. None of the instructors emails were provided even for the period the content was accessed. Whatever the questions and quizes were asked it seems to be that the instructors wanted more ideas for their future research rather than sharing that information with other learners. We don't know who else was in the class. This class is is no difference from the Youtube videos. As it was communicated as a certificate cource, Please send a proper certificate to my email address that I can print. A digital certificate cost is covered in my fee, hopefully. Best regards, Aruna Reddi",
+      "stars": 3.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 24,
+    "ratings_total": 88,
+    "rating_counts": {
+      "1": 0,
+      "2": 4,
+      "3": 3,
+      "4": 11,
+      "5": 70
+    },
+    "instructors": [
+      {
+        "name": "Marco te Brömmelstroet",
+        "slug": "brommelstroet",
+        "url": "https://www.coursera.org/instructor/brommelstroet",
+        "page": "brommelstroet",
+        "id": "41558016",
+        "role": "Prof. Dr.",
+        "department": "AISSR",
+        "learners": 27946,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/34/3f55cf8fdf485ea03793701934e560/01-Brommelstroet-Marco-te-hoogleraar-FMG-Foto.Gillissen0gmail.com-IMG_6448b.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences"
+    ],
+    "level": "Beginner",
+    "enrollment": 12023,
+    "type": "course",
+    "slug": "learn/reclaiming-the-street",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/copy-of-glasscock": {
+    "title": "English and Academic Preparation - Grad Track",
+    "provider": "Rice University",
+    "description": "The English and Academic Preparation – Grad Track non-credit course is for students who wish to strengthen their academic skills in preparation for graduate studies. This certificate course is designed to help both domestic and international students communicate more effectively in spoken and written contexts, read and comprehend scholarly texts, and take notes more efficiently. Ideally, prospective students have completed or are near completion of a bachelor’s degree and would like to study for a master’s or doctorate degree in the United States.\n\nThe total length of time required to complete the course is approximately 4 weeks. Students should expect to spend about 3-4 hours per week working with the materials and assignments.\n\nThe course is made up of 4 modules:\n•\tListening, Speaking, and Critical Thinking\n•\tWriter’s Workshop\n•\tReading and Note-taking\n•\tCapstone Project\n\nEach module consists of video lessons, opportunities for practicing English and academic skills, interactive discussion boards with classmates, and graded activities. The course is asynchronous, which means that the lessons and their activities can be completed at any time of day or night.",
+    "image": "/logos/rice-university.webp",
+    "coursera": 4.6,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 4,
+    "review_counts": {
+      "5.0": 4
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "AmazingTalker's AI ranking continually assesses tutor performance to give you the best tutor recommendations",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 25,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 20
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Alice Llanos",
+        "slug": "alicellanos",
+        "url": "https://www.coursera.org/instructor/alicellanos",
+        "page": "alicellanos",
+        "id": "69644478",
+        "role": "Instructor & Content Developer",
+        "department": "Language Programs at the Glasscock School of Continuing Studies at Rice University",
+        "learners": 191910,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/fa/abcd2e2b3448f4aa8359e54ecc8d1f/headshot-3-2-.jpg"
+      },
+      {
+        "name": "Rachel Kraut, Ph.D.",
+        "slug": "rachelkraut",
+        "url": "https://www.coursera.org/instructor/rachelkraut",
+        "page": "rachelkraut",
+        "id": "19640081",
+        "role": "Director of Innovative Academic Programs, Language Programs",
+        "department": "Language Programs at the Glasscock School of Continuing Studies at Rice University",
+        "learners": 191910,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/86/03992ce19a4e4592adafaf431b7d03/Rachel-Kraut-headshot.jpg"
+      }
+    ],
+    "categories": [
+      "Language Learning"
+    ],
+    "level": "Intermediate",
+    "enrollment": 10616,
+    "type": "course",
+    "slug": "learn/copy-of-glasscock",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/solidwaste-collection-storage-and-transportation": {
+    "title": "Solid Waste Collection, Storage and Transportation",
+    "provider": "L&T EduTech",
+    "description": "The course offers a comprehensive understanding of solid waste management (SWM), covering essential concepts, technologies, and policies. Beginning with the definition and classification of solid waste, it delves into the Indian scenario, integrated SWM strategies, and policy evolution. Learners will explore waste quantification, characterization methods, and modern collection systems. Advanced topics include vehicle routing, transfer stations, life cycle assessments, carbon footprints, and smart solutions like sensor-based monitoring and data analytics. Practical insights through case studies will prepare participants to address real-world challenges and design sustainable, efficient, and innovative SWM systems.\nTarget Learners:\n§Undergraduate students of Civil Engineering\n§Post-Graduate Students of Environmental Engineering\n§Practicing Engineers\n§Faculties of Civil Engineering Domain",
+    "image": "/logos/l-t-edutech.png",
+    "coursera": 4.6,
+    "starisk": 4.3,
+    "spread": 0.94,
+    "spread_weighted": 0.94,
+    "reviews": 3,
+    "review_counts": {
+      "3.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I am very happy this training because I have learned a lot about the Solid Waste Management. And I wish to work on the environmental waste management area. Can you please send me my certificate to my email: joaonhimi1@gmail.com",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 17,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 1,
+      "5": 13
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Subject Matter Expert",
+        "slug": "~113266557",
+        "url": "https://www.coursera.org/instructor/~113266557",
+        "page": "subject-matter-expert",
+        "id": "113266557",
+        "role": "L&T Edutech",
+        "department": null,
+        "learners": 292184,
+        "courses_taught": 176,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/82/ee6cd549cd434595b1a261ec3bfdca/Logo-1200X1200-0209.jpg"
+      }
+    ],
+    "categories": [
+      "Physical Science and Engineering"
+    ],
+    "level": "Intermediate",
+    "enrollment": 2880,
+    "type": "course",
+    "slug": "learn/solidwaste-collection-storage-and-transportation",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "learn/gst-registration-tax-concepts": {
+    "title": "GST Registration and Tax Concepts",
+    "provider": "EDUCBA",
+    "description": "Learn GST registration, taxable person rules, job work provisions, and compliance concepts through practical business scenarios. Build the confidence to determine GST registration liability, interpret turnover rules, and apply GST provisions accurately.\n\nThis course provides a structured introduction to Goods and Services Tax (GST), starting with core GST concepts, indirect taxation principles, and the role of GST in business transactions. You’ll explore job work provisions, movement of goods, tax rate classifications, and practical GST applications that help strengthen your understanding of real-world compliance.\n\nAs the course progresses, you’ll learn how to identify taxable persons, calculate aggregate turnover, understand GST registration thresholds, and evaluate when registration becomes mandatory. The course also covers exemptions, special provisions for handicraft goods, job worker benefits, and rules for electronic commerce operators.\n\nYou’ll further explore the complete GST registration lifecycle, including application, verification, GSTIN structure, multiple registrations, and cancellation procedures. Practical illustrations and scenario-based explanations make complex GST provisions easier to understand and apply.\n\nBy the end of the course, you’ll be able to confidently analyze GST registration requirements, interpret taxable person and turnover rules, understand job work and exemption provisions, and apply GST compliance concepts in professional, academic, or business environments.",
+    "image": "/logos/educba.jpg",
+    "coursera": 4.8,
+    "starisk": 4.8,
+    "spread": 0.41,
+    "spread_weighted": 0.41,
+    "reviews": 19,
+    "review_counts": {
+      "4.0": 4,
+      "5.0": 15
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I’m genuinely pleased with what I got from this course. It gave me useful knowledge, new ideas, and more confidence in the subject.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 19,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 15
+    },
+    "instructors": [
+      {
+        "name": "EDUCBA",
+        "slug": "~136048342",
+        "url": "https://www.coursera.org/instructor/~136048342",
+        "page": "educba",
+        "id": "136048342",
+        "role": null,
+        "department": null,
+        "learners": 523537,
+        "courses_taught": 1786,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/9fb4dc67aa400684506807b78bf757/Educba-logo-Symbol-360-x-360-with-White-BG.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Mixed",
+    "type": "course",
+    "slug": "learn/gst-registration-tax-concepts",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/creer-des-infographies-avec-prezi": {
+    "title": "Créer des infographies avec Prezi",
+    "provider": "Coursera",
+    "description": "Ce projet va vous permettre de découvrir Prezi, plateforme en ligne de conception de présentations et de contenu Marketing en tout genre. Vous découvrirez les fonctionnalités de Prezi qui vont vous permettre de créer des infographies engageantes et professionnelles avec Prezi.\nCe projet est destiné aux personnes  qui souhaiteraient apprendre à utiliser Prezi pour créer du contenu des infographies claires, engageantes, de haute qualité et dynamiques.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Sara Nefzaoui",
+        "slug": "sara-nefzaoui",
+        "url": "https://www.coursera.org/instructor/sara-nefzaoui",
+        "page": "sara-nefzaoui",
+        "id": "26958800",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 67523,
+        "courses_taught": 115,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/73/27e3380e874e978efb86d5431e203c/sara.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/creer-des-infographies-avec-prezi",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/googlecloud-improving-network-performance-i-esfwh": {
+    "title": "Improving Network Performance I",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab, you'll work on practical elements of performance testing, with an eye to improving network bandwidth in your environment by using different core sizes and internal vs. external networks.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4913434,
+        "courses_taught": 2354,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-improving-network-performance-i-esfwh",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/set-up-clockify-workspace": {
+    "title": "Set Up a Clockify Workspace",
+    "provider": "Coursera",
+    "description": "In this project, you will set up a workspace in Clockify to track billable hours for a small business. Clockify is a great free software for time tracking and generating reports. It will help your business stay organized and prepare for future growth.\n\n\nNote: This course works best for learners who are based in the North American region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Emily Carlson",
+        "slug": "emilycarlson",
+        "url": "https://www.coursera.org/instructor/emilycarlson",
+        "page": "emilycarlson",
+        "id": "50118011",
+        "role": "Project Manager",
+        "department": "Freedom Learning Group",
+        "learners": 6711,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/3b/041e45463c41ba9bc1d0af22279da1/20190422_112048.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/set-up-clockify-workspace",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/como-hacer-publicidad-en-instagram": {
+    "title": "Cómo hacer publicidad en instagram",
+    "provider": "Coursera",
+    "description": "En este proyecto estaremos trabajando campañas y publicidad en Instagram. Instagram es una plataforma social que nos permite interactuar con millones de personas a través de ella. Hoy día, se ha movido a convertirse en una plataforma de ventas con su división de E-Commerce. La plataforma cuenta con más de dos billones de usuarios activos y es una de las plataformas sociales más populares hoy día. Por esta razón, Instagram se ha convertido en una plataforma de oportunidad para pequeños negocios, artistas y personas que desean crecer su presencia en las redes sociales. Una de las mejores maneras de conseguir seguidores y posibles clientes es haciendo publicidad en Instagram. Instagram es una plataforma de META, y META tiene un sistema excelente a la hora de crear y optimizar tus anuncios y publicidades. En este proyecto guiado hablaremos sobre esto y aprenderemos a hacerlo paso a paso. Prepárate para llevar tu experiencia como gerente de redes sociales al próximo nivel.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 4.3,
+    "spread": 1.21,
+    "spread_weighted": 1.25,
+    "reviews": 16,
+    "review_counts": {
+      "1.0": 1,
+      "2.0": 1,
+      "3.0": 1,
+      "4.0": 2,
+      "5.0": 11
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Es necesario tener facebook, si no se tiene una cuenta no se puede hacer el curso. Yo no pude hacer el curso.",
+      "stars": 2.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 16,
+    "ratings_total": 50,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 5,
+      "4": 11,
+      "5": 32
+    },
+    "instructors": [
+      {
+        "name": "Monica I. Heredia Rodriguez",
+        "slug": "monicaines",
+        "url": "https://www.coursera.org/instructor/monicaines",
+        "page": "monicaines",
+        "id": "94500564",
+        "role": "Social Media Manager",
+        "department": "Marketing",
+        "learners": 144709,
+        "courses_taught": 24,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/66/702c48403f4a76a2eb0965c4486527/216366067_3945162365595874_5196097662514363387_n.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/como-hacer-publicidad-en-instagram",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/data-science-coding-challenge-loan-default-prediction": {
+    "title": "Data Science Coding Challenge: Loan Default Prediction",
+    "provider": "Coursera",
+    "description": "In this coding challenge, you'll compete with other learners to achieve the highest prediction accuracy on a machine learning problem. You'll use Python and a Jupyter Notebook to work with a real-world dataset and build a prediction or classification model.\n\nImportant Information:\n\nHow to register?\n\nTo participate, you’ll need to complete simple steps. First, click the “Start Project” button to register.\n\nNext, you’ll need to create a Coursera Skills Profile, which only takes a few minutes. We’ll send you a profile link the week of the challenge.\n\nWhen does the challenge start?\n\nThe coding challenge begins Tuesday, August 29th, at 8 AM (PST) and closes Thursday, August 31st, at 11:59 PM (PST). If you’re registered, you’ll receive a reminder email on the challenge start date. \n\nPlease note this is a timed competition. Once the challenge is unlocked, you’ll have 72 hours to complete it. You can submit as many times as you would like within this timeframe.\n\nWhat will the winners receive?\n\nParticipants will be evaluated based on their model’s prediction accuracy. The top 20% of participants will receive an achievement badge on their Coursera Skills Profile, highlighting their performance to recruiters.  The top 100 performers will get complimentary access to select Data Science courses.\n\nAll participants can showcase their projects to potential employers on their Coursera Skills Profile.\n\nWinners will be notified by email the week of September 10th.\n\nGood luck, and have fun!",
+    "image": "/logos/coursera.png",
+    "coursera": 4.7,
+    "starisk": 4.9,
+    "spread": 0.22,
+    "spread_weighted": 0.22,
+    "reviews": 19,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 18
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I would love to participate in more such projects. Sadly, I couldn't keep improving my model this time as I am travelling later today. Looking forward to seeing the best performing submissions.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 25,
+    "ratings_total": 115,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 6,
+      "4": 21,
+      "5": 87
+    },
+    "instructors": [
+      {
+        "name": "Justin Flett",
+        "slug": "~89951351",
+        "url": "https://www.coursera.org/instructor/~89951351",
+        "page": "justin-flett",
+        "id": "89951351",
+        "role": "Senior Solutions Engineer",
+        "department": "Teaching and Learning",
+        "learners": 39590,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/51/349d062be34507bb889f5a780e95d2/CourseraLogo.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Computer Science"
+    ],
+    "type": "project",
+    "slug": "projects/data-science-coding-challenge-loan-default-prediction",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/finite-element-method-linear-nonlinear-analysis-post-processing": {
+    "title": "FEM - Linear, Nonlinear Analysis & Post-Processing",
+    "provider": "Coursera",
+    "description": "In this hands-on project, you will learn about the Finite Element Method (FEM) and perform a linear & nonlinear static analysis study using the cloud-based simulation tool SimScale. We will set up simulation cases with provided geometries to learn the fundamentals of the Finite Element Method and how a static linear and nonlinear analysis is approached in the first place. We will walk through the classical three step process of every simulation which includes the pre-processing, processing and post-processing step.\n\nSimScale is an engineering simulation platform that is revolutionizing the way engineers, designers, scientists, and students design products. The SimScale platform is accessible completely via a standard web browser, with an easy-to-use interface which supports numerous simulation types including solid mechanics (FEM), fluid dynamics (CFD) & thermodynamics.\n\nThis course runs on Coursera's hands-on project platform called Rhyme. On Rhyme, you do projects in a hands-on manner in your browser. You will get instant access to pre-configured cloud desktops containing all of the software and data you need for the project, for this project you need no special setup or any data. Everything is already set up directly in your internet browser so you can just focus on learning!\n\nNotes:\n- This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.7,
+    "starisk": 4.1,
+    "spread": 1.43,
+    "spread_weighted": 1.7,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 3,
+      "5.0": 17
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "This is more of a marketing for simscale and basically you pay for this!",
+      "stars": 1.0,
+      "likes": 3
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 36,
+    "ratings_total": 221,
+    "rating_counts": {
+      "1": 5,
+      "2": 1,
+      "3": 3,
+      "4": 46,
+      "5": 166
+    },
+    "instructors": [
+      {
+        "name": "Jousef Murad",
+        "slug": "jousefmrd",
+        "url": "https://www.coursera.org/instructor/jousefmrd",
+        "page": "jousefmrd",
+        "id": "27067111",
+        "role": "Mechanical Engineer",
+        "department": null,
+        "learners": 69053,
+        "courses_taught": 9,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/9a/aa7bfeabf24442964af7b16834d136/photo5467793612248035502.jpg"
+      }
+    ],
+    "categories": [
+      "Physical Science and Engineering"
+    ],
+    "type": "project",
+    "slug": "projects/finite-element-method-linear-nonlinear-analysis-post-processing",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/serverless-apps-in-c-sharp-azure-function-apps": {
+    "title": "Serverless Apps in C#: Azure Function Apps",
+    "provider": "Coursera",
+    "description": "In this 2-hour project-based course, you will learn the fundamentals of building and deploying a cloud-based API using C# and Microsoft Azure. We will construct a fully functional URL shortening service with Azure Function Apps and Azure Table Storage. \n\nAzure Functions is a serverless computing service from Microsoft that allows you to run code without managing infrastructure. This project teaches you how to use Azure function apps to build asynchronous API endpoints, integrate Azure storage, and deploy our function app to the cloud.\n\nThis course is aimed at intermediate-level learners who are looking to gain practical experience with serverless computing and cloud development using C#. \n\nTo complete this project, you should possess the following foundational knowledge and resources: a Microsoft Azure free trial account, familiarity with HTTP methods (GET, POST), request/response structures, and HTTP status codes, an understanding of JSON format for data exchange, proficiency in navigating the Azure portal for resource management, and basic skills in string formatting and concatenation.\n\n By the end of this course, you will have a deployed URL shortening API, replicating real-world applications in marketing and link management, and gain hands-on experience with essential cloud development skills.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Mohammed Al-Mousa",
+        "slug": "mohammedwed",
+        "url": "https://www.coursera.org/instructor/mohammedwed",
+        "page": "mohammedwed",
+        "id": "30601733",
+        "role": "Software Architect | veraxity.dev",
+        "department": null,
+        "learners": 83274,
+        "courses_taught": 20,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6e/5e93b996744d73b6ba5ae9e4414830/IMG-20260519-WA0012.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/serverless-apps-in-c-sharp-azure-function-apps",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/classroom-visualizations-collaborations-popplet": {
+    "title": "Visualizing and Collaborating with Popplet",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will be able to use Popplet as a teaching and learning tool with your students. Popplet allows users to create colourful graphic organizers complete with videos, hyperlinks, and more. Graphic organizers allow teachers to communicate information in a clear and organized manner, whether teaching online or in person. For students, graphic organizers are an essential step when planning writing and project ideas, presenting new information, and much more. As we work togther throughout this project, you will become a confident Popplet user, allowing your teaching and your student’s learning to thrive in new ways.\n\n*You will need a free trial of Popplet for this project.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Rachel Lindsay",
+        "slug": "rachel-",
+        "url": "https://www.coursera.org/instructor/rachel-",
+        "page": "rachel-",
+        "id": "68195363",
+        "role": "Educator",
+        "department": null,
+        "learners": 112781,
+        "courses_taught": 44,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ab/579aa485ea45f69404e4f1ce481fb6/me.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences",
+      "Personal Development"
+    ],
+    "type": "project",
+    "slug": "projects/classroom-visualizations-collaborations-popplet",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/creating-budget-microsoft-excel": {
+    "title": "Creating a Budget with Microsoft Excel",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will learn how to create a budget template in an Excel Spreadsheet by using a free version of Microsoft Office Excel.  \n\nExcel is a spreadsheet that is similar in layout as accounting spreadsheets. It consists of individual cells that can be used to build functions, formulas, tables, and graphs that easily organize and analyze large amounts of information and data. While a budget helps you stay within estimated costs and expenses for either a business or a family. We will learn to create a budget both automatically and manually, step by step. By utilizing Microsoft Excel you will reduce the burden of budgeting and see increase in accuracy. It will allow you to scale budgeting and to make record keeping and tracking of expenditures easier. We will also use basic graphing for presenting budget tracking. You do not need to be an advance user of Microsoft Excel as we will show you how to use templates that are provided in the program and simple formulas to create a budget for any reason.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.7,
+    "spread": 0.68,
+    "spread_weighted": 0.81,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "4.0": 1,
+      "5.0": 18
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "It's a decent course if you are a complete beginner to Excel, however, it's listed as an intermediate level course. There is nothing really indicating this course is at that intermediate level. The topics are too simple and linear. However, the instructor was good at explaining each step and going at a reasonable pace which to a novice is perfect to begin with.",
+      "stars": 2.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 121,
+    "ratings_total": 650,
+    "rating_counts": {
+      "1": 17,
+      "2": 18,
+      "3": 31,
+      "4": 147,
+      "5": 437
+    },
+    "instructors": [
+      {
+        "name": "Summer Scaggs",
+        "slug": "~92868426",
+        "url": "https://www.coursera.org/instructor/~92868426",
+        "page": "summer-scaggs",
+        "id": "92868426",
+        "role": null,
+        "department": null,
+        "learners": 1528384,
+        "courses_taught": 6,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/89/360c91ea8e4e5d908b1fb51f1027b9/IMG_2583.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/creating-budget-microsoft-excel",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/developpe-site-internet-gratuit-wordpress": {
+    "title": "Développe un site Internet gratuit avec WordPress",
+    "provider": "Coursera",
+    "description": "À la fin de ce projet, vous apprendrez à développer votre site Web gratuit créé dans WordPress à des fins personnelles ou commerciales.\nCe projet guidé s'adresse aux personnes ayant déjà créé leur site web sur WordPress et souhaitant désormais ajouter des pages, créer des articles et publier des médias.\nWordPress offre une grande variété d’options et de possibilités pour la création de sites Web gratuits tels qu’un site commercial, un blog, une galerie de photos, entre autres, vous permettant de créer une plate-forme en ligne esthétique et/ou d'ajouter de la valeur marketing à votre entreprise.\nAprès avoir terminé ce projet, vous pourrez créer tous les contenus qui vous plaisent, comme une galerie de photos ou un article de blog. WordPress est une plate-forme simple et gratuite qui fournit tous les outils dont vous avez besoin pour créer un produit organisé et visuellement attrayant tout en offrant une personnalisation et des outils supplémentaires potentiels à bas prix. Tout pour votre site web est disponible sur cette plateforme !\n\nThis course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.2,
+    "starisk": 3.7,
+    "spread": 1.37,
+    "spread_weighted": 1.37,
+    "reviews": 6,
+    "review_counts": {
+      "1.0": 1,
+      "3.0": 1,
+      "4.0": 2,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Coursera est une plateforme conçu pour aider nous développeur web à acquérir plus d'expérience et des certificats professionnel avec des projets guidés par des experts.",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 6,
+    "ratings_total": 17,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 1,
+      "4": 4,
+      "5": 10
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Delphine Sangotokun",
+        "slug": "~99490700",
+        "url": "https://www.coursera.org/instructor/~99490700",
+        "page": "delphine-sangotokun",
+        "id": "99490700",
+        "role": null,
+        "department": null,
+        "learners": 402330,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/18/509c96384c4384a4b9a1a7f4763abd/1517460494978.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/developpe-site-internet-gratuit-wordpress",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/construct-stock-market-indices": {
+    "title": "Construct Stock Market Indices",
+    "provider": "Coursera",
+    "description": "In this 1-hour long project-based course, you will learn how to use Google Finance to import stock price data, identify the free float of the stock, use free-floated weighting to construct an index.\n\nNote: This course works best for learners who are based in the North America region. We're currently working on providing the same experience in other regions.\n\nThis course's content is not intended to be investment advice and does not constitute an offer to perform any operations in the regulated or unregulated financial market.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.5,
+    "starisk": 4.8,
+    "spread": 0.65,
+    "spread_weighted": 0.71,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Lot's of errors by the instructor, but he does correct them later in the program after you've done it wrong. Also, one test question is absolutely incorrect. I think they just made a mistake in the wording of the question.",
+      "stars": 2.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 39,
+    "ratings_total": 222,
+    "rating_counts": {
+      "1": 13,
+      "2": 1,
+      "3": 10,
+      "4": 47,
+      "5": 151
+    },
+    "instructors": [
+      {
+        "name": "Bekhruzbek Ochilov, MCSI, PAGRC",
+        "slug": "ochilov",
+        "url": "https://www.coursera.org/instructor/ochilov",
+        "page": "ochilov",
+        "id": "10043473",
+        "role": "Investment Banker",
+        "department": null,
+        "learners": 438352,
+        "courses_taught": 45,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/41/5a2d25f99f4d4b87c276168ad057aa/IMG_2959-kopi.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/construct-stock-market-indices",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/kayfiat-astikhdam-albarnamaj-easil-liwasayil-altawasul-aliajtimaeii": {
+    "title": "كيفية استخدام البرنامج إيزيل لوسائل التواصل الاجتماعي",
+    "provider": "Coursera",
+    "description": "جزء من التسويق عبر الوسائط الاجتماعية هو تعلم طرق إبداعية لجذب الانتباه إلى المنتجات والخدمات، ولو بميزانية محدودة. في هذا المشروع، سيقوم المتعلمون بإنشاء منشورات معدلة لصور الوسائط الاجتماعية باستخدام الإصدار المجاني لإيزيل.\nبنهاية هذه الدورة، ستتعلم كيفية استخدام موقع إيزيل الإلكتروني والتنقل فيه وستقوم بإنشاء منشور على الانستغرام باستخدام الإصدار المجاني. ستتعلم أيضًا كيفية تعديل قالب في إيزيل لإنشاء مشروع فردي. ستساعدك مهاراتك المكتسبة الجديدة على تسويق أعمالك ومنتجاتك على وسائل التواصل الاجتماعي",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Lamia Labello",
+        "slug": "fr-lamia-labello",
+        "url": "https://www.coursera.org/instructor/fr-lamia-labello",
+        "page": "fr-lamia-labello",
+        "id": "76377122",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 94524,
+        "courses_taught": 31,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ab/0d1239bbb948d3bf694092f4bfca79/Screen-Shot-2020-11-21-at-22.45.54.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/kayfiat-astikhdam-albarnamaj-easil-liwasayil-altawasul-aliajtimaeii",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/googlecloud-fundamentals-of-cloud-logging-ekzu3": {
+    "title": "Fundamentals of Cloud Logging",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this hands-on lab, you learn how to use Cloud Logging to accumulate application logs in a single place, filter to reach the required log, understand how to create logs based metrics for advanced analysis, examine the audit logs use case, and export logs for compliance and/or advanced analysis needs.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4913434,
+        "courses_taught": 2354,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-fundamentals-of-cloud-logging-ekzu3",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/machinedeep-learning-for-mining-quality-prediction-enhanced": {
+    "title": "Machine/Deep Learning for Mining Quality Prediction-Enhanced",
+    "provider": "Coursera",
+    "description": "In this hands-on project, we will train machine learning and deep learning models to predict the % of Silica Concentrate in the Iron ore concentrate per minute. This project could be practically used in Mining Industry to get the % Silica Concentrate at much faster rate compared to the traditional methods.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 7,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 6
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Dr. Ryan Ahmed",
+        "slug": "~48777395",
+        "url": "https://www.coursera.org/instructor/~48777395",
+        "page": "ryan-ahmed",
+        "id": "48777395",
+        "role": "Professor & AI Expert (1M+ Students)",
+        "department": null,
+        "learners": 145274,
+        "courses_taught": 44,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/0f/8af4a501964eb58b75f4484a0e35b3/AI-AGENTS-24-.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/machinedeep-learning-for-mining-quality-prediction-enhanced",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/vue-densemble-visualisation-donnees-canva": {
+    "title": "Vue d’ensemble sur la visualisation de données avec Canva",
+    "provider": "Coursera",
+    "description": "À la fin de ce projet, vous aurez toutes les compétences de base pour réaliser de belles visualisations de données grâce à l’outil de création de graphiques de Canva. Grâce à ce projet, vous serez en mesure de transformer des données brutes en quelque chose de visuel, facile à comprendre et personnalisable pour votre marque ou réseaux sociaux en utilisant les diverses fonctionnalités graphiques proposées par Canva.\n\nCe projet est idéal pour créer des graphiques professionnels en haute résolution et visualiser des données plus facilement sans passer par des logiciels compliqués à apprendre. L’objectif est de vous permettre de créer tout type de visuels graphiques à partir de données pour une visualisation simplifiée.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "starisk": 4.5,
+    "spread": 0.5,
+    "spread_weighted": 0.5,
+    "reviews": 2,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Sara Nefzaoui",
+        "slug": "sara-nefzaoui",
+        "url": "https://www.coursera.org/instructor/sara-nefzaoui",
+        "page": "sara-nefzaoui",
+        "id": "26958800",
+        "role": "Subject Matter Expert",
+        "department": "Freedom Learning Group",
+        "learners": 67523,
+        "courses_taught": 115,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/73/27e3380e874e978efb86d5431e203c/sara.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/vue-densemble-visualisation-donnees-canva",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/build-a-small-simulated-network": {
+    "title": "Build a Small Simulated Network With Cisco Packet Tracker",
+    "provider": "Coursera",
+    "description": "By the end of this project, you will create a small simulated network from scratch using Cisco Packet Tracer. You will be able to identify the basic fundamentals of computer networking and the very basic architecture behind the network devices (Routers and Switches). Moreover, you will learn and practice how to get all these devices and components connected together.  Finally, you will be able to troubleshoot the issues and write some basic commands to get the network fully functioning. The skills gained from this project are very essential in the computer networking field.\n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.4,
+    "starisk": 3.8,
+    "spread": 1.3,
+    "spread_weighted": 1.3,
+    "reviews": 4,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 1,
+      "5.0": 2
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 4,
+    "ratings_total": 38,
+    "rating_counts": {
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 11,
+      "5": 23
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Hussam El Aassar",
+        "slug": "~78377872",
+        "url": "https://www.coursera.org/instructor/~78377872",
+        "page": "hussam-el-aassar",
+        "id": "78377872",
+        "role": null,
+        "department": null,
+        "learners": 4414,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/8d/927f33a1e9438a9b50bdcf2e99486d/image0.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/build-a-small-simulated-network",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/grab-data-fast-with-vertical-and-horizontal-lookup-in-google-sheets": {
+    "title": "Grab Data Fast with Vertical and Horizontal LOOKUP",
+    "provider": "Coursera",
+    "description": "Data can come our way in multiple forms and from multiple file types. It’s likely that at some point you will be faced with a data set that includes categories and subcategories under one heading or under headings with nested subheadings. Cutting through the file structure can seem like a time-consuming task, so it is critical to leverage VLOOKUP and HLOOKUP to pull out the needed data quickly. In this course you will understand how lookup tables work and apply VLOOKUP and HLOOKUP formulas to quickly extract data by treating a section of your spreadsheet as a lookup table. You will do this as we work side-by-side in the free-to-use software Google Sheets.\n\nBy the end of this course, you will understand use cases for using vertical and horizontal lookup to extract data when data sets have categories configured with multiple levels. You will also be able to confidently apply VLOOKUP and HLOOKUP formulas to grab data in any spreadsheet software. \n\nNote: This course works best for learners who are based in the North America region. We’re currently working on providing the same experience in other regions.",
+    "image": "/logos/coursera.png",
+    "coursera": 3.7,
+    "starisk": 2.7,
+    "spread": 1.7,
+    "spread_weighted": 1.66,
+    "reviews": 16,
+    "review_counts": {
+      "1.0": 4,
+      "2.0": 3,
+      "3.0": 2,
+      "5.0": 7
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "This course did an okay job of explaining the LOOKUP functions, but the projects felt like plug-and-play rather than really understanding the process at work. Also, the formulas produced errors on my end, even after I double-checked and even triple-checked to make sure everything was correct.",
+      "stars": 2.0,
+      "likes": 8
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 16,
+    "ratings_total": 76,
+    "rating_counts": {
+      "1": 8,
+      "2": 9,
+      "3": 14,
+      "4": 9,
+      "5": 36
+    },
+    "instructors": [
+      {
+        "name": "Freedom Learning Group",
+        "slug": "~42393309",
+        "url": "https://www.coursera.org/instructor/~42393309",
+        "page": "freedom-learning-group",
+        "id": "42393309",
+        "role": null,
+        "department": "Freedom Learning Group",
+        "learners": 30761,
+        "courses_taught": 16,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/71/ce0bd6c6b94cf8a4187f0b83658280/Freedom-Learning-Group-Logo.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "project",
+    "slug": "projects/grab-data-fast-with-vertical-and-horizontal-lookup-in-google-sheets",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/improve-gmail-communication": {
+    "title": "Improve Communication Processes Using Gmail",
+    "provider": "Coursera",
+    "description": "Sending and receiving emails efficiently is a valuable skill in the modern workplace. Many times, people find themselves sending out routine information to clients and employees which can lead to repetitious email communication. This project is designed to help you become more efficient with your email composition practices in order to save valuable time throughout the workday. \n\nBy the end of this project, you will streamline your email processes for regular communication processes. You will do this by setting up contact labels to easily disseminate information to a large group, creating email templates to quickly compose routine emails, and by creating filters to automize inbox organization. \n\nThis hands-on experience will allow you to explore some of the more advanced features of Gmail and how they can be best utilized in the workplace. By taking advantage of these advanced features of Gmail, you will be able to streamline the dissemination of routine information improves overall inbox organization in order to better prioritize urgent emails.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.7,
+    "starisk": 4.7,
+    "spread": 0.47,
+    "spread_weighted": 0.44,
+    "reviews": 3,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "I love this guided project. Easy to follow, very detailed. If you are using Gmail for your business, work or personal this is a great course for you. I have learned so much. Thank you",
+      "stars": 5.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 3,
+    "ratings_total": 27,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 7,
+      "5": 20
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Emily Carlson",
+        "slug": "emilycarlson",
+        "url": "https://www.coursera.org/instructor/emilycarlson",
+        "page": "emilycarlson",
+        "id": "50118011",
+        "role": "Project Manager",
+        "department": "Freedom Learning Group",
+        "learners": 6711,
+        "courses_taught": 4,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/3b/041e45463c41ba9bc1d0af22279da1/20190422_112048.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/improve-gmail-communication",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/googlecloud-getting-started-with-redis-and-redisearch-vmk1o": {
+    "title": "Getting Started with Redis and RediSearch",
+    "provider": "Google Cloud",
+    "description": "This is a self-paced lab that takes place in the Google Cloud console. In this lab you will use Redis and RediSearch, an add-on module that enables full-text search and secondary indexing in Redis, to install and run a Redis instance, import example hashes, index them with RediSearch, and query them.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "starisk": 4.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "4.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4913434,
+        "courses_taught": 2354,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "type": "project",
+    "slug": "projects/googlecloud-getting-started-with-redis-and-redisearch-vmk1o",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
+  },
+  "projects/organiza-y-administra-el-trabajo-colaborativo-con-wrike": {
+    "title": "Organiza y administra el trabajo colaborativo con Wrike",
+    "provider": "Coursera",
+    "description": "En este proyecto guiado podrás crear espacios para el seguimiento de tareas con un enfoque especial para grupos de trabajo donde haya algún tipo de colaboración o cooperación. La herramienta con la que vamos a trabajar se llama Wrike, un aplicativo web amigable para nuevos miembros del equipo, además ayuda a proporcionar un flujo de trabajo ideal y optimizado gracias a su sistema de machine learning. \nAl final entenderás como se compone la interfaz de Wrike y cómo esta herramienta te ayudará con el control de todas las actividades o tareas que están realizando, deben realizar o ha realizado tu equipo de trabajo, evitando reuniones constantes y generando comentarios o revisiones de manera más sencilla y rápida.\nAl optimizar el trabajo colaborativo podrás ahorrar tiempo y enfocar el esfuerzo conjunto en nuevos retos, habrá un mejor manejo del tiempo entendiendo mejor las labores de cada miembro y fortaleciendo su desempeño.",
+    "image": "/logos/coursera.png",
+    "coursera": 4.8,
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 8,
+    "review_counts": {
+      "5.0": 8
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 8,
+    "ratings_total": 18,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 16
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Kristhian Alexander Hueso",
+        "slug": "kristhian-hueso",
+        "url": "https://www.coursera.org/instructor/kristhian-hueso",
+        "page": "kristhian-hueso",
+        "id": "76084437",
+        "role": "Project Instructor",
+        "department": null,
+        "learners": 28951,
+        "courses_taught": 11,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/57/4f462fbff14edcb3079dbbe121789d/PERFIL-03.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "project",
+    "slug": "projects/organiza-y-administra-el-trabajo-colaborativo-con-wrike",
+    "scrapedAt": "2026-12-07T19:31:18.907751+00:00"
   }
 }
