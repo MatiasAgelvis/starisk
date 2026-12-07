@@ -151,6 +151,32 @@ test('the verified publisher list is well formed', () => {
   assert.ok(slugs.every((slug) => typeof data[slug] === 'string' && data[slug].trim()));
 });
 
+test('a name with no ASCII letters falls back to the Coursera ref, not an empty page', () => {
+  const catalog = {
+    'learn/ko': {
+      title: 'Korean',
+      starisk: 4,
+      reviews: 3,
+      instructors: [{ page: '', slug: '~203889204', name: '김선희' }],
+    },
+    'learn/ko2': {
+      title: 'Korean 2',
+      starisk: 3,
+      reviews: 2,
+      instructors: [{ page: '', slug: '~202947631', name: '조정은' }],
+    },
+  };
+
+  // An empty segment is not a page: it breaks the prerender and it merges every
+  // such person onto one entry, so the ref is what has to identify them.
+  assert.deepEqual(
+    buildInstructors(catalog)
+      .map((person) => person.page)
+      .sort(),
+    ['~202947631', '~203889204'],
+  );
+});
+
 test('initials drop titles and credentials', () => {
   assert.equal(initials('Dr. Barbara Oakley'), 'BO');
   assert.equal(initials('Roger D. Peng, PhD'), 'RP');

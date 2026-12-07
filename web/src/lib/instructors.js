@@ -12,6 +12,18 @@
 const PERSON_FIELDS = ['name', 'slug', 'url', 'id', 'role', 'department', 'learners', 'courses_taught', 'photo'];
 
 /**
+ * The URL segment for a person.
+ *
+ * Mostly our own name slug, but a name with no ASCII letters (김선희) folds to the
+ * empty string, because the pipeline cannot romanise it. An empty segment breaks
+ * the route's prerender and, worse, merges every such person onto one page, so the
+ * fallback is Coursera's own ref (`~203889204`) before the raw name.
+ */
+function pageOf(person) {
+  return person.page || person.slug || person.name || '';
+}
+
+/**
  * Collapse every course record into one entry per person.
  *
  * `publishers` is the verified allowlist (`pipeline/data/publishers.json`): page
@@ -31,7 +43,10 @@ export function buildInstructors(scores, publishers = {}) {
 
     const team = record.instructors ?? [];
     for (const person of team) {
-      const page = person.page ?? person.slug ?? person.name;
+      const page = pageOf(person);
+      // No slug, ref or name at all: there is no page to render, and the route
+      // needs a segment, so leave the record out of the directory.
+      if (!page) continue;
       let entry = people.get(page);
 
       if (!entry) {
@@ -56,10 +71,10 @@ export function buildInstructors(scores, publishers = {}) {
         reviews: record.reviews ?? 0,
         low: record.low_sample === true,
         co: team
-          .filter((other) => (other.page ?? other.slug ?? other.name) !== page)
+          .filter((other) => pageOf(other) !== page)
           .map((other) => ({
             name: other.name,
-            page: other.page ?? other.slug ?? other.name,
+            page: pageOf(other),
           })),
       });
     }
