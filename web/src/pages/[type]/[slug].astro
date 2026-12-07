@@ -12,6 +12,11 @@ import { courses } from '../../lib/courses.js';
 import { CELLS, TOO_FEW, cellOf } from '../../lib/contested.js';
 
 export function getStaticPaths() {
+  // Built once for the route, not once per page: it walks every program and its
+  // members, so computing it in the page body made total build time quadratic in
+  // the corpus (5.5 ms x 5,000 pages). Each page only needs its own slice.
+  const memberships = buildMemberships(groupings, courses);
+
   return Object.entries(courses)
     // A course with no written reviews still has a page: we know its title,
     // provider, description and Coursera's rating population. Only a failed scrape
@@ -19,11 +24,14 @@ export function getStaticPaths() {
     .filter(([, record]) => typeof record.starisk === 'number' || record.no_reviews === true)
     .map(([key, record]) => {
       const [type, slug] = key.split('/');
-      return { params: { type, slug }, props: { record, key } };
+      return {
+        params: { type, slug },
+        props: { record, key, memberships: memberships.get(key) ?? [] },
+      };
     });
 }
 
-const { record, key } = Astro.props;
+const { record, key, memberships } = Astro.props;
 const scored = typeof record.starisk === 'number';
 const inflation =
   scored && record.coursera != null ? record.coursera - record.starisk : null;
@@ -70,9 +78,8 @@ const readOn = record.scrapedAt
 const instructors = record.instructors ?? [];
 const categories = record.categories ?? [];
 
-// The other half of the program relationship: this course's bundles. Built at
-// build time from the same index the programs directory uses.
-const memberships = buildMemberships(groupings, courses).get(key) ?? [];
+// This course's bundles, carried in from `getStaticPaths` so the walk over every
+// program happens once per build instead of once per page.
 
 // What we can say without a written review: Coursera's own population.
 const populationLine =
