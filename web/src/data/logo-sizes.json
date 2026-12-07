@@ -786,5 +786,61 @@
   "ubits": {
     "tile": "/logos/tile/ubits.jpg",
     "full": "/logos/full/ubits.jpg"
+  },
+  "columbia-university": {
+    "tile": "/logos/tile/columbia-university.jpg",
+    "full": "/logos/full/columbia-university.jpg"
+  },
+  "association-of-international-certified-professional-accountants": {
+    "tile": "/logos/tile/association-of-international-certified-professional-accountants.jpg",
+    "full": "/logos/full/association-of-international-certified-professional-accountants.jpg"
+  },
+  "goldman-sachs": {
+    "tile": "/logos/tile/goldman-sachs.png",
+    "full": "/logos/full/goldman-sachs.png"
+  },
+  "university-of-florida": {
+    "tile": "/logos/tile/university-of-florida.jpg",
+    "full": "/logos/full/university-of-florida.jpg"
+  },
+  "uipath": {
+    "tile": "/logos/tile/uipath.png",
+    "full": "/logos/full/uipath.png"
+  },
+  "oracle": {
+    "tile": "/logos/tile/oracle.jpg",
+    "full": "/logos/full/oracle.jpg"
+  },
+  "interplay-learning": {
+    "tile": "/logos/tile/interplay-learning.png",
+    "full": "/logos/full/interplay-learning.png"
+  },
+  "workday": {
+    "tile": "/logos/tile/workday.jpg",
+    "full": "/logos/full/workday.jpg"
+  },
+  "university-of-lausanne": {
+    "tile": "/logos/tile/university-of-lausanne.png",
+    "full": "/logos/full/university-of-lausanne.png"
+  },
+  "maven-analytics": {
+    "tile": "/logos/tile/maven-analytics.png",
+    "full": "/logos/full/maven-analytics.png"
+  },
+  "university-of-copenhagen": {
+    "tile": "/logos/tile/university-of-copenhagen.png",
+    "full": "/logos/full/university-of-copenhagen.png"
+  },
+  "immersify": {
+    "tile": "/logos/tile/immersify.png",
+    "full": "/logos/full/immersify.png"
+  },
+  "university-of-toronto": {
+    "tile": "/logos/tile/university-of-toronto.jpg",
+    "full": "/logos/full/university-of-toronto.jpg"
+  },
+  "siemens": {
+    "tile": "/logos/tile/siemens.png",
+    "full": "/logos/full/siemens.png"
   }
 }
