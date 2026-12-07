@@ -59,9 +59,13 @@ LOCK = LOG_DIR / "nightly.lock"
 
 BRANCH_PREFIX = "data/crawl-"
 BASE = "develop"
-# Courses read per run. Paired with discovery: 20 programs a night is ~100 new member
-# courses, so 100 keeps the never-read queue flat rather than growing without bound.
+# Courses read per run.
 DEFAULT_LIMIT = 100
+# New courses read per run, out of `--limit`; the rest refreshes the oldest records.
+# Program expansion used to supply ~100 a night and now returns a decaying few dozen,
+# so the never-read queue emptied and the budget drifted entirely to refreshes.
+# The sitemap sampler fills that queue instead, and the cap keeps the split honest.
+DEFAULT_NEW_COURSES = 80
 # Guided Projects have their own quota, discovered and read at the same rate. There
 # are ~2,200 of them against a course catalogue of ~23,000, so 20 a night is roughly
 # proportional; the quota exists because a shared budget would never reach one.
@@ -759,6 +763,18 @@ def run(options) -> int:
             if grown != 0:
                 print("[nightly] crawling the sources we already have")
 
+            # The course sitemap holds ~23,000 slugs and the crawl can read far faster
+            # than program expansion supplies them. Sampling it costs no requests: it
+            # only decides which courses the budget spends itself on.
+            if options.new_courses:
+                try:
+                    added = add.main(["--courses", str(options.new_courses)])
+                except Exception as error:  # noqa: BLE001 - discovery is an input
+                    print(f"[nightly] course sampling failed: {error}")
+                    added = 1
+                if added != 0:
+                    print("[nightly] crawling the sources we already have")
+
             # Guided Projects: a small, separate queue. Discovery reads the sitemap
             # (cached, so at most one request) and appends what is missing; the crawl
             # below reads `--project-limit` of them, so they neither starve behind
@@ -775,6 +791,9 @@ def run(options) -> int:
         argv = ["--offline"] if options.offline else []
         if options.limit:
             argv += ["--limit", str(options.limit)]
+        # Always passed, including 0: omitting it means "no cap", which is not the
+        # same as "read no new courses". Zero has to mean zero here too.
+        argv += ["--new-limit", str(options.new_courses)]
         # Always passed, including 0: without the flag the crawler falls back to one
         # shared budget, and queued projects would quietly spend course slots. Zero
         # has to mean zero for "0 disables them" to be true.
@@ -899,6 +918,16 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         type=int,
         default=DEFAULT_LIMIT,
         help=f"course fetches per run (default {DEFAULT_LIMIT}; 0 means uncapped)",
+    )
+    parser.add_argument(
+        "--new-courses",
+        type=int,
+        default=DEFAULT_NEW_COURSES,
+        dest="new_courses",
+        help=(
+            "new courses read per run; the rest of --limit refreshes the oldest "
+            f"records (default {DEFAULT_NEW_COURSES}; 0 stops growing the corpus)"
+        ),
     )
     parser.add_argument(
         "--project-limit",

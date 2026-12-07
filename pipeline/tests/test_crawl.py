@@ -18,6 +18,7 @@ from starisk.crawl import (
     normalize_source,
     order_by_staleness,
     parse_args,
+    prioritize_new,
     progress_line,
     renamed_keys,
     replace_source,
@@ -73,6 +74,43 @@ class BudgetTest(unittest.TestCase):
         work = ["learn/a", "projects/x", "learn/b"]
 
         self.assertEqual(apply_budget(work, None, 0), ["learn/a", "learn/b"])
+
+
+class PrioritizeNewTest(unittest.TestCase):
+    def test_caps_never_read_courses_and_defers_the_surplus(self):
+        work = ["learn/new1", "learn/new2", "learn/new3", "learn/old1"]
+        scores = {"learn/old1": {"scrapedAt": "2026-01-01T00:00:00+00:00"}}
+
+        self.assertEqual(
+            prioritize_new(work, scores, 2),
+            ["learn/new1", "learn/new2", "learn/old1", "learn/new3"],
+        )
+
+    def test_never_read_projects_do_not_spend_the_course_cap(self):
+        work = ["learn/new1", "projects/p1", "learn/new2"]
+
+        # The project keeps its place and `learn/new2` is deferred behind it, so a
+        # project queue cannot shrink the course intake.
+        self.assertEqual(
+            prioritize_new(work, {}, 1),
+            ["learn/new1", "projects/p1", "learn/new2"],
+        )
+
+    def test_no_cap_leaves_the_order_alone(self):
+        self.assertEqual(prioritize_new(["a", "b"], {}, None), ["a", "b"])
+
+
+class PrioritizeNewBudgetTest(unittest.TestCase):
+    def test_the_split_survives_apply_budget(self):
+        work = ["learn/new1", "learn/new2", "learn/new3", "learn/old1", "learn/old2"]
+        scores = {
+            "learn/old1": {"scrapedAt": "2026-01-01T00:00:00+00:00"},
+            "learn/old2": {"scrapedAt": "2026-01-01T00:00:00+00:00"},
+        }
+
+        ordered = prioritize_new(work, scores, 2)
+
+        self.assertEqual(apply_budget(ordered, 4, 0), ["learn/new1", "learn/new2", "learn/old1", "learn/old2"])
 
 
 class ScorePageTest(unittest.TestCase):
