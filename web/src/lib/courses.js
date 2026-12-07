@@ -7,6 +7,7 @@
 // once, so pages get a single `Course` shape and the narrowing helpers below.
 
 import scores from '../data/scores.json' with { type: 'json' };
+import { typeOf } from './family.js';
 
 /**
  * @typedef {Object} TopReview
@@ -53,7 +54,30 @@ export const courses = /** @type {any} */ (scores);
 
 // Kept in its own module so a client island can classify a member without
 // importing this file (and with it, the whole scores payload).
-export { typeOf } from './family.js';
+export { typeOf };
+
+// Corpus-wide facts the layout prints on every page. They are computed here, once,
+// because a layout body runs per page: the scan below cost ~2 ms across 7,000
+// pages, most of it allocating arrays of 5,000 records and an Intl formatter.
+const all = Object.values(courses);
+
+/** The newest `scrapedAt` in the corpus, ISO. */
+export const lastCrawl = all.map((record) => record.scrapedAt).filter(Boolean).sort().at(-1);
+
+/** Courses with a score. Guided Projects are scored too but are not courses. */
+export const scoredCourseCount = Object.entries(courses).filter(
+  ([key, record]) => typeOf(key, record) === 'course' && typeof record.starisk === 'number',
+).length;
+
+/** That timestamp as the footer prints it; pinned to UTC so no host shifts it. */
+export const lastCrawlLabel = lastCrawl
+  ? new Intl.DateTimeFormat('en-GB', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      timeZone: 'UTC',
+    }).format(new Date(lastCrawl))
+  : null;
 
 /** @param {Course} course @returns {course is Scored} */
 export function isScored(course) {
