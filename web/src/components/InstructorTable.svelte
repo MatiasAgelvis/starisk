@@ -220,7 +220,7 @@
                 </svg>
               </button>
               <span
-                class="relative inline-flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-base-300 text-[0.65rem] font-semibold text-base-content/70 max-[400px]:hidden"
+                class="relative inline-flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-base-300 text-[0.65rem] font-semibold text-base-content/70 max-[480px]:hidden"
                 aria-hidden="true"
               >
                 {initials(row.name)}

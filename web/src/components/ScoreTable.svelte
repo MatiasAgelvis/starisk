@@ -507,7 +507,7 @@
           <td>
             <div class="flex items-center gap-3">
               <span
-                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[400px]:hidden {darkChip
+                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[480px]:hidden {darkChip
                   ? 'bg-base-content ring-base-content/20'
                   : 'bg-white ring-base-300/60'}"
               >
