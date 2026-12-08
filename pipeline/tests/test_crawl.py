@@ -143,6 +143,21 @@ class ScorePageTest(unittest.TestCase):
         self.assertNotIn("starisk", result)
         self.assertNotIn("error", result)
 
+    def test_tags_the_language_of_the_listing(self):
+        # Tagged where the record is built, so a hand-run `pipeline:crawl` produces
+        # what the nightly's language pass would have written anyway.
+        html = (
+            '<p data-testid="reviews-table-empty">No reviews found</p>'
+            '<script type="application/ld+json">'
+            '{"@type":"Course","name":"Aprendiendo a aprender",'
+            '"description":"En este curso los estudiantes podrán aprender. '
+            'Aprenderás sobre cómo funciona y para qué sirve.",'
+            '"provider":{"name":"Test University"},"aggregateRating":{"ratingCount":2}}'
+            "</script>"
+        )
+
+        self.assertEqual(score_page(html)["language"], "es")
+
     def test_records_the_population_and_the_spread(self):
         result = score_page(GOOD_FIXTURE.read_text(encoding="utf-8"))
 

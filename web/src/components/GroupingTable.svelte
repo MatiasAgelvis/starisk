@@ -1,13 +1,14 @@
 <script>
-  import { onMount, tick } from 'svelte';
+  import { onMount, tick, untrack } from 'svelte';
   import ScoreTable from './ScoreTable.svelte';
   import logoTones from '../data/logo-tones.json';
   import { logoTile } from '../lib/logos.js';
   import { verdictOf, VERDICT } from '../lib/verdict.js';
   import { ariaSortFor, compareValues, paginate, toggleSort, visibleColumnCount } from '../lib/table.js';
   import { typeLabel } from '../lib/groupings.js';
+  import { isOtherLanguage } from '../lib/language.js';
 
-  let { rows = [], pageSize = 25 } = $props();
+  let { rows = [], pageSize = 25, excludeOtherLanguages = false } = $props();
 
   let query = $state('');
   let type = $state('all');
@@ -16,6 +17,10 @@
   // on either side, so it is noise on a comparison table — but it is a third of the
   // index, so it stays one click away rather than being dropped.
   let scope = $state('complete');
+  // Same rule as the course leaderboard: a bundle inherits a language from its
+  // members, and one whose members are mostly not English reads as an outlier in
+  // a directory of English titles. Never silent — the count is in the label.
+  let includeOther = $state(untrack(() => !excludeOtherLanguages));
   // One drawer at a time: a 12-course program is a tall panel, and two open rows
   // would push the rest of the directory off the screen.
   let open = $state(null);
@@ -156,6 +161,12 @@
     type = 'all';
     provider = 'all';
     scope = 'complete';
+    includeOther = !excludeOtherLanguages;
+    page = 1;
+  }
+
+  function toggleLanguage() {
+    includeOther = !includeOther;
     page = 1;
   }
 
@@ -213,13 +224,15 @@
    */
   function matches(
     row,
-    { ignoreType = false, ignoreProvider = false, ignoreScope = false } = {},
+    { ignoreType = false, ignoreProvider = false, ignoreScope = false, ignoreLanguage = false } = {},
   ) {
     if (!ignoreScope && !SCOPES[scope].test(row)) return false;
     if (!ignoreType && type !== 'all' && row.type !== type) return false;
     if (!ignoreProvider && provider !== 'all' && (row.provider ?? 'Unknown provider') !== provider) {
       return false;
     }
+    // A query turns the gate off, so a title in another script is always findable.
+    if (!includeOther && !ignoreLanguage && !needle && isOtherLanguage(row)) return false;
     if (!needle) return true;
     return `${row.title ?? ''} ${row.provider ?? ''} ${typeLabel(row.type)}`
       .toLowerCase()
@@ -230,6 +243,11 @@
   const typeRows = $derived.by(() => rows.filter((row) => matches(row, { ignoreType: true })));
   const providerRows = $derived.by(() => rows.filter((row) => matches(row, { ignoreProvider: true })));
   const filtered = $derived.by(() => rows.filter((row) => matches(row)));
+
+  const hasOtherLanguages = $derived(rows.some(isOtherLanguage));
+  const otherCount = $derived(
+    rows.filter((row) => isOtherLanguage(row) && matches(row, { ignoreLanguage: true })).length,
+  );
 
   // Cumulative by construction, and scoped to the other filters so the three
   // numbers move the same way as everything else on the bar.
@@ -309,6 +327,18 @@
         {/each}
       </select>
     </label>
+    {#if hasOtherLanguages}
+      <label class="label cursor-pointer gap-2 p-0 text-xs text-base-content/60">
+        <input
+          type="checkbox"
+          class="toggle toggle-sm"
+          checked={includeOther}
+          onchange={toggleLanguage}
+        />
+        Include other languages
+        <span class="badge badge-ghost badge-sm">{otherCount}</span>
+      </label>
+    {/if}
     <label class="flex items-center gap-1.5">
       <span class="text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
         Sort
@@ -404,7 +434,7 @@
                 </svg>
               </button>
               <span
-                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[400px]:hidden {darkChip
+                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded p-1 ring-1 max-[480px]:hidden {darkChip
                   ? 'bg-base-content ring-base-content/20'
                   : 'bg-white ring-base-300/60'}"
               >

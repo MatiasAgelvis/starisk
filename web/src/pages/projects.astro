@@ -24,6 +24,7 @@ const rows = projects
     spread: record.spread ?? null,
     reviews: record.reviews ?? 0,
     ratings: record.ratings_total ?? null,
+    language: record.language ?? null,
     // Position in `scores.json`: append-only, so this is the arrival order.
     added: index,
   }))

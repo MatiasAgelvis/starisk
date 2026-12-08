@@ -35,6 +35,7 @@ const rows = programs.map((program) => ({
   reviews: program.reviews,
   noReviews: program.noReviews,
   unread: program.unread,
+  language: program.language ?? null,
   // The drawer lists a handful of names; the program page lists them all.
   instructors: program.instructors.slice(0, 4),
   instructorCount: program.instructors.length,
@@ -75,7 +76,7 @@ const rows = programs.map((program) => ({
     </p>
 
     <div class="mt-8">
-      <GroupingTable client:load rows={rows} pageSize={50} />
+      <GroupingTable client:load rows={rows} pageSize={50} excludeOtherLanguages={true} />
     </div>
 
     <section class="mt-10 space-y-3 text-sm text-base-content/60">

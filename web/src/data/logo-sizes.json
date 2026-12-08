@@ -906,5 +906,13 @@
   "stephane-maarek": {
     "tile": "/logos/tile/stephane-maarek.jpg",
     "full": "/logos/full/stephane-maarek.jpg"
+  },
+  "the-university-of-edinburgh": {
+    "tile": "/logos/tile/the-university-of-edinburgh.jpg",
+    "full": "/logos/full/the-university-of-edinburgh.jpg"
+  },
+  "institute-for-the-future": {
+    "tile": "/logos/tile/institute-for-the-future.png",
+    "full": "/logos/full/institute-for-the-future.png"
   }
 }

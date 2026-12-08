@@ -57,6 +57,18 @@ export function buildGroupings(groupings, scores) {
       (course) => typeof course.starisk !== 'number' && course.no_reviews !== true,
     ).length;
 
+    // A bundle has no language of its own, so it inherits one when most of its
+    // tagged members are written in it. A mixed bundle with an English title stays
+    // English, and a set where nothing is tagged stays unknown — the directory
+    // never hides a row on a guess.
+    const tally = new Map();
+    for (const course of members) {
+      if (course.language) tally.set(course.language, (tally.get(course.language) ?? 0) + 1);
+    }
+    const tagged = [...tally.values()].reduce((total, count) => total + count, 0);
+    const foreign = [...tally].find(([code, count]) => code !== 'en' && count * 2 > tagged);
+    const language = tagged === 0 ? null : (foreign?.[0] ?? 'en');
+
     // The teaching team is inherited, like the average: a program has no roster of
     // its own, so this is the union over its courses, deduped by profile page.
     const people = new Map();
@@ -110,6 +122,7 @@ export function buildGroupings(groupings, scores) {
       average,
       noReviews,
       unread,
+      language,
       instructors: [...people.values()],
       verdicts,
       ratingCounts: group.rating_counts ?? null,

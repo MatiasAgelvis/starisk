@@ -50,7 +50,7 @@ from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
 
-from . import add, completeness, crawl, demand, expand, groupings, logo_hires, logos, smoke
+from . import add, completeness, crawl, demand, expand, groupings, language, logo_hires, logos, smoke
 from .paths import LOG_DIR
 
 REPO = Path(__file__).resolve().parents[2]
@@ -809,6 +809,11 @@ def run(options) -> int:
         argv += ["--project-limit", str(options.project_limit)]
         if crawl.main(argv) != 0:
             return done(env, started, FAILED, "the crawl exited non-zero")
+
+        # Derived from text already stored, so it costs no request; re-deriving every
+        # run means an improved detector re-tags the back catalogue, not just new reads.
+        if language.main(["--write"]) != 0:
+            return done(env, started, FAILED, "the language pass exited non-zero")
 
         for module in (logos, logo_hires):
             if module.main([]) != 0:
