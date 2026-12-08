@@ -27,6 +27,10 @@ function courseRow(key, record) {
 
   if (record.categories?.length) row.categories = record.categories;
   if (record.level) row.level = record.level;
+  // Inferred from the listing text, absent when it could not be told. A dataset user
+  // needs it to filter or join; the site uses the same field to keep other scripts
+  // out of the English leaderboard by default.
+  if (record.language) row.language = record.language;
 
   // Coursera's own population: every star rating, and its shape.
   if (typeof record.coursera === 'number') row.coursera = record.coursera;
