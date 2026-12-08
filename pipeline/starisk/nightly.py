@@ -67,9 +67,9 @@ DEFAULT_LIMIT = 100
 # The sitemap sampler fills that queue instead, and the cap keeps the split honest.
 DEFAULT_NEW_COURSES = 80
 # Guided Projects have their own quota, discovered and read at the same rate. There
-# are ~2,200 of them against a course catalogue of ~23,000, so 20 a night is roughly
-# proportional; the quota exists because a shared budget would never reach one.
-DEFAULT_PROJECT_LIMIT = 20
+# are ~2,200 of them, so 20 a night was ~90 nights of work; 60 clears the family in
+# about a month, and the quota exists because a shared budget would never reach one.
+DEFAULT_PROJECT_LIMIT = 60
 
 OK = 0
 NOTHING = 10
@@ -727,6 +727,15 @@ def run(options) -> int:
             if options.offline
             else ["--discover", "--refresh", "--fetch", "--write"]
         )
+        # The program directory is a bounded, one-request-per-page job: the sitemap
+        # holds ~3,900 programs and the index has ~740. These are the surge knobs
+        # until it is caught up; bring them down when it is.
+        index_args += [
+            "--discover-limit",
+            str(options.discover_limit),
+            "--fetch-limit",
+            str(options.fetch_limit),
+        ]
         if options.force_index:
             # Used by hand after reading the refusal: the numbers are legitimately
             # new, so publish them instead of freezing the directory.
@@ -927,6 +936,26 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         help=(
             "new courses read per run; the rest of --limit refreshes the oldest "
             f"records (default {DEFAULT_NEW_COURSES}; 0 stops growing the corpus)"
+        ),
+    )
+    parser.add_argument(
+        "--discover-limit",
+        type=int,
+        default=groupings.DISCOVER_PER_RUN,
+        dest="discover_limit",
+        help=(
+            "programs discovered per run, across both sitemaps "
+            f"(default {groupings.DISCOVER_PER_RUN})"
+        ),
+    )
+    parser.add_argument(
+        "--fetch-limit",
+        type=int,
+        default=groupings.FETCH_PER_RUN,
+        dest="fetch_limit",
+        help=(
+            "program pages fetched per run, 0 for no cap "
+            f"(default {groupings.FETCH_PER_RUN})"
         ),
     )
     parser.add_argument(

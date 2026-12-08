@@ -4,9 +4,9 @@ Small, near-term work. The bigger threads — polarization, the dataset, calibra
 the transcript — live in [`IDEAS.md`](IDEAS.md) with their reasoning and an order of
 work. Shipped and rejected threads live in [`ARCHIVE.md`](ARCHIVE.md).
 
-Current shape (2026-11-29): **2,489 courses indexed, 1,757 scored, 732 with no
-written reviews, 0 errors, 324 programs, 310 queued, 3 retired.** The nightly moves
-these; `pipeline/data/stats.json` has the counts it wrote.
+Current shape (2026-12-07): **5,226 records, 3,332 scored, 1,894 with no written
+reviews, 0 errors, 738 programs, 419 Guided Projects, 173 queued, 8 retired.** The
+nightly moves these; `pipeline/data/stats.json` has the counts it wrote.
 
 ## Next
 
@@ -47,10 +47,12 @@ these; `pipeline/data/stats.json` has the counts it wrote.
 
 ## Coverage
 
-Grow along the edges that already exist (`mise run pipeline:expand`): the teacher
-graph has been the productive one, and program discovery adds the directory.
-2,802 sources listed against 2,489 records — the gap is courses that were listed but
-never scored (732 have no written reviews at all).
+Growth is paced by flags, not by whatever discovery happens to find: `add --courses`
+samples the course sitemap, and the nightly reads `--new-courses` (80) new, the rest
+of `--limit` (100) as refreshes, and `--project-limit` (60) projects. `expand` still
+queues program members as a side effect of discovery. 5,407 sources listed against
+5,226 records — the gap is courses listed but not read yet, plus the 1,894 with no
+written reviews at all.
 
 - **Program memberships drift slowly, and no program page is ever re-read.**
   Coursera usually replaces a course or ships a new program (which discovery finds),
@@ -61,19 +63,20 @@ never scored (732 have no written reviews at all).
   still refusing widespread change) or clearing `cache/pages/specializations/*` and
   re-running `pipeline:seed-programs` (one night of requests).
 
-- **Program coverage: ~200 of ~3,600 specializations and ~300 Professional
-  Certificates.** Discovery samples both sitemaps 20 a night (one shared budget,
-  taken round-robin; stable hash order so it spreads across each catalogue instead
-  of stopping at `advanced-*`) and skips pages already in the cache, so the budget
-  no longer goes to pages that fetched but never yielded a course list. Localized
-  alias slugs (`.../analytique-des-donnees-google`) redirect to the canonical page;
-  its JSON-LD `url` lets the build drop the duplicate. To go faster, run
-  `--discover-limit 100 --fetch --write` **where the cache lives** (the crawl
-  server), not on a laptop: groupings is derived, and a rebuild from a partial
-  cache diverges from the server's in hunks git cannot merge. Raising
-  `DISCOVER_PER_RUN` only grows a queue the crawl drains at 100 a night, so measure
-  queue depth before changing it.
-- **Teacher pages are only as good as the corpus.** 147 of 430 teachers have exactly
+- **Program coverage: 738 of 3,914 (488 specializations, 250 Professional
+  Certificates).** Discovery samples both sitemaps at `DISCOVER_PER_RUN` — 100 a
+  night since the surge — from one shared budget taken round-robin (when the smaller
+  certificate list runs dry its share passes to specializations), in stable hash
+  order so it spreads across each catalogue instead of stopping at `advanced-*`.
+  It skips pages already in the cache, so the budget never goes to pages that
+  fetched but never yielded a course list. Localized alias slugs
+  (`.../analytique-des-donnees-google`) redirect to the canonical page; its JSON-LD
+  `url` lets the build drop the duplicate. About 3,100 programs left: ~31 nights at
+  100 a night, ~16 at `--discover-limit 200` (raise `--fetch-limit` to match). A bulk
+  run belongs **where the cache lives** (the crawl server), not on a laptop:
+  groupings is derived, and a rebuild from a partial cache diverges from the
+  server's in hunks git cannot merge.
+- **Teacher pages are only as good as the corpus.** 543 of 1,162 teachers have exactly
   one course; the surface gets interesting at 3+ per person, which is a crawl
   problem, not a code one.
 - Program aggregate *scoring* is done (groupings + the gap mark); what's missing is

@@ -45,14 +45,18 @@ GROUPINGS_PATH = DATA_DIR / "groupings.json"
 PROGRAMS_PATH = DATA_DIR / "programs.json"
 
 # Programs discovered per run, across both sitemaps (specializations and
-# Professional Certificates). One request each, and each brings a handful of
-# courses into the queue, so this is the throttle on corpus growth.
-DISCOVER_PER_RUN = 20
+# Professional Certificates). This used to be the throttle on corpus growth,
+# because every discovered program queued its members as courses; that job now
+# belongs to the crawl's `--new-limit`, so discovery is bounded only by how many
+# pages the fetch budget below can pay for. The sitemap holds ~3,900 programs and
+# each page costs one request: 100 a night finishes the directory in a month.
+DISCOVER_PER_RUN = 100
 
-# Program pages fetched per run. Discovery adds 20 a night, so a warm cache fetches
-# about 20; the cap is a ceiling for the cold case, where a partial fetch must not
-# turn into a hundreds-of-requests burst. Published programs are fetched first and
-# carried forward when their page is missing, so a budget never costs the index.
+# Program pages fetched per run. Discovery seeds at most `DISCOVER_PER_RUN` a
+# night, so a warm cache fetches about that many; the ceiling is for the cold case,
+# where a partial fetch must not turn into a hundreds-of-requests burst. Published
+# programs are fetched first and carried forward when their page is missing, so a
+# budget never costs the index.
 FETCH_PER_RUN = 200
 
 # A single program can move between fetches (Coursera edits a bundle or recounts

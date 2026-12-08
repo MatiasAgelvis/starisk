@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 from starisk.adapter import (
+    _page_slug,
     extract_aggregate,
     extract_coursera_score,
     extract_details,
@@ -20,6 +21,20 @@ FIXTURE = Path(__file__).resolve().parent / "fixtures" / "review_cards.html"
 
 def names(html: str) -> list[str]:
     return [record["name"] for record in extract_landing(html)["instructors"]]
+
+
+class InstructorPageTest(unittest.TestCase):
+    def test_a_vanity_slug_wins(self):
+        self.assertEqual(_page_slug("andrewng", "Andrew Ng"), "andrewng")
+
+    def test_a_numeric_ref_uses_the_readable_name(self):
+        self.assertEqual(_page_slug("~219741545", "Peter Stuckey"), "peter-stuckey")
+
+    def test_a_name_with_no_ascii_letters_keeps_the_numeric_ref(self):
+        # 김선희 folds to the empty string; an empty page would merge every such
+        # person onto one teacher page and leave the route with no segment.
+        self.assertEqual(_page_slug("~203889204", "김선희"), "~203889204")
+        self.assertEqual(_page_slug("~202947631", "조정은"), "~202947631")
 
 
 class AdapterTest(unittest.TestCase):
