@@ -894,5 +894,17 @@
   "amazon": {
     "tile": "/logos/tile/amazon.jpg",
     "full": "/logos/full/amazon.jpg"
+  },
+  "pontificia-universidad-catolica-de-chile": {
+    "tile": "/logos/tile/pontificia-universidad-catolica-de-chile.jpg",
+    "full": "/logos/full/pontificia-universidad-catolica-de-chile.jpg"
+  },
+  "university-of-california-santa-barbara": {
+    "tile": "/logos/tile/university-of-california-santa-barbara.jpg",
+    "full": "/logos/full/university-of-california-santa-barbara.jpg"
+  },
+  "stephane-maarek": {
+    "tile": "/logos/tile/stephane-maarek.jpg",
+    "full": "/logos/full/stephane-maarek.jpg"
   }
 }
