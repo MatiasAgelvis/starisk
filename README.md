@@ -80,6 +80,7 @@ mise run pipeline:discover    # discover the next programs, fetch, rebuild
 mise run pipeline:seed-programs  # fetch seeded program pages, then rebuild
 mise run pipeline:all         # discover, expand, crawl, localise, rebuild, sync
 mise run web:dev              # astro dev server
+mise run web:export-findings  # standalone SVGs for the findings charts
 mise run check                # lint + tests + a full site build
 mise run pr:release          # open the develop → main PR, dated
 ```
