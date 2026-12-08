@@ -10,6 +10,7 @@ import { buildMemberships } from '../../lib/groupings.js';
 import groupings from '../../data/groupings.json';
 import { courses } from '../../lib/courses.js';
 import { CELLS, TOO_FEW, cellOf } from '../../lib/contested.js';
+import { isOtherLanguage, languageName } from '../../lib/language.js';
 
 export function getStaticPaths() {
   // Built once for the route, not once per page: it walks every program and its
@@ -131,7 +132,16 @@ const about = splitDescription(aboutText);
           {record.title ?? key}
         </h1>
         <p class="mt-1 text-sm text-base-content/60">
-          {record.provider ?? 'Unknown provider'} ·{' '}
+          {record.provider ?? 'Unknown provider'}
+          {
+            isOtherLanguage(record) && (
+              <>
+                {' · '}
+                <span lang={record.language}>{languageName(record.language)}</span>
+              </>
+            )
+          }
+          {' · '}
           <a
             class="link link-hover"
             href={`https://www.coursera.org/${key}`}

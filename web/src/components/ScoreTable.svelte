@@ -6,6 +6,7 @@
   import { verdictOf, VERDICT } from '../lib/verdict.js';
   import { CELLS, TOO_FEW, cellOf } from '../lib/contested.js';
   import { ariaSortFor, compareValues, paginate, toggleSort } from '../lib/table.js';
+  import { isOtherLanguage } from '../lib/language.js';
 
   let {
     rows = [],
@@ -22,6 +23,12 @@
     // two-hour product from reading as a course; off elsewhere, where every row
     // is the same thing.
     showType = false,
+    // The browse tables open on the English corpus: a few hundred rows in another
+    // script read as artifacts among five thousand English ones. Never silent —
+    // the count is in the label, the toggle is one click, and a text query ignores
+    // the gate so a name someone types is always findable. The Guided Projects
+    // listing keeps everything visible; there the tail is too small to matter.
+    excludeOtherLanguages = false,
   } = $props();
 
   let query = $state('');
@@ -32,6 +39,7 @@
   // hidden by default — but the count below always says how many are hidden, and
   // the toggle is one click away. Never hide them silently.
   let hideLow = $state(true);
+  let includeOther = $state(untrack(() => !excludeOtherLanguages));
   // Props are read once at mount (untrack says so explicitly): from then on
   // the table owns the sort order.
   let sortKey = $state(untrack(() => defaultSortKey));
@@ -189,6 +197,11 @@
     page = 1;
   }
 
+  function toggleLanguage() {
+    includeOther = !includeOther;
+    page = 1;
+  }
+
   function search(event) {
     query = event.currentTarget.value;
     page = 1;
@@ -200,6 +213,7 @@
     spread = 'all';
     topic = 'all';
     hideLow = true;
+    includeOther = !excludeOtherLanguages;
     page = 1;
   }
 
@@ -210,6 +224,11 @@
   const sortMode = $derived(`${sortKey}:${sortDir}`);
 
   const lowCount = $derived(rows.filter((row) => row.low).length);
+  // What the language gate would hide right now, under the filters in effect.
+  const hasOtherLanguages = $derived(rows.some(isOtherLanguage));
+  const otherCount = $derived(
+    rows.filter((row) => isOtherLanguage(row) && matches(row, { ignoreLanguage: true })).length,
+  );
   // Only pages whose rows carry an arrival rank get the "Recently added" sort.
   const hasArrival = $derived(rows.some((row) => row.added != null));
   // Only the leaderboard rows carry spread; instructor and program tables do not.
@@ -222,12 +241,15 @@
    * the alternatives under the other filters. With ~1,080 rows this is a few cheap
    * passes, recomputed only when a filter changes.
    */
-  function matches(row, { ignoreTopic = false, ignoreSpread = false } = {}) {
+  function matches(row, { ignoreTopic = false, ignoreSpread = false, ignoreLanguage = false } = {}) {
     if (showFilters) {
       if (hideLow && row.low) return false;
       if (verdict !== 'all' && verdictKey(row) !== verdict) return false;
       if (!ignoreTopic && topic !== 'all' && !(row.categories ?? []).includes(topic)) return false;
       if (!ignoreSpread && spread !== 'all' && spreadOf(row) !== spread) return false;
+      // A query turns the language gate off: typing a title must never come back
+      // empty because the row is written in the script the visitor typed in.
+      if (!includeOther && !ignoreLanguage && !needle && isOtherLanguage(row)) return false;
     }
     if (!needle) return true;
     return `${row.title ?? ''} ${row.provider ?? ''} ${idOf(row)}`.toLowerCase().includes(needle);
@@ -412,6 +434,19 @@
           <span class="badge badge-ghost badge-sm">{lowCount}</span>
         </label>
         <span class="hidden h-4 w-px bg-base-300 sm:inline-block" aria-hidden="true"></span>
+        {#if hasOtherLanguages}
+          <label class="label cursor-pointer gap-2 p-0 text-xs text-base-content/60">
+            <input
+              type="checkbox"
+              class="toggle toggle-sm"
+              checked={includeOther}
+              onchange={toggleLanguage}
+            />
+            Include other languages
+            <span class="badge badge-ghost badge-sm">{otherCount}</span>
+          </label>
+          <span class="hidden h-4 w-px bg-base-300 sm:inline-block" aria-hidden="true"></span>
+        {/if}
         <div class="flex items-center gap-1.5">
           <span class="text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
             Sort

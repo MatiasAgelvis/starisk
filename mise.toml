@@ -72,6 +72,7 @@ mise run pipeline:demand -- --env-file "${STARISK_ENV_FILE:-.env.prod}" --write 
 mise run pipeline:discover
 mise run pipeline:expand -- --write --programs --instructors
 mise run pipeline:crawl -- "$@"
+mise run pipeline:language
 mise run web:sync
 """
 
@@ -119,6 +120,11 @@ run = """
 python -m starisk.logos
 python -m starisk.logo_hires
 """
+
+[tasks."pipeline:language"]
+description = "Tag each record with the language of its listing text (no requests)"
+dir = "pipeline"
+run = "python -m starisk.language --write"
 
 [tasks."pipeline:groupings"]
 description = "Rebuild data/groupings.json from cached program pages"

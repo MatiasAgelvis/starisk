@@ -234,6 +234,10 @@ Every key starts with `learn/`: this file is the course corpus and nothing else.
 - `spread` — unweighted std-dev of the sampled stars (contention).
 - `spread_weighted` — the same with like weights; it *collapses* when one review
   dominates, which is informative but not a contention measure.
+- `language` — inferred from `title` + `description` by `starisk.language` (script,
+  then stopwords with a margin), not read from Coursera: course pages do not carry
+  the language of instruction. Absent means unknown, never English. The site hides
+  a row only when the tag is present and not `en`, and the table says how many.
 - Optional: `level`, `enrollment`, `low_sample`, `source: "jsonld"`, `no_reviews`, `error`, `landing_error`.
 
 ## 9. Repo layout (target)

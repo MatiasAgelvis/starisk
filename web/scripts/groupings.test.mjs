@@ -312,3 +312,40 @@ test('a program with no scored courses has no average', () => {
   assert.equal(program.total, 1);
   assert.equal(program.complete, false);
 });
+
+test('a program inherits the language most of its tagged members are written in', () => {
+  const catalog = {
+    'specializations/es': {
+      key: 'specializations/es',
+      title: 'Programa',
+      courses: ['learn/a', 'learn/b', 'learn/c'],
+    },
+    'specializations/mixed': {
+      key: 'specializations/mixed',
+      title: 'Mixed',
+      courses: ['learn/a', 'learn/en1', 'learn/en2'],
+    },
+    'specializations/none': {
+      key: 'specializations/none',
+      title: 'Untagged',
+      courses: ['learn/u1', 'learn/u2'],
+    },
+  };
+  const records = {
+    'learn/a': { title: 'A', language: 'es' },
+    'learn/b': { title: 'B', language: 'es' },
+    'learn/c': { title: 'C', language: 'es' },
+    'learn/en1': { title: 'E1', language: 'en' },
+    'learn/en2': { title: 'E2', language: 'en' },
+    'learn/u1': { title: 'U1' },
+    'learn/u2': { title: 'U2' },
+  };
+
+  const byKey = Object.fromEntries(buildGroupings(catalog, records).map((p) => [p.key, p]));
+
+  assert.equal(byKey['specializations/es'].language, 'es');
+  // One Spanish member out of three is not a Spanish program.
+  assert.equal(byKey['specializations/mixed'].language, 'en');
+  // Nothing tagged is unknown, not English: the directory must not hide on a guess.
+  assert.equal(byKey['specializations/none'].language, null);
+});
