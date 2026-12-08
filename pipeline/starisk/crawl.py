@@ -53,6 +53,7 @@ from .adapter import (
 from .cache import CACHE_DIR, load_page, store_page
 from .engine import CALIBRATED, course_score, peer_spread, review_spread
 from .fetch import RateLimited, Retired, fetch_page, jitter
+from .language import detect
 from .naming import IMAGE_PREFIX, stem
 from .paths import DATA_DIR
 from .sitemap import project_slug_set
@@ -353,6 +354,13 @@ def score_page(html: str) -> dict | None:
         "image": details["image"],
         "coursera": None if coursera != coursera else round(coursera, 1),  # NaN -> None
     }
+
+    # Tagged where the record is made, so a crawl invoked on its own produces the
+    # same record the nightly's language pass would. That pass still runs, because
+    # it also re-tags the back catalogue when the detector improves.
+    language = detect(record["title"], record["description"])
+    if language:
+        record["language"] = language
 
     # Present on most course pages, missing on some. Omit rather than emit null.
     extras = {

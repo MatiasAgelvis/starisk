@@ -30,8 +30,6 @@ import collections
 import json
 import re
 
-from .crawl import SCORES_PATH, write_atomic
-
 # Ordered: kana before Han so a Japanese page is not filed as Chinese.
 SCRIPTS = (
     ("ja", re.compile(r"[\u3040-\u30ff]")),
@@ -232,6 +230,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--write", action="store_true", help="write data/scores.json")
     options = parser.parse_args(argv)
+
+    # `crawl` imports `detect` from this module, so its helpers come in lazily to keep
+    # the import graph acyclic.
+    from .crawl import SCORES_PATH, write_atomic
 
     scores = json.loads(SCORES_PATH.read_text(encoding="utf-8"))
     before = sum(1 for record in scores.values() if isinstance(record, dict) and record.get("language"))
