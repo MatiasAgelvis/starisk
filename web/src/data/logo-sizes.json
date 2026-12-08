@@ -870,5 +870,29 @@
   "korea-advanced-institute-of-science-and-technology-kaist": {
     "tile": "/logos/tile/korea-advanced-institute-of-science-and-technology-kaist.png",
     "full": "/logos/full/korea-advanced-institute-of-science-and-technology-kaist.png"
+  },
+  "kairos-decisions": {
+    "tile": "/logos/tile/kairos-decisions.jpg",
+    "full": "/logos/full/kairos-decisions.jpg"
+  },
+  "essca-school-of-management": {
+    "tile": "/logos/tile/essca-school-of-management.png",
+    "full": "/logos/full/essca-school-of-management.png"
+  },
+  "michigan-state-university": {
+    "tile": "/logos/tile/michigan-state-university.png",
+    "full": "/logos/full/michigan-state-university.png"
+  },
+  "universitat-autonoma-de-barcelona": {
+    "tile": "/logos/tile/universitat-autonoma-de-barcelona.png",
+    "full": "/logos/full/universitat-autonoma-de-barcelona.png"
+  },
+  "tableau-learning-partner": {
+    "tile": "/logos/tile/tableau-learning-partner.jpg",
+    "full": "/logos/full/tableau-learning-partner.jpg"
+  },
+  "amazon": {
+    "tile": "/logos/tile/amazon.jpg",
+    "full": "/logos/full/amazon.jpg"
   }
 }
