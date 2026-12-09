@@ -161,6 +161,11 @@ description = "Build the site from the current data copy"
 dir = "web"
 run = "npm run build"
 
+[tasks."web:export-findings"]
+description = "Export the findings charts as standalone SVGs"
+dir = "web"
+run = "npm run export:findings"
+
 [tasks."web:sync"]
 description = "Copy pipeline data into the site without a full build"
 run = "node web/scripts/sync-data.mjs"

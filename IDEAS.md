@@ -10,22 +10,22 @@ move to [`ARCHIVE.md`](ARCHIVE.md) once the work is done.
 - **parked** — deliberately not now. The reason is written down; revisit if the
   reason stops being true.
 - **partial** — shipped in part; what is left is named.
-- **shipped** — done, and still described here because the reasoning matters.
-  Older ones live in `ARCHIVE.md`.
+- **shipped** — done. Full reasoning lives in `ARCHIVE.md`; only the registry row
+  stays here.
 - **rejected** — no. Kept so it doesn't get re-proposed.
 
-The thing that makes all of this interesting is **corpus size**: 1,969 courses
-indexed, 1,453 scored, 150 programs, 430 instructors (2026-11-26 — the nightly
-moves these; `pipeline/data/stats.json` has the current counts). Quadrants,
-per-instructor signal and per-subject posts only earn their space at this scale; at
-six courses they were a demo.
+The thing that makes all of this interesting is **corpus size**: 5,865 courses and
+859 Guided Projects indexed, 4,233 scored, 1,442 programs, 1,602 instructors
+(2026-12-09 — the nightly moves these; `pipeline/data/stats.json` has the current
+counts). Quadrants, per-instructor signal and per-subject posts only earn their space
+at this scale; at six courses they were a demo.
 
 ## Registry
 
 | # | Idea | Status | Note |
 |---|------|--------|------|
 | I1 | Bookmarklet badge | shipped | [archived](ARCHIVE.md#i1--the-bookmarklet-badge--shipped); batch asks capped at 24/h |
-| I2 | Polarization + quadrants | shipped | folded into `/findings` and the table filters |
+| I2 | Polarization + quadrants | shipped | [archived](ARCHIVE.md#i2--polarization-and-the-honest-tierlist--shipped); folded into `/findings` and the table filters |
 | I3 | Grievance vs. quality split | parked | the honest escape hatch |
 | I4 | The scatter | shipped | [archived](ARCHIVE.md#i4--the-scatter--shipped); `/findings` |
 | I5 | Transcript + calibration corpus | partial | `/background` ships, labels stuck at 29 |
@@ -40,31 +40,6 @@ six courses they were a demo.
 ---
 
 ## A. Making the score honest
-
-### I2 — Polarization, and the honest tierlist — **shipped**
-
-`spread` and `spread_weighted` ship in every record; `/findings` plots the two star
-distributions and the same scale side by side, and carries the quadrant view (score
-on x, spread on y, four named cells at fixed 3.5 / 1.2 splits, with courses under
-15 readable reviews left unlabelled). The leaderboard filters by the same cells, and
-each course page says where it lands.
-
-**Why:** it turns the model's worst weakness (one upvoted review owning a score)
-into a measured quantity instead of a hidden failure. The "contested" cell is
-precisely the phenomenon that started all of this.
-
-**Caveats, measured**
-
-- Noisy at 20 reviews. Label it a vibe, not a statistic.
-- **The weighted spread is a trap.** Weighting by likes drags the mean onto the
-  dominant review, so weighted std-dev *shrinks* when one review owns the score
-  (measured: 1.63 → 0.44 sd after giving a 1★ review 100 likes). A bitterly
-  contested course would look unanimous. Use the **unweighted** `spread` as the
-  contention axis; keep `spread_weighted` as a curiosity.
-- **The population confirms the thesis.** Every course page carries
-  `rating_counts` (all ratings ever). Financial Markets: 32,334 ratings, of which
-  **1.2%** are 1–2★, while the 20 reviews we read scatter with 1.84 sd. The
-  upvoted minority really is ~1% of the population.
 
 ### I3 — Grievance vs. quality split — **parked**
 
@@ -113,7 +88,7 @@ People cluster courses; parent products don't, because Coursera recycles them.
 
 **Shipped:** `/data` and `/data/dataset.json` — courses with their counts and
 identifiers, programs with their members and derived average, a schema table, CC
-BY 4.0, about a megabyte. No review text, no logos.
+BY 4.0, a few megabytes. No review text, no logos.
 
 **Left:** a CSV dump for people who don't want JSON, and a "cite this" line with
 the version and date. Both are an hour's work and are what make the file usable
@@ -132,7 +107,7 @@ enough.
 score history. Turso later, if it ever needs to be remote — which it now partly is
 (the request inbox).
 
-**Why parked:** JSON plus git is correct until it isn't. The corpus is ~2,000
+**Why parked:** JSON plus git is correct until it isn't. The corpus is ~6,700
 records and the diffs are still readable.
 
 **Constraint that must not drift:** SQLite stays a **pipeline-internal store**;
@@ -170,8 +145,9 @@ people's pages.
 
 ### I9 — Compare two courses — **accepted**
 
-Client-side over `scores.json`: pick two, see scores and dissents side by side.
-No build explosion, no new data.
+Pick two, see scores and dissents side by side. Do not load `scores.json` (16–19 MB)
+for it: use a slim per-course index like `badge.json`, or resolve the two keys at
+build time. No build explosion, no new data.
 
 ### I10 — Rot index — **parked**
 
@@ -184,19 +160,14 @@ yields `last_seen` per key, which is the other column this needs.
 
 ## D. Design notes worth keeping
 
-### The dissent as a pull quote
-
-The course page renders the most-upvoted critical review as a plain `blockquote`.
-The upgrade is typographic, not structural: hanging gold quotation mark, thin gold
-rule, review text larger than body copy, source and upvotes under it. Unique to
-Starisk in a way a theme colour cannot be.
-
 ### Chart identity
 
 Keep the slate/gold series, standardize the language: thin axes, mono labels, no
 default chart chrome, annotate "the gap" on the scatter. `/findings` is the
 reference implementation — the rest of the site should look like it was drawn by
-the same hand.
+the same hand. `mise run web:export-findings` carries that identity off-site: it
+writes standalone SVGs with styles inlined as attributes and fonts embedded as
+base64, so the charts open outside the site and convert to PNG.
 
 ---
 

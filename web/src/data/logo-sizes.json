@@ -914,5 +914,93 @@
   "institute-for-the-future": {
     "tile": "/logos/tile/institute-for-the-future.png",
     "full": "/logos/full/institute-for-the-future.png"
+  },
+  "voxy": {
+    "tile": "/logos/tile/voxy.png",
+    "full": "/logos/full/voxy.png"
+  },
+  "institut-mines-telecom": {
+    "tile": "/logos/tile/institut-mines-telecom.jpg",
+    "full": "/logos/full/institut-mines-telecom.jpg"
+  },
+  "campus-bbva": {
+    "tile": "/logos/tile/campus-bbva.jpg",
+    "full": "/logos/full/campus-bbva.jpg"
+  },
+  "check-point-software-technologies-ltd": {
+    "tile": "/logos/tile/check-point-software-technologies-ltd.jpg",
+    "full": "/logos/full/check-point-software-technologies-ltd.jpg"
+  },
+  "the-state-university-of-new-york": {
+    "tile": "/logos/tile/the-state-university-of-new-york.jpg",
+    "full": "/logos/full/the-state-university-of-new-york.jpg"
+  },
+  "schneider-electric": {
+    "tile": "/logos/tile/schneider-electric.jpg",
+    "full": "/logos/full/schneider-electric.jpg"
+  },
+  "edge-impulse": {
+    "tile": "/logos/tile/edge-impulse.jpg",
+    "full": "/logos/full/edge-impulse.jpg"
+  },
+  "h2o-ai": {
+    "tile": "/logos/tile/h2o-ai.png",
+    "full": "/logos/full/h2o-ai.png"
+  },
+  "codesignal": {
+    "tile": "/logos/tile/codesignal.jpg",
+    "full": "/logos/full/codesignal.jpg"
+  },
+  "american-museum-of-natural-history": {
+    "tile": "/logos/tile/american-museum-of-natural-history.jpg",
+    "full": "/logos/full/american-museum-of-natural-history.jpg"
+  },
+  "ecole-polytechnique": {
+    "tile": "/logos/tile/ecole-polytechnique.png",
+    "full": "/logos/full/ecole-polytechnique.png"
+  },
+  "university-of-zurich": {
+    "tile": "/logos/tile/university-of-zurich.png",
+    "full": "/logos/full/university-of-zurich.png"
+  },
+  "the-university-of-melbourne": {
+    "tile": "/logos/tile/the-university-of-melbourne.jpg",
+    "full": "/logos/full/the-university-of-melbourne.jpg"
+  },
+  "mongodb-inc": {
+    "tile": "/logos/tile/mongodb-inc.jpg",
+    "full": "/logos/full/mongodb-inc.jpg"
+  },
+  "university-of-virginia-darden-school-foundation": {
+    "tile": "/logos/tile/university-of-virginia-darden-school-foundation.png",
+    "full": "/logos/full/university-of-virginia-darden-school-foundation.png"
+  },
+  "national-business-institute": {
+    "tile": "/logos/tile/national-business-institute.jpg",
+    "full": "/logos/full/national-business-institute.jpg"
+  },
+  "samsung": {
+    "tile": "/logos/tile/samsung.png",
+    "full": "/logos/full/samsung.png"
+  },
+  "the-university-of-tokyo": {
+    "tile": "/logos/tile/the-university-of-tokyo.png",
+    "full": "/logos/full/the-university-of-tokyo.png"
+  },
+  "dubai-college-of-tourism": {
+    "tile": "/logos/tile/dubai-college-of-tourism.jpg",
+    "full": "/logos/full/dubai-college-of-tourism.jpg"
+  },
+  "niit": {
+    "tile": "/logos/tile/niit.png",
+    "full": "/logos/full/niit.png"
+  },
+  "dartmouth-college": {
+    "tile": "/logos/tile/dartmouth-college.jpg",
+    "full": "/logos/full/dartmouth-college.jpg"
+  },
+  "harvard-business-school-online": {
+    "tile": "/logos/tile/harvard-business-school-online.jpg",
+    "full": "/logos/full/harvard-business-school-online.jpg"
   }
 }

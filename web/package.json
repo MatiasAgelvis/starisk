@@ -10,7 +10,8 @@
     "test": "node --test scripts/*.test.mjs",
     "prebuild": "node scripts/sync-data.mjs && node scripts/logo-tones.mjs",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "export:findings": "node scripts/export-findings.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

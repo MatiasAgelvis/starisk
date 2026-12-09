@@ -37,6 +37,12 @@ CACHE_PATH = CACHE_DIR / "coursera-slugs.txt"
 SITEMAP_URL = "https://www.coursera.org/sitemap~www~courses.xml"
 REVIEWS_URL = "https://www.coursera.org/{key}/reviews"
 
+# The course sitemap is one request (~23k slugs). A stale copy only means the
+# sampler cannot see brand-new courses; it cannot misclassify anything the way the
+# projects list can. Refresh weekly so new courses reach the queue without a manual
+# `--refresh`.
+COURSE_SLUGS_MAX_AGE_DAYS = 7
+
 # Words that carry no signal when matching a title to a slug.
 STOPWORDS = frozenset(
     {
@@ -200,9 +206,15 @@ def load_slugs(
     refresh: bool = False,
     fetch=fetch_page,
     cache_path: Path = CACHE_PATH,
+    max_age_days: float | None = COURSE_SLUGS_MAX_AGE_DAYS,
 ) -> list[str]:
-    """Read the cached course sitemap, downloading it when missing or `refresh`."""
-    if refresh or not cache_path.exists():
+    """Read the cached course sitemap, downloading it when missing, stale or `refresh`."""
+    stale = (
+        max_age_days is not None
+        and cache_path.exists()
+        and time.time() - cache_path.stat().st_mtime > max_age_days * 86400
+    )
+    if refresh or not cache_path.exists() or stale:
         print(f"downloading {SITEMAP_URL} ...")
     return load_cached_slugs(
         SITEMAP_URL,
@@ -211,6 +223,7 @@ def load_slugs(
         fetch=fetch,
         refresh=refresh,
         reject=_LANGUAGE_SUFFIX,
+        max_age_days=max_age_days,
     )
 
 

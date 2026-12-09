@@ -1,5 +1,8 @@
 distribution
 
+# Generated chart exports
+web/exports/
+
 # local caches
 .npm-cache/
 

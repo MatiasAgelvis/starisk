@@ -1,8 +1,11 @@
+import os
+import time
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from starisk.link import (
+    COURSE_SLUGS_MAX_AGE_DAYS,
     candidates,
     clean_title,
     confirm,
@@ -194,6 +197,24 @@ class LoadSlugsTest(unittest.TestCase):
             load_slugs(fetch=fetch, cache_path=cache, refresh=True)
 
         self.assertEqual(len(calls), 2)
+
+    def test_stale_cache_downloads_again(self):
+        calls = []
+
+        def fetch(url):
+            calls.append(url)
+            return "<url><loc>https://www.coursera.org/learn/machine-learning</loc></url>"
+
+        with TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "coursera-slugs.txt"
+            cache.write_text("old\n", encoding="utf-8")
+            past = time.time() - (COURSE_SLUGS_MAX_AGE_DAYS + 1) * 86400
+            os.utime(cache, (past, past))
+
+            slugs = load_slugs(fetch=fetch, cache_path=cache)
+
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(slugs, ["machine-learning"])
 
 
 class ResolveTest(unittest.TestCase):

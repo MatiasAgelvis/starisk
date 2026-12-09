@@ -1,12 +1,13 @@
 # TODO
 
-Small, near-term work. The bigger threads — polarization, the dataset, calibration,
-the transcript — live in [`IDEAS.md`](IDEAS.md) with their reasoning and an order of
-work. Shipped and rejected threads live in [`ARCHIVE.md`](ARCHIVE.md).
+Small, near-term work. The bigger threads — calibration, the dataset, the corpus
+story — live in [`IDEAS.md`](IDEAS.md) with their reasoning and an order of work.
+Shipped and rejected threads live in [`ARCHIVE.md`](ARCHIVE.md).
 
-Current shape (2026-12-07): **5,226 records, 3,332 scored, 1,894 with no written
-reviews, 0 errors, 738 programs, 419 Guided Projects, 173 queued, 8 retired.** The
-nightly moves these; `pipeline/data/stats.json` has the counts it wrote.
+Current shape (2026-12-09): **6,724 records — 5,865 courses and 859 Guided
+Projects — 4,233 scored, 2,491 with no written reviews, 0 errors, 1,442 programs,
+9,307 sources listed, 2,573 queued, 10 retired.** The nightly moves these;
+`pipeline/data/stats.json` has the counts it wrote.
 
 ## Next
 
@@ -20,16 +21,18 @@ nightly moves these; `pipeline/data/stats.json` has the counts it wrote.
 - **Teacher photos** are remote and lazy. If hotlinking becomes a privacy or
   breakage problem, localize them the way provider logos are: one file per person,
   downloaded during the crawl.
-- **The dissent as a pull quote.** Typographic upgrade to the course page's
-  blockquote: hanging gold quotation mark, thin rule, review larger than body copy,
-  source and upvotes under it. See `IDEAS.md`, design notes.
-- **Guided Projects sit low on the page on purpose.** They have `/projects`, one line
-  under the home leaderboard and a footer link — no nav tab, because a tab that opens
-  on a dozen rows invites "is that all?". Promote to their own teaser card, then to a
-  nav slot, once the list is in the hundreds (twenty a night: a few weeks).
+- **Guided Projects are past the "is that all?" threshold.** 859 are indexed and 586
+  scored, against the dozen rows that kept them off the nav. They keep their own page,
+  one line under the home leaderboard and a footer link; a nav slot (and maybe a
+  teaser card) is now a layout question, not a data one.
 - **Search** is the newest surface and the least settled: partial matching shows top
   results as you type, but the ranking is plain substring plus sort order. Worth a
   pass once there's evidence people use it.
+- **The home page ships the whole course table.** `ScoreTable` paginates 25 rows at a
+  time, but the island is serialized with every scored course: the Dec 8 build is
+  5.2 MB of HTML (~590 KB gzipped) at ~5.3k courses, growing linearly toward 17k.
+  Fine today; when it hurts, the fix is a slim row payload or server-side pages, not
+  more client-side paging.
 - **Dataset page leftovers.** `/data` now shows a "Data as of <date>" line (newest
   review read; also `asOf` in the JSON) with a link to request a re-read. What's
   left is a CSV dump and a copy-paste "cite this" line (version + date). An hour,
@@ -50,9 +53,10 @@ nightly moves these; `pipeline/data/stats.json` has the counts it wrote.
 Growth is paced by flags, not by whatever discovery happens to find: `add --courses`
 samples the course sitemap, and the nightly reads `--new-courses` (80) new, the rest
 of `--limit` (100) as refreshes, and `--project-limit` (60) projects. `expand` still
-queues program members as a side effect of discovery. 5,407 sources listed against
-5,226 records — the gap is courses listed but not read yet, plus the 1,894 with no
-written reviews at all.
+queues program members as a side effect of discovery. The course sitemap cache
+re-downloads itself weekly (one request); `--refresh` forces it sooner. 9,307
+sources listed against 6,724 records — the gap is courses listed but not read yet,
+plus the 2,491 with no written reviews at all.
 
 - **Program memberships drift slowly, and no program page is ever re-read.**
   Coursera usually replaces a course or ships a new program (which discovery finds),
@@ -63,7 +67,7 @@ written reviews at all.
   still refusing widespread change) or clearing `cache/pages/specializations/*` and
   re-running `pipeline:seed-programs` (one night of requests).
 
-- **Program coverage: 738 of 3,914 (488 specializations, 250 Professional
+- **Program coverage: 1,442 of 3,914 (1,168 specializations, 274 Professional
   Certificates).** Discovery samples both sitemaps at `DISCOVER_PER_RUN` — 100 a
   night since the surge — from one shared budget taken round-robin (when the smaller
   certificate list runs dry its share passes to specializations), in stable hash
@@ -71,14 +75,14 @@ written reviews at all.
   It skips pages already in the cache, so the budget never goes to pages that
   fetched but never yielded a course list. Localized alias slugs
   (`.../analytique-des-donnees-google`) redirect to the canonical page; its JSON-LD
-  `url` lets the build drop the duplicate. About 3,100 programs left: ~31 nights at
-  100 a night, ~16 at `--discover-limit 200` (raise `--fetch-limit` to match). A bulk
+  `url` lets the build drop the duplicate. About 2,470 programs left: ~25 nights at
+  100 a night, ~12 at `--discover-limit 200` (raise `--fetch-limit` to match). A bulk
   run belongs **where the cache lives** (the crawl server), not on a laptop:
   groupings is derived, and a rebuild from a partial cache diverges from the
   server's in hunks git cannot merge.
-- **Teacher pages are only as good as the corpus.** 543 of 1,162 teachers have exactly
-  one course; the surface gets interesting at 3+ per person, which is a crawl
-  problem, not a code one.
+- **Teacher pages are only as good as the corpus.** 883 of 1,602 teachers have
+  exactly one scored course and 502 have three or more, where the surface gets
+  interesting. Growing that is a crawl problem, not a code one.
 - Program aggregate *scoring* is done (groupings + the gap mark); what's missing is
   nothing at this level — see `IDEAS.md` I5 for what a program-level claim would
   need to be defensible.
@@ -88,23 +92,23 @@ written reviews at all.
 Coursera's sitemap index names every product family. What the corpus reads today,
 and the gap to "all of them":
 
-| Type | Path | Rough count | Status |
+| Type | Path | Total | Status |
 |---|---|---|---|
-| Courses | `learn/*` | ~23k | **in** — scored from written reviews |
-| Specializations | `specializations/*` | ~3.6k | **in** — discovered, expanded to members |
-| Professional Certificates | `professional-certificates/*` | ~300 | **in** — second sitemap, aliases deduped |
-| Guided Projects | `projects/*` | ~2,188 | **in progress** — scored, discovered 20/night |
-| MasterTrack | `mastertrack/*` | ~31 | **out** — no course-list hook |
-| Degrees | `degrees/*` | ~64 | **out** — no course list or reviews |
+| Courses | `learn/*` | 22,767 | **in** — 5,865 read (3,647 scored) |
+| Specializations | `specializations/*` | 3,606 | **in** — 1,168 discovered, expanded to members |
+| Professional Certificates | `professional-certificates/*` | 308 | **in** — 274 read, aliases deduped |
+| Guided Projects | `projects/*` | 2,188 | **in** — 859 read (586 scored), 60/night |
+| MasterTrack | `mastertrack/*` | 30 | **out** — no course-list hook |
+| Degrees | `degrees/*` | 63 | **out** — no course list or reviews |
 
 Not products: `collections/*` (editorial groupings, ~412), `browse` / `explore` /
 `eqp` (catalog and query pages), `about` / `articles` / `partners` / `instructors` /
 `resources` / `enterprise` (site information).
 
-- **Guided Projects are the biggest gap (2,188).** Single, short products rather
-  than bundles, but `/projects/<slug>/reviews` renders the same `review-table-card`
-  hooks as a course, so they are scoreable. The pipeline reads them
-  (`--project-limit`); what is still missing is the site surface, below.
+- **Guided Projects are the biggest scoreable gap: 859 of 2,188 read.** Single,
+  short products rather than bundles, but `/projects/<slug>/reviews` renders the same
+  `review-table-card` hooks as a course, so they are scoreable. The pipeline reads 60
+  a night (`--project-limit`); what remains is volume, not plumbing.
 - **MasterTrack and Degrees are a different model.** No course list to expand and no
   written reviews to score, so they would need their own fields (institution,
   tuition, format) rather than the course pipeline.
@@ -123,15 +127,16 @@ incomparable things. Leaning: separate type, separate listing.
    verified 20 cards on `getting-started-in-google-analytics`). **Done.**
 2. **Discovery:** `project_slugs()` reads `guided-projects.xml`; `add --projects N`
    appends the next N in spread order, and the nightly runs it before the crawl.
-   **Done**, at 20 a night (`--project-limit`). They get their own crawl quota
+   **Done**, at 60 a night (`--project-limit`). They get their own crawl quota
    instead of sharing `--limit`, because `expand` refills the course queue at
    roughly the crawl's own rate: a shared budget would never reach a project.
 3. **Data:** `scores.json` gains `projects/*` records with the same score model.
-   **Done** — 20 seeded, 14 with written reviews.
+   **Done** — 859 read, 586 scored.
 4. **Site:** detail pages render via `[type]/[slug]`; the listing is `/projects`
    (`ScoreTable` with `noun="project"`), linked from one line under the home table
-   and the footer. No top-nav tab until the list is in the hundreds. `findings`,
-   `contested` and `buildFindings` are pinned to `type === 'course'`. **Done.**
+   and the footer. Still no top-nav tab; the list is now in the hundreds, so promotion
+   is a layout decision. `findings`, `contested` and `buildFindings` are pinned to
+   courses. **Done.**
 
 Open: do project reviews join the calibration sample, or stay a separate
 population? They are short and may rate differently.
@@ -152,13 +157,14 @@ directory entry with its own fields, not part of the scored corpus.
 
 Open: include them at all? If yes, define the fields before coding.
 
-**Settle first, then code**
+**Settled**
 
-- Add a `product` field to every record, so the front never infers the family from
-  the key prefix.
-- Decide the leaderboard shape for multi-product data (separate pages vs a filter).
-- Coverage is now a table in the nightly PR (`completeness.build()`), not a page:
-  the `/coverage` route is gone, so `listed` vs `scored` per family is decided in
+- Every record carries an optional `type` (`course` by default, `project` for Guided
+  Projects), read through `web/src/lib/family.js` — the front no longer infers the
+  family from the key prefix.
+- Separate pages, not a filter: `/programs`, `/projects`, and the course table.
+- Coverage is a table in the nightly PR (`completeness.build()`), not a page: the
+  `/coverage` route is gone, so `listed` vs `scored` per family is decided in
   `nightly.coverage_lines()`.
 
 ## V2 / later
