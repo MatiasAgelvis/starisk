@@ -914,5 +914,21 @@
   "institute-for-the-future": {
     "tile": "/logos/tile/institute-for-the-future.png",
     "full": "/logos/full/institute-for-the-future.png"
+  },
+  "voxy": {
+    "tile": "/logos/tile/voxy.png",
+    "full": "/logos/full/voxy.png"
+  },
+  "institut-mines-telecom": {
+    "tile": "/logos/tile/institut-mines-telecom.jpg",
+    "full": "/logos/full/institut-mines-telecom.jpg"
+  },
+  "campus-bbva": {
+    "tile": "/logos/tile/campus-bbva.jpg",
+    "full": "/logos/full/campus-bbva.jpg"
+  },
+  "check-point-software-technologies-ltd": {
+    "tile": "/logos/tile/check-point-software-technologies-ltd.jpg",
+    "full": "/logos/full/check-point-software-technologies-ltd.jpg"
   }
 }
