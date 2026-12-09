@@ -48,9 +48,10 @@ Projects — 4,233 scored, 2,491 with no written reviews, 0 errors, 1,442 progra
 Growth is paced by flags, not by whatever discovery happens to find: `add --courses`
 samples the course sitemap, and the nightly reads `--new-courses` (80) new, the rest
 of `--limit` (100) as refreshes, and `--project-limit` (60) projects. `expand` still
-queues program members as a side effect of discovery. 9,307 sources listed against
-6,724 records — the gap is courses listed but not read yet, plus the 2,491 with no
-written reviews at all.
+queues program members as a side effect of discovery. The course sitemap cache
+re-downloads itself weekly (one request); `--refresh` forces it sooner. 9,307
+sources listed against 6,724 records — the gap is courses listed but not read yet,
+plus the 2,491 with no written reviews at all.
 
 - **Program memberships drift slowly, and no program page is ever re-read.**
   Coursera usually replaces a course or ships a new program (which discovery finds),
