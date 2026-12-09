@@ -26,27 +26,30 @@ const canonical = Astro.site
 const ogImage = new URL('/og.png', Astro.site ?? Astro.url).href;
 const ogAlt = 'Starisk — the true signal, under the rating.';
 
-// Three sections plus one grouped pair, not five tabs on one page: the URL is
-// what people share. The leaderboard is the home page, so "Courses" points at
-// `/`. Findings and Method are the same argument at two depths — what the corpus
-// says, and how it was measured — so they share a menu rather than growing the
-// top level again.
+// Four sections plus one grouped pair, not six tabs on one page: the URL is what
+// people share. The leaderboard is the home page, so "Courses" points at `/`.
+// Programs and Projects are the other product families, each with its own
+// listing. Findings and Method are the same argument at two depths — what the
+// corpus says, and how it was measured — so they share a menu rather than
+// growing the top level again.
 // Astro's pathname carries a trailing slash on some routes (`/method/`), so
 // normalise before comparing — otherwise the active tab silently disappears.
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const isCourses = path === '/' || /^\/(learn|specializations|professional-certificates)\//.test(path);
 const isPrograms = path.startsWith('/programs');
+const isProjects = path.startsWith('/projects');
 const isTeachers = path.startsWith('/instructors');
 const isFindings = path.startsWith('/findings');
 const isMethod = path.startsWith('/method');
 const isEvidence = isFindings || isMethod;
 
 // The top-level links, drawn twice: as a row on wide screens and inside the
-// phone menu. Below `lg` the five controls do not fit beside the brand, and
-// letting them shrink is what made them overlap.
+// phone menu. Below `lg` the full row does not fit beside the brand, and
+// letting it shrink is what made the controls overlap.
 const primaryNav = [
   { href: '/', label: 'Courses', active: isCourses },
   { href: '/programs', label: 'Programs', active: isPrograms },
+  { href: '/projects', label: 'Projects', active: isProjects },
   { href: '/instructors', label: 'Teachers', active: isTeachers },
 ];
 const evidenceNav = [
