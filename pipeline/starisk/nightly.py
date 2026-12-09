@@ -773,8 +773,9 @@ def run(options) -> int:
                 print("[nightly] crawling the sources we already have")
 
             # The course sitemap holds ~23,000 slugs and the crawl can read far faster
-            # than program expansion supplies them. Sampling it costs no requests: it
-            # only decides which courses the budget spends itself on.
+            # than program expansion supplies them. Sampling it decides which courses
+            # the budget spends itself on; the cache refreshes itself weekly (one
+            # request) so new courses reach the queue without a manual `--refresh`.
             if options.new_courses:
                 try:
                     added = add.main(["--courses", str(options.new_courses)])
