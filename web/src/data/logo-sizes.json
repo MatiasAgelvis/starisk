@@ -986,5 +986,21 @@
   "the-university-of-tokyo": {
     "tile": "/logos/tile/the-university-of-tokyo.png",
     "full": "/logos/full/the-university-of-tokyo.png"
+  },
+  "dubai-college-of-tourism": {
+    "tile": "/logos/tile/dubai-college-of-tourism.jpg",
+    "full": "/logos/full/dubai-college-of-tourism.jpg"
+  },
+  "niit": {
+    "tile": "/logos/tile/niit.png",
+    "full": "/logos/full/niit.png"
+  },
+  "dartmouth-college": {
+    "tile": "/logos/tile/dartmouth-college.jpg",
+    "full": "/logos/full/dartmouth-college.jpg"
+  },
+  "harvard-business-school-online": {
+    "tile": "/logos/tile/harvard-business-school-online.jpg",
+    "full": "/logos/full/harvard-business-school-online.jpg"
   }
 }
