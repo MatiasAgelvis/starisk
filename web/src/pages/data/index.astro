@@ -46,14 +46,17 @@ const PROGRAM_FIELDS = [
     <header>
       <h1 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">Data</h1>
       <p class="mt-3 max-w-2xl text-base-content/75">
-        The whole corpus as one JSON file: the scores, the counts they came from, and the
-        identifiers you need to join or plot them.
+        The whole corpus in one download: the scores, the counts they came from, and the
+        identifiers you need to join or plot them. JSON for everything, CSV for the
+        spreadsheets.
       </p>
       <div class="mt-5 flex flex-wrap items-center gap-3">
         <a class="btn btn-neutral btn-sm" href="/data/dataset.json" download>
-          Download dataset.json <span class="opacity-60">{kilobytes} KB</span>
+          dataset.json <span class="opacity-60">{kilobytes} KB</span>
         </a>
-        <span class="text-sm text-base-content/60">JSON · schema v1 · CC BY 4.0</span>
+        <a class="btn btn-ghost btn-sm" href="/data/courses.csv" download>courses.csv</a>
+        <a class="btn btn-ghost btn-sm" href="/data/programs.csv" download>programs.csv</a>
+        <span class="text-sm text-base-content/60">JSON + CSV · schema v1 · CC BY 4.0</span>
       </div>
       {
         asOfLabel && (
@@ -147,6 +150,17 @@ const PROGRAM_FIELDS = [
           rel="noopener noreferrer">LICENSING.md</a
         >.
       </p>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-display text-xl font-bold">Cite it</h2>
+      <p class="mt-2 text-sm text-base-content/70">
+        Credit Starisk and link back to this page. The version is the schema; the date is when
+        the newest review was read, so a citation stays honest across crawls.
+      </p>
+      <pre
+        class="select-all mt-3 overflow-x-auto rounded-box bg-base-200 p-4 text-xs leading-relaxed text-base-content/80"
+      ><code>{dataset.citation}</code></pre>
     </section>
 
     <section class="mt-10">
