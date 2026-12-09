@@ -145,8 +145,9 @@ people's pages.
 
 ### I9 — Compare two courses — **accepted**
 
-Client-side over `scores.json`: pick two, see scores and dissents side by side.
-No build explosion, no new data.
+Pick two, see scores and dissents side by side. Do not load `scores.json` (16–19 MB)
+for it: use a slim per-course index like `badge.json`, or resolve the two keys at
+build time. No build explosion, no new data.
 
 ### I10 — Rot index — **parked**
 

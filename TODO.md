@@ -28,6 +28,11 @@ Projects — 4,233 scored, 2,491 with no written reviews, 0 errors, 1,442 progra
 - **Search** is the newest surface and the least settled: partial matching shows top
   results as you type, but the ranking is plain substring plus sort order. Worth a
   pass once there's evidence people use it.
+- **The home page ships the whole course table.** `ScoreTable` paginates 25 rows at a
+  time, but the island is serialized with every scored course: the Dec 8 build is
+  5.2 MB of HTML (~590 KB gzipped) at ~5.3k courses, growing linearly toward 17k.
+  Fine today; when it hurts, the fix is a slim row payload or server-side pages, not
+  more client-side paging.
 - **Dataset page leftovers.** `/data` now shows a "Data as of <date>" line (newest
   review read; also `asOf` in the JSON) with a link to request a re-read. What's
   left is a CSV dump and a copy-paste "cite this" line (version + date). An hour,
