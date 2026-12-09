@@ -1,4 +1,6 @@
 ---
+import { statSync } from 'node:fs';
+import { resolve } from 'node:path';
 import Base from '../../layouts/Base.astro';
 import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
@@ -14,6 +16,16 @@ const { counts, asOf } = dataset;
 // cannot disagree with the files. `.length` is close enough for a download label.
 const kb = (text) => Math.round(text.length / 1024);
 const kilobytes = kb(JSON.stringify(dataset));
+
+// The raw feed is too large to serialize just for a label. The source file is the
+// same document, so its size is within a rounding error of the served one.
+function fileKb(path) {
+  try {
+    return Math.round(statSync(resolve(process.cwd(), path)).size / 1024);
+  } catch {
+    return null;
+  }
+}
 
 const files = [
   {
@@ -45,7 +57,7 @@ const files = [
     name: 'scores.json',
     href: '/data/scores.json',
     format: 'JSON, raw',
-    size: kb(JSON.stringify(scores, null, 2)),
+    size: fileKb('src/data/scores.json'),
     contents: 'The build input, including the quoted review text.',
     use: "A page feed, not the dataset — the reviews are other people's words.",
   },
@@ -152,7 +164,8 @@ const PROGRAM_FIELDS = [
                   {file.name}
                 </a>
                 <div class="text-xs text-base-content/50">
-                  {file.format} · {file.size} KB
+                  {file.format}
+                  {file.size != null ? ` · ${file.size} KB` : ''}
                 </div>
               </div>
               <div>
