@@ -39,6 +39,58 @@ const css = readdirSync(cssDir)
 
 const star = html.match(/<symbol\b[^>]*\bid="star"[\s\S]*?<\/symbol>/)?.[0] ?? '';
 
+// The page styles the charts with Tailwind classes and CSS variables. Browsers
+// follow those; many SVG editors do not. These explicit attributes keep the
+// export readable even when the embedded stylesheet is ignored.
+const ATTRIBUTES = {
+  'fill-[var(--chart-theirs)]': [['fill', '#94a3b8']],
+  'fill-[var(--chart-ours)]': [['fill', '#a16207']],
+  'stroke-[var(--chart-ours)]': [['stroke', '#a16207']],
+  'fill-none': [['fill', 'none']],
+  'fill-base-content/25': [['fill', '#111827'], ['fill-opacity', '0.25']],
+  'fill-base-content/40': [['fill', '#111827'], ['fill-opacity', '0.40']],
+  'fill-base-content/45': [['fill', '#111827'], ['fill-opacity', '0.45']],
+  'fill-base-content/50': [['fill', '#111827'], ['fill-opacity', '0.50']],
+  'fill-base-content/55': [['fill', '#111827'], ['fill-opacity', '0.55']],
+  'fill-base-content/60': [['fill', '#111827'], ['fill-opacity', '0.60']],
+  'fill-base-content/85': [['fill', '#111827'], ['fill-opacity', '0.85']],
+  'stroke-base-content/10': [['stroke', '#111827'], ['stroke-opacity', '0.10']],
+  'stroke-base-content/20': [['stroke', '#111827'], ['stroke-opacity', '0.20']],
+  'stroke-base-content/25': [['stroke', '#111827'], ['stroke-opacity', '0.25']],
+  'stroke-base-content/35': [['stroke', '#111827'], ['stroke-opacity', '0.35']],
+  'stroke-base-content/40': [['stroke', '#111827'], ['stroke-opacity', '0.40']],
+  'opacity-30': [['opacity', '0.30']],
+  'opacity-80': [['opacity', '0.80']],
+  'text-[9px]': [['font-size', '9']],
+  'text-[10px]': [['font-size', '10']],
+  'text-[11px]': [['font-size', '11']],
+  'text-[15px]': [['font-size', '15']],
+  'font-bold': [['font-weight', '700']],
+  'chart-dot': [['fill-opacity', '0.55']],
+};
+
+function literalColors(svg) {
+  return svg.replace(/<([a-zA-Z][\w:-]*)([^>]*?)>/g, (tag, name, rest) => {
+    const match = rest.match(/\sclass="([^"]*)"/);
+    if (!match) return tag;
+
+    const values = new Map();
+    for (const className of match[1].split(/\s+/)) {
+      for (const [attribute, value] of ATTRIBUTES[className] ?? []) values.set(attribute, value);
+    }
+    if (values.size === 0) return tag;
+
+    let out = rest;
+    for (const [attribute, value] of values) {
+      const pattern = new RegExp(`\\s${attribute}="[^"]*"`);
+      out = pattern.test(out)
+        ? out.replace(pattern, ` ${attribute}="${value}"`)
+        : `${out} ${attribute}="${value}"`;
+    }
+    return `<${name}${out}>`;
+  });
+}
+
 function findChart(prefix) {
   for (const match of html.matchAll(/<svg\b[\s\S]*?<\/svg>/g)) {
     if (match[0].includes(`aria-label="${prefix}`)) return match[0];
@@ -86,14 +138,15 @@ function standalone(svg, { starSymbol = false, legend = false } = {}) {
   const defs = starSymbol && star ? `<defs>${star}</defs>` : '';
   const key = legend
     ? '<g transform="translate(0,-22)">' +
-      '<rect x="0" y="-10" width="14" height="10" rx="2" fill="var(--chart-theirs)"/>' +
-      '<text x="20" y="0" class="fill-base-content/60 text-[11px]">Coursera</text>' +
-      '<rect x="90" y="-10" width="14" height="10" rx="2" fill="var(--chart-ours)"/>' +
-      '<text x="110" y="0" class="fill-base-content/60 text-[11px]">Starisk</text>' +
+      '<rect x="0" y="-10" width="14" height="10" rx="2" fill="#94a3b8"/>' +
+      '<text x="20" y="0" fill="#111827" fill-opacity="0.60" font-size="11">Coursera</text>' +
+      '<rect x="90" y="-10" width="14" height="10" rx="2" fill="#a16207"/>' +
+      '<text x="110" y="0" fill="#111827" fill-opacity="0.60" font-size="11">Starisk</text>' +
       '</g>'
     : '';
 
-  return `<?xml version="1.0" encoding="UTF-8"?>\n${clean.replace(cleanOpen, `${root}${style}${background}${defs}${key}`)}`;
+  const rendered = clean.replace(cleanOpen, `${root}${style}${background}${defs}${key}`);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n${literalColors(rendered)}`;
 }
 
 const charts = [
