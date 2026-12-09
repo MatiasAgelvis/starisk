@@ -9,12 +9,15 @@ Projects — 4,233 scored, 2,491 with no written reviews, 0 errors, 1,442 progra
 9,307 sources listed, 2,573 queued, 10 retired.** The nightly moves these;
 `pipeline/data/stats.json` has the counts it wrote.
 
-## Next
+## Blocked
 
-- **Low-sample shrinkage needs labels, not code.** `w = 1 - e^(-n/k)` with `k = 5`
-  moves only low-sample courses, but calibration can't judge it: 29 labelled
-  courses, 2 of them low-sample. Needed: ~10 blind labels on low-sample courses.
-  Then `k` stops being a guess.
+- **Low-sample shrinkage is parked on a data gap, not code.** `w = 1 - e^(-n/k)`
+  with `k = 5` moves only low-sample courses, but calibration can't judge it: 29
+  labelled courses, 2 low-sample. The certificate set is exhausted — all 29 mapped
+  credentials are labelled, and the 30 unmapped Coursera ones resolve to famous
+  high-sample courses or to slugs absent from the corpus (checked 2026-12). Unblock
+  by naming ~10 low-sample courses you took/audited outside the certificates, or
+  accept n=2 and ship with the caveat.
 
 ## Front end
 

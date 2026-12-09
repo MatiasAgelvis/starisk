@@ -65,10 +65,12 @@ Finding that sentence inside praise is exactly what this would buy.
 **Shipped:** `/background` lists the credentials (74 entries, 59 Coursera) and
 `about` links to it. The corpus exists.
 
-**Data:** `calibration/courses.json` holds 74 entries with a `label` each, **29
-labelled**. That's the calibration set, and it is the thing blocking the
-low-sample fix: the shrinkage weight `w = 1 - e^(-n/k)` with `k = 5` can't be
-judged from 2 low-sample labels.
+**Data:** `calibration/courses.json` holds 74 credentials, **29 mapped and all 29
+labelled**; only **2 are low-sample**. The shrinkage weight `w = 1 - e^(-n/k)`
+with `k = 5` still can't be judged from two low-sample points, and the certificate
+set cannot fix it: resolving the 30 unmapped Coursera credentials (2026-12) found
+only famous high-sample courses or slugs absent from the corpus. More labels would
+have to come from courses taken outside the certificates.
 
 **Why it still matters:** it solves corpus *and* narrative in one move — the
 leaderboard stops being a generic Coursera list and becomes a personal dataset
@@ -180,11 +182,12 @@ anything.
 
 ## Order of work
 
-1. **Low-sample labels** — ~10 blind labels on low-sample courses, then `k` stops
-   being a guess. Same set as I5's calibration, and only you can do it.
-2. **I6 leftovers** — CSV dump and a citation line. An hour, and it makes the
+1. **I6 leftovers** — CSV dump and a citation line. An hour, and it makes the
    dataset usable.
-3. **I8, I9** — the cheap surfaces, whenever.
+2. **I8, I9** — the cheap surfaces, whenever.
+3. **Low-sample labels** — **blocked** on the certificate set: it has 2 low-sample,
+   both labelled. Needs ~10 low-sample courses taken outside it before `k` stops
+   being a guess.
 4. **I3** — only if the premise gets challenged in public, or calibration comes out
    weak.
 5. **I7**, then **I10** — history and rot, once JSON stops being enough.
