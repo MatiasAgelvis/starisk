@@ -930,5 +930,25 @@
   "check-point-software-technologies-ltd": {
     "tile": "/logos/tile/check-point-software-technologies-ltd.jpg",
     "full": "/logos/full/check-point-software-technologies-ltd.jpg"
+  },
+  "the-state-university-of-new-york": {
+    "tile": "/logos/tile/the-state-university-of-new-york.jpg",
+    "full": "/logos/full/the-state-university-of-new-york.jpg"
+  },
+  "schneider-electric": {
+    "tile": "/logos/tile/schneider-electric.jpg",
+    "full": "/logos/full/schneider-electric.jpg"
+  },
+  "edge-impulse": {
+    "tile": "/logos/tile/edge-impulse.jpg",
+    "full": "/logos/full/edge-impulse.jpg"
+  },
+  "h2o-ai": {
+    "tile": "/logos/tile/h2o-ai.png",
+    "full": "/logos/full/h2o-ai.png"
+  },
+  "codesignal": {
+    "tile": "/logos/tile/codesignal.jpg",
+    "full": "/logos/full/codesignal.jpg"
   }
 }
