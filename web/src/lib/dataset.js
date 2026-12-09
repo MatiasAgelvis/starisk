@@ -97,12 +97,17 @@ export function buildDataset(scores, groupings, generatedAt) {
       .sort()
       .pop() ?? null;
 
+  // The date a citation should carry is when the data was read, not when the
+  // build ran; `generatedAt` is only the fallback for an empty corpus.
+  const citationDate = (asOf ?? generatedAt).slice(0, 10);
+
   return {
     schema: 1,
     generatedAt,
     asOf,
     site: SITE,
     source: SOURCE,
+    citation: `Starisk. Starisk dataset (schema 1, as of ${citationDate}). ${SITE}/data. CC BY 4.0.`,
     license: {
       data: 'CC BY 4.0',
       code: 'Apache-2.0',
