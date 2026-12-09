@@ -29,7 +29,7 @@ at this scale; at six courses they were a demo.
 | I3 | Grievance vs. quality split | parked | the honest escape hatch |
 | I4 | The scatter | shipped | [archived](ARCHIVE.md#i4--the-scatter--shipped); `/findings` |
 | I5 | Transcript + calibration corpus | partial | `/background` ships, labels stuck at 29 |
-| I6 | Publish the dataset | partial | JSON + `/data` ship; CSV and a citation line left |
+| I6 | Publish the dataset | shipped | [archived](ARCHIVE.md#i6--publish-the-dataset--shipped); JSON + CSV + citation |
 | I7 | SQLite as the pipeline store | parked | JSON is correct until it isn't |
 | I8 | Embeddable SVG badges | accepted | one file, no JS |
 | I9 | Compare two courses | accepted | client-side over scores.json |
@@ -85,23 +85,6 @@ People cluster courses; parent products don't, because Coursera recycles them.
 ---
 
 ## C. The data asset
-
-### I6 — Publish the dataset — **partial**
-
-**Shipped:** `/data` and `/data/dataset.json` — courses with their counts and
-identifiers, programs with their members and derived average, a schema table, CC
-BY 4.0, a few megabytes. No review text, no logos.
-
-**Left:** a CSV dump for people who don't want JSON, and a "cite this" line with
-the version and date. Both are an hour's work and are what make the file usable
-outside the site.
-
-**Why it matters:** nobody else has upvote-weighted Coursera review data. This is
-the one thing here that outlives the website.
-
-**Constraint:** **excerpts only** for review text. Other people's words, and the
-risk/benefit is bad. Aggregates and the single most-upvoted critical excerpt are
-enough.
 
 ### I7 — SQLite as the pipeline store — **parked (long-term)**
 
@@ -175,22 +158,20 @@ base64, so the charts open outside the site and convert to PNG.
 
 **LLM Q&A over the reviews — parked.** A small local model answering "why did this
 course get 5 stars" or "what do people complain about" without exposing excerpts.
-Interesting, and still the wrong order: it needs the dataset (I6) to be worth
-anything.
+The dataset (I6) now ships, so the blocker is no longer order of work but the model
+dependency and the excerpt risk.
 
 ---
 
 ## Order of work
 
-1. **I6 leftovers** — CSV dump and a citation line. An hour, and it makes the
-   dataset usable.
-2. **I8, I9** — the cheap surfaces, whenever.
-3. **Low-sample labels** — **blocked** on the certificate set: it has 2 low-sample,
+1. **I8, I9** — the cheap surfaces, whenever.
+2. **Low-sample labels** — **blocked** on the certificate set: it has 2 low-sample,
    both labelled. Needs ~10 low-sample courses taken outside it before `k` stops
    being a guess.
-4. **I3** — only if the premise gets challenged in public, or calibration comes out
+3. **I3** — only if the premise gets challenged in public, or calibration comes out
    weak.
-5. **I7**, then **I10** — history and rot, once JSON stops being enough.
+4. **I7**, then **I10** — history and rot, once JSON stops being enough.
 
 Program coverage and the corpus edges are day-to-day work, not ideas; they live in
 [`TODO.md`](TODO.md).
