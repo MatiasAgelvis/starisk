@@ -35,10 +35,6 @@ Projects — 4,385 scored, 2,599 with no written reviews, 0 errors, 1,539 progra
   5.2 MB of HTML (~590 KB gzipped) at ~5.3k courses, growing linearly toward 17k.
   Fine today; when it hurts, the fix is a slim row payload or server-side pages, not
   more client-side paging.
-- **Dataset page leftovers.** `/data` now shows a "Data as of <date>" line (newest
-  review read; also `asOf` in the JSON) with a link to request a re-read. What's
-  left is a CSV dump and a copy-paste "cite this" line (version + date). An hour,
-  per `IDEAS.md` I6.
 
 ## Pipeline
 

@@ -1,12 +1,75 @@
 ---
+import { statSync } from 'node:fs';
+import { resolve } from 'node:path';
 import Base from '../../layouts/Base.astro';
 import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
+import requests from '../../data/requests.json';
 import { buildDataset } from '../../lib/dataset.js';
+import { buildBadge } from '../../lib/badge.js';
+import { coursesToCsv, programsToCsv } from '../../lib/csv.js';
 
 const dataset = buildDataset(scores, groupings, new Date().toISOString());
 const { counts, asOf } = dataset;
-const kilobytes = Math.round(JSON.stringify(dataset).length / 1024);
+
+// Sizes are measured from the same serializers the endpoints serve, so the page
+// cannot disagree with the files. `.length` is close enough for a download label.
+const kb = (text) => Math.round(text.length / 1024);
+const kilobytes = kb(JSON.stringify(dataset));
+
+// The raw feed is too large to serialize just for a label. The source file is the
+// same document, so its size is within a rounding error of the served one.
+function fileKb(path) {
+  try {
+    return Math.round(statSync(resolve(process.cwd(), path)).size / 1024);
+  } catch {
+    return null;
+  }
+}
+
+const files = [
+  {
+    name: 'dataset.json',
+    href: '/data/dataset.json',
+    format: 'JSON',
+    size: kilobytes,
+    contents:
+      'Everything, nested. Every course and Guided Project with its score, spread, Coursera rating, star distributions and instructors; every program with its members and derived average.',
+    use: 'Joining in code. The canonical file, and what the citation below points at.',
+  },
+  {
+    name: 'courses.csv',
+    href: '/data/courses.csv',
+    format: 'CSV',
+    size: kb(coursesToCsv(dataset.courses)),
+    contents: `${(counts.courses + counts.projects).toLocaleString('en-GB')} rows, one per course or project: score, spread, ratings, review counts, rating1–5, review1–5, categories and instructors.`,
+    use: 'Spreadsheets, pandas, quick filters.',
+  },
+  {
+    name: 'programs.csv',
+    href: '/data/programs.csv',
+    format: 'CSV',
+    size: kb(programsToCsv(dataset.programs)),
+    contents: `${counts.programs.toLocaleString('en-GB')} rows, one per program: pooled rating, derived average, scored/total, and member keys joined with ";".`,
+    use: 'Program-level analysis.',
+  },
+  {
+    name: 'scores.json',
+    href: '/data/scores.json',
+    format: 'JSON, raw',
+    size: fileKb('src/data/scores.json'),
+    contents: 'The build input, including the quoted review text.',
+    use: "A page feed, not the dataset — the reviews are other people's words.",
+  },
+  {
+    name: 'badge.json',
+    href: '/data/badge.json',
+    format: 'JSON, compact',
+    size: kb(JSON.stringify(buildBadge(scores, groupings, requests))),
+    contents: "Five fields per course — the bookmarklet's lookup.",
+    use: 'Embedding a score elsewhere without pulling the whole corpus.',
+  },
+];
 
 const asOfLabel = asOf
   ? new Intl.DateTimeFormat('en-GB', {
@@ -46,14 +109,17 @@ const PROGRAM_FIELDS = [
     <header>
       <h1 class="font-display text-3xl font-bold tracking-tight sm:text-4xl">Data</h1>
       <p class="mt-3 max-w-2xl text-base-content/75">
-        The whole corpus as one JSON file: the scores, the counts they came from, and the
-        identifiers you need to join or plot them.
+        The whole corpus in one download: the scores, the counts they came from, and the
+        identifiers you need to join or plot them. JSON for everything, CSV for the
+        spreadsheets.
       </p>
       <div class="mt-5 flex flex-wrap items-center gap-3">
         <a class="btn btn-neutral btn-sm" href="/data/dataset.json" download>
-          Download dataset.json <span class="opacity-60">{kilobytes} KB</span>
+          dataset.json <span class="opacity-60">{kilobytes} KB</span>
         </a>
-        <span class="text-sm text-base-content/60">JSON · schema v1 · CC BY 4.0</span>
+        <a class="btn btn-ghost btn-sm" href="/data/courses.csv" download>courses.csv</a>
+        <a class="btn btn-ghost btn-sm" href="/data/programs.csv" download>programs.csv</a>
+        <span class="text-sm text-base-content/60">JSON + CSV · schema v1 · CC BY 4.0</span>
       </div>
       {
         asOfLabel && (
@@ -85,11 +151,41 @@ const PROGRAM_FIELDS = [
     </section>
 
     <section class="mt-10">
-      <h2 class="font-display text-xl font-bold">What's in it</h2>
+      <h2 class="font-display text-xl font-bold">The files</h2>
+      <p class="mt-2 text-sm text-base-content/70">
+        One canonical dataset, two flat CSVs, and two machine-readable feeds.
+      </p>
+      <ul class="mt-4 divide-y divide-base-300/70 border-y border-base-300/70">
+        {
+          files.map((file) => (
+            <li class="grid gap-1 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4">
+              <div>
+                <a class="link link-hover font-mono text-sm font-semibold" href={file.href} download>
+                  {file.name}
+                </a>
+                <div class="text-xs text-base-content/50">
+                  {file.format}
+                  {file.size != null ? ` · ${file.size} KB` : ''}
+                </div>
+              </div>
+              <div>
+                <p class="text-sm text-base-content/75">{file.contents}</p>
+                <p class="mt-1 text-xs text-base-content/55">{file.use}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-display text-xl font-bold">Fields in dataset.json</h2>
       <p class="mt-2 text-sm text-base-content/70">
         A missing field means “not measured”, never zero. <code>starisk</code> appears only where
         there were written reviews to read; <code>coursera</code> only where Coursera publishes a
-        rating.
+        rating. The CSVs carry the same values with the column names in their header row: arrays
+        joined by <code>;</code>, and the star counts expanded to <code>rating1–5</code> /{' '}
+        <code>review1–5</code>.
       </p>
 
       <h3 class="mt-5 text-sm font-semibold">courses</h3>
@@ -147,6 +243,17 @@ const PROGRAM_FIELDS = [
           rel="noopener noreferrer">LICENSING.md</a
         >.
       </p>
+    </section>
+
+    <section class="mt-10">
+      <h2 class="font-display text-xl font-bold">Cite it</h2>
+      <p class="mt-2 text-sm text-base-content/70">
+        Credit Starisk and link back to this page. The version is the schema; the date is when
+        the newest review was read, so a citation stays honest across crawls.
+      </p>
+      <pre
+        class="select-all mt-3 overflow-x-auto rounded-box bg-base-200 p-4 text-xs leading-relaxed text-base-content/80"
+      ><code>{dataset.citation}</code></pre>
     </section>
 
     <section class="mt-10">

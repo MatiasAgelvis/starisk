@@ -93,6 +93,31 @@ and the leaderboard filters on the same cells.
 
 ---
 
+## I6 — Publish the dataset — **shipped**
+
+`/data`, `/data/dataset.json`, and the flat companions `/data/courses.csv` and
+`/data/programs.csv`, plus a copy-paste "cite this" line carrying the schema
+version and the crawl date (`citation` in the JSON).
+
+**Why:** nobody else has upvote-weighted Coursera review data. This is the one
+thing here that outlives the website.
+
+**Constraint:** **excerpts only** for review text. Other people's words, and the
+risk/benefit is bad. Aggregates and the single most-upvoted critical excerpt are
+enough. The dataset excludes review prose, descriptions, marks and photos.
+
+**Shape, as built**
+
+- JSON is the complete, nested form; CSV is the flat one. Courses and projects
+  share one file (`type` distinguishes them); programs get their own, because they
+  have members and a pooled rating rather than a course's shape.
+- Star distributions expand to `rating1..5` / `review1..5` so a spreadsheet can read
+  them without a parser. A missing field is empty, never zero.
+- `/data/*` keeps CORS open and a five-minute cache; the CSV carries a UTF-8 BOM so
+  Excel reads non-Latin titles.
+
+---
+
 ## I11 — The request queue — **shipped**
 
 A visitor asks for a course that isn't indexed; the row is a job; the nightly

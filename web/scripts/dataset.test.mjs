@@ -123,3 +123,9 @@ test('counts and licence describe the file', () => {
     programs: 1,
   });
 });
+
+test('carries a citable line dated by the crawl, not the build', () => {
+  assert.ok(dataset.citation.includes('CC BY 4.0'));
+  assert.ok(dataset.citation.includes('2026-11-25')); // asOf, not generatedAt
+  assert.ok(dataset.citation.includes('starisk.matiasagelvis.com/data'));
+});
