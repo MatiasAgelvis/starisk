@@ -1,4 +1,9 @@
 {
+  "learn/employee-relations-hrm": {
+    "at": "2026-12-10T09:17:37.091079+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/employee-relations-hrm/reviews",
+    "had_score": false
+  },
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
