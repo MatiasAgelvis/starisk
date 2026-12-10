@@ -1002,5 +1002,13 @@
   "harvard-business-school-online": {
     "tile": "/logos/tile/harvard-business-school-online.jpg",
     "full": "/logos/full/harvard-business-school-online.jpg"
+  },
+  "university-of-houston": {
+    "tile": "/logos/tile/university-of-houston.png",
+    "full": "/logos/full/university-of-houston.png"
+  },
+  "perplexity": {
+    "tile": "/logos/tile/perplexity.jpg",
+    "full": "/logos/full/perplexity.jpg"
   }
 }
