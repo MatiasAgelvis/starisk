@@ -4,6 +4,16 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/employee-relations-hrm/reviews",
     "had_score": false
   },
+  "learn/evaluating-sources-and-claims": {
+    "at": "2026-12-10T15:54:29.933717+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/evaluating-sources-and-claims/reviews",
+    "had_score": false
+  },
+  "learn/global-business-ib": {
+    "at": "2026-12-10T15:54:29.933717+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/global-business-ib/reviews",
+    "had_score": false
+  },
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
