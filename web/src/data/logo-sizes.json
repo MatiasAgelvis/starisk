@@ -1094,5 +1094,77 @@
   "shanghai-jiao-tong-university": {
     "tile": "/logos/tile/shanghai-jiao-tong-university.png",
     "full": "/logos/full/shanghai-jiao-tong-university.png"
+  },
+  "the-university-of-notre-dame": {
+    "tile": "/logos/tile/the-university-of-notre-dame.jpg",
+    "full": "/logos/full/the-university-of-notre-dame.jpg"
+  },
+  "sciences-po": {
+    "tile": "/logos/tile/sciences-po.png",
+    "full": "/logos/full/sciences-po.png"
+  },
+  "west-virginia-university": {
+    "tile": "/logos/tile/west-virginia-university.jpg",
+    "full": "/logos/full/west-virginia-university.jpg"
+  },
+  "center-for-ai-safety": {
+    "tile": "/logos/tile/center-for-ai-safety.png",
+    "full": "/logos/full/center-for-ai-safety.png"
+  },
+  "commonwealth-education-trust": {
+    "tile": "/logos/tile/commonwealth-education-trust.jpg",
+    "full": "/logos/full/commonwealth-education-trust.jpg"
+  },
+  "pontificia-universidad-catolica-del-peru": {
+    "tile": "/logos/tile/pontificia-universidad-catolica-del-peru.jpg",
+    "full": "/logos/full/pontificia-universidad-catolica-del-peru.jpg"
+  },
+  "university-of-leeds": {
+    "tile": "/logos/tile/university-of-leeds.jpg",
+    "full": "/logos/full/university-of-leeds.jpg"
+  },
+  "cleveland-clinic": {
+    "tile": "/logos/tile/cleveland-clinic.png",
+    "full": "/logos/full/cleveland-clinic.png"
+  },
+  "dassault-systemes": {
+    "tile": "/logos/tile/dassault-systemes.png",
+    "full": "/logos/full/dassault-systemes.png"
+  },
+  "university-of-north-texas": {
+    "tile": "/logos/tile/university-of-north-texas.jpg",
+    "full": "/logos/full/university-of-north-texas.jpg"
+  },
+  "khalifa-university": {
+    "tile": "/logos/tile/khalifa-university.png",
+    "full": "/logos/full/khalifa-university.png"
+  },
+  "high-tech-high-graduate-school-of-education": {
+    "tile": "/logos/tile/high-tech-high-graduate-school-of-education.jpg",
+    "full": "/logos/full/high-tech-high-graduate-school-of-education.jpg"
+  },
+  "pearson-international-higher-education": {
+    "tile": "/logos/tile/pearson-international-higher-education.png",
+    "full": "/logos/full/pearson-international-higher-education.png"
+  },
+  "british-standards-institution": {
+    "tile": "/logos/tile/british-standards-institution.jpg",
+    "full": "/logos/full/british-standards-institution.jpg"
+  },
+  "special-competitive-studies-project": {
+    "tile": "/logos/tile/special-competitive-studies-project.jpg",
+    "full": "/logos/full/special-competitive-studies-project.jpg"
+  },
+  "jetbrains": {
+    "tile": "/logos/tile/jetbrains.jpg",
+    "full": "/logos/full/jetbrains.jpg"
+  },
+  "alberta-machine-intelligence-institute": {
+    "tile": "/logos/tile/alberta-machine-intelligence-institute.jpg",
+    "full": "/logos/full/alberta-machine-intelligence-institute.jpg"
+  },
+  "sofi": {
+    "tile": "/logos/tile/sofi.png",
+    "full": "/logos/full/sofi.png"
   }
 }
