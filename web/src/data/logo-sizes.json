@@ -1010,5 +1010,89 @@
   "perplexity": {
     "tile": "/logos/tile/perplexity.jpg",
     "full": "/logos/full/perplexity.jpg"
+  },
+  "yunus-social-business-fund-bengaluru": {
+    "tile": "/logos/tile/yunus-social-business-fund-bengaluru.jpg",
+    "full": "/logos/full/yunus-social-business-fund-bengaluru.jpg"
+  },
+  "alex-dan": {
+    "tile": "/logos/tile/alex-dan.jpg",
+    "full": "/logos/full/alex-dan.jpg"
+  },
+  "indian-institute-for-human-settlements": {
+    "tile": "/logos/tile/indian-institute-for-human-settlements.jpg",
+    "full": "/logos/full/indian-institute-for-human-settlements.jpg"
+  },
+  "university-of-cape-town": {
+    "tile": "/logos/tile/university-of-cape-town.png",
+    "full": "/logos/full/university-of-cape-town.png"
+  },
+  "sapienza-university-of-rome": {
+    "tile": "/logos/tile/sapienza-university-of-rome.jpg",
+    "full": "/logos/full/sapienza-university-of-rome.jpg"
+  },
+  "the-university-of-north-carolina-at-chapel-hill": {
+    "tile": "/logos/tile/the-university-of-north-carolina-at-chapel-hill.jpg",
+    "full": "/logos/full/the-university-of-north-carolina-at-chapel-hill.jpg"
+  },
+  "ei4change": {
+    "tile": "/logos/tile/ei4change.jpg",
+    "full": "/logos/full/ei4change.jpg"
+  },
+  "tata-institute-of-social-sciences": {
+    "tile": "/logos/tile/tata-institute-of-social-sciences.jpg",
+    "full": "/logos/full/tata-institute-of-social-sciences.jpg"
+  },
+  "university-of-huddersfield": {
+    "tile": "/logos/tile/university-of-huddersfield.jpg",
+    "full": "/logos/full/university-of-huddersfield.jpg"
+  },
+  "copenhagen-business-school": {
+    "tile": "/logos/tile/copenhagen-business-school.jpg",
+    "full": "/logos/full/copenhagen-business-school.jpg"
+  },
+  "new-york-institute-of-finance": {
+    "tile": "/logos/tile/new-york-institute-of-finance.jpg",
+    "full": "/logos/full/new-york-institute-of-finance.jpg"
+  },
+  "university-of-pittsburgh": {
+    "tile": "/logos/tile/university-of-pittsburgh.jpg",
+    "full": "/logos/full/university-of-pittsburgh.jpg"
+  },
+  "s-p-jain-institute-of-management-and-research": {
+    "tile": "/logos/tile/s-p-jain-institute-of-management-and-research.png",
+    "full": "/logos/full/s-p-jain-institute-of-management-and-research.png"
+  },
+  "taipei-medical-university": {
+    "tile": "/logos/tile/taipei-medical-university.png",
+    "full": "/logos/full/taipei-medical-university.png"
+  },
+  "instituto-tecnologico-de-aeronautica": {
+    "tile": "/logos/tile/instituto-tecnologico-de-aeronautica.jpg",
+    "full": "/logos/full/instituto-tecnologico-de-aeronautica.jpg"
+  },
+  "arm": {
+    "tile": "/logos/tile/arm.png",
+    "full": "/logos/full/arm.png"
+  },
+  "university-at-buffalo": {
+    "tile": "/logos/tile/university-at-buffalo.jpg",
+    "full": "/logos/full/university-at-buffalo.jpg"
+  },
+  "fudan-university": {
+    "tile": "/logos/tile/fudan-university.png",
+    "full": "/logos/full/fudan-university.png"
+  },
+  "royal-holloway-university-of-london": {
+    "tile": "/logos/tile/royal-holloway-university-of-london.png",
+    "full": "/logos/full/royal-holloway-university-of-london.png"
+  },
+  "practicalgrowth": {
+    "tile": "/logos/tile/practicalgrowth.png",
+    "full": "/logos/full/practicalgrowth.png"
+  },
+  "shanghai-jiao-tong-university": {
+    "tile": "/logos/tile/shanghai-jiao-tong-university.png",
+    "full": "/logos/full/shanghai-jiao-tong-university.png"
   }
 }
