@@ -1166,5 +1166,57 @@
   "sofi": {
     "tile": "/logos/tile/sofi.png",
     "full": "/logos/full/sofi.png"
+  },
+  "utrecht-university": {
+    "tile": "/logos/tile/utrecht-university.png",
+    "full": "/logos/full/utrecht-university.png"
+  },
+  "the-university-of-hong-kong": {
+    "tile": "/logos/tile/the-university-of-hong-kong.png",
+    "full": "/logos/full/the-university-of-hong-kong.png"
+  },
+  "scrum-alliance": {
+    "tile": "/logos/tile/scrum-alliance.jpg",
+    "full": "/logos/full/scrum-alliance.jpg"
+  },
+  "big-interview": {
+    "tile": "/logos/tile/big-interview.jpg",
+    "full": "/logos/full/big-interview.jpg"
+  },
+  "hubspot-academy": {
+    "tile": "/logos/tile/hubspot-academy.jpg",
+    "full": "/logos/full/hubspot-academy.jpg"
+  },
+  "university-of-new-mexico": {
+    "tile": "/logos/tile/university-of-new-mexico.png",
+    "full": "/logos/full/university-of-new-mexico.png"
+  },
+  "pwc": {
+    "tile": "/logos/tile/pwc.png",
+    "full": "/logos/full/pwc.png"
+  },
+  "atchison-academy": {
+    "tile": "/logos/tile/atchison-academy.jpg",
+    "full": "/logos/full/atchison-academy.jpg"
+  },
+  "ecole-normale-superieure": {
+    "tile": "/logos/tile/ecole-normale-superieure.png",
+    "full": "/logos/full/ecole-normale-superieure.png"
+  },
+  "oracle-ai-database": {
+    "tile": "/logos/tile/oracle-ai-database.png",
+    "full": "/logos/full/oracle-ai-database.png"
+  },
+  "case-western-reserve-university": {
+    "tile": "/logos/tile/case-western-reserve-university.png",
+    "full": "/logos/full/case-western-reserve-university.png"
+  },
+  "unsw-sydney-the-university-of-new-south-wales": {
+    "tile": "/logos/tile/unsw-sydney-the-university-of-new-south-wales.png",
+    "full": "/logos/full/unsw-sydney-the-university-of-new-south-wales.png"
+  },
+  "yad-vashem": {
+    "tile": "/logos/tile/yad-vashem.jpg",
+    "full": "/logos/full/yad-vashem.jpg"
   }
 }
