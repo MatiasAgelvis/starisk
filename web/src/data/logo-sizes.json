@@ -1218,5 +1218,17 @@
   "yad-vashem": {
     "tile": "/logos/tile/yad-vashem.jpg",
     "full": "/logos/full/yad-vashem.jpg"
+  },
+  "indian-institute-of-technology-guwahati": {
+    "tile": "/logos/tile/indian-institute-of-technology-guwahati.png",
+    "full": "/logos/full/indian-institute-of-technology-guwahati.png"
+  },
+  "universidad-nacional-de-colombia": {
+    "tile": "/logos/tile/universidad-nacional-de-colombia.jpg",
+    "full": "/logos/full/universidad-nacional-de-colombia.jpg"
+  },
+  "hult-international-business-school": {
+    "tile": "/logos/tile/hult-international-business-school.png",
+    "full": "/logos/full/hult-international-business-school.png"
   }
 }
