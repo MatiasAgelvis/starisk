@@ -1230,5 +1230,13 @@
   "hult-international-business-school": {
     "tile": "/logos/tile/hult-international-business-school.png",
     "full": "/logos/full/hult-international-business-school.png"
+  },
+  "sae-institute-mexico": {
+    "tile": "/logos/tile/sae-institute-mexico.png",
+    "full": "/logos/full/sae-institute-mexico.png"
+  },
+  "e2e-testing": {
+    "tile": "/logos/tile/e2e-testing.jpg",
+    "full": "/logos/full/e2e-testing.jpg"
   }
 }

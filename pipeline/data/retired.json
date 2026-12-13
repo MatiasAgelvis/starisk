@@ -34,6 +34,11 @@
     "reason": "HTTP 404",
     "had_score": false
   },
+  "learn/skills-to-analyze": {
+    "at": "2026-12-13T03:39:35.878112+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/skills-to-analyze/reviews",
+    "had_score": false
+  },
   "learn/social-media-marketing-course-ads-content-and-ai-title": {
     "at": "2026-11-24",
     "reason": "HTTP 404",
