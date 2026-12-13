@@ -91,17 +91,29 @@ const projectCount = Object.entries(courses).filter(
       marks it <strong>inflated</strong> at ≥ 1.5, <strong>padded</strong> at ≥ 0.5, otherwise{' '}
       <strong>holds up</strong>. Sort by any column, or use the sort menu for the presets.
     </p>
-    {
-      projectCount > 0 && (
-        <p class="mt-3 text-sm text-base-content/60">
-          Guided Projects are read the same way but listed apart —{' '}
-          <a class="link link-hover font-semibold" href="/projects">
-            {projectCount} short, project-based products →
-          </a>
-        </p>
-      )
-    }
   </section>
+
+  {
+    projectCount > 0 && (
+      <section class="mt-8">
+        <a
+          class="group flex flex-col gap-2 rounded-box bg-base-200 p-5 transition-colors hover:bg-base-300/70 sm:flex-row sm:items-center sm:justify-between"
+          href="/projects"
+        >
+          <span>
+            <span class="font-display text-lg font-bold">Guided Projects</span>
+            <span class="mt-1 block text-sm text-base-content/70">
+              {projectCount} short, project-based products — an hour or two, one thing you build.
+              Read from the same reviews, ranked apart from the courses.
+            </span>
+          </span>
+          <span class="shrink-0 text-sm font-medium text-primary group-hover:underline">
+            See the projects →
+          </span>
+        </a>
+      </section>
+    )
+  }
 
   <section class="mt-12">
     <a

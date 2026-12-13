@@ -14,8 +14,8 @@ move to [`ARCHIVE.md`](ARCHIVE.md) once the work is done.
   stays here.
 - **rejected** — no. Kept so it doesn't get re-proposed.
 
-The thing that makes all of this interesting is **corpus size**: 5,865 courses and
-859 Guided Projects indexed, 4,233 scored, 1,442 programs, 1,602 instructors
+The thing that makes all of this interesting is **corpus size**: 6,065 courses and
+919 Guided Projects indexed, 4,385 scored, 1,539 programs, 1,644 instructors
 (2026-12-09 — the nightly moves these; `pipeline/data/stats.json` has the current
 counts). Quadrants, per-instructor signal and per-subject posts only earn their space
 at this scale; at six courses they were a demo.
@@ -29,7 +29,7 @@ at this scale; at six courses they were a demo.
 | I3 | Grievance vs. quality split | parked | the honest escape hatch |
 | I4 | The scatter | shipped | [archived](ARCHIVE.md#i4--the-scatter--shipped); `/findings` |
 | I5 | Transcript + calibration corpus | partial | `/background` ships, labels stuck at 29 |
-| I6 | Publish the dataset | partial | JSON + `/data` ship; CSV and a citation line left |
+| I6 | Publish the dataset | shipped | [archived](ARCHIVE.md#i6--publish-the-dataset--shipped); JSON + CSV + citation |
 | I7 | SQLite as the pipeline store | parked | JSON is correct until it isn't |
 | I8 | Embeddable SVG badges | accepted | one file, no JS |
 | I9 | Compare two courses | accepted | client-side over scores.json |
@@ -65,10 +65,12 @@ Finding that sentence inside praise is exactly what this would buy.
 **Shipped:** `/background` lists the credentials (74 entries, 59 Coursera) and
 `about` links to it. The corpus exists.
 
-**Data:** `calibration/courses.json` holds 74 entries with a `label` each, **29
-labelled**. That's the calibration set, and it is the thing blocking the
-low-sample fix: the shrinkage weight `w = 1 - e^(-n/k)` with `k = 5` can't be
-judged from 2 low-sample labels.
+**Data:** `calibration/courses.json` holds 74 credentials, **29 mapped and all 29
+labelled**; only **2 are low-sample**. The shrinkage weight `w = 1 - e^(-n/k)`
+with `k = 5` still can't be judged from two low-sample points, and the certificate
+set cannot fix it: resolving the 30 unmapped Coursera credentials (2026-12) found
+only famous high-sample courses or slugs absent from the corpus. More labels would
+have to come from courses taken outside the certificates.
 
 **Why it still matters:** it solves corpus *and* narrative in one move — the
 leaderboard stops being a generic Coursera list and becomes a personal dataset
@@ -83,23 +85,6 @@ People cluster courses; parent products don't, because Coursera recycles them.
 ---
 
 ## C. The data asset
-
-### I6 — Publish the dataset — **partial**
-
-**Shipped:** `/data` and `/data/dataset.json` — courses with their counts and
-identifiers, programs with their members and derived average, a schema table, CC
-BY 4.0, a few megabytes. No review text, no logos.
-
-**Left:** a CSV dump for people who don't want JSON, and a "cite this" line with
-the version and date. Both are an hour's work and are what make the file usable
-outside the site.
-
-**Why it matters:** nobody else has upvote-weighted Coursera review data. This is
-the one thing here that outlives the website.
-
-**Constraint:** **excerpts only** for review text. Other people's words, and the
-risk/benefit is bad. Aggregates and the single most-upvoted critical excerpt are
-enough.
 
 ### I7 — SQLite as the pipeline store — **parked (long-term)**
 
@@ -173,21 +158,20 @@ base64, so the charts open outside the site and convert to PNG.
 
 **LLM Q&A over the reviews — parked.** A small local model answering "why did this
 course get 5 stars" or "what do people complain about" without exposing excerpts.
-Interesting, and still the wrong order: it needs the dataset (I6) to be worth
-anything.
+The dataset (I6) now ships, so the blocker is no longer order of work but the model
+dependency and the excerpt risk.
 
 ---
 
 ## Order of work
 
-1. **Low-sample labels** — ~10 blind labels on low-sample courses, then `k` stops
-   being a guess. Same set as I5's calibration, and only you can do it.
-2. **I6 leftovers** — CSV dump and a citation line. An hour, and it makes the
-   dataset usable.
-3. **I8, I9** — the cheap surfaces, whenever.
-4. **I3** — only if the premise gets challenged in public, or calibration comes out
+1. **I8, I9** — the cheap surfaces, whenever.
+2. **Low-sample labels** — **blocked** on the certificate set: it has 2 low-sample,
+   both labelled. Needs ~10 low-sample courses taken outside it before `k` stops
+   being a guess.
+3. **I3** — only if the premise gets challenged in public, or calibration comes out
    weak.
-5. **I7**, then **I10** — history and rot, once JSON stops being enough.
+4. **I7**, then **I10** — history and rot, once JSON stops being enough.
 
 Program coverage and the corpus edges are day-to-day work, not ideas; they live in
 [`TODO.md`](TODO.md).

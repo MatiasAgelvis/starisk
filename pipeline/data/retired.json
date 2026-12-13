@@ -1,4 +1,19 @@
 {
+  "learn/employee-relations-hrm": {
+    "at": "2026-12-10T09:17:37.091079+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/employee-relations-hrm/reviews",
+    "had_score": false
+  },
+  "learn/evaluating-sources-and-claims": {
+    "at": "2026-12-10T15:54:29.933717+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/evaluating-sources-and-claims/reviews",
+    "had_score": false
+  },
+  "learn/global-business-ib": {
+    "at": "2026-12-10T15:54:29.933717+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/global-business-ib/reviews",
+    "had_score": false
+  },
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
@@ -19,6 +34,11 @@
     "reason": "HTTP 404",
     "had_score": false
   },
+  "learn/skills-to-analyze": {
+    "at": "2026-12-13T03:39:35.878112+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/skills-to-analyze/reviews",
+    "had_score": false
+  },
   "learn/social-media-marketing-course-ads-content-and-ai-title": {
     "at": "2026-11-24",
     "reason": "HTTP 404",
@@ -32,6 +52,11 @@
   "learn/sociological-perspectives-culture-and-research": {
     "at": "2026-11-29T22:05:26.621899+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/sociological-perspectives-culture-and-research/reviews",
+    "had_score": false
+  },
+  "learn/the-chemistry-of-life": {
+    "at": "2026-12-12T03:40:46.835175+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/the-chemistry-of-life/reviews",
     "had_score": false
   },
   "learn/the-economy-and-politics": {

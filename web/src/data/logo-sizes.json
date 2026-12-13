@@ -1002,5 +1002,241 @@
   "harvard-business-school-online": {
     "tile": "/logos/tile/harvard-business-school-online.jpg",
     "full": "/logos/full/harvard-business-school-online.jpg"
+  },
+  "university-of-houston": {
+    "tile": "/logos/tile/university-of-houston.png",
+    "full": "/logos/full/university-of-houston.png"
+  },
+  "perplexity": {
+    "tile": "/logos/tile/perplexity.jpg",
+    "full": "/logos/full/perplexity.jpg"
+  },
+  "yunus-social-business-fund-bengaluru": {
+    "tile": "/logos/tile/yunus-social-business-fund-bengaluru.jpg",
+    "full": "/logos/full/yunus-social-business-fund-bengaluru.jpg"
+  },
+  "alex-dan": {
+    "tile": "/logos/tile/alex-dan.jpg",
+    "full": "/logos/full/alex-dan.jpg"
+  },
+  "indian-institute-for-human-settlements": {
+    "tile": "/logos/tile/indian-institute-for-human-settlements.jpg",
+    "full": "/logos/full/indian-institute-for-human-settlements.jpg"
+  },
+  "university-of-cape-town": {
+    "tile": "/logos/tile/university-of-cape-town.png",
+    "full": "/logos/full/university-of-cape-town.png"
+  },
+  "sapienza-university-of-rome": {
+    "tile": "/logos/tile/sapienza-university-of-rome.jpg",
+    "full": "/logos/full/sapienza-university-of-rome.jpg"
+  },
+  "the-university-of-north-carolina-at-chapel-hill": {
+    "tile": "/logos/tile/the-university-of-north-carolina-at-chapel-hill.jpg",
+    "full": "/logos/full/the-university-of-north-carolina-at-chapel-hill.jpg"
+  },
+  "ei4change": {
+    "tile": "/logos/tile/ei4change.jpg",
+    "full": "/logos/full/ei4change.jpg"
+  },
+  "tata-institute-of-social-sciences": {
+    "tile": "/logos/tile/tata-institute-of-social-sciences.jpg",
+    "full": "/logos/full/tata-institute-of-social-sciences.jpg"
+  },
+  "university-of-huddersfield": {
+    "tile": "/logos/tile/university-of-huddersfield.jpg",
+    "full": "/logos/full/university-of-huddersfield.jpg"
+  },
+  "copenhagen-business-school": {
+    "tile": "/logos/tile/copenhagen-business-school.jpg",
+    "full": "/logos/full/copenhagen-business-school.jpg"
+  },
+  "new-york-institute-of-finance": {
+    "tile": "/logos/tile/new-york-institute-of-finance.jpg",
+    "full": "/logos/full/new-york-institute-of-finance.jpg"
+  },
+  "university-of-pittsburgh": {
+    "tile": "/logos/tile/university-of-pittsburgh.jpg",
+    "full": "/logos/full/university-of-pittsburgh.jpg"
+  },
+  "s-p-jain-institute-of-management-and-research": {
+    "tile": "/logos/tile/s-p-jain-institute-of-management-and-research.png",
+    "full": "/logos/full/s-p-jain-institute-of-management-and-research.png"
+  },
+  "taipei-medical-university": {
+    "tile": "/logos/tile/taipei-medical-university.png",
+    "full": "/logos/full/taipei-medical-university.png"
+  },
+  "instituto-tecnologico-de-aeronautica": {
+    "tile": "/logos/tile/instituto-tecnologico-de-aeronautica.jpg",
+    "full": "/logos/full/instituto-tecnologico-de-aeronautica.jpg"
+  },
+  "arm": {
+    "tile": "/logos/tile/arm.png",
+    "full": "/logos/full/arm.png"
+  },
+  "university-at-buffalo": {
+    "tile": "/logos/tile/university-at-buffalo.jpg",
+    "full": "/logos/full/university-at-buffalo.jpg"
+  },
+  "fudan-university": {
+    "tile": "/logos/tile/fudan-university.png",
+    "full": "/logos/full/fudan-university.png"
+  },
+  "royal-holloway-university-of-london": {
+    "tile": "/logos/tile/royal-holloway-university-of-london.png",
+    "full": "/logos/full/royal-holloway-university-of-london.png"
+  },
+  "practicalgrowth": {
+    "tile": "/logos/tile/practicalgrowth.png",
+    "full": "/logos/full/practicalgrowth.png"
+  },
+  "shanghai-jiao-tong-university": {
+    "tile": "/logos/tile/shanghai-jiao-tong-university.png",
+    "full": "/logos/full/shanghai-jiao-tong-university.png"
+  },
+  "the-university-of-notre-dame": {
+    "tile": "/logos/tile/the-university-of-notre-dame.jpg",
+    "full": "/logos/full/the-university-of-notre-dame.jpg"
+  },
+  "sciences-po": {
+    "tile": "/logos/tile/sciences-po.png",
+    "full": "/logos/full/sciences-po.png"
+  },
+  "west-virginia-university": {
+    "tile": "/logos/tile/west-virginia-university.jpg",
+    "full": "/logos/full/west-virginia-university.jpg"
+  },
+  "center-for-ai-safety": {
+    "tile": "/logos/tile/center-for-ai-safety.png",
+    "full": "/logos/full/center-for-ai-safety.png"
+  },
+  "commonwealth-education-trust": {
+    "tile": "/logos/tile/commonwealth-education-trust.jpg",
+    "full": "/logos/full/commonwealth-education-trust.jpg"
+  },
+  "pontificia-universidad-catolica-del-peru": {
+    "tile": "/logos/tile/pontificia-universidad-catolica-del-peru.jpg",
+    "full": "/logos/full/pontificia-universidad-catolica-del-peru.jpg"
+  },
+  "university-of-leeds": {
+    "tile": "/logos/tile/university-of-leeds.jpg",
+    "full": "/logos/full/university-of-leeds.jpg"
+  },
+  "cleveland-clinic": {
+    "tile": "/logos/tile/cleveland-clinic.png",
+    "full": "/logos/full/cleveland-clinic.png"
+  },
+  "dassault-systemes": {
+    "tile": "/logos/tile/dassault-systemes.png",
+    "full": "/logos/full/dassault-systemes.png"
+  },
+  "university-of-north-texas": {
+    "tile": "/logos/tile/university-of-north-texas.jpg",
+    "full": "/logos/full/university-of-north-texas.jpg"
+  },
+  "khalifa-university": {
+    "tile": "/logos/tile/khalifa-university.png",
+    "full": "/logos/full/khalifa-university.png"
+  },
+  "high-tech-high-graduate-school-of-education": {
+    "tile": "/logos/tile/high-tech-high-graduate-school-of-education.jpg",
+    "full": "/logos/full/high-tech-high-graduate-school-of-education.jpg"
+  },
+  "pearson-international-higher-education": {
+    "tile": "/logos/tile/pearson-international-higher-education.png",
+    "full": "/logos/full/pearson-international-higher-education.png"
+  },
+  "british-standards-institution": {
+    "tile": "/logos/tile/british-standards-institution.jpg",
+    "full": "/logos/full/british-standards-institution.jpg"
+  },
+  "special-competitive-studies-project": {
+    "tile": "/logos/tile/special-competitive-studies-project.jpg",
+    "full": "/logos/full/special-competitive-studies-project.jpg"
+  },
+  "jetbrains": {
+    "tile": "/logos/tile/jetbrains.jpg",
+    "full": "/logos/full/jetbrains.jpg"
+  },
+  "alberta-machine-intelligence-institute": {
+    "tile": "/logos/tile/alberta-machine-intelligence-institute.jpg",
+    "full": "/logos/full/alberta-machine-intelligence-institute.jpg"
+  },
+  "sofi": {
+    "tile": "/logos/tile/sofi.png",
+    "full": "/logos/full/sofi.png"
+  },
+  "utrecht-university": {
+    "tile": "/logos/tile/utrecht-university.png",
+    "full": "/logos/full/utrecht-university.png"
+  },
+  "the-university-of-hong-kong": {
+    "tile": "/logos/tile/the-university-of-hong-kong.png",
+    "full": "/logos/full/the-university-of-hong-kong.png"
+  },
+  "scrum-alliance": {
+    "tile": "/logos/tile/scrum-alliance.jpg",
+    "full": "/logos/full/scrum-alliance.jpg"
+  },
+  "big-interview": {
+    "tile": "/logos/tile/big-interview.jpg",
+    "full": "/logos/full/big-interview.jpg"
+  },
+  "hubspot-academy": {
+    "tile": "/logos/tile/hubspot-academy.jpg",
+    "full": "/logos/full/hubspot-academy.jpg"
+  },
+  "university-of-new-mexico": {
+    "tile": "/logos/tile/university-of-new-mexico.png",
+    "full": "/logos/full/university-of-new-mexico.png"
+  },
+  "pwc": {
+    "tile": "/logos/tile/pwc.png",
+    "full": "/logos/full/pwc.png"
+  },
+  "atchison-academy": {
+    "tile": "/logos/tile/atchison-academy.jpg",
+    "full": "/logos/full/atchison-academy.jpg"
+  },
+  "ecole-normale-superieure": {
+    "tile": "/logos/tile/ecole-normale-superieure.png",
+    "full": "/logos/full/ecole-normale-superieure.png"
+  },
+  "oracle-ai-database": {
+    "tile": "/logos/tile/oracle-ai-database.png",
+    "full": "/logos/full/oracle-ai-database.png"
+  },
+  "case-western-reserve-university": {
+    "tile": "/logos/tile/case-western-reserve-university.png",
+    "full": "/logos/full/case-western-reserve-university.png"
+  },
+  "unsw-sydney-the-university-of-new-south-wales": {
+    "tile": "/logos/tile/unsw-sydney-the-university-of-new-south-wales.png",
+    "full": "/logos/full/unsw-sydney-the-university-of-new-south-wales.png"
+  },
+  "yad-vashem": {
+    "tile": "/logos/tile/yad-vashem.jpg",
+    "full": "/logos/full/yad-vashem.jpg"
+  },
+  "indian-institute-of-technology-guwahati": {
+    "tile": "/logos/tile/indian-institute-of-technology-guwahati.png",
+    "full": "/logos/full/indian-institute-of-technology-guwahati.png"
+  },
+  "universidad-nacional-de-colombia": {
+    "tile": "/logos/tile/universidad-nacional-de-colombia.jpg",
+    "full": "/logos/full/universidad-nacional-de-colombia.jpg"
+  },
+  "hult-international-business-school": {
+    "tile": "/logos/tile/hult-international-business-school.png",
+    "full": "/logos/full/hult-international-business-school.png"
+  },
+  "sae-institute-mexico": {
+    "tile": "/logos/tile/sae-institute-mexico.png",
+    "full": "/logos/full/sae-institute-mexico.png"
+  },
+  "e2e-testing": {
+    "tile": "/logos/tile/e2e-testing.jpg",
+    "full": "/logos/full/e2e-testing.jpg"
   }
 }
