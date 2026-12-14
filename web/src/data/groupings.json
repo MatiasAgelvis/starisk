@@ -497,6 +497,20 @@
       "5": 36941
     }
   },
+  "professional-certificates/asana-ai-process-automation-for-business-operations": {
+    "key": "professional-certificates/asana-ai-process-automation-for-business-operations",
+    "type": "professional-certificate",
+    "title": "Asana AI Process Automation for Business Operations",
+    "url": "https://www.coursera.org/professional-certificates/asana-ai-process-automation-for-business-operations",
+    "courses": [
+      "learn/team-collaboration-and-project-execution",
+      "learn/process-design-and-management",
+      "learn/data-and-ai-driven-reporting",
+      "learn/automation-and-ai-implementation",
+      "learn/launching-your-business-operations-career"
+    ],
+    "provider": "Asana"
+  },
   "professional-certificates/aws-ai-business-strategist": {
     "key": "professional-certificates/aws-ai-business-strategist",
     "type": "professional-certificate",
@@ -4754,6 +4768,20 @@
       "5": 0
     }
   },
+  "professional-certificates/microsoft-azure-databricks-data-engineer": {
+    "key": "professional-certificates/microsoft-azure-databricks-data-engineer",
+    "type": "professional-certificate",
+    "title": "Microsoft Azure Databricks Data Engineer (DP-750)",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-azure-databricks-data-engineer",
+    "courses": [
+      "learn/unity-catalog-management-and-governance",
+      "learn/data-modeling-ingestion-and-transformation",
+      "learn/data-pipelines-quality-and-orchestration",
+      "learn/workspace-compute-and-development-lifecycle",
+      "learn/launch-your-azure-databricks-data-engineering-career"
+    ],
+    "provider": "Microsoft"
+  },
   "professional-certificates/microsoft-azure-security-engineer-associate": {
     "key": "professional-certificates/microsoft-azure-security-engineer-associate",
     "type": "professional-certificate",
@@ -5085,6 +5113,28 @@
       "3": 0,
       "4": 4,
       "5": 4
+    }
+  },
+  "professional-certificates/microsoft-excel-advanced-copilot": {
+    "key": "professional-certificates/microsoft-excel-advanced-copilot",
+    "type": "professional-certificate",
+    "title": "Advanced Microsoft Excel with Copilot",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-excel-advanced-copilot",
+    "courses": [
+      "learn/automation-and-advanced-techniques-with-copilot-in-excel",
+      "learn/plan-and-edit-workflows-with-copilot-in-excel",
+      "learn/python-analysis-in-excel--analyst-agent-in-copilot",
+      "learn/launch-your-business-analysis-career"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.5,
+    "ratings_total": 77,
+    "rating_counts": {
+      "1": 2,
+      "2": 3,
+      "3": 3,
+      "4": 16,
+      "5": 53
     }
   },
   "professional-certificates/microsoft-excel-for-beginners": {
@@ -5648,6 +5698,21 @@
       "4": 3,
       "5": 5
     }
+  },
+  "professional-certificates/microsoft-procurement-specialist-with-ai-tools": {
+    "key": "professional-certificates/microsoft-procurement-specialist-with-ai-tools",
+    "type": "professional-certificate",
+    "title": "Microsoft Procurement Specialist with AI Tools",
+    "url": "https://www.coursera.org/professional-certificates/microsoft-procurement-specialist-with-ai-tools",
+    "courses": [
+      "learn/procurement-operations",
+      "learn/technology-tools-and-reporting",
+      "learn/financial-and-contract-management",
+      "learn/supplier-management-and-analysis",
+      "learn/launching-your-procurement-career",
+      "learn/procurement-operations-capstone"
+    ],
+    "provider": "Microsoft"
   },
   "professional-certificates/microsoft-program-management": {
     "key": "professional-certificates/microsoft-program-management",
@@ -9924,6 +9989,27 @@
       "5": 16
     }
   },
+  "specializations/ai-for-telecommunications": {
+    "key": "specializations/ai-for-telecommunications",
+    "type": "specialization",
+    "title": "AI for Telecommunications",
+    "url": "https://www.coursera.org/specializations/ai-for-telecommunications",
+    "courses": [
+      "learn/ai-foundations-industry-overview-for-telecommunication",
+      "learn/network-and-security-optimization-in-telecommunication",
+      "learn/customer-experience-in-telecommunication"
+    ],
+    "provider": "AI CERTs",
+    "coursera": 4.6,
+    "ratings_total": 31,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 6,
+      "5": 23
+    }
+  },
   "specializations/ai-foundations-for-decision-making": {
     "key": "specializations/ai-foundations-for-decision-making",
     "type": "specialization",
@@ -10100,6 +10186,28 @@
       "3": 2,
       "4": 8,
       "5": 29
+    }
+  },
+  "specializations/ai-investment-quantitative-finance": {
+    "key": "specializations/ai-investment-quantitative-finance",
+    "type": "specialization",
+    "title": "AI in Investment & Quantitative Finance",
+    "url": "https://www.coursera.org/specializations/ai-investment-quantitative-finance",
+    "courses": [
+      "learn/ai-machine-learning-investing",
+      "learn/financial-time-series-quantitative-trading",
+      "learn/financial-sentiment-analysis-ai-trading",
+      "learn/generative-ai-machine-learning-trading"
+    ],
+    "provider": "The Skill Valley",
+    "coursera": 4.7,
+    "ratings_total": 41,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 10,
+      "5": 31
     }
   },
   "specializations/ai-literacy-for-everyone": {
@@ -10575,6 +10683,35 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "specializations/ai-powered-finance-forecasting-planning-and-reporting": {
+    "key": "specializations/ai-powered-finance-forecasting-planning-and-reporting",
+    "type": "specialization",
+    "title": "AI-Powered Finance: Forecasting, Planning & Reporting",
+    "url": "https://www.coursera.org/specializations/ai-powered-finance-forecasting-planning-and-reporting",
+    "courses": [
+      "learn/introduction-to-generative-ai-in-finance",
+      "learn/mastering-portfolio-analysis",
+      "learn/financial-reporting-ledgers-taxes-auditing-best-practices",
+      "learn/genai-for-financial-data-analysis",
+      "learn/genai-for-portfolio-managers-smarter-asset-allocation",
+      "learn/genai-for-automated-financial-reporting",
+      "learn/genai-for-financial-analysts-essential-predictive-analytics",
+      "learn/genai-for-cash-flow-managers-optimizing-liquidity-planning",
+      "learn/genai-for-financial-insights-and-analysis-with-quill",
+      "learn/improving-financial-planning-with-oracle-epm",
+      "learn/genai-for-financial-forecasting-and-planning"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.3,
+    "ratings_total": 361,
+    "rating_counts": {
+      "1": 24,
+      "2": 15,
+      "3": 22,
+      "4": 63,
+      "5": 237
     }
   },
   "specializations/ai-powered-financial-research-with-perplexity": {
@@ -11083,6 +11220,24 @@
       "5": 6
     }
   },
+  "specializations/alur-pembelajaran-generative-leader": {
+    "key": "specializations/alur-pembelajaran-generative-leader",
+    "type": "specialization",
+    "title": "Generative AI Leader",
+    "url": "https://www.coursera.org/specializations/alur-pembelajaran-generative-leader",
+    "courses": [
+      "learn/agen-ai-generatif-mentransformasi-organisasi-anda"
+    ],
+    "provider": "Google Cloud",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
   "specializations/american-history-through-baseball": {
     "key": "specializations/american-history-through-baseball",
     "type": "specialization",
@@ -11102,6 +11257,28 @@
       "2": 0,
       "3": 1,
       "4": 3,
+      "5": 15
+    }
+  },
+  "specializations/analise-e-modelagem-de-processos-para-sistemas-de-informacao": {
+    "key": "specializations/analise-e-modelagem-de-processos-para-sistemas-de-informacao",
+    "type": "specialization",
+    "title": "Análise e Modelagem de Processos para Sistemas de Informação",
+    "url": "https://www.coursera.org/specializations/analise-e-modelagem-de-processos-para-sistemas-de-informacao",
+    "courses": [
+      "learn/principios-pensamento-administrativo",
+      "learn/modelagem-de-sistemas-soft-ssm",
+      "learn/modelagem-de-empresas-para-sistemas-de-informacao-4em",
+      "learn/planejamento-producao-controle"
+    ],
+    "provider": "Universidade de São Paulo",
+    "coursera": 4.9,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
       "5": 15
     }
   },
@@ -11904,6 +12081,38 @@
       "5": 7
     }
   },
+  "specializations/applied-psychology-gender-research-assessment": {
+    "key": "specializations/applied-psychology-gender-research-assessment",
+    "type": "specialization",
+    "title": "Applied Psychology: Gender, Research and Assessment",
+    "url": "https://www.coursera.org/specializations/applied-psychology-gender-research-assessment",
+    "courses": [
+      "learn/psychology-of-gender-based-violence1",
+      "learn/-statistical-methods-for-psychological-research",
+      "learn/psychological-testing-and-assessment"
+    ],
+    "provider": "O.P. Jindal Global University",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    }
+  },
+  "specializations/applied-rag-engineering-llms-agentic-ai": {
+    "key": "specializations/applied-rag-engineering-llms-agentic-ai",
+    "type": "specialization",
+    "title": "Applied RAG Engineering with LLMs and Agentic AI",
+    "url": "https://www.coursera.org/specializations/applied-rag-engineering-llms-agentic-ai",
+    "courses": [
+      "learn/engineering-rag-pipelines-llms",
+      "learn/advanced-rag-retrieval-context-optimization",
+      "learn/agentic-rag-engineering-orchestration-deployment"
+    ],
+    "provider": "Edureka"
+  },
   "specializations/applied-sustainability-technical-managers": {
     "key": "specializations/applied-sustainability-technical-managers",
     "type": "specialization",
@@ -12341,6 +12550,27 @@
       "5": 18
     }
   },
+  "specializations/artificial-intelligence-with-python-foundations-to-projects": {
+    "key": "specializations/artificial-intelligence-with-python-foundations-to-projects",
+    "type": "specialization",
+    "title": "Artificial Intelligence with Python: Foundations to Projects",
+    "url": "https://www.coursera.org/specializations/artificial-intelligence-with-python-foundations-to-projects",
+    "courses": [
+      "learn/ai-foundations-python-build-visualize",
+      "learn/ai-with-python-apply-implement-ml-models",
+      "learn/ai-predictive-analytics-with-python"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.7,
+    "ratings_total": 52,
+    "rating_counts": {
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "4": 10,
+      "5": 40
+    }
+  },
   "specializations/asana-advanced-portfolio-planning": {
     "key": "specializations/asana-advanced-portfolio-planning",
     "type": "specialization",
@@ -12393,6 +12623,33 @@
       "3": 0,
       "4": 1,
       "5": 0
+    }
+  },
+  "specializations/asana-foundations-navigate-plan": {
+    "key": "specializations/asana-foundations-navigate-plan",
+    "type": "specialization",
+    "title": "Asana Foundations: Navigate, Plan & Track",
+    "url": "https://www.coursera.org/specializations/asana-foundations-navigate-plan",
+    "courses": [
+      "learn/master-task-setup",
+      "learn/navigate-asana-dashboards",
+      "learn/organize-views-quickly",
+      "learn/plan-projects-basics",
+      "learn/set-goals-in-asana",
+      "learn/manage-deadlines-effectively",
+      "learn/launch-with-templates",
+      "learn/bulk-edit-data",
+      "learn/track-status-live",
+      "learn/design-simple-workflow"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 20,
+    "rating_counts": {
+      "1": 9,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 10
     }
   },
   "specializations/asana-mastery-withi-ai-integration-essentials": {
@@ -12548,6 +12805,27 @@
       "3": 0,
       "4": 0,
       "5": 1
+    }
+  },
+  "specializations/authentic-communication-with-confidence-and-impact": {
+    "key": "specializations/authentic-communication-with-confidence-and-impact",
+    "type": "specialization",
+    "title": "Authentic Communication With Confidence And Impact",
+    "url": "https://www.coursera.org/specializations/authentic-communication-with-confidence-and-impact",
+    "courses": [
+      "learn/finding-your-professional-voice",
+      "learn/the-authentic-communicator-building-presence-and-trust",
+      "learn/the-impactful-communicator-creating-connection-and-influence"
+    ],
+    "provider": "Royal Central School of Speech and Drama",
+    "coursera": 4.7,
+    "ratings_total": 1417,
+    "rating_counts": {
+      "1": 16,
+      "2": 9,
+      "3": 41,
+      "4": 222,
+      "5": 1129
     }
   },
   "specializations/autocad-architectural-design-residential-planning": {
@@ -16173,6 +16451,27 @@
       "5": 241
     }
   },
+  "specializations/cloud-security-resilience-distributed-systems": {
+    "key": "specializations/cloud-security-resilience-distributed-systems",
+    "type": "specialization",
+    "title": "Cloud Security, Resilience & Distributed Systems",
+    "url": "https://www.coursera.org/specializations/cloud-security-resilience-distributed-systems",
+    "courses": [
+      "learn/container-security-for-banking-applications",
+      "learn/edge-computing-infrastructure-management",
+      "learn/high-availability-active-active-infrastructure",
+      "learn/distributed-tracing-service-mesh-observability"
+    ],
+    "provider": "The Skill Valley",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/cloud": {
     "key": "specializations/cloud",
     "type": "specialization",
@@ -16569,6 +16868,28 @@
       "3": 0,
       "4": 0,
       "5": 2
+    }
+  },
+  "specializations/communication-risk-and-generative-ai-in-project-management": {
+    "key": "specializations/communication-risk-and-generative-ai-in-project-management",
+    "type": "specialization",
+    "title": "Communication, Risk & Generative AI in Project Management",
+    "url": "https://www.coursera.org/specializations/communication-risk-and-generative-ai-in-project-management",
+    "courses": [
+      "learn/project-stakeholder-and-requirements-management-fundamentals",
+      "learn/project-management-communication-stakeholders-and-leadership",
+      "learn/project-lifecycle-information-sharing-risk-management",
+      "learn/generative-ai-unleash-your-project-management-potential"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.6,
+    "ratings_total": 654,
+    "rating_counts": {
+      "1": 16,
+      "2": 17,
+      "3": 29,
+      "4": 90,
+      "5": 502
     }
   },
   "specializations/communicationforeveryone": {
@@ -18337,6 +18658,26 @@
       "5": 50
     }
   },
+  "specializations/customer-focused-entrepreneurship-service-strategy": {
+    "key": "specializations/customer-focused-entrepreneurship-service-strategy",
+    "type": "specialization",
+    "title": "Customer-Focused Entrepreneurship & Service Strategy",
+    "url": "https://www.coursera.org/specializations/customer-focused-entrepreneurship-service-strategy",
+    "courses": [
+      "learn/customer-focused-entrepreneurship-customer-service-basics",
+      "learn/customer-focused-entrepreneurship-survey-design-insights",
+      "learn/customer-focused-entrepreneurship-loyalty--service-culture"
+    ],
+    "provider": "University of Arizona",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    }
+  },
   "specializations/customer-service": {
     "key": "specializations/customer-service",
     "type": "specialization",
@@ -18641,6 +18982,28 @@
       "3": 9,
       "4": 40,
       "5": 139
+    }
+  },
+  "specializations/cybersecurity-risk-management-frameworks": {
+    "key": "specializations/cybersecurity-risk-management-frameworks",
+    "type": "specialization",
+    "title": "Cybersecurity Risk Management Frameworks",
+    "url": "https://www.coursera.org/specializations/cybersecurity-risk-management-frameworks",
+    "courses": [
+      "learn/cybersecurity-foundations-for-risk-management",
+      "learn/a-general-approach-to-risk-management",
+      "learn/dominant-risk-management-standards-and-frameworks",
+      "learn/implementingriskmanagementframework"
+    ],
+    "provider": "Kennesaw State University",
+    "coursera": 4.6,
+    "ratings_total": 253,
+    "rating_counts": {
+      "1": 7,
+      "2": 2,
+      "3": 10,
+      "4": 29,
+      "5": 205
     }
   },
   "specializations/dairy-nutrition-for-udder-success": {
@@ -19859,6 +20222,27 @@
       "5": 6
     }
   },
+  "specializations/decentralized-finance-defi-for-everyone": {
+    "key": "specializations/decentralized-finance-defi-for-everyone",
+    "type": "specialization",
+    "title": "Decentralized Finance (DeFi) for Everyone",
+    "url": "https://www.coursera.org/specializations/decentralized-finance-defi-for-everyone",
+    "courses": [
+      "learn/decentralized-finance-defi-essentials-foundations",
+      "learn/digital-assets",
+      "learn/decentralized-exchange-protocols-platforms"
+    ],
+    "provider": "The State University of New York",
+    "coursera": 4.0,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 2,
+      "5": 10
+    }
+  },
   "specializations/decentralized-finance-duke": {
     "key": "specializations/decentralized-finance-duke",
     "type": "specialization",
@@ -20126,6 +20510,28 @@
       "3": 18,
       "4": 95,
       "5": 650
+    }
+  },
+  "specializations/desarrollo-web-seguro-y-comunicacion-digital": {
+    "key": "specializations/desarrollo-web-seguro-y-comunicacion-digital",
+    "type": "specialization",
+    "title": "Desarrollo Web Seguro y Comunicación Digital",
+    "url": "https://www.coursera.org/specializations/desarrollo-web-seguro-y-comunicacion-digital",
+    "courses": [
+      "learn/diseo-de-sitios-web-y-ciberseguridad",
+      "learn/desarrollo-web-interactivo",
+      "learn/conformando-tu-estrategia-digital",
+      "learn/chat-gpt"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.8,
+    "ratings_total": 1211,
+    "rating_counts": {
+      "1": 6,
+      "2": 9,
+      "3": 18,
+      "4": 97,
+      "5": 1081
     }
   },
   "specializations/design-implement-devops-automation-cicd-pipelines": {
@@ -22266,6 +22672,37 @@
       "5": 15
     }
   },
+  "specializations/emotional-intelligence": {
+    "key": "specializations/emotional-intelligence",
+    "type": "specialization",
+    "title": "Emotional Intelligence, Creativity, and Mental Strength - 2026",
+    "url": "https://www.coursera.org/specializations/emotional-intelligence",
+    "courses": [
+      "learn/advanced-emotional-intelligence",
+      "learn/increase-creativity",
+      "learn/mindsets",
+      "learn/discipline",
+      "learn/active-listening-at-work",
+      "learn/logic-in-philosophy",
+      "learn/persuasion",
+      "learn/morning-routine",
+      "learn/empathy-eq",
+      "learn/resilience",
+      "learn/non-verbal-communication-body-language",
+      "learn/fulfillment-and-happiness",
+      "learn/confidence"
+    ],
+    "provider": "Alex Genadinik",
+    "coursera": 4.6,
+    "ratings_total": 292,
+    "rating_counts": {
+      "1": 7,
+      "2": 4,
+      "3": 11,
+      "4": 35,
+      "5": 235
+    }
+  },
   "specializations/empathic-ai-communication-trust-ethical-use": {
     "key": "specializations/empathic-ai-communication-trust-ethical-use",
     "type": "specialization",
@@ -22662,6 +23099,28 @@
       "5": 5
     }
   },
+  "specializations/equidade-de-genero": {
+    "key": "specializations/equidade-de-genero",
+    "type": "specialization",
+    "title": "Equidade de Gênero",
+    "url": "https://www.coursera.org/specializations/equidade-de-genero",
+    "courses": [
+      "learn/participacao-das-mulheres-na-sociedade-e-nas-organizacoes",
+      "learn/vieses-inconscientes-e-comportamentos",
+      "learn/lideranca-equilibrada-e-cultura-de-inclusao",
+      "learn/resultados-e-vantagem-competitiva-relacionados-a-genero"
+    ],
+    "provider": "Fundação Instituto de Administração",
+    "coursera": 4.8,
+    "ratings_total": 44,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 5,
+      "5": 38
+    }
+  },
   "specializations/equity-valuation-portfolio-analysis": {
     "key": "specializations/equity-valuation-portfolio-analysis",
     "type": "specialization",
@@ -22783,6 +23242,29 @@
       "5": 304
     }
   },
+  "specializations/essential-frontend": {
+    "key": "specializations/essential-frontend",
+    "type": "specialization",
+    "title": "Frontend Developer Skills and Best Practices",
+    "url": "https://www.coursera.org/specializations/essential-frontend",
+    "courses": [
+      "learn/clean-code-basics-how-to-write-maintainable-code",
+      "learn/learn-markdown",
+      "learn/beginners-guide-to-unit-testing",
+      "learn/how-to-deploy-with-netlify",
+      "learn/frontend-job-interview-questions"
+    ],
+    "provider": "Scrimba",
+    "coursera": 4.4,
+    "ratings_total": 29,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 23
+    }
+  },
   "specializations/essential-manager-skills": {
     "key": "specializations/essential-manager-skills",
     "type": "specialization",
@@ -22845,6 +23327,27 @@
       "learn/estrategia-gobernanza-modelos-de-negocio-y-el-futuro"
     ],
     "provider": "Real Madrid Graduate School Universidad Europea"
+  },
+  "specializations/estrategia-de-marca-y-marca-personal-en-entornos-digitales": {
+    "key": "specializations/estrategia-de-marca-y-marca-personal-en-entornos-digitales",
+    "type": "specialization",
+    "title": "Estrategia de marca y marca personal en entornos digitales",
+    "url": "https://www.coursera.org/specializations/estrategia-de-marca-y-marca-personal-en-entornos-digitales",
+    "courses": [
+      "learn/como-funcionan-las-marcas",
+      "learn/proceso-gestion-marca-estrategico",
+      "learn/desarrollo-marca-personal"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.8,
+    "ratings_total": 345,
+    "rating_counts": {
+      "1": 4,
+      "2": 0,
+      "3": 6,
+      "4": 31,
+      "5": 304
+    }
   },
   "specializations/estrategia-de-marketing": {
     "key": "specializations/estrategia-de-marketing",
@@ -23118,6 +23621,27 @@
       "3": 0,
       "4": 0,
       "5": 7
+    }
+  },
+  "specializations/evolucion": {
+    "key": "specializations/evolucion",
+    "type": "specialization",
+    "title": "Evolución",
+    "url": "https://www.coursera.org/specializations/evolucion",
+    "courses": [
+      "learn/darwin-origen-evolucionismo-moderno",
+      "learn/evolucion-teoria-sintetica",
+      "learn/sintesisextendida"
+    ],
+    "provider": "Universidad Nacional Autónoma de México",
+    "coursera": 4.8,
+    "ratings_total": 374,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 8,
+      "4": 61,
+      "5": 302
     }
   },
   "specializations/exam-prep-aws-certified-advanced-networking-specialty": {
@@ -23884,6 +24408,27 @@
       "5": 11
     }
   },
+  "specializations/filmmaking": {
+    "key": "specializations/filmmaking",
+    "type": "specialization",
+    "title": "The Art of Filmmaking",
+    "url": "https://www.coursera.org/specializations/filmmaking",
+    "courses": [
+      "learn/foundations-of-time-and-space",
+      "learn/composition-moving-image",
+      "learn/sequence-and-editing"
+    ],
+    "provider": "California Institute of the Arts",
+    "coursera": 4.8,
+    "ratings_total": 46,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 3,
+      "4": 6,
+      "5": 36
+    }
+  },
   "specializations/finance-accounting": {
     "key": "specializations/finance-accounting",
     "type": "specialization",
@@ -23991,6 +24536,30 @@
       "3": 7,
       "4": 22,
       "5": 164
+    }
+  },
+  "specializations/financial-analysis-accounting-and-business-performance": {
+    "key": "specializations/financial-analysis-accounting-and-business-performance",
+    "type": "specialization",
+    "title": "Financial Analysis, Accounting and Business Performance",
+    "url": "https://www.coursera.org/specializations/financial-analysis-accounting-and-business-performance",
+    "courses": [
+      "learn/basics-of-accounting-for-assets",
+      "learn/the-basics-of-accounting-for-assets-long-term-assets",
+      "learn/basics-of-accounting-for-liabilities",
+      "learn/liquidity-and-solvency-in-financial-accounting",
+      "learn/interpreting-the-statement-of-cash-flows",
+      "learn/profitability-in-financial-accounting"
+    ],
+    "provider": "IE Business School",
+    "coursera": 4.7,
+    "ratings_total": 69,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 18,
+      "5": 50
     }
   },
   "specializations/financial-analysis-in-practice": {
@@ -24357,6 +24926,28 @@
       "3": 96,
       "4": 660,
       "5": 2727
+    }
+  },
+  "specializations/fintech": {
+    "key": "specializations/fintech",
+    "type": "specialization",
+    "title": "FinTech: Finance Industry Transformation and Regulation",
+    "url": "https://www.coursera.org/specializations/fintech",
+    "courses": [
+      "learn/fintech",
+      "learn/regtech",
+      "learn/fintech-risk-management",
+      "learn/fintech-disruption"
+    ],
+    "provider": "The Hong Kong University of Science and Technology",
+    "coursera": 4.7,
+    "ratings_total": 1335,
+    "rating_counts": {
+      "1": 17,
+      "2": 12,
+      "3": 36,
+      "4": 211,
+      "5": 1059
     }
   },
   "specializations/first-time-manager-essentials-leading-teams": {
@@ -25126,6 +25717,27 @@
       "3": 71,
       "4": 239,
       "5": 1667
+    }
+  },
+  "specializations/fundamentos-psicologia": {
+    "key": "specializations/fundamentos-psicologia",
+    "type": "specialization",
+    "title": "Fundamentos de la Psicología",
+    "url": "https://www.coursera.org/specializations/fundamentos-psicologia",
+    "courses": [
+      "learn/psicologia-principios",
+      "learn/psicologa-positiva",
+      "learn/psicologa-de-la-salud"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.8,
+    "ratings_total": 559,
+    "rating_counts": {
+      "1": 11,
+      "2": 4,
+      "3": 12,
+      "4": 56,
+      "5": 476
     }
   },
   "specializations/fundamentos-ux-y-de-los-requisitos-de-software": {
@@ -26073,6 +26685,28 @@
       "5": 10537
     }
   },
+  "specializations/generative-ai-for-developers": {
+    "key": "specializations/generative-ai-for-developers",
+    "type": "specialization",
+    "title": "Generative AI for Developers",
+    "url": "https://www.coursera.org/specializations/generative-ai-for-developers",
+    "courses": [
+      "learn/generative-ai-essentials-comprehensive-introduction",
+      "learn/introduction-coding-with-generative-ai",
+      "learn/generative-ai---your-personal-code-reviewer",
+      "learn/responsible-ai-in-generative-ai"
+    ],
+    "provider": "Fractal Analytics",
+    "coursera": 4.6,
+    "ratings_total": 508,
+    "rating_counts": {
+      "1": 13,
+      "2": 9,
+      "3": 21,
+      "4": 65,
+      "5": 400
+    }
+  },
   "specializations/generative-ai-for-digital-marketing": {
     "key": "specializations/generative-ai-for-digital-marketing",
     "type": "specialization",
@@ -26775,6 +27409,27 @@
       "5": 9
     }
   },
+  "specializations/geospatial-techniques-for-engineers": {
+    "key": "specializations/geospatial-techniques-for-engineers",
+    "type": "specialization",
+    "title": "Geospatial Techniques for Engineers",
+    "url": "https://www.coursera.org/specializations/geospatial-techniques-for-engineers",
+    "courses": [
+      "learn/geospatial-technology-for-construction",
+      "learn/geospatial-information-technology-essentials",
+      "learn/mastering-geospatial-analysis-with-qgis"
+    ],
+    "provider": "L&T EduTech",
+    "coursera": 4.3,
+    "ratings_total": 86,
+    "rating_counts": {
+      "1": 7,
+      "2": 2,
+      "3": 6,
+      "4": 11,
+      "5": 60
+    }
+  },
   "specializations/gestion-de-it-y-transformacion-digital-para-lideres": {
     "key": "specializations/gestion-de-it-y-transformacion-digital-para-lideres",
     "type": "specialization",
@@ -26836,6 +27491,33 @@
       "3": 25,
       "4": 103,
       "5": 727
+    }
+  },
+  "specializations/getting-started-with-google-workspace": {
+    "key": "specializations/getting-started-with-google-workspace",
+    "type": "specialization",
+    "title": "Getting started with Google Workspace",
+    "url": "https://www.coursera.org/specializations/getting-started-with-google-workspace",
+    "courses": [
+      "learn/gmail",
+      "learn/google-calendar",
+      "learn/google-drive",
+      "learn/google-docs",
+      "learn/google-sheets",
+      "learn/google-slides",
+      "learn/google-meet",
+      "learn/google-chat",
+      "learn/google-sheets---advanced-topics"
+    ],
+    "provider": "Google Cloud",
+    "coursera": 4.7,
+    "ratings_total": 4552,
+    "rating_counts": {
+      "1": 47,
+      "2": 49,
+      "3": 158,
+      "4": 700,
+      "5": 3598
     }
   },
   "specializations/gis-mapping-spatial-analysis": {
@@ -28298,6 +28980,28 @@
     ],
     "provider": "EDUCBA"
   },
+  "specializations/houdini-fx-procedural-modeling-vex-effects": {
+    "key": "specializations/houdini-fx-procedural-modeling-vex-effects",
+    "type": "specialization",
+    "title": "Houdini FX Procedural Modeling and VEX Effects Mastery",
+    "url": "https://www.coursera.org/specializations/houdini-fx-procedural-modeling-vex-effects",
+    "courses": [
+      "learn/houdini-fx-model-animate-optimize-3d-workflows",
+      "learn/houdini-procedural-modeling-build-refine-assets",
+      "learn/houdini-procedural-modeling-advanced-projects",
+      "learn/houdini-vex-wrangles-procedural-effects-guide"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 5.0,
+    "ratings_total": 11,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 11
+    }
+  },
   "specializations/housing-finance-property-valuation": {
     "key": "specializations/housing-finance-property-valuation",
     "type": "specialization",
@@ -29415,6 +30119,28 @@
       "5": 4429
     }
   },
+  "specializations/innovation-entrepreneurship": {
+    "key": "specializations/innovation-entrepreneurship",
+    "type": "specialization",
+    "title": "Innovation and entrepreneurship",
+    "url": "https://www.coursera.org/specializations/innovation-entrepreneurship",
+    "courses": [
+      "learn/entrepreneurialmindset",
+      "learn/organizational-innovation-and-creativity",
+      "learn/design-and-innovation-of-business-model",
+      "learn/corporate-entrepreneurship"
+    ],
+    "provider": "Tecnológico de Monterrey",
+    "coursera": 4.4,
+    "ratings_total": 91,
+    "rating_counts": {
+      "1": 5,
+      "2": 0,
+      "3": 6,
+      "4": 18,
+      "5": 62
+    }
+  },
   "specializations/insight-selling": {
     "key": "specializations/insight-selling",
     "type": "specialization",
@@ -29434,6 +30160,41 @@
       "3": 3,
       "4": 17,
       "5": 34
+    }
+  },
+  "specializations/instagram-content-creator-pro": {
+    "key": "specializations/instagram-content-creator-pro",
+    "type": "specialization",
+    "title": "Instagram Content Creator Pro",
+    "url": "https://www.coursera.org/specializations/instagram-content-creator-pro",
+    "courses": [
+      "learn/instagram-strategy-effective-content",
+      "learn/instagram-planning-manage-content-like-a-pro",
+      "learn/instagram-content-creation-essentials",
+      "learn/instagram-visuals-enhance-photography-and-design",
+      "learn/instagram-stories-maximize-interaction",
+      "learn/instagram-reels-create-engaging-videos",
+      "learn/instagram-storytelling-write-compelling-stories",
+      "learn/instagram-insights-crack-the-algorithm",
+      "learn/instagram-analytics-optimize-performance",
+      "learn/instagram-optimization-grow-your-presence",
+      "learn/instagram-growth-boost-your-engagement",
+      "learn/instagram-community-build-and-engage",
+      "learn/instagram-monetization-collaborate-with-brands",
+      "projects/how-create-instagram-business-account",
+      "projects/increase-engagement-instagram-business-profile",
+      "projects/how-to-optimize-your-instagram-account",
+      "projects/how-to-make-a-reel-cover"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.1,
+    "ratings_total": 802,
+    "rating_counts": {
+      "1": 57,
+      "2": 58,
+      "3": 75,
+      "4": 158,
+      "5": 454
     }
   },
   "specializations/instructional-design-digital-learning-strategy": {
@@ -30683,6 +31444,27 @@
       "5": 40
     }
   },
+  "specializations/istqb-tta-certification-prep": {
+    "key": "specializations/istqb-tta-certification-prep",
+    "type": "specialization",
+    "title": "ISTQB Technical Test Analyst Preparation",
+    "url": "https://www.coursera.org/specializations/istqb-tta-certification-prep",
+    "courses": [
+      "learn/fundamentals-of-risk-based-and-white-box-test-techniques",
+      "learn/static--dynamic-analysis-for-technical-testing",
+      "learn/mastering-reviews-and-test-automation-techniques--tools"
+    ],
+    "provider": "Board Infinity",
+    "coursera": 3.9,
+    "ratings_total": 17,
+    "rating_counts": {
+      "1": 2,
+      "2": 3,
+      "3": 2,
+      "4": 2,
+      "5": 8
+    }
+  },
   "specializations/it-entrepreneurship-startup": {
     "key": "specializations/it-entrepreneurship-startup",
     "type": "specialization",
@@ -31176,6 +31958,30 @@
       "4": 2,
       "5": 10
     }
+  },
+  "specializations/jquery-jquery-ui-web-development-projects": {
+    "key": "specializations/jquery-jquery-ui-web-development-projects",
+    "type": "specialization",
+    "title": "Apply jQuery & jQuery UI in Real-World Web Projects",
+    "url": "https://www.coursera.org/specializations/jquery-jquery-ui-web-development-projects",
+    "courses": [
+      "learn/apply-jquery-concepts-practical-case-studies",
+      "learn/build-interactive-web-apps-using-jquery-ui",
+      "learn/build-interactive-websites-using-jquery-sliders"
+    ],
+    "provider": "EDUCBA"
+  },
+  "specializations/jupyter-python-visualization-optimization": {
+    "key": "specializations/jupyter-python-visualization-optimization",
+    "type": "specialization",
+    "title": "Jupyter Python Visualization and Optimization",
+    "url": "https://www.coursera.org/specializations/jupyter-python-visualization-optimization",
+    "courses": [
+      "learn/build-notebook-skills-visualize-python-data",
+      "learn/create-professional-plots-python",
+      "learn/optimize-python-parallel-accelerated-computing"
+    ],
+    "provider": "EDUCBA"
   },
   "specializations/kali-linux-ethical-hacking-pentesting": {
     "key": "specializations/kali-linux-ethical-hacking-pentesting",
@@ -31696,6 +32502,28 @@
       "5": 45
     }
   },
+  "specializations/leadership": {
+    "key": "specializations/leadership",
+    "type": "specialization",
+    "title": "Modern Leadership With Emotional Intelligence Specialization - 2026",
+    "url": "https://www.coursera.org/specializations/leadership",
+    "courses": [
+      "learn/modern-leadership",
+      "learn/decision-making-for-leaders",
+      "learn/communication-for-managers-and-leaders",
+      "learn/advanced-emotional-intelligence"
+    ],
+    "provider": "Alex Genadinik",
+    "coursera": 4.4,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 12
+    }
+  },
   "specializations/leadershipforthefuturefia": {
     "key": "specializations/leadershipforthefuturefia",
     "type": "specialization",
@@ -32016,6 +32844,47 @@
       "5": 5
     }
   },
+  "specializations/learn-english-now-intermediate-foundations": {
+    "key": "specializations/learn-english-now-intermediate-foundations",
+    "type": "specialization",
+    "title": "Learn English Now: Intermediate Foundations",
+    "url": "https://www.coursera.org/specializations/learn-english-now-intermediate-foundations",
+    "courses": [
+      "learn/english-for-culture-and-art",
+      "learn/english-for-health-and-travel",
+      "learn/english-for-recreation-and-famous-people"
+    ],
+    "provider": "Arizona State University",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    }
+  },
+  "specializations/learn-english-now-introduction-to-communication": {
+    "key": "specializations/learn-english-now-introduction-to-communication",
+    "type": "specialization",
+    "title": "Learn English Now: Introduction to Communication",
+    "url": "https://www.coursera.org/specializations/learn-english-now-introduction-to-communication",
+    "courses": [
+      "learn/english-for-introducing-yourself",
+      "learn/english-for-numbers-geography-and-home",
+      "learn/english-for-food-and-hobbies"
+    ],
+    "provider": "Arizona State University",
+    "coursera": 4.4,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 8
+    }
+  },
   "specializations/learn-english-now-introduction-to-language-skills": {
     "key": "specializations/learn-english-now-introduction-to-language-skills",
     "type": "specialization",
@@ -32133,6 +33002,19 @@
       "4": 328,
       "5": 2097
     }
+  },
+  "specializations/learn-photoshop-for-graphic-design": {
+    "key": "specializations/learn-photoshop-for-graphic-design",
+    "type": "specialization",
+    "title": "Photoshop For Graphic Design: From Beginner To Pro",
+    "url": "https://www.coursera.org/specializations/learn-photoshop-for-graphic-design",
+    "courses": [
+      "learn/photoshop-for-beginners",
+      "learn/advanced-photoshop-course",
+      "learn/learn-web-design",
+      "learn/ui-ux-design-course"
+    ],
+    "provider": "LearnKartS"
   },
   "specializations/learn-python": {
     "key": "specializations/learn-python",
@@ -32819,6 +33701,42 @@
       "5": 0
     }
   },
+  "specializations/machine-learning-engineer-ml-and-deep-learning-models": {
+    "key": "specializations/machine-learning-engineer-ml-and-deep-learning-models",
+    "type": "specialization",
+    "title": "Machine Learning Engineer: ML and Deep Learning Models",
+    "url": "https://www.coursera.org/specializations/machine-learning-engineer-ml-and-deep-learning-models",
+    "courses": [
+      "learn/vsp-applied-machine-learning-i-supervised-learning",
+      "learn/vsp-deep-learning--modern-architectures",
+      "learn/vsp-custom-deep-learning-model-architecture",
+      "learn/vsp-deep-learning-model-engineering-and-optimization"
+    ],
+    "provider": "Coursera"
+  },
+  "specializations/machine-learning-for-marketing": {
+    "key": "specializations/machine-learning-for-marketing",
+    "type": "specialization",
+    "title": "Machine Learning for Marketing",
+    "url": "https://www.coursera.org/specializations/machine-learning-for-marketing",
+    "courses": [
+      "learn/supervised-learning-and-its-applications-in-marketing",
+      "learn/unsupervised-learning-and-its-applications-in-marketing",
+      "learn/introduction-to-decision-science-for-marketing",
+      "learn/text-mining-for-marketing",
+      "learn/digital-marketing-analytics"
+    ],
+    "provider": "O.P. Jindal Global University",
+    "coursera": 3.8,
+    "ratings_total": 27,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 4,
+      "4": 6,
+      "5": 14
+    }
+  },
   "specializations/machine-learning-made-easy-for-software-engineers": {
     "key": "specializations/machine-learning-made-easy-for-software-engineers",
     "type": "specialization",
@@ -32926,6 +33844,28 @@
       "3": 226,
       "4": 407,
       "5": 650
+    }
+  },
+  "specializations/machine-learning": {
+    "key": "specializations/machine-learning",
+    "type": "specialization",
+    "title": "Machine Learning",
+    "url": "https://www.coursera.org/specializations/machine-learning",
+    "courses": [
+      "learn/ml-foundations",
+      "learn/ml-regression",
+      "learn/ml-classification",
+      "learn/ml-clustering-and-retrieval"
+    ],
+    "provider": "University of Washington",
+    "coursera": 4.6,
+    "ratings_total": 25258,
+    "rating_counts": {
+      "1": 377,
+      "2": 223,
+      "3": 837,
+      "4": 4848,
+      "5": 18973
     }
   },
   "specializations/macroeconomics-in-a-global-context": {
@@ -33166,6 +34106,35 @@
       "3": 81,
       "4": 438,
       "5": 1373
+    }
+  },
+  "specializations/marketing-analysis-and-kpis": {
+    "key": "specializations/marketing-analysis-and-kpis",
+    "type": "specialization",
+    "title": "Marketing Analysis and KPIs",
+    "url": "https://www.coursera.org/specializations/marketing-analysis-and-kpis",
+    "courses": [
+      "learn/analyze-marketing-define-and-apply-strategy",
+      "learn/set-and-evaluate-winning-marketing-kpis",
+      "learn/track--populate-marketing-performance-metrics",
+      "learn/smart-communication-for-marketing-goals",
+      "learn/optimize-campaigns-boost-your-ai-visibility",
+      "learn/marketing-analytics-data-predictions-and-dashboards",
+      "learn/effective-marketing-in-the-global-marketplace",
+      "learn/analyze-markets-strategy-with-swot",
+      "learn/uncover-market-insights-research-essentials",
+      "learn/optimize-growth-map--evaluate-roi",
+      "learn/master-digital-basics"
+    ],
+    "provider": "Coursera",
+    "coursera": 4.6,
+    "ratings_total": 90,
+    "rating_counts": {
+      "1": 2,
+      "2": 5,
+      "3": 2,
+      "4": 16,
+      "5": 65
     }
   },
   "specializations/marketing-business-for-beginngers-online-growth-strategy-social-media-skills": {
@@ -33712,6 +34681,27 @@
       "learn/appdynamics-monitoring"
     ],
     "provider": "Coursera"
+  },
+  "specializations/mastering-concrete-techniques": {
+    "key": "specializations/mastering-concrete-techniques",
+    "type": "specialization",
+    "title": "Mastering Concrete Techniques",
+    "url": "https://www.coursera.org/specializations/mastering-concrete-techniques",
+    "courses": [
+      "learn/concreting-materials",
+      "learn/production-of-concrete",
+      "learn/field-concreting"
+    ],
+    "provider": "L&T EduTech",
+    "coursera": 4.7,
+    "ratings_total": 41,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 5,
+      "5": 34
+    }
   },
   "specializations/mastering-crewai-multi-agent-systems": {
     "key": "specializations/mastering-crewai-multi-agent-systems",
@@ -34398,6 +35388,27 @@
       "5": 3206
     }
   },
+  "specializations/metodos-de-educacion-efectiva": {
+    "key": "specializations/metodos-de-educacion-efectiva",
+    "type": "specialization",
+    "title": "Métodos de educación efectiva",
+    "url": "https://www.coursera.org/specializations/metodos-de-educacion-efectiva",
+    "courses": [
+      "learn/aprendizaje-primera-infancia-y-desarrollo-de-habilidades",
+      "learn/mtodos-de-enseanza-temprana-de-matemticas-y-ciencias",
+      "learn/polticas-educativas-efectivas-basadas-en-evidencia"
+    ],
+    "provider": "Banco Interamericano de Desarrollo",
+    "coursera": 4.5,
+    "ratings_total": 59,
+    "rating_counts": {
+      "1": 4,
+      "2": 1,
+      "3": 0,
+      "4": 7,
+      "5": 47
+    }
+  },
   "specializations/metro-rail-systems-and-construction": {
     "key": "specializations/metro-rail-systems-and-construction",
     "type": "specialization",
@@ -34641,6 +35652,29 @@
       "3": 5,
       "4": 44,
       "5": 238
+    }
+  },
+  "specializations/microsoft-azure-cybersecurity-tools-solutions": {
+    "key": "specializations/microsoft-azure-cybersecurity-tools-solutions",
+    "type": "specialization",
+    "title": "Microsoft Azure Security Tools Specialization",
+    "url": "https://www.coursera.org/specializations/microsoft-azure-cybersecurity-tools-solutions",
+    "courses": [
+      "learn/cybersecurity-identity-access-solutions-azure-ad",
+      "learn/azure-cybersecurity-solutions-microsoft-defender",
+      "learn/cybesecurity-testing-prevention",
+      "learn/cybersecurity-planning-management-compliance",
+      "learn/copilot-for-cybersecurity"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.8,
+    "ratings_total": 63,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 2,
+      "4": 4,
+      "5": 56
     }
   },
   "specializations/microsoft-azure-fundamentals-az900-exam-prep": {
@@ -35058,6 +36092,30 @@
       "5": 2
     }
   },
+  "specializations/ml-production-systems": {
+    "key": "specializations/ml-production-systems",
+    "type": "specialization",
+    "title": "ML Production Systems",
+    "url": "https://www.coursera.org/specializations/ml-production-systems",
+    "courses": [
+      "learn/deploy-manage-and-orchestrate-your-models",
+      "learn/deploy--optimize-ml-services-confidently",
+      "learn/choose-cost-effective-ml-algorithms-fast",
+      "learn/automate-ml-pipelines-for-peak-performance",
+      "learn/apply-test-driven-ml-code",
+      "learn/scale-kubernetes-optimize-your-systems",
+      "learn/optimize-and-manage-your-ml-codebase"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 0,
+      "4": 2,
+      "5": 1
+    }
+  },
   "specializations/mlops-build-deploy-ml-systems": {
     "key": "specializations/mlops-build-deploy-ml-systems",
     "type": "specialization",
@@ -35346,6 +36404,29 @@
       "5": 452
     }
   },
+  "specializations/modern-project-management-with-microsoft-tools": {
+    "key": "specializations/modern-project-management-with-microsoft-tools",
+    "type": "specialization",
+    "title": "Modern Project Management with Microsoft Tools",
+    "url": "https://www.coursera.org/specializations/modern-project-management-with-microsoft-tools",
+    "courses": [
+      "learn/project-management-fundamentals-microsoft",
+      "learn/agile-and-hybrid-approaches-in-a-project-environment",
+      "learn/power-platform-in-business-analysis",
+      "learn/team-building-and-leadership-in-project-management",
+      "learn/project-delivery-in-business-analysis-and-capstone-project"
+    ],
+    "provider": "Microsoft",
+    "coursera": 4.6,
+    "ratings_total": 957,
+    "rating_counts": {
+      "1": 38,
+      "2": 17,
+      "3": 26,
+      "4": 131,
+      "5": 745
+    }
+  },
   "specializations/modern-remote-leadership": {
     "key": "specializations/modern-remote-leadership",
     "type": "specialization",
@@ -35478,6 +36559,29 @@
       "3": 2,
       "4": 3,
       "5": 20
+    }
+  },
+  "specializations/motion-design-for-brand-assets--short-animations": {
+    "key": "specializations/motion-design-for-brand-assets--short-animations",
+    "type": "specialization",
+    "title": "Motion Design for Brand Assets and Short Animations",
+    "url": "https://www.coursera.org/specializations/motion-design-for-brand-assets--short-animations",
+    "courses": [
+      "learn/beginners-guide-to-adobe-after-effects-core-tools--setup",
+      "learn/premium-logo-animation-in-adobe-after-effects-fundamentals",
+      "learn/dynamic-logo-animation-morph-icons-in-adobe-after-effects",
+      "learn/get-started-with-procreate-dreams-animation-for-everyone",
+      "learn/animated-storytelling-emotive-animation-in-procreate-dreams"
+    ],
+    "provider": "Skillshare",
+    "coursera": 3.9,
+    "ratings_total": 30,
+    "rating_counts": {
+      "1": 7,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 17
     }
   },
   "specializations/motivation-resilience-well-being": {
@@ -35755,6 +36859,27 @@
       "3": 15,
       "4": 88,
       "5": 411
+    }
+  },
+  "specializations/natural-disaster-and-climate-change-risk-assessment": {
+    "key": "specializations/natural-disaster-and-climate-change-risk-assessment",
+    "type": "specialization",
+    "title": "Natural Disaster and Climate Change Risk Assessment",
+    "url": "https://www.coursera.org/specializations/natural-disaster-and-climate-change-risk-assessment",
+    "courses": [
+      "learn/natural-disaster-risk-in-infrastructure-projects",
+      "learn/qualitative-and-quantitative-analysis-of-disaster-risk",
+      "learn/decision-making-and-governance-of-natural-disaster-risk"
+    ],
+    "provider": "Banco Interamericano de Desarrollo",
+    "coursera": 4.6,
+    "ratings_total": 427,
+    "rating_counts": {
+      "1": 7,
+      "2": 1,
+      "3": 18,
+      "4": 81,
+      "5": 320
     }
   },
   "specializations/navigating-disruption-generative-ai-in-the-workplace": {
@@ -36080,6 +37205,26 @@
       "5": 377
     }
   },
+  "specializations/nextjs-ecommerce-build-a-shopping-platform-from-scratch": {
+    "key": "specializations/nextjs-ecommerce-build-a-shopping-platform-from-scratch",
+    "type": "specialization",
+    "title": "Next.js Ecommerce - Build a Shopping Platform From Scratch",
+    "url": "https://www.coursera.org/specializations/nextjs-ecommerce-build-a-shopping-platform-from-scratch",
+    "courses": [
+      "learn/packt-introduction-to-nextjs-ecommerce-setting-up-the-basics-udxcm",
+      "learn/packt-building-core-ecommerce-features-udxcm",
+      "learn/packt-advanced-ecommerce-features-and-optimization-urehi"
+    ],
+    "provider": "Packt",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "specializations/nginx-essentials": {
     "key": "specializations/nginx-essentials",
     "type": "specialization",
@@ -36195,6 +37340,27 @@
       "3": 1,
       "4": 4,
       "5": 47
+    }
+  },
+  "specializations/nursing-assistant-fundamentals": {
+    "key": "specializations/nursing-assistant-fundamentals",
+    "type": "specialization",
+    "title": "Nursing Assistant Fundamentals",
+    "url": "https://www.coursera.org/specializations/nursing-assistant-fundamentals",
+    "courses": [
+      "learn/professionalism-allied-health",
+      "learn/medical-terminology-human-body-fundamentals",
+      "learn/nursing-assistant-essentials"
+    ],
+    "provider": "MedCerts",
+    "coursera": 4.8,
+    "ratings_total": 1406,
+    "rating_counts": {
+      "1": 28,
+      "2": 8,
+      "3": 29,
+      "4": 131,
+      "5": 1210
     }
   },
   "specializations/nursing-leadership": {
@@ -37633,6 +38799,27 @@
       "5": 6
     }
   },
+  "specializations/packt-complete-linux-training-course-to-get-your-dream-it-job": {
+    "key": "specializations/packt-complete-linux-training-course-to-get-your-dream-it-job",
+    "type": "specialization",
+    "title": "Complete Linux Training Course to Get Your Dream IT Job",
+    "url": "https://www.coursera.org/specializations/packt-complete-linux-training-course-to-get-your-dream-it-job",
+    "courses": [
+      "learn/packt-linux-foundations-and-basic-system-administration-2g5xt",
+      "learn/packt-advanced-linux-administration-and-shell-scripting-2g5xt",
+      "learn/packt-advanced-it-tools-career-prep-and-system-management-2g5xt"
+    ],
+    "provider": "Packt",
+    "coursera": 4.8,
+    "ratings_total": 13,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 10
+    }
+  },
   "specializations/packt-complete-modern-c-c-11-14-17": {
     "key": "specializations/packt-complete-modern-c-c-11-14-17",
     "type": "specialization",
@@ -38274,6 +39461,18 @@
       "learn/packt-electron-basics-and-window-management-opfer",
       "learn/packt-projects-dialogs-and-electron-features-opfer",
       "learn/packt-advanced-electron-integration-and-database-connectivity-opfer"
+    ],
+    "provider": "Packt"
+  },
+  "specializations/packt-embedded-display-drivers-development-a-bare-metal-approach": {
+    "key": "specializations/packt-embedded-display-drivers-development-a-bare-metal-approach",
+    "type": "specialization",
+    "title": "Embedded Display Drivers Development: A Bare-Metal Approach",
+    "url": "https://www.coursera.org/specializations/packt-embedded-display-drivers-development-a-bare-metal-approach",
+    "courses": [
+      "learn/packt-stm32-bare-metal-foundations-essential-drivers-and-interfaces-ils4e",
+      "learn/packt-segment-and-matrix-displays-stm32-driver-development-st4gm",
+      "learn/packt-advanced-embedded-displays-oled-tft-and-character-lcds-m7smc"
     ],
     "provider": "Packt"
   },
@@ -39057,6 +40256,18 @@
       "5": 5
     }
   },
+  "specializations/packt-mastering-microsoft-endpoint-manager": {
+    "key": "specializations/packt-mastering-microsoft-endpoint-manager",
+    "type": "specialization",
+    "title": "Mastering Microsoft Endpoint Manager",
+    "url": "https://www.coursera.org/specializations/packt-mastering-microsoft-endpoint-manager",
+    "courses": [
+      "learn/packt-foundations-of-microsoft-endpoint-management",
+      "learn/packt-deploying-windows-devices-with-microsoft-endpoint-manager",
+      "learn/packt-securing-monitoring-and-troubleshooting-microsoft-endpoints"
+    ],
+    "provider": "Packt"
+  },
   "specializations/packt-mastering-microsoft-intune": {
     "key": "specializations/packt-mastering-microsoft-intune",
     "type": "specialization",
@@ -39130,6 +40341,18 @@
       "learn/packt-python-foundations-for-network-automation",
       "learn/packt-modern-network-engineering-python-containers-and-security",
       "learn/packt-cloud-networking-devops-and-data-analysis-with-python"
+    ],
+    "provider": "Packt"
+  },
+  "specializations/packt-mastering-pytorch": {
+    "key": "specializations/packt-mastering-pytorch",
+    "type": "specialization",
+    "title": "Mastering PyTorch",
+    "url": "https://www.coursera.org/specializations/packt-mastering-pytorch",
+    "courses": [
+      "learn/packt-foundations-and-architectures-in-pytorch",
+      "learn/packt-generative-deep-learning-and-advanced-applications-in-pytorch",
+      "learn/packt-production-optimization-and-ecosystem-tools-in-pytorch"
     ],
     "provider": "Packt"
   },
@@ -39316,6 +40539,27 @@
     ],
     "provider": "Packt"
   },
+  "specializations/packt-modern-javascript-from-the-beginning-second--edition": {
+    "key": "specializations/packt-modern-javascript-from-the-beginning-second--edition",
+    "type": "specialization",
+    "title": "Modern JavaScript from The Beginning [Second Edition]",
+    "url": "https://www.coursera.org/specializations/packt-modern-javascript-from-the-beginning-second--edition",
+    "courses": [
+      "learn/packt-javascript-fundamentals-the-dom-qj4sk",
+      "learn/packt-advanced-javascript-object-oriented-aasfh",
+      "learn/packt-modern-javascript-tooling-modules-and-backend-integration-yxmny"
+    ],
+    "provider": "Packt",
+    "coursera": 5.0,
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 8
+    }
+  },
   "specializations/packt-natural-language-processing-with-real-world-projects": {
     "key": "specializations/packt-natural-language-processing-with-real-world-projects",
     "type": "specialization",
@@ -39451,6 +40695,27 @@
       "3": 0,
       "4": 0,
       "5": 2
+    }
+  },
+  "specializations/packt-power-bi-masterclass": {
+    "key": "specializations/packt-power-bi-masterclass",
+    "type": "specialization",
+    "title": "Power BI Masterclass",
+    "url": "https://www.coursera.org/specializations/packt-power-bi-masterclass",
+    "courses": [
+      "learn/packt-9781835462980-p1",
+      "learn/packt-9781835462980-ljlwv-p2",
+      "learn/packt-9781835462980-yyp25-p3"
+    ],
+    "provider": "Packt",
+    "coursera": 4.8,
+    "ratings_total": 20,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 4,
+      "5": 16
     }
   },
   "specializations/packt-powershell-automation-and-scripting-for-cybersecurity": {
@@ -39797,6 +41062,26 @@
       "5": 16
     }
   },
+  "specializations/packt-speech-language-models-for-modern-voice-ai": {
+    "key": "specializations/packt-speech-language-models-for-modern-voice-ai",
+    "type": "specialization",
+    "title": "Speech Language Models for Modern Voice AI",
+    "url": "https://www.coursera.org/specializations/packt-speech-language-models-for-modern-voice-ai",
+    "courses": [
+      "learn/packt-foundations-of-speech-language-models-and-speech-processing",
+      "learn/packt-speechlm-architecture-training-and-advanced-applications",
+      "learn/packt-deploying-and-scaling-speechlms-in-production"
+    ],
+    "provider": "Packt",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "specializations/packt-spring-security": {
     "key": "specializations/packt-spring-security",
     "type": "specialization",
@@ -40138,6 +41423,26 @@
       "5": 3
     }
   },
+  "specializations/packt-transformers-for-nlp-and-computer-vision": {
+    "key": "specializations/packt-transformers-for-nlp-and-computer-vision",
+    "type": "specialization",
+    "title": "Transformers for NLP and Computer Vision",
+    "url": "https://www.coursera.org/specializations/packt-transformers-for-nlp-and-computer-vision",
+    "courses": [
+      "learn/packt-foundations-of-transformer-architectures-for-natural-language-processing",
+      "learn/packt-advanced-techniques-and-interpretability-in-llms",
+      "learn/packt-transformers-for-vision-ai-multimodal-generative-ai"
+    ],
+    "provider": "Packt",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
   "specializations/packt-ultimate-cisa-certification-preparation-course": {
     "key": "specializations/packt-ultimate-cisa-certification-preparation-course",
     "type": "specialization",
@@ -40199,6 +41504,26 @@
       "5": 6
     }
   },
+  "specializations/packt-unity-csharp-scripting---complete-csharp-for-unity-game-development": {
+    "key": "specializations/packt-unity-csharp-scripting---complete-csharp-for-unity-game-development",
+    "type": "specialization",
+    "title": "Unity C# Scripting — Complete C# for Unity Game Development",
+    "url": "https://www.coursera.org/specializations/packt-unity-csharp-scripting---complete-csharp-for-unity-game-development",
+    "courses": [
+      "learn/packt-introduction-to-unity-and-basic-csharp-scripting-hzjnj",
+      "learn/packt-intermediate-csharp-scripting-game-mechanics-reusable-scripts-alijn",
+      "learn/packt-advanced-unity-scripting-ai-complete-3d-game-development-nlykm"
+    ],
+    "provider": "Packt",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/packt-unreal-engine-5-the-intermediate-course": {
     "key": "specializations/packt-unreal-engine-5-the-intermediate-course",
     "type": "specialization",
@@ -40243,6 +41568,29 @@
       "learn/packt-persistent-data-monitoring-and-cost-optimization-sjncf"
     ],
     "provider": "Packt"
+  },
+  "specializations/palliative-care-always": {
+    "key": "specializations/palliative-care-always",
+    "type": "specialization",
+    "title": "Palliative Care Always",
+    "url": "https://www.coursera.org/specializations/palliative-care-always",
+    "courses": [
+      "learn/essentials-of-palliative-care",
+      "learn/symptom-management-in-palliative-care",
+      "learn/transitions-in-care-from-survivorship-to-hospice",
+      "learn/supporting-families-and-caregivers",
+      "learn/palliative-care-always-capstone-course"
+    ],
+    "provider": "Stanford Online",
+    "coursera": 4.7,
+    "ratings_total": 252,
+    "rating_counts": {
+      "1": 13,
+      "2": 1,
+      "3": 5,
+      "4": 23,
+      "5": 210
+    }
   },
   "specializations/palliative-care": {
     "key": "specializations/palliative-care",
@@ -40363,6 +41711,33 @@
     ],
     "provider": "Pearson"
   },
+  "specializations/pearson-ai-data-engineering": {
+    "key": "specializations/pearson-ai-data-engineering",
+    "type": "specialization",
+    "title": "AI Data Engineering",
+    "url": "https://www.coursera.org/specializations/pearson-ai-data-engineering",
+    "courses": [
+      "learn/pearson-data-science-fundamentals-part-1-learning-basic-concepts-data-wran-yrtzd",
+      "learn/pearson-data-science-fundamentals-part-1-learning-basic-concepts-data-wran-weavw",
+      "learn/pearson-data-science-fundamentals-part-1-learning-basic-concepts-data-wran-bvybr",
+      "learn/pearson-data-science-fundamentals-part-2-complete-video-course-machine-lea-0kay6",
+      "learn/pearson-data-science-fundamentals-part-2-complete-video-course-machine-lea-yv0np",
+      "learn/pearson-hadoop-and-spark-fundamentals-livelessons-3rd-edition-1-1jzhl",
+      "learn/pearson-hadoop-and-spark-fundamentals-livelessons-3rd-edition-2-nckbj",
+      "learn/pearson-hadoop-and-spark-fundamentals-livelessons-3rd-edition-3-uiu2l",
+      "learn/pearson-learning-deep-learning-from-perception-to-large-language-models-vi-wqezr"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.6,
+    "ratings_total": 21,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 19
+    }
+  },
   "specializations/pearson-ansible-from-basics-to-guru": {
     "key": "specializations/pearson-ansible-from-basics-to-guru",
     "type": "specialization",
@@ -40425,6 +41800,21 @@
     ],
     "provider": "Pearson"
   },
+  "specializations/pearson-aws-solutions-architect-associate-saa-c03": {
+    "key": "specializations/pearson-aws-solutions-architect-associate-saa-c03",
+    "type": "specialization",
+    "title": "AWS Solutions Architect Associate (SAA-C03)",
+    "url": "https://www.coursera.org/specializations/pearson-aws-solutions-architect-associate-saa-c03",
+    "courses": [
+      "learn/pearson-aws-solutions-architect-associate-exam-foundation",
+      "learn/pearson-aws-solutions-architect-associate-secure-architectures",
+      "learn/pearson-aws-solutions-architect-associate-resilient-architectures",
+      "learn/pearson-aws-solutions-architect-associate-high-performing-designs",
+      "learn/pearson-aws-solutions-architect-associate-cost-optimized-designs",
+      "learn/aws-solutions-architect-associate-next-steps"
+    ],
+    "provider": "Pearson"
+  },
   "specializations/pearson-building-linux-servers-dhcp-dns-and-directory-services": {
     "key": "specializations/pearson-building-linux-servers-dhcp-dns-and-directory-services",
     "type": "specialization",
@@ -40482,6 +41872,22 @@
       "learn/pearson-ccnp-and-ccie-data-center-core-dccor-350-601-storage",
       "learn/pearson-ccnp-and-ccie-data-center-core-dccor-350-601-automation",
       "learn/pearson-ccnp-and-ccie-data-center-core-dccor-350-601-security"
+    ],
+    "provider": "Pearson"
+  },
+  "specializations/pearson-ccnp-enterprise-advanced-routing-enarsi": {
+    "key": "specializations/pearson-ccnp-enterprise-advanced-routing-enarsi",
+    "type": "specialization",
+    "title": "CCNP Enterprise Advanced Routing ENARSI",
+    "url": "https://www.coursera.org/specializations/pearson-ccnp-enterprise-advanced-routing-enarsi",
+    "courses": [
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-eigrp-deep-dive",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-ospf-deep-dive",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-bgp-deep-dive",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-route-manipulation",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-vpn-and-overlay",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-infra-security",
+      "learn/pearson-ccnp-enterprise-advanced-routing-enarsi-infra-services"
     ],
     "provider": "Pearson"
   },
@@ -40765,6 +42171,33 @@
       "learn/pearson-comptia-securityx-cas-005-security-operations"
     ],
     "provider": "Pearson"
+  },
+  "specializations/pearson-cybersecurity-governance-risk-resilience": {
+    "key": "specializations/pearson-cybersecurity-governance-risk-resilience",
+    "type": "specialization",
+    "title": "Cybersecurity Governance, Risk, & Resilience",
+    "url": "https://www.coursera.org/specializations/pearson-cybersecurity-governance-risk-resilience",
+    "courses": [
+      "learn/pearson-cybersecurity-risk-management-fundamentals",
+      "learn/pearson-governance-risk-and-compliance-grc-essentials",
+      "learn/pearson-nist-csf-2-0-lead-implementer",
+      "learn/pearson-cisa-certified-information-systems-auditor-pearson-cert-prep-video-ejvdq",
+      "learn/pearson-cisa-certified-information-systems-auditor-pearson-cert-prep-video-ggfv5",
+      "learn/pearson-cisa-certified-information-systems-auditor-pearson-cert-prep-video-jl6lk",
+      "learn/pearson-the-pearson-complete-course-for-cism-certification-video-training-sizzj",
+      "learn/pearson-the-pearson-complete-course-for-cism-certification-video-training-lmxgx",
+      "learn/pearson-the-pearson-complete-course-for-cism-certification-video-training-mszay"
+    ],
+    "provider": "Pearson",
+    "coursera": 4.4,
+    "ratings_total": 26,
+    "rating_counts": {
+      "1": 1,
+      "2": 2,
+      "3": 1,
+      "4": 2,
+      "5": 20
+    }
   },
   "specializations/pearson-data-science-fundamentals-part-1": {
     "key": "specializations/pearson-data-science-fundamentals-part-1",
@@ -41176,6 +42609,28 @@
       "3": 12,
       "4": 27,
       "5": 154
+    }
+  },
+  "specializations/people-analytics-with-ai-data-driven-hr-strategies-1": {
+    "key": "specializations/people-analytics-with-ai-data-driven-hr-strategies-1",
+    "type": "specialization",
+    "title": "People Analytics with AI: Data-Driven HR Strategies",
+    "url": "https://www.coursera.org/specializations/people-analytics-with-ai-data-driven-hr-strategies-1",
+    "courses": [
+      "learn/data-foundations-and-methods",
+      "learn/analytics-application-and-insight",
+      "learn/technology-and-project-enablement",
+      "learn/communication-and-consulting",
+      "learn/stakeholder-and-strategic-alignment"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
     }
   },
   "specializations/people-and-soft-skills-for-professional-success": {
@@ -41777,6 +43232,28 @@
       "5": 7
     }
   },
+  "specializations/power-electronics": {
+    "key": "specializations/power-electronics",
+    "type": "specialization",
+    "title": "Power Electronics",
+    "url": "https://www.coursera.org/specializations/power-electronics",
+    "courses": [
+      "learn/power-electronics",
+      "learn/converter-circuits",
+      "learn/converter-control",
+      "learn/magnetics-for-power-electronic-converters-v2"
+    ],
+    "provider": "University of Colorado Boulder",
+    "coursera": 4.7,
+    "ratings_total": 5793,
+    "rating_counts": {
+      "1": 60,
+      "2": 35,
+      "3": 127,
+      "4": 832,
+      "5": 4739
+    }
+  },
   "specializations/power-skills-essentials-for-leading-project-teams": {
     "key": "specializations/power-skills-essentials-for-leading-project-teams",
     "type": "specialization",
@@ -42280,6 +43757,29 @@
       "5": 580
     }
   },
+  "specializations/product-management": {
+    "key": "specializations/product-management",
+    "type": "specialization",
+    "title": "Software Product Management",
+    "url": "https://www.coursera.org/specializations/product-management",
+    "courses": [
+      "learn/introduction-to-software-product-management",
+      "learn/software-processes-and-agile-practices",
+      "learn/client-needs-and-software-requirements",
+      "learn/agile-planning-for-software-products",
+      "learn/reviews-and-metrics-for-software-improvements"
+    ],
+    "provider": "University of Alberta",
+    "coursera": 4.7,
+    "ratings_total": 20003,
+    "rating_counts": {
+      "1": 104,
+      "2": 156,
+      "3": 673,
+      "4": 3913,
+      "5": 15157
+    }
+  },
   "specializations/product-marketing-and-go-to-market-strategy": {
     "key": "specializations/product-marketing-and-go-to-market-strategy",
     "type": "specialization",
@@ -42299,6 +43799,28 @@
       "3": 0,
       "4": 0,
       "5": 6
+    }
+  },
+  "specializations/product-owner-certification-pspo1-preparation": {
+    "key": "specializations/product-owner-certification-pspo1-preparation",
+    "type": "specialization",
+    "title": "Product Owner Certification [PSPO I] Preparation",
+    "url": "https://www.coursera.org/specializations/product-owner-certification-pspo1-preparation",
+    "courses": [
+      "learn/product-owner-unleashing-the-power-of-scrum",
+      "learn/product-owner-communications-stakeholder-management",
+      "learn/product-owner-essential-skills-and-tools-for-innovation",
+      "learn/practice-exam-for-scrum-org-pspo1-certification"
+    ],
+    "provider": "SkillUp",
+    "coursera": 4.5,
+    "ratings_total": 251,
+    "rating_counts": {
+      "1": 7,
+      "2": 7,
+      "3": 12,
+      "4": 31,
+      "5": 194
     }
   },
   "specializations/product-strategy-in-the-age-of-genai": {
@@ -42414,6 +43936,28 @@
       "3": 2,
       "4": 1,
       "5": 66
+    }
+  },
+  "specializations/professional-iq": {
+    "key": "specializations/professional-iq",
+    "type": "specialization",
+    "title": "Professional IQ: Preventing and Solving Problems at Work",
+    "url": "https://www.coursera.org/specializations/professional-iq",
+    "courses": [
+      "learn/professional-identity",
+      "learn/professional-brand",
+      "learn/leadership-influence",
+      "learn/professional-iq-capstone"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.6,
+    "ratings_total": 191,
+    "rating_counts": {
+      "1": 4,
+      "2": 2,
+      "3": 3,
+      "4": 28,
+      "5": 154
     }
   },
   "specializations/professional-risk-program-management": {
@@ -43025,6 +44569,30 @@
       "5": 1678
     }
   },
+  "specializations/project-planning-and-scheduling-training": {
+    "key": "specializations/project-planning-and-scheduling-training",
+    "type": "specialization",
+    "title": "Project Planning and Scheduling Training",
+    "url": "https://www.coursera.org/specializations/project-planning-and-scheduling-training",
+    "courses": [
+      "learn/project-portfolio-lifecycle-management",
+      "learn/enterprise-project-planning-scheduling",
+      "learn/project-planning-scheduling-tools",
+      "learn/project-scheduling-tracking-control",
+      "learn/project-reporting-data-analysis-tools",
+      "learn/project-planning-scheduling-control"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.2,
+    "ratings_total": 25,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 2,
+      "4": 12,
+      "5": 10
+    }
+  },
   "specializations/project-planning-schedule-management": {
     "key": "specializations/project-planning-schedule-management",
     "type": "specialization",
@@ -43066,6 +44634,30 @@
       "3": 19,
       "4": 61,
       "5": 394
+    }
+  },
+  "specializations/project-schedule-cost-management": {
+    "key": "specializations/project-schedule-cost-management",
+    "type": "specialization",
+    "title": "Project Schedule and Cost Management",
+    "url": "https://www.coursera.org/specializations/project-schedule-cost-management",
+    "courses": [
+      "learn/project-schedule-management-essentials",
+      "learn/project-time-management-scheduling-mastery",
+      "learn/time-management-scheduling-projects",
+      "learn/project-estimation-cost-management",
+      "learn/professional-project-planning-techniques",
+      "learn/cost-management-earned-value-analysis"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.8,
+    "ratings_total": 16,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 15
     }
   },
   "specializations/prompt-design-grounding-and-rag-with-vertex-ai": {
@@ -43485,6 +45077,18 @@
     ],
     "provider": "Madecraft"
   },
+  "specializations/python-for-data-analytics-mqcsa": {
+    "key": "specializations/python-for-data-analytics-mqcsa",
+    "type": "specialization",
+    "title": "Python for Data Analytics: Clean, Visualize and Predict",
+    "url": "https://www.coursera.org/specializations/python-for-data-analytics-mqcsa",
+    "courses": [
+      "learn/python-pandas-data-analytics-mqcsa",
+      "learn/pandas-data-wrangling-cleaning-mqcsa",
+      "learn/python-data-visualization-regression-mqcsa"
+    ],
+    "provider": "Macquarie University"
+  },
   "specializations/python-for-data-science": {
     "key": "specializations/python-for-data-science",
     "type": "specialization",
@@ -43769,6 +45373,18 @@
       "5": 23
     }
   },
+  "specializations/quantitative-literacy": {
+    "key": "specializations/quantitative-literacy",
+    "type": "specialization",
+    "title": "Quantitative Literacy",
+    "url": "https://www.coursera.org/specializations/quantitative-literacy",
+    "courses": [
+      "learn/macmillanlearning-modeling-growth-and-quantitative-change",
+      "learn/macmillanlearning-finance-probability-and-statistics",
+      "learn/macmillanlearning-networks-voting-and-geometry"
+    ],
+    "provider": "Macmillan Learning"
+  },
   "specializations/quantum-mechanics-for-engineers": {
     "key": "specializations/quantum-mechanics-for-engineers",
     "type": "specialization",
@@ -43916,6 +45532,28 @@
       "3": 0,
       "4": 7,
       "5": 65
+    }
+  },
+  "specializations/raspberry-pi": {
+    "key": "specializations/raspberry-pi",
+    "type": "specialization",
+    "title": "Raspberry Pi Projects",
+    "url": "https://www.coursera.org/specializations/raspberry-pi",
+    "courses": [
+      "learn/beginning-custom-projects-with-raspberry-pi",
+      "learn/communications-and-high-speed-signals-with-raspberry-pi",
+      "learn/using-sensors-with-your-raspberry-pi",
+      "learn/designing-hardware-for-raspberry-pi-projects"
+    ],
+    "provider": "Johns Hopkins University",
+    "coursera": 4.8,
+    "ratings_total": 120,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 10,
+      "5": 108
     }
   },
   "specializations/react-and-mvc": {
@@ -44211,6 +45849,50 @@
       "5": 4
     }
   },
+  "specializations/renewable-energy-power-evacuation": {
+    "key": "specializations/renewable-energy-power-evacuation",
+    "type": "specialization",
+    "title": "Renewable Energy & Power Evacuation",
+    "url": "https://www.coursera.org/specializations/renewable-energy-power-evacuation",
+    "courses": [
+      "learn/introduction-to-renewable-energy",
+      "learn/wind-power-generation",
+      "learn/solar-power-generation",
+      "learn/next-gen-energy-storage---battery-and-hydrogen-technology"
+    ],
+    "provider": "L&T EduTech",
+    "coursera": 4.3,
+    "ratings_total": 50,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 2,
+      "4": 14,
+      "5": 30
+    }
+  },
+  "specializations/renewable-energy": {
+    "key": "specializations/renewable-energy",
+    "type": "specialization",
+    "title": "Renewable Energy",
+    "url": "https://www.coursera.org/specializations/renewable-energy",
+    "courses": [
+      "learn/renewable-energy-technology-fundamentals",
+      "learn/renewable-power-electricity-systems",
+      "learn/renewable-energy-projects",
+      "learn/renewable-energy-futures"
+    ],
+    "provider": "University of Colorado Boulder",
+    "coursera": 4.8,
+    "ratings_total": 1632,
+    "rating_counts": {
+      "1": 12,
+      "2": 9,
+      "3": 30,
+      "4": 255,
+      "5": 1326
+    }
+  },
   "specializations/reproducible-science": {
     "key": "specializations/reproducible-science",
     "type": "specialization",
@@ -44434,6 +46116,28 @@
       "5": 10
     }
   },
+  "specializations/rhcsa-certification-prep": {
+    "key": "specializations/rhcsa-certification-prep",
+    "type": "specialization",
+    "title": "RHCSA Certification Preparation",
+    "url": "https://www.coursera.org/specializations/rhcsa-certification-prep",
+    "courses": [
+      "learn/linux-foundations",
+      "learn/linux-administration-essentials",
+      "learn/linux-networking-services-automation",
+      "learn/linux-security-system-troubleshooting"
+    ],
+    "provider": "LearnKartS",
+    "coursera": 4.2,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 4
+    }
+  },
   "specializations/risk-management": {
     "key": "specializations/risk-management",
     "type": "specialization",
@@ -44649,6 +46353,30 @@
     ],
     "provider": "Sage Publications"
   },
+  "specializations/sage-applied-statistics-using-r": {
+    "key": "specializations/sage-applied-statistics-using-r",
+    "type": "specialization",
+    "title": "Applied Statistics Using R",
+    "url": "https://www.coursera.org/specializations/sage-applied-statistics-using-r",
+    "courses": [
+      "learn/sage-foundations-of-data-analysis-with-r",
+      "learn/sage-descriptive-and-predictive-statistics-in-r",
+      "learn/sage-advanced-statistical-modeling-with-r"
+    ],
+    "provider": "Sage Publications"
+  },
+  "specializations/sage-applied-statistics": {
+    "key": "specializations/sage-applied-statistics",
+    "type": "specialization",
+    "title": "Applied Statistics",
+    "url": "https://www.coursera.org/specializations/sage-applied-statistics",
+    "courses": [
+      "learn/sage-foundations-of-statistical-analysis-and-data-preparation",
+      "learn/sage-inferential-statistics-and-hypothesis-testing",
+      "learn/sage-advanced-statistical-modeling-and-multivariate-analysis"
+    ],
+    "provider": "Sage Publications"
+  },
   "specializations/sage-contemporary-human-resource-management": {
     "key": "specializations/sage-contemporary-human-resource-management",
     "type": "specialization",
@@ -44716,6 +46444,18 @@
       "4": 0,
       "5": 0
     }
+  },
+  "specializations/sage-fashion-luxury-marketing": {
+    "key": "specializations/sage-fashion-luxury-marketing",
+    "type": "specialization",
+    "title": "Fashion & Luxury Marketing",
+    "url": "https://www.coursera.org/specializations/sage-fashion-luxury-marketing",
+    "courses": [
+      "learn/sage-foundations-of-fashion-and-luxury-marketing",
+      "learn/sage-consumer-insights-and-strategic-marketing-in-fashion",
+      "learn/sage-branding-communication-and-retail-strategies-in-fashion"
+    ],
+    "provider": "Sage Publications"
   },
   "specializations/sage-industrial-marketing": {
     "key": "specializations/sage-industrial-marketing",
@@ -44826,6 +46566,54 @@
       "learn/sage-foundations-of-psychological-research-methods",
       "learn/sage-statistical-analysis-in-psychological-research",
       "learn/sage-qualitative-methods-and-ethics-in-psychology"
+    ],
+    "provider": "Sage Publications"
+  },
+  "specializations/sage-research-methods-for-cognitive-neuroscience": {
+    "key": "specializations/sage-research-methods-for-cognitive-neuroscience",
+    "type": "specialization",
+    "title": "Research Methods for Cognitive Neuroscience",
+    "url": "https://www.coursera.org/specializations/sage-research-methods-for-cognitive-neuroscience",
+    "courses": [
+      "learn/sage-foundations-of-cognitive-neuroscience-research",
+      "learn/sage-electrophysiology-and-magnetic-methods-in-neuroscience",
+      "learn/sage-advanced-neuroimaging-and-brain-stimulation-techniques"
+    ],
+    "provider": "Sage Publications"
+  },
+  "specializations/sage-social-research-methods": {
+    "key": "specializations/sage-social-research-methods",
+    "type": "specialization",
+    "title": "Social Research Methods",
+    "url": "https://www.coursera.org/specializations/sage-social-research-methods",
+    "courses": [
+      "learn/sage-foundations-of-social-research-concepts-ethics-and-design",
+      "learn/sage-data-collection-in-social-research-methods-and-applications",
+      "learn/sage-analyzing-and-communicating-social-research-findings"
+    ],
+    "provider": "Sage Publications"
+  },
+  "specializations/sage-supply-chain-analytics": {
+    "key": "specializations/sage-supply-chain-analytics",
+    "type": "specialization",
+    "title": "Supply Chain Analytics",
+    "url": "https://www.coursera.org/specializations/sage-supply-chain-analytics",
+    "courses": [
+      "learn/sage-supply-chain-analytics-inventory-sourcing-and-planning",
+      "learn/sage-operations-analytics-production-data-mining-and-transport",
+      "learn/sage-strategic-supply-chain-design-and-network-optimization"
+    ],
+    "provider": "Sage Publications"
+  },
+  "specializations/sage-the-craft-of-qualitative-longitudinal-research": {
+    "key": "specializations/sage-the-craft-of-qualitative-longitudinal-research",
+    "type": "specialization",
+    "title": "The Craft of Qualitative Longitudinal Research",
+    "url": "https://www.coursera.org/specializations/sage-the-craft-of-qualitative-longitudinal-research",
+    "courses": [
+      "learn/sage-qualitative-longitudinal-research-time-theory-and-design",
+      "learn/sage-ethics-and-data-collection-in-longitudinal-research",
+      "learn/sage-strategies-for-analyzing-qualitative-longitudinal-data"
     ],
     "provider": "Sage Publications"
   },
@@ -46115,6 +47903,27 @@
       "5": 852
     }
   },
+  "specializations/social-cultural-environmental-psychology": {
+    "key": "specializations/social-cultural-environmental-psychology",
+    "type": "specialization",
+    "title": "Social, Cultural and Environmental Psychology",
+    "url": "https://www.coursera.org/specializations/social-cultural-environmental-psychology",
+    "courses": [
+      "learn/social-psych",
+      "learn/environmental-psychology1",
+      "learn/cross-cultural-psychology1"
+    ],
+    "provider": "O.P. Jindal Global University",
+    "coursera": 4.2,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 2,
+      "5": 8
+    }
+  },
   "specializations/social-determinants-of-health-data-to-action": {
     "key": "specializations/social-determinants-of-health-data-to-action",
     "type": "specialization",
@@ -47020,6 +48829,33 @@
       "5": 337
     }
   },
+  "specializations/statistical-inference-predictive-modeling-foundations": {
+    "key": "specializations/statistical-inference-predictive-modeling-foundations",
+    "type": "specialization",
+    "title": "Statistical Inference & Predictive Modeling Foundations",
+    "url": "https://www.coursera.org/specializations/statistical-inference-predictive-modeling-foundations",
+    "courses": [
+      "learn/launch-effective-ab-tests",
+      "learn/run-inference--hypothesis-tests",
+      "learn/nail-regression--classification",
+      "learn/simulate-with-monte-carlo",
+      "learn/grow-trees--powerful-ensembles",
+      "learn/start-neural-networks-advanced-model-architectures",
+      "learn/beat-cognitive-biases-fast",
+      "learn/craft-dashboards--summaries",
+      "learn/master-decision-theory--frameworks",
+      "learn/build-predictive--supervised-models"
+    ],
+    "provider": "Coursera",
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 3
+    }
+  },
   "specializations/statistical-learning-for-data-science": {
     "key": "specializations/statistical-learning-for-data-science",
     "type": "specialization",
@@ -47562,6 +49398,27 @@
       "5": 0
     }
   },
+  "specializations/strategic-selling-and-account-management": {
+    "key": "specializations/strategic-selling-and-account-management",
+    "type": "specialization",
+    "title": "Strategic Selling and Account Management",
+    "url": "https://www.coursera.org/specializations/strategic-selling-and-account-management",
+    "courses": [
+      "learn/mastering-the-foundations-of-strategic-selling",
+      "learn/advanced-techniques-for-strategic-account-management",
+      "learn/transforming-sales-impact-for-sustainable-growth"
+    ],
+    "provider": "LearnQuest",
+    "coursera": 4.0,
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 4
+    }
+  },
   "specializations/strategic-seo-mastery-tools-strategy-case-studies": {
     "key": "specializations/strategic-seo-mastery-tools-strategy-case-studies",
     "type": "specialization",
@@ -47603,6 +49460,28 @@
       "3": 0,
       "4": 2,
       "5": 6
+    }
+  },
+  "specializations/strategicthinkingforeveryone": {
+    "key": "specializations/strategicthinkingforeveryone",
+    "type": "specialization",
+    "title": "Strategic Thinking for Everyone",
+    "url": "https://www.coursera.org/specializations/strategicthinkingforeveryone",
+    "courses": [
+      "learn/futuresthinking",
+      "learn/informationgatheringandvetting",
+      "learn/perspectivetaking",
+      "learn/strategicthinking"
+    ],
+    "provider": "Arizona State University",
+    "coursera": 4.6,
+    "ratings_total": 313,
+    "rating_counts": {
+      "1": 13,
+      "2": 6,
+      "3": 10,
+      "4": 41,
+      "5": 243
     }
   },
   "specializations/strategies-for-heavy-lifting": {
@@ -48318,6 +50197,29 @@
       "5": 144
     }
   },
+  "specializations/teaching-writing": {
+    "key": "specializations/teaching-writing",
+    "type": "specialization",
+    "title": "Teaching Writing",
+    "url": "https://www.coursera.org/specializations/teaching-writing",
+    "courses": [
+      "learn/teaching-writing-process",
+      "learn/teaching-reluctant-writers",
+      "learn/teaching-texts-forms",
+      "learn/responding-revising-assessing-student-writings",
+      "learn/teaching-writing-final-project"
+    ],
+    "provider": "Johns Hopkins University",
+    "coursera": 4.6,
+    "ratings_total": 79,
+    "rating_counts": {
+      "1": 4,
+      "2": 1,
+      "3": 5,
+      "4": 10,
+      "5": 59
+    }
+  },
   "specializations/team-building": {
     "key": "specializations/team-building",
     "type": "specialization",
@@ -48437,6 +50339,27 @@
       "3": 1,
       "4": 11,
       "5": 50
+    }
+  },
+  "specializations/technology-management": {
+    "key": "specializations/technology-management",
+    "type": "specialization",
+    "title": "Strategic Technology Management",
+    "url": "https://www.coursera.org/specializations/technology-management",
+    "courses": [
+      "learn/technology-strategy-creative-destruction",
+      "learn/customer-centric-innovation",
+      "learn/managing-innovation"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "coursera": 4.7,
+    "ratings_total": 187,
+    "rating_counts": {
+      "1": 0,
+      "2": 3,
+      "3": 3,
+      "4": 39,
+      "5": 142
     }
   },
   "specializations/technologyethics": {
@@ -49881,6 +51804,29 @@
       "5": 29
     }
   },
+  "specializations/unreal-engine-game-world-environment-design": {
+    "key": "specializations/unreal-engine-game-world-environment-design",
+    "type": "specialization",
+    "title": "Unreal Engine Game World & Environment Design",
+    "url": "https://www.coursera.org/specializations/unreal-engine-game-world-environment-design",
+    "courses": [
+      "learn/unreal-engine-design-build-3d-game-worlds-for-beginners",
+      "learn/unreal-engine-build-interactive-game-levels",
+      "learn/unreal-engine-design-implement-landscapes-for-games",
+      "learn/unreal-engine-landscape-environment-design",
+      "learn/unreal-engine-design-cinematic-sequences-with-sequencer"
+    ],
+    "provider": "EDUCBA",
+    "coursera": 4.9,
+    "ratings_total": 34,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 32
+    }
+  },
   "specializations/unreal-engine-visual-fx-materials-interactive-systems": {
     "key": "specializations/unreal-engine-visual-fx-materials-interactive-systems",
     "type": "specialization",
@@ -50774,6 +52720,30 @@
     ],
     "provider": "John Wiley & Sons"
   },
+  "specializations/wiley-c-all-in-one-for-dummies": {
+    "key": "specializations/wiley-c-all-in-one-for-dummies",
+    "type": "specialization",
+    "title": "C++ All-in-One For Dummies",
+    "url": "https://www.coursera.org/specializations/wiley-c-all-in-one-for-dummies",
+    "courses": [
+      "learn/wiley-c-foundations-from-setup-to-core-programming-concepts",
+      "learn/wiley-object-oriented-and-functional-programming-in-modern-cpp",
+      "learn/wiley-advanced-c-standard-library-templates-and-boost"
+    ],
+    "provider": "John Wiley & Sons"
+  },
+  "specializations/wiley-ccna-certification-study-guide-volume-1": {
+    "key": "specializations/wiley-ccna-certification-study-guide-volume-1",
+    "type": "specialization",
+    "title": "CCNA Certification Study Guide Volume 1",
+    "url": "https://www.coursera.org/specializations/wiley-ccna-certification-study-guide-volume-1",
+    "courses": [
+      "learn/wiley-networking-foundations-and-ip-addressing",
+      "learn/wiley-cisco-device-configuration-and-management",
+      "learn/wiley-advanced-switching-vlans-and-emerging-network-technologies"
+    ],
+    "provider": "John Wiley & Sons"
+  },
   "specializations/wiley-ccna-certification-study-guide-volume-2": {
     "key": "specializations/wiley-ccna-certification-study-guide-volume-2",
     "type": "specialization",
@@ -50829,6 +52799,18 @@
       "4": 0,
       "5": 3
     }
+  },
+  "specializations/wiley-comptia-security-study-guide": {
+    "key": "specializations/wiley-comptia-security-study-guide",
+    "type": "specialization",
+    "title": "CompTIA Security+ Study Guide",
+    "url": "https://www.coursera.org/specializations/wiley-comptia-security-study-guide",
+    "courses": [
+      "learn/wiley-foundations-of-cybersecurity-and-threat-management",
+      "learn/wiley-cryptography-identity-and-security-architecture",
+      "learn/wiley-incident-response-forensics-and-security-governance"
+    ],
+    "provider": "John Wiley & Sons"
   },
   "specializations/wiley-comptia-tech-study-guide": {
     "key": "specializations/wiley-comptia-tech-study-guide",
@@ -51004,6 +52986,18 @@
       "learn/wiley-excel-vba-foundations-and-object-model",
       "learn/wiley-excel-vba-programming-advanced-automation",
       "learn/wiley-excel-vba-user-interfaces-custom-functions-and-add-ins"
+    ],
+    "provider": "John Wiley & Sons"
+  },
+  "specializations/wiley-office-365-in-one-for-dummies": {
+    "key": "specializations/wiley-office-365-in-one-for-dummies",
+    "type": "specialization",
+    "title": "Office 365 All-in-One For Dummies",
+    "url": "https://www.coursera.org/specializations/wiley-office-365-in-one-for-dummies",
+    "courses": [
+      "learn/wiley-mastering-word-and-essential-office-365-tools",
+      "learn/wiley-excel-power-point-and-outlook-productivity-in-action",
+      "learn/wiley-teams-one-drive-and-share-point-cloud-productivity"
     ],
     "provider": "John Wiley & Sons"
   },
