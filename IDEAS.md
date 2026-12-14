@@ -36,6 +36,7 @@ at this scale; at six courses they were a demo.
 | I10 | Rot index | parked | needs I7 |
 | I11 | Request queue | shipped | [archived](ARCHIVE.md#i11--the-request-queue--shipped) |
 | I12 | Course thumbnails | rejected | [archived](ARCHIVE.md#i12--real-course-thumbnails--rejected) |
+| I13 | Score evolution over crawls | parked | per-crawl snapshots; upvotes cannot be dated |
 
 ---
 
@@ -139,7 +140,50 @@ build time. No build explosion, no new data.
 Courses that vanished or stopped updating. `error` records hint at it, and "most
 of my 2020 courses didn't survive" is a real observation from a crawl. Needs I7 to
 be a trend rather than a snapshot — the same git walk that backfills `added_at`
-yields `last_seen` per key, which is the other column this needs.
+yields `last_seen` per key, which is the other column this needs. A falling score is
+not rot by itself: likes accumulate and the sample turns over (I13).
+
+### I13 — Time: score evolution, not review-year buckets — **parked**
+
+The tempting version is a per-year aggregate of the reviews we read, since
+`adapter.py` already parses each date (`age_days`, actually days since the Unix
+epoch):
+
+```json
+"review_years": { "2024": { "n": 6, "mean": 4.3 }, "2023": { "n": 9, "mean": 3.9 } }
+```
+
+It is muddied. **We cannot date the upvotes.** A review written in 2019 carrying 80
+likes today may have had two in 2020, and the snapshot sees only the final number.
+So "mean by review year" mixes *when a review was written* with *how much
+endorsement it had accumulated by the crawl* — and the top-20 sample itself turns
+over. It measures which old reviews survived into today's most-helpful page, not how
+learners felt in 2019.
+
+**The honest signal is the score across crawls.** Every re-read recomputes the likes
+and the sample; keep each result instead of overwriting:
+
+```
+snapshots: [{ at, starisk, reviews, ... }]   // one per re-read, append-only
+```
+
+"The score moved from 4.2 to 3.6 since we first read it" is then a fact about our
+measurement and a strong blog hook — but say what it means: it is movement in the
+*endorsed-review sample* (new reviews, new votes on old ones, turnover), not proof
+the course got worse.
+
+**The baseline is arbitrary, and the series is sparse.** The first crawl is when we
+started looking, not when the course launched; its stars and likes were already old.
+Label it "since Starisk first read this on <date>", never "since launch". And a
+snapshot exists only when the crawler re-reads the course (a 60-day staleness
+schedule), so the timeline is irregular.
+
+**Cost:** one row per course per re-read. Git holds a coarse version in `scores.json`
+history; a real history wants the store (I7). Per-review vote tracking would need a
+stable review identity plus likes per snapshot, and the sample membership shifts, so
+it is not worth it.
+
+**Why parked:** it needs the store (I7) and a surface, and the dataset comes first.
 
 ---
 
@@ -188,3 +232,4 @@ Program coverage and the corpus edges are day-to-day work, not ideas; they live 
 - Profile instructors off `/instructors`: who consistently teaches well?
 - Discuss the limits of upvote-weighted reviews and how to read them.
 - Feature the popular-and-well-rated courses and say what makes them stand out.
+- Posts built on score evolution: which courses moved, and since when (needs I13).
