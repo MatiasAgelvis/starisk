@@ -161,6 +161,7 @@ class DecideTest(unittest.TestCase):
         self.assertEqual(decision.code, nightly.PARTIAL)
         self.assertTrue(decision.commit)
         self.assertIn("3 record(s) with errors", decision.reason)
+        self.assertFalse(decision.alert)
 
     def test_a_rate_limited_run_is_partial_not_refused(self):
         after = corpus(a=record(), b=record(landing_error="rate limited: 429"))
@@ -205,6 +206,67 @@ class DecideTest(unittest.TestCase):
 
         self.assertEqual(decision.code, nightly.OK)
         self.assertNotIn("record(s) with errors", decision.reason)
+        self.assertFalse(decision.alert)
+
+    def test_persisted_errors_raise_an_alert(self):
+        # The delta is zero, so the gate says OK; three broken records surviving
+        # from earlier runs is exactly the markup change the delta cannot see.
+        before = {
+            f"learn/e{index}": {"error": "no reviews parsed (markup changed?)"}
+            for index in range(3)
+        }
+        after = dict(before)
+
+        decision = nightly.decide(
+            DATA,
+            nightly.diff_summary(before, after),
+            nightly.crawl.summarize(before),
+        )
+
+        self.assertEqual(decision.code, nightly.OK)
+        self.assertTrue(decision.alert)
+
+    def test_persisted_errors_alert_even_when_nothing_changed(self):
+        # A re-read that errors exactly as before produces no file change; the
+        # nightly would otherwise go silent with the breakage still in place.
+        before = {f"learn/e{index}": {"error": "fetch: timeout"} for index in range(3)}
+        after = dict(before)
+
+        decision = nightly.decide(
+            [], nightly.diff_summary(before, after), nightly.crawl.summarize(before)
+        )
+
+        self.assertEqual(decision.code, nightly.PARTIAL)
+        self.assertTrue(decision.alert)
+        self.assertIn("persist", decision.reason)
+
+    def test_a_couple_of_persisted_errors_do_not_alert(self):
+        before = {f"learn/e{index}": {"error": "fetch: timeout"} for index in range(2)}
+        after = dict(before)
+
+        decision = nightly.decide(
+            DATA,
+            nightly.diff_summary(before, after),
+            nightly.crawl.summarize(before),
+        )
+
+        self.assertEqual(decision.code, nightly.OK)
+        self.assertFalse(decision.alert)
+
+    def test_rate_limited_errors_do_not_count_as_persisted(self):
+        before = {
+            f"learn/e{index}": {"error": "rate limited: 429"} for index in range(3)
+        }
+        after = dict(before)
+
+        decision = nightly.decide(
+            DATA,
+            nightly.diff_summary(before, after),
+            nightly.crawl.summarize(before),
+        )
+
+        self.assertEqual(decision.code, nightly.PARTIAL)
+        self.assertFalse(decision.alert)
 
 
 class NotifyTest(unittest.TestCase):
@@ -407,6 +469,33 @@ class CooldownTest(unittest.TestCase):
 
         self.assertEqual(code, nightly.OK)
         self.assertFalse(path.exists())
+
+
+class FinishTest(unittest.TestCase):
+    def test_persisted_errors_raise_a_high_priority_notification(self):
+        with mock.patch.object(nightly, "notify") as notify:
+            nightly.finish(
+                {},
+                "2026-01-01T00:00:00Z",
+                nightly.OK,
+                "committed",
+                alert=True,
+                persist=False,
+            )
+
+        _, title, _, priority = notify.call_args.args
+        self.assertEqual(title, "Starisk nightly: errors persist")
+        self.assertEqual(priority, "high")
+
+    def test_a_clean_run_notifies_at_default_priority(self):
+        with mock.patch.object(nightly, "notify") as notify:
+            nightly.finish(
+                {}, "2026-01-01T00:00:00Z", nightly.OK, "committed", persist=False
+            )
+
+        _, title, _, priority = notify.call_args.args
+        self.assertEqual(title, "Starisk nightly")
+        self.assertEqual(priority, "default")
 
 
 if __name__ == "__main__":

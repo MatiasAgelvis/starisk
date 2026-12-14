@@ -1238,5 +1238,53 @@
   "e2e-testing": {
     "tile": "/logos/tile/e2e-testing.jpg",
     "full": "/logos/full/e2e-testing.jpg"
+  },
+  "parsons-school-of-design-the-new-school": {
+    "tile": "/logos/tile/parsons-school-of-design-the-new-school.jpg",
+    "full": "/logos/full/parsons-school-of-design-the-new-school.jpg"
+  },
+  "splunk-inc": {
+    "tile": "/logos/tile/splunk-inc.jpg",
+    "full": "/logos/full/splunk-inc.jpg"
+  },
+  "the-institute-of-internal-auditors": {
+    "tile": "/logos/tile/the-institute-of-internal-auditors.png",
+    "full": "/logos/full/the-institute-of-internal-auditors.png"
+  },
+  "university-of-western-australia": {
+    "tile": "/logos/tile/university-of-western-australia.jpg",
+    "full": "/logos/full/university-of-western-australia.jpg"
+  },
+  "nanyang-technological-university-singapore": {
+    "tile": "/logos/tile/nanyang-technological-university-singapore.jpg",
+    "full": "/logos/full/nanyang-technological-university-singapore.jpg"
+  },
+  "northwestern-university": {
+    "tile": "/logos/tile/northwestern-university.jpg",
+    "full": "/logos/full/northwestern-university.jpg"
+  },
+  "xi-an-jiaotong-university": {
+    "tile": "/logos/tile/xi-an-jiaotong-university.png",
+    "full": "/logos/full/xi-an-jiaotong-university.png"
+  },
+  "curtis-institute-of-music": {
+    "tile": "/logos/tile/curtis-institute-of-music.jpg",
+    "full": "/logos/full/curtis-institute-of-music.jpg"
+  },
+  "tel-aviv-university": {
+    "tile": "/logos/tile/tel-aviv-university.png",
+    "full": "/logos/full/tel-aviv-university.png"
+  },
+  "hec-paris": {
+    "tile": "/logos/tile/hec-paris.jpg",
+    "full": "/logos/full/hec-paris.jpg"
+  },
+  "tsinghua-university": {
+    "tile": "/logos/tile/tsinghua-university.png",
+    "full": "/logos/full/tsinghua-university.png"
+  },
+  "queen-mary-university-of-london": {
+    "tile": "/logos/tile/queen-mary-university-of-london.jpg",
+    "full": "/logos/full/queen-mary-university-of-london.jpg"
   }
 }

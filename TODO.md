@@ -24,9 +24,6 @@ Projects — 4,385 scored, 2,599 with no written reviews, 0 errors, 1,539 progra
 - **Teacher photos** are remote and lazy. If hotlinking becomes a privacy or
   breakage problem, localize them the way provider logos are: one file per person,
   downloaded during the crawl.
-- **Guided Projects have their own nav slot and a home teaser.** 919 are listed and
-  624 scored, so they no longer sit behind one line under the leaderboard. The tab
-  is "Projects" to fit the row; the page is still *Guided Projects*.
 - **Search** is the newest surface and the least settled: partial matching shows top
   results as you type, but the ranking is plain substring plus sort order. Worth a
   pass once there's evidence people use it.
@@ -38,9 +35,6 @@ Projects — 4,385 scored, 2,599 with no written reviews, 0 errors, 1,539 progra
 
 ## Pipeline
 
-- **Alert on repeated `error` records.** Zero today; a run that produces several in
-  a row means the markup moved. The nightly already notifies on failure, so this is
-  a threshold inside the existing gate, not a new channel.
 - **Optional pagination** (`?page=N`) if we ever want more than the first reviews
   page.
 - **Score history over time** — git commits of `scores.json` already form a timeline.
@@ -131,10 +125,9 @@ incomparable things. Leaning: separate type, separate listing.
 3. **Data:** `scores.json` gains `projects/*` records with the same score model.
    **Done** — 919 read, 624 scored.
 4. **Site:** detail pages render via `[type]/[slug]`; the listing is `/projects`
-   (`ScoreTable` with `noun="project"`), linked from one line under the home table
-   and the footer. Still no top-nav tab; the list is now in the hundreds, so promotion
-   is a layout decision. `findings`, `contested` and `buildFindings` are pinned to
-   courses. **Done.**
+   (`ScoreTable` with `noun="project"`), with a top-nav tab ("Projects"), a home
+   teaser card and a footer link. `findings`, `contested` and `buildFindings` are
+   pinned to courses. **Done.**
 
 Open: do project reviews join the calibration sample, or stay a separate
 population? They are short and may rate differently.
@@ -171,3 +164,5 @@ Open: include them at all? If yes, define the fields before coding.
 - **SQLite as the pipeline store** — **parked**, `IDEAS.md` I7; the rot index
   (I10) waits on it.
 - **SVG badges**, **compare two courses** — accepted, `IDEAS.md` I8, I9.
+- **Score evolution** — **parked**, `IDEAS.md` I13; per-crawl snapshots, upvotes
+  cannot be dated, needs the store (I7).

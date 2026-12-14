@@ -120,6 +120,11 @@ MAX_NEW_ERRORS = 2
 # A few bad courses are weather, not a broken adapter. Refusing a whole night (and
 # with it the clone) over 3/100 is how a backlog stops advancing.
 MAX_ERROR_SHARE = 0.2
+# The delta gate cannot see errors that were already there: the same broken records
+# survive night after night and every run looks clean because nothing new broke.
+# Three or more is no longer weather; alert loudly (but keep committing — a stuck
+# backlog is its own failure).
+PERSISTED_ERROR_ALERT = 3
 
 
 class GitError(RuntimeError):
@@ -159,6 +164,7 @@ def diff_summary(before: dict, after: dict) -> dict:
 class Decision:
     code: int
     reason: str
+    alert: bool = False
 
     @property
     def commit(self) -> bool:
@@ -179,7 +185,21 @@ def decide(
     stray = [path for path in changed_paths if not allowed(path)]
     if stray:
         return Decision(GATE, f"unexpected files changed: {', '.join(stray[:5])}")
+
+    # Errors the delta can see nothing about: present before the run and still
+    # present after. Rate-limited records are weather, not breakage. Computed here
+    # so a night with no file changes but the same broken records still alerts.
+    persisted = min(
+        before["errors"] - before.get("rate_limited", 0),
+        summary["errors"] - summary.get("rate_limited", 0),
+    )
+    alert = persisted >= PERSISTED_ERROR_ALERT
+
     if not changed_paths:
+        if alert:
+            return Decision(
+                PARTIAL, f"no changes; {persisted} error record(s) persist", alert=True
+            )
         return Decision(NOTHING, "nothing changed")
 
     if summary["removed"]:
@@ -192,18 +212,21 @@ def decide(
     tolerance = max(MAX_NEW_ERRORS, math.ceil(batch * MAX_ERROR_SHARE))
     if errors > tolerance:
         return Decision(GATE, f"{errors} of {batch} fetched records have errors")
+
     if summary["rate_limited"]:
-        return Decision(PARTIAL, "Coursera rate-limited the crawl")
+        return Decision(PARTIAL, "Coursera rate-limited the crawl", alert=alert)
     # The delta can be negative: a run that fixes records which errored before is
     # an improvement, not a partial night. Only new breakage counts.
     if rehearsal:
         verdict = "rehearsal: nothing published"
         if errors > 0:
             verdict += f"; {errors} record(s) with errors"
-        return Decision(PARTIAL if errors > 0 else OK, verdict)
+        return Decision(PARTIAL if errors > 0 else OK, verdict, alert=alert)
     if errors > 0:
-        return Decision(PARTIAL, f"committed with {errors} record(s) with errors")
-    return Decision(OK, "committed")
+        return Decision(
+            PARTIAL, f"committed with {errors} record(s) with errors", alert=alert
+        )
+    return Decision(OK, "committed", alert=alert)
 
 
 def _courses(count: int) -> str:
@@ -582,6 +605,7 @@ def finish(
     commit_hash: str | None = None,
     pr_url: str | None = None,
     rate_limited: bool = False,
+    alert: bool = False,
     persist: bool = True,
 ) -> int:
     record = {
@@ -615,7 +639,12 @@ def finish(
         lines = [summary_line(summary, Decision(code, reason)) if summary else reason]
         if pr_url:
             lines.append(pr_url)
-        notify(env, "Starisk nightly", "\n".join(lines), "default")
+        notify(
+            env,
+            "Starisk nightly: errors persist" if alert else "Starisk nightly",
+            "\n".join(lines),
+            "high" if alert else "default",
+        )
     else:
         notify(env, "Starisk nightly failed", reason, "high")
 
@@ -843,7 +872,9 @@ def run(options) -> int:
         if index_refused and decision.code == OK:
             # Commit the night's data, but say out loud that the index was not
             # refreshed: a silent refusal is how a directory stalls unseen.
-            decision = Decision(PARTIAL, f"program index refused: {refusal_detail}")
+            decision = Decision(
+                PARTIAL, f"program index refused: {refusal_detail}", alert=decision.alert
+            )
         elif index_refused and decision.code == NOTHING:
             return done(
                 env,
@@ -910,6 +941,7 @@ def run(options) -> int:
             commit_hash=commit_hash,
             pr_url=pr_url,
             rate_limited=rate_limited,
+            alert=decision.alert,
         )
 
 
