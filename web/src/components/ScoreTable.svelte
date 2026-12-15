@@ -23,6 +23,9 @@
     // two-hour product from reading as a course; off elsewhere, where every row
     // is the same thing.
     showType = false,
+    // Program pages get an Order column for Coursera's proposed sequence, sortable by
+    // clicking the header; they also open on it.
+    showOrder = false,
     // The browse tables open on the English corpus: a few hundred rows in another
     // script read as artifacts among five thousand English ones. Never silent —
     // the count is in the label, the toggle is one click, and a text query ignores
@@ -94,13 +97,16 @@
 
   // The first column names the row itself, so it follows the noun: "Course" on the
   // leaderboard, "Project" on the Guided Projects listing.
-  const columns = $derived(
-    COLUMNS.map((column) =>
+  const columns = $derived([
+    ...(showOrder
+      ? [{ key: 'order', label: '#', align: 'text-right', pad: 'pr-2', width: 'w-12' }]
+      : []),
+    ...COLUMNS.map((column) =>
       column.key === 'title'
         ? { ...column, label: `${noun[0].toUpperCase()}${noun.slice(1)}` }
         : column,
     ),
-  );
+  ]);
 
   // Percentages work on the wide leaderboard, but the detail pages are max-w-3xl:
   // there the numeric columns would be starved and their contents would spill
@@ -110,6 +116,7 @@
   // through…") and an ellipsis hides the only part that tells them apart.
   const COMPACT_WIDTH = {
     title: 'w-auto',
+    order: 'w-12',
     coursera: 'w-[6.5rem]',
     starisk: 'w-[6.5rem]',
     verdict: 'w-[7rem]',
@@ -162,7 +169,7 @@
   }
 
   function sortBy(key) {
-    const next = toggleSort(key, sortKey, sortDir, 'title');
+    const next = toggleSort(key, sortKey, sortDir, 'title', ['order']);
     sortKey = next.key;
     sortDir = next.direction;
     page = 1;
@@ -300,6 +307,29 @@
   const last = $derived(paging.last);
   const narrowed = $derived(ordered.length !== rows.length);
 </script>
+
+{#snippet sortControl()}
+  <div class="flex items-center gap-1.5">
+    <span class="text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
+      Sort
+    </span>
+    <select
+      class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
+      aria-label={`Sort ${noun}s`}
+      value={sortMode}
+      onchange={pickSort}
+    >
+      {#if showOrder}
+        <option value="order:asc">Suggested order</option>
+      {/if}
+      {#each SORTS as option (option.value)}
+        {#if option.value !== 'added:desc' || hasArrival}
+          <option value={option.value}>{option.label}</option>
+        {/if}
+      {/each}
+    </select>
+  </div>
+{/snippet}
 
 {#if showFilters}
   <div class="mb-4 flex flex-col gap-3">
@@ -447,28 +477,21 @@
           </label>
           <span class="hidden h-4 w-px bg-base-300 sm:inline-block" aria-hidden="true"></span>
         {/if}
-        <div class="flex items-center gap-1.5">
-          <span class="text-[0.65rem] font-semibold uppercase tracking-wider text-base-content/40">
-            Sort
-          </span>
-          <select
-            class="select select-xs min-w-0 max-sm:h-8 max-sm:w-48 max-sm:text-base"
-            aria-label={`Sort ${noun}s`}
-            value={sortMode}
-            onchange={pickSort}
-          >
-            {#each SORTS as option (option.value)}
-              {#if option.value !== 'added:desc' || hasArrival}
-                <option value={option.value}>{option.label}</option>
-              {/if}
-            {/each}
-          </select>
-        </div>
+        {@render sortControl()}
       </div>
       <p class="text-xs text-base-content/60" aria-live="polite">
         Showing {ordered.length} of {rows.length} scored {noun}s
       </p>
     </div>
+  </div>
+{/if}
+
+{#if !showFilters && showOrder}
+  <div class="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+    {@render sortControl()}
+    <p class="text-xs text-base-content/60" aria-live="polite">
+      Showing {ordered.length} of {rows.length} scored {noun}s
+    </p>
   </div>
 {/if}
 
@@ -481,7 +504,7 @@
       <tr>
         {#each columns as column (column.key)}
           <th
-            class="{column.align} {widthOf(column)} {hiddenClass(column)}"
+            class="{column.align} {column.pad ?? ''} {widthOf(column)} {hiddenClass(column)}"
             aria-sort={ariaSort(sortKeyOf(column))}
           >
             <button
@@ -504,6 +527,11 @@
         {@const logoSrc = logoTile(row.image) ?? '/coursera-logo.png'}
         {@const darkChip = logoTones[logoSrc] === 'dark'}
         <tr>
+          {#if showOrder}
+            <td class="pr-2 text-right font-mono text-xs tabular-nums text-base-content/40">
+              {row.order != null ? row.order + 1 : '—'}
+            </td>
+          {/if}
           <td>
             <div class="flex items-center gap-3">
               <span
