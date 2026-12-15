@@ -29,6 +29,11 @@ test('toggleSort flips direction and starts text columns ascending', () => {
     key: 'name',
     direction: 'asc',
   });
+  // Sequence keys are intrinsically ascending: 1, 2, 3, not 3, 2, 1.
+  assert.deepEqual(toggleSort('order', 'starisk', 'desc', 'title', ['order']), {
+    key: 'order',
+    direction: 'asc',
+  });
 });
 
 test('ariaSortFor reports only the active column', () => {

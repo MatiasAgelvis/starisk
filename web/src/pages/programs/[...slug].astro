@@ -166,9 +166,19 @@ const description =
               showFilters={false}
               compact={true}
               showType={program.projectCount > 0}
-              defaultSortKey="starisk"
+              showOrder={true}
+              defaultSortKey="order"
+              defaultSortDir="asc"
             />
           </div>
+        )
+      }
+      {
+        listed.length > 0 && (
+          <p class="mt-3 text-xs text-base-content/50">
+            Each course's <strong>#</strong> is its place in Coursera's proposed sequence, and the
+            list opens in it. Click the header to reverse; the sort menu picks another order.
+          </p>
         )
       }
       {

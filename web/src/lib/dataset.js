@@ -66,7 +66,11 @@ function programRow(program) {
     title: program.title,
     provider: program.provider ?? null,
     url: program.url,
-    courses: program.courses.map((course) => course.key),
+    // Coursera's own order, not the score sort `buildGroupings` applies for the
+    // site. The sequence is part of what a program is.
+    courses: [...program.courses]
+      .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+      .map((course) => course.key),
   };
 
   if (typeof program.coursera === 'number') row.coursera = program.coursera;

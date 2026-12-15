@@ -9,11 +9,11 @@ export function compareValues(a, b, direction = 'desc') {
   return direction === 'asc' ? result : -result;
 }
 
-export function toggleSort(key, currentKey, currentDir, textKey) {
+export function toggleSort(key, currentKey, currentDir, textKey, ascKeys = []) {
   if (key === currentKey) {
     return { key, direction: currentDir === 'asc' ? 'desc' : 'asc' };
   }
-  return { key, direction: key === textKey ? 'asc' : 'desc' };
+  return { key, direction: key === textKey || ascKeys.includes(key) ? 'asc' : 'desc' };
 }
 
 export function ariaSortFor(key, sortKey, sortDir) {

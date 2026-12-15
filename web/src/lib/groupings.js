@@ -33,8 +33,11 @@ export function buildGroupings(groupings, scores) {
   const programs = [];
 
   for (const [key, group] of Object.entries(groupings)) {
-    const members = (group.courses ?? []).map((courseKey) => ({
+    const members = (group.courses ?? []).map((courseKey, order) => ({
       key: courseKey,
+      // Coursera's own list order, before the score sort below rearranges the rows.
+      // The page can offer "Suggested order" without losing the proposed sequence.
+      order,
       ...(scores[courseKey] ?? {}),
       // The family is a property of the product, so a bundle that contains a
       // Guided Project says so instead of calling it a course. `typeOf` falls back
