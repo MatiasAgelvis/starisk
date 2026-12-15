@@ -278,6 +278,33 @@ test('keeps unscored and missing courses in the list', () => {
   assert.equal(program.courses[2].starisk, undefined);
 });
 
+test('remembers Coursera order after sorting members by score', () => {
+  const [program] = buildGroupings(
+    {
+      'specializations/o': {
+        title: 'O',
+        courses: ['learn/low', 'learn/high', 'learn/mid'],
+      },
+    },
+    {
+      'learn/low': { starisk: 2.0, reviews: 10, title: 'Low' },
+      'learn/high': { starisk: 5.0, reviews: 10, title: 'High' },
+      'learn/mid': { starisk: 3.0, reviews: 10, title: 'Mid' },
+    },
+  );
+
+  // The rows are sorted by score, but each keeps its place in the original
+  // sequence so the page can offer a "Program order" sort.
+  assert.deepEqual(
+    program.courses.map((course) => [course.key, course.order]),
+    [
+      ['learn/high', 1],
+      ['learn/mid', 2],
+      ['learn/low', 0],
+    ],
+  );
+});
+
 test('marks a never-crawled member so the page can fold it', () => {
   const program = buildGroupings(groupings, scores).find(
     (row) => row.key === 'specializations/a',

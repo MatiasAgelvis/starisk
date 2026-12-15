@@ -124,6 +124,27 @@ test('counts and licence describe the file', () => {
   });
 });
 
+test('programs list members in Coursera order, not score order', () => {
+  const ordered = buildDataset(
+    {
+      'learn/low': { starisk: 2.0, reviews: 10, title: 'Low' },
+      'learn/high': { starisk: 5.0, reviews: 10, title: 'High' },
+    },
+    {
+      'specializations/o': {
+        title: 'O',
+        type: 'specialization',
+        provider: 'P',
+        url: 'https://www.coursera.org/specializations/o',
+        courses: ['learn/low', 'learn/high'],
+      },
+    },
+    '2026-11-25T12:00:00Z',
+  );
+
+  assert.deepEqual(ordered.programs[0].courses, ['learn/low', 'learn/high']);
+});
+
 test('carries a citable line dated by the crawl, not the build', () => {
   assert.ok(dataset.citation.includes('CC BY 4.0'));
   assert.ok(dataset.citation.includes('2026-11-25')); // asOf, not generatedAt

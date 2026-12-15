@@ -95,7 +95,7 @@ const COURSE_FIELDS = [
 
 const PROGRAM_FIELDS = [
   ['key, type, title, provider, url', 'Identifiers'],
-  ['courses', 'Foreign keys into `courses[].key`'],
+  ['courses', "Foreign keys into `courses[].key`, in Coursera's own course order"],
   ['coursera, ratings, ratingCounts', "Coursera's pooled rating for the bundle"],
   ['average, scored, total', 'Review-weighted mean of the courses, and how complete the set is'],
 ];
