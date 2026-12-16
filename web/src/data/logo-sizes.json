@@ -1286,5 +1286,9 @@
   "queen-mary-university-of-london": {
     "tile": "/logos/tile/queen-mary-university-of-london.jpg",
     "full": "/logos/full/queen-mary-university-of-london.jpg"
+  },
+  "knowledge-accelerators": {
+    "tile": "/logos/tile/knowledge-accelerators.jpg",
+    "full": "/logos/full/knowledge-accelerators.jpg"
   }
 }
