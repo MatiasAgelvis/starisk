@@ -215,8 +215,16 @@ description = "Crawl for real, publish nothing (append -- --limit 20)"
 run = "sudo docker run --rm --init --env-file ${STARISK_ENV_FILE:-/etc/starisk/env} -v starisk-state:/state starisk-nightly --no-git"
 
 [tasks."ops:run"]
-description = "The real run: commit, push, pull request"
+description = "The real run attached to this shell (use ops:bg for long runs)"
 run = "sudo docker run --rm --init --env-file ${STARISK_ENV_FILE:-/etc/starisk/env} -v starisk-state:/state starisk-nightly"
+
+[tasks."ops:bg"]
+description = "The real run detached from SSH (append -- --limit 500)"
+run = "sudo systemd-run --unit=starisk-manual --collect --property=SyslogIdentifier=starisk-nightly docker run --rm --init --env-file ${STARISK_ENV_FILE:-/etc/starisk/env} -v starisk-state:/state starisk-nightly"
+
+[tasks."ops:follow"]
+description = "Follow the journal of a running crawl"
+run = "sudo journalctl -t starisk-nightly -f -n 40"
 
 [tasks."ops:last"]
 description = "The last run's record"
