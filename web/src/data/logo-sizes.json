@@ -1290,5 +1290,9 @@
   "knowledge-accelerators": {
     "tile": "/logos/tile/knowledge-accelerators.jpg",
     "full": "/logos/full/knowledge-accelerators.jpg"
+  },
+  "emlyon-business-school": {
+    "tile": "/logos/tile/emlyon-business-school.jpg",
+    "full": "/logos/full/emlyon-business-school.jpg"
   }
 }
