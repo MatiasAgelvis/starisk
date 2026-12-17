@@ -118,6 +118,31 @@ enough. The dataset excludes review prose, descriptions, marks and photos.
 
 ---
 
+## I8 — Embeddable SVG badges — **shipped**
+
+`/badge/learn/machine-learning.svg`, one prerendered SVG per scored record
+(`/badge/projects/<slug>.svg` too), built at deploy: the `pill` — ink label with the
+favicon asterisk, score on the verdict colour. No JS, system fonts only (an SVG
+inside `<img>` cannot fetch external assets).
+
+**Why:** the bookmarklet only works on Coursera's pages. An SVG badge is a file
+other people put on their own README, blog or site, and it links back.
+
+**Shape, as built**
+
+- Stable per-course URL, so it follows the score on every deploy; 6,226 files at
+  ~1 KB each, cached under `/badge/*` (`max-age=3600`).
+- Three renderer variants were prototyped: `pill`, `small` (name removed), `tiny`
+  (mark + number). The endpoint ships `pill` only; the other two stay in
+  `lib/badge-svg.js` for a finite score/verdict grid if the file count ever bites.
+  A grid is possible because their pixels depend only on score and verdict — the
+  course title lives in `<title>`, not the visual.
+- Course pages carry a collapsed "Embed this score" snippet (badge + link back).
+- The `<title>` names the course and both numbers; the embed's `<img alt>` repeats
+  the score for assistive tech.
+
+---
+
 ## I11 — The request queue — **shipped**
 
 A visitor asks for a course that isn't indexed; the row is a job; the nightly
