@@ -163,6 +163,6 @@ Open: include them at all? If yes, define the fields before coding.
 - **Classify reviews** (quality vs policy vs praise) — **parked**, `IDEAS.md` I3.
 - **SQLite as the pipeline store** — **parked**, `IDEAS.md` I7; the rot index
   (I10) waits on it.
-- **SVG badges**, **compare two courses** — accepted, `IDEAS.md` I8, I9.
+- **Compare two courses** — accepted, `IDEAS.md` I9.
 - **Score evolution** — **parked**, `IDEAS.md` I13; per-crawl snapshots, upvotes
   cannot be dated, needs the store (I7).
