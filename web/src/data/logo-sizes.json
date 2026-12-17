@@ -1294,5 +1294,13 @@
   "emlyon-business-school": {
     "tile": "/logos/tile/emlyon-business-school.jpg",
     "full": "/logos/full/emlyon-business-school.jpg"
+  },
+  "the-university-of-chicago": {
+    "tile": "/logos/tile/the-university-of-chicago.jpg",
+    "full": "/logos/full/the-university-of-chicago.jpg"
+  },
+  "google-deepmind": {
+    "tile": "/logos/tile/google-deepmind.jpg",
+    "full": "/logos/full/google-deepmind.jpg"
   }
 }
