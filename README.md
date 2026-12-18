@@ -38,6 +38,9 @@ and puts the result next to Coursera's number.
 - **A dataset.** `/data/dataset.json` — the scores, the counts behind them and the
   identifiers to join them, under CC BY 4.0. No review text, no logos: those are
   other people's work, and the site quotes them rather than republishing them.
+- **Embeddable SVG badges.** `/badge/learn/<slug>.svg` (and
+  `/badge/projects/<slug>.svg`) — a static pill of the score on its verdict colour,
+  no JavaScript. Every scored page carries the snippet under *Embed this score*.
 - **Not** a browser extension, not a product with accounts, not a claim about
   objective quality.
 
