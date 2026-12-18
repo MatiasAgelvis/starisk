@@ -77,9 +77,19 @@ mise run ops:stats                  # what /state holds
 mise run ops:dry                    # config + live checks, nothing written
 mise run ops:rehearse -- --limit 20 # crawl for real, publish nothing
 mise run ops:run                    # the real run: commit, push, PR
+mise run ops:bg -- --limit 500      # the real run, detached from SSH
+mise run ops:follow                 # follow the journal of a running crawl
 mise run ops:last                   # the last run's record
 mise run ops:log                    # the last day of journal output
 ```
+
+`ops:run` is attached to the shell: fine for a short run, but a dropped SSH
+session takes the attached `docker run` with it and the crawl dies before the PR.
+`ops:bg` starts the same container as a transient systemd unit
+(`starisk-manual.service`), so the job belongs to the host, survives a disconnect,
+and writes to the same `starisk-nightly` journal tag (`ops:follow` / `ops:log`).
+The nightly's state-volume lock still prevents it from overlapping the 03:30 cron
+run; the result is in `ops:last` and the pull request.
 
 Output goes to the journal, which already rotates: `journalctl -t starisk-nightly`.
 The pipe hands the exit status to `logger`, so cron never sees a failure — that is

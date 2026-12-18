@@ -1286,5 +1286,25 @@
   "queen-mary-university-of-london": {
     "tile": "/logos/tile/queen-mary-university-of-london.jpg",
     "full": "/logos/full/queen-mary-university-of-london.jpg"
+  },
+  "knowledge-accelerators": {
+    "tile": "/logos/tile/knowledge-accelerators.jpg",
+    "full": "/logos/full/knowledge-accelerators.jpg"
+  },
+  "emlyon-business-school": {
+    "tile": "/logos/tile/emlyon-business-school.jpg",
+    "full": "/logos/full/emlyon-business-school.jpg"
+  },
+  "the-university-of-chicago": {
+    "tile": "/logos/tile/the-university-of-chicago.jpg",
+    "full": "/logos/full/the-university-of-chicago.jpg"
+  },
+  "google-deepmind": {
+    "tile": "/logos/tile/google-deepmind.jpg",
+    "full": "/logos/full/google-deepmind.jpg"
+  },
+  "caltech": {
+    "tile": "/logos/tile/caltech.jpg",
+    "full": "/logos/full/caltech.jpg"
   }
 }

@@ -24,6 +24,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/global-business-ib/reviews",
     "had_score": false
   },
+  "learn/google-ads-mastery-search-to-performance-max": {
+    "at": "2026-12-17T13:36:18.753372+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/google-ads-mastery-search-to-performance-max/reviews",
+    "had_score": true
+  },
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",

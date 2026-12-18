@@ -31,7 +31,7 @@ at this scale; at six courses they were a demo.
 | I5 | Transcript + calibration corpus | partial | `/background` ships, labels stuck at 29 |
 | I6 | Publish the dataset | shipped | [archived](ARCHIVE.md#i6--publish-the-dataset--shipped); JSON + CSV + citation |
 | I7 | SQLite as the pipeline store | parked | JSON is correct until it isn't |
-| I8 | Embeddable SVG badges | accepted | one file, no JS |
+| I8 | Embeddable SVG badges | shipped | [archived](ARCHIVE.md#i8--embeddable-svg-badges--shipped); per-course SVG, pill |
 | I9 | Compare two courses | accepted | client-side over scores.json |
 | I10 | Rot index | parked | needs I7 |
 | I11 | Request queue | shipped | [archived](ARCHIVE.md#i11--the-request-queue--shipped) |
@@ -123,12 +123,6 @@ appears *is* its arrival date.
   carries a real `added_at` from the moment a request was validated.
 - The same pass yields `last_seen` per key, which is I10's other column.
 
-### I8 — Embeddable SVG badges — **accepted**
-
-`/badge/learn/machine-learning.svg`, generated at build: a course's score, one
-file, no JS. Distinct from the bookmarklet's JSON lookup — this is for other
-people's pages.
-
 ### I9 — Compare two courses — **accepted**
 
 Pick two, see scores and dissents side by side. Do not load `scores.json` (16–19 MB)
@@ -209,7 +203,7 @@ dependency and the excerpt risk.
 
 ## Order of work
 
-1. **I8, I9** — the cheap surfaces, whenever.
+1. **I9** — compare two courses, whenever.
 2. **Low-sample labels** — **blocked** on the certificate set: it has 2 low-sample,
    both labelled. Needs ~10 low-sample courses taken outside it before `k` stops
    being a guess.
