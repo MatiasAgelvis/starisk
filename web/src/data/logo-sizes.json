@@ -1302,5 +1302,9 @@
   "google-deepmind": {
     "tile": "/logos/tile/google-deepmind.jpg",
     "full": "/logos/full/google-deepmind.jpg"
+  },
+  "caltech": {
+    "tile": "/logos/tile/caltech.jpg",
+    "full": "/logos/full/caltech.jpg"
   }
 }
