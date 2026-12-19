@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-19T03:39:28.663110+00:00",
+  "at": "2026-12-19T11:57:00.855194+00:00",
   "mode": "live",
-  "added": 139,
+  "added": 560,
   "rekeyed": 0,
-  "rescored": 21,
-  "records": 11316,
-  "scored": 6909,
-  "noReviews": 4407,
+  "rescored": 0,
+  "records": 11876,
+  "scored": 7188,
+  "noReviews": 4688,
   "errors": 0,
-  "listed": 19511,
-  "queued": 8178,
+  "listed": 20295,
+  "queued": 8402,
   "retired": 18
 }
