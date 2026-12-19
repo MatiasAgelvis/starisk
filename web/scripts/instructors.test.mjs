@@ -147,6 +147,12 @@ test('the verified publisher list is well formed', () => {
 
   assert.ok(slugs.length >= 12);
   assert.ok(slugs.includes('professionals-in-the-industry'));
+  // The institutions that were showing up in "People only".
+  assert.ok(slugs.includes('microsoft'));
+  assert.ok(slugs.includes('packt-course-instructors'));
+  assert.ok(slugs.includes('professionals-from-the-industry'));
+  assert.ok(slugs.includes('taught-by-meta-experts'));
+  assert.ok(slugs.includes('subject-matter-expert'));
   assert.ok(slugs.every((slug) => /^[a-z0-9~-]+$/.test(slug)));
   assert.ok(slugs.every((slug) => typeof data[slug] === 'string' && data[slug].trim()));
 });

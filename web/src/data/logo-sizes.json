@@ -1306,5 +1306,53 @@
   "caltech": {
     "tile": "/logos/tile/caltech.jpg",
     "full": "/logos/full/caltech.jpg"
+  },
+  "sawan-kumar": {
+    "tile": "/logos/tile/sawan-kumar.jpg",
+    "full": "/logos/full/sawan-kumar.jpg"
+  },
+  "andrii-piatakha": {
+    "tile": "/logos/tile/andrii-piatakha.jpg",
+    "full": "/logos/full/andrii-piatakha.jpg"
+  },
+  "mindedge-learning": {
+    "tile": "/logos/tile/mindedge-learning.png",
+    "full": "/logos/full/mindedge-learning.png"
+  },
+  "anthropic": {
+    "tile": "/logos/tile/anthropic.png",
+    "full": "/logos/full/anthropic.png"
+  },
+  "dr-ryan-ahmed": {
+    "tile": "/logos/tile/dr-ryan-ahmed.jpg",
+    "full": "/logos/full/dr-ryan-ahmed.jpg"
+  },
+  "silviu-marisca": {
+    "tile": "/logos/tile/silviu-marisca.jpg",
+    "full": "/logos/full/silviu-marisca.jpg"
+  },
+  "london-business-school": {
+    "tile": "/logos/tile/london-business-school.jpg",
+    "full": "/logos/full/london-business-school.jpg"
+  },
+  "new-york-university": {
+    "tile": "/logos/tile/new-york-university.jpg",
+    "full": "/logos/full/new-york-university.jpg"
+  },
+  "university-of-alaska-fairbanks": {
+    "tile": "/logos/tile/university-of-alaska-fairbanks.png",
+    "full": "/logos/full/university-of-alaska-fairbanks.png"
+  },
+  "aptly": {
+    "tile": "/logos/tile/aptly.png",
+    "full": "/logos/full/aptly.png"
+  },
+  "dr-jonathan-reichental": {
+    "tile": "/logos/tile/dr-jonathan-reichental.jpg",
+    "full": "/logos/full/dr-jonathan-reichental.jpg"
+  },
+  "skliar-serhii": {
+    "tile": "/logos/tile/skliar-serhii.jpg",
+    "full": "/logos/full/skliar-serhii.jpg"
   }
 }
