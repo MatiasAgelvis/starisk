@@ -79,6 +79,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/the-economy-and-politics/reviews",
     "had_score": false
   },
+  "learn/the-real-economy": {
+    "at": "2026-12-20T10:53:01.856297+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/the-real-economy/reviews",
+    "had_score": false
+  },
   "learn/torts-crimes-and-intellectual-property": {
     "at": "2026-12-07T20:10:18.014102+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/torts-crimes-and-intellectual-property/reviews",
