@@ -1354,5 +1354,61 @@
   "skliar-serhii": {
     "tile": "/logos/tile/skliar-serhii.jpg",
     "full": "/logos/full/skliar-serhii.jpg"
+  },
+  "university-of-science-and-technology-of-china": {
+    "tile": "/logos/tile/university-of-science-and-technology-of-china.jpg",
+    "full": "/logos/full/university-of-science-and-technology-of-china.jpg"
+  },
+  "koc-university": {
+    "tile": "/logos/tile/koc-university.png",
+    "full": "/logos/full/koc-university.png"
+  },
+  "howard-university": {
+    "tile": "/logos/tile/howard-university.jpg",
+    "full": "/logos/full/howard-university.jpg"
+  },
+  "universidad-autonoma-metropolitana": {
+    "tile": "/logos/tile/universidad-autonoma-metropolitana.jpg",
+    "full": "/logos/full/universidad-autonoma-metropolitana.jpg"
+  },
+  "nanjing-university": {
+    "tile": "/logos/tile/nanjing-university.png",
+    "full": "/logos/full/nanjing-university.png"
+  },
+  "genman-solutions": {
+    "tile": "/logos/tile/genman-solutions.png",
+    "full": "/logos/full/genman-solutions.png"
+  },
+  "the-pennsylvania-state-university": {
+    "tile": "/logos/tile/the-pennsylvania-state-university.jpg",
+    "full": "/logos/full/the-pennsylvania-state-university.jpg"
+  },
+  "novartis": {
+    "tile": "/logos/tile/novartis.jpg",
+    "full": "/logos/full/novartis.jpg"
+  },
+  "universidad-peruana-de-ciencias-aplicadas": {
+    "tile": "/logos/tile/universidad-peruana-de-ciencias-aplicadas.png",
+    "full": "/logos/full/universidad-peruana-de-ciencias-aplicadas.png"
+  },
+  "ecole-nationale-des-ponts-et-chaussees": {
+    "tile": "/logos/tile/ecole-nationale-des-ponts-et-chaussees.jpg",
+    "full": "/logos/full/ecole-nationale-des-ponts-et-chaussees.jpg"
+  },
+  "tufts-university": {
+    "tile": "/logos/tile/tufts-university.jpg",
+    "full": "/logos/full/tufts-university.jpg"
+  },
+  "google-news-initiative": {
+    "tile": "/logos/tile/google-news-initiative.png",
+    "full": "/logos/full/google-news-initiative.png"
+  },
+  "exploratorium": {
+    "tile": "/logos/tile/exploratorium.png",
+    "full": "/logos/full/exploratorium.png"
+  },
+  "isae-supaero": {
+    "tile": "/logos/tile/isae-supaero.png",
+    "full": "/logos/full/isae-supaero.png"
   }
 }
