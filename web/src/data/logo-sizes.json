@@ -1390,5 +1390,25 @@
   "universidad-peruana-de-ciencias-aplicadas": {
     "tile": "/logos/tile/universidad-peruana-de-ciencias-aplicadas.png",
     "full": "/logos/full/universidad-peruana-de-ciencias-aplicadas.png"
+  },
+  "ecole-nationale-des-ponts-et-chaussees": {
+    "tile": "/logos/tile/ecole-nationale-des-ponts-et-chaussees.jpg",
+    "full": "/logos/full/ecole-nationale-des-ponts-et-chaussees.jpg"
+  },
+  "tufts-university": {
+    "tile": "/logos/tile/tufts-university.jpg",
+    "full": "/logos/full/tufts-university.jpg"
+  },
+  "google-news-initiative": {
+    "tile": "/logos/tile/google-news-initiative.png",
+    "full": "/logos/full/google-news-initiative.png"
+  },
+  "exploratorium": {
+    "tile": "/logos/tile/exploratorium.png",
+    "full": "/logos/full/exploratorium.png"
+  },
+  "isae-supaero": {
+    "tile": "/logos/tile/isae-supaero.png",
+    "full": "/logos/full/isae-supaero.png"
   }
 }
