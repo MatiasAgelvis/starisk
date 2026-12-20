@@ -29,6 +29,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/google-ads-mastery-search-to-performance-max/reviews",
     "had_score": true
   },
+  "learn/major-purchases-and-borrowing": {
+    "at": "2026-12-20T15:26:20.902734+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/major-purchases-and-borrowing/reviews",
+    "had_score": false
+  },
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
@@ -37,6 +42,11 @@
   "learn/paragraphs": {
     "at": "2026-12-07T19:31:18.907751+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/paragraphs/reviews",
+    "had_score": false
+  },
+  "learn/preparing-the-legal-foundation": {
+    "at": "2026-12-20T15:26:20.902734+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/preparing-the-legal-foundation/reviews",
     "had_score": false
   },
   "learn/psychological-disorders-and-therapies": {
