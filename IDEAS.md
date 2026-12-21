@@ -14,9 +14,9 @@ move to [`ARCHIVE.md`](ARCHIVE.md) once the work is done.
   stays here.
 - **rejected** — no. Kept so it doesn't get re-proposed.
 
-The thing that makes all of this interesting is **corpus size**: 6,065 courses and
-919 Guided Projects indexed, 4,385 scored, 1,539 programs, 1,644 instructors
-(2026-12-09 — the nightly moves these; `pipeline/data/stats.json` has the current
+The thing that makes all of this interesting is **corpus size**: 11,594 courses and
+2,188 Guided Projects indexed, 8,255 scored, 4,044 programs, 3,244 instructors
+(2026-12-21 — the nightly moves these; `pipeline/data/stats.json` has the current
 counts). Quadrants, per-instructor signal and per-subject posts only earn their space
 at this scale; at six courses they were a demo.
 
