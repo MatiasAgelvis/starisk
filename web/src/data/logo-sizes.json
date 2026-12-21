@@ -1414,5 +1414,13 @@
   "match-teacher-residency": {
     "tile": "/logos/tile/match-teacher-residency.jpg",
     "full": "/logos/full/match-teacher-residency.jpg"
+  },
+  "eindhoven-university-of-technology": {
+    "tile": "/logos/tile/eindhoven-university-of-technology.png",
+    "full": "/logos/full/eindhoven-university-of-technology.png"
+  },
+  "esade-business-and-law-school": {
+    "tile": "/logos/tile/esade-business-and-law-school.png",
+    "full": "/logos/full/esade-business-and-law-school.png"
   }
 }
