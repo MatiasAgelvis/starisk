@@ -1410,5 +1410,9 @@
   "isae-supaero": {
     "tile": "/logos/tile/isae-supaero.png",
     "full": "/logos/full/isae-supaero.png"
+  },
+  "match-teacher-residency": {
+    "tile": "/logos/tile/match-teacher-residency.jpg",
+    "full": "/logos/full/match-teacher-residency.jpg"
   }
 }
