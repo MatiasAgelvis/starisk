@@ -1442,5 +1442,9 @@
   "hebrew-university-of-jerusalem": {
     "tile": "/logos/tile/hebrew-university-of-jerusalem.jpg",
     "full": "/logos/full/hebrew-university-of-jerusalem.jpg"
+  },
+  "unesco": {
+    "tile": "/logos/tile/unesco.png",
+    "full": "/logos/full/unesco.png"
   }
 }

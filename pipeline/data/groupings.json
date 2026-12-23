@@ -16257,6 +16257,18 @@
       "5": 572
     }
   },
+  "specializations/azure-cloud-operations-automation": {
+    "key": "specializations/azure-cloud-operations-automation",
+    "type": "specialization",
+    "title": "Azure Cloud Operations and Automation",
+    "url": "https://www.coursera.org/specializations/azure-cloud-operations-automation",
+    "courses": [
+      "learn/managing-operating-microsoft-azure-infrastructure",
+      "learn/azure-observability-troubleshooting-incident-response",
+      "learn/azure-automation-resilience-cost-optimization"
+    ],
+    "provider": "Edureka"
+  },
   "specializations/b2b-sales-foundations-pipeline-process": {
     "key": "specializations/b2b-sales-foundations-pipeline-process",
     "type": "specialization",
@@ -18465,6 +18477,18 @@
       "4": 0,
       "5": 2
     }
+  },
+  "specializations/building-intelligent-ai-solutions-everyone": {
+    "key": "specializations/building-intelligent-ai-solutions-everyone",
+    "type": "specialization",
+    "title": "Building Intelligent AI Solutions for Everyone",
+    "url": "https://www.coursera.org/specializations/building-intelligent-ai-solutions-everyone",
+    "courses": [
+      "learn/creating-ai-powered-applications-visual-tools",
+      "learn/building-conversational-ai-assistants-knowledge-systems",
+      "learn/designing-ai-agents-automating-everyday-workflows"
+    ],
+    "provider": "Edureka"
   },
   "specializations/building-intelligent-data-driven-cloud-solutions-with-aws": {
     "key": "specializations/building-intelligent-data-driven-cloud-solutions-with-aws",
