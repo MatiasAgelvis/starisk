@@ -21165,6 +21165,27 @@
       "5": 3
     }
   },
+  "specializations/claude-certification-path-associate-to-architect": {
+    "key": "specializations/claude-certification-path-associate-to-architect",
+    "type": "specialization",
+    "title": "Claude Certified Associate to Architect: CCAO CCDV CCAR",
+    "url": "https://www.coursera.org/specializations/claude-certification-path-associate-to-architect",
+    "courses": [
+      "learn/claude-certified-associate-foundations",
+      "learn/claude-certified-developer-foundations",
+      "learn/claude-certified-architect-foundations-explained",
+      "learn/claude-certified-architect-professional"
+    ],
+    "provider": "SkillsBooster Academy",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 6
+    }
+  },
   "specializations/claves-genero": {
     "key": "specializations/claves-genero",
     "type": "specialization",
@@ -30744,6 +30765,18 @@
       "learn/ec-council-applying-ai-to-network-defense"
     ],
     "provider": "EC-Council"
+  },
+  "specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach": {
+    "key": "specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach",
+    "type": "specialization",
+    "title": "ECG/EKG Interpretation Explained Clearly",
+    "url": "https://www.coursera.org/specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach",
+    "courses": [
+      "learn/ecg-ekg-interpretation-foundations-of-physiology-and-rhythm",
+      "learn/ecg-ekg-interpretation-blocks-axis--infarction",
+      "learn/ecg-ekg-interpretation-systematic-reading-and-practice"
+    ],
+    "provider": "MedCram"
   },
   "specializations/ecological-gardening": {
     "key": "specializations/ecological-gardening",
