@@ -163,6 +163,9 @@ class LoadSlugsTest(unittest.TestCase):
         xml = (
             "<url><loc>https://www.coursera.org/learn/machine-learning</loc></url>"
             "<url><loc>https://www.coursera.org/learn/machine-learning-fr</loc></url>"
+            "<url><loc>https://www.coursera.org/learn/attention-mechanism</loc></url>"
+            "<url><loc>https://www.coursera.org/learn/attention-mechanism-it</loc></url>"
+            "<url><loc>https://www.coursera.org/learn/your-world-and-what-shapes-it</loc></url>"
             "<url><loc>https://www.coursera.org/specializations/deep-learning</loc></url>"
         )
 
@@ -170,7 +173,10 @@ class LoadSlugsTest(unittest.TestCase):
             cache = Path(tmp) / "coursera-slugs.txt"
             slugs = load_slugs(fetch=lambda url: xml, cache_path=cache)
 
-        self.assertEqual(slugs, ["machine-learning"])
+        self.assertEqual(
+            slugs,
+            ["attention-mechanism", "machine-learning", "your-world-and-what-shapes-it"],
+        )
 
     def test_reads_the_cache_without_fetching(self):
         with TemporaryDirectory() as tmp:

@@ -450,6 +450,23 @@ class CourseListTest(unittest.TestCase):
         )
         self.assertEqual(extract_specialization_courses(html), ["course-a"])
 
+    def test_an_english_course_ending_in_it_is_not_a_language_variant(self):
+        html = (
+            '<a href="/learn/your-world-and-what-shapes-it" '
+            'data-e2e="sdp-course-list-link">x</a>'
+        )
+        self.assertEqual(
+            extract_specialization_courses(html),
+            ["your-world-and-what-shapes-it"],
+        )
+
+    def test_italian_variants_are_dropped_when_the_base_course_exists(self):
+        html = (
+            '<a href="/learn/attention-mechanism-it" data-e2e="sdp-course-list-link">x</a>'
+            '<a href="/learn/attention-mechanism" data-e2e="sdp-course-list-link">x</a>'
+        )
+        self.assertEqual(extract_specialization_courses(html), ["attention-mechanism"])
+
     def test_nothing(self):
         self.assertEqual(extract_specialization_courses("<html></html>"), [])
         self.assertEqual(extract_instructor_courses("<html></html>"), [])

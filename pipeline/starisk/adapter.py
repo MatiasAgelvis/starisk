@@ -91,9 +91,21 @@ _CREDENTIAL = re.compile(r",?\s+(?:ph\.?\s?d\.?|m\.?\s?d\.?)$", re.IGNORECASE)
 
 # Coursera duplicates most courses per language under the same slug
 # (`ai-for-everyone-fr`). They are the same course, so one is enough.
+# Italian is also the English word "it" (`your-world-and-what-shapes-it`), so
+# `-it` only counts as a variant when the unsuffixed course also exists.
 LANGUAGE_SUFFIX = re.compile(
-    r"-(ar|de|es|fr|id|it|ja|ko|nl|pl|pt|ru|th|tr|vi|zhcn|zhtw)$"
+    r"-(ar|de|es|fr|id|ja|ko|nl|pl|pt|ru|th|tr|vi|zhcn|zhtw)$"
 )
+_ITALIAN_SUFFIX = re.compile(r"-it$")
+
+
+def is_language_variant(
+    slug: str, known: set[str] | frozenset[str] = frozenset()
+) -> bool:
+    if LANGUAGE_SUFFIX.search(slug):
+        return True
+    italian = _ITALIAN_SUFFIX.search(slug)
+    return bool(italian and slug[: italian.start()] in known)
 
 # Pages that list courses rather than teach one: a specialization lists its
 # constituent courses, an instructor profile lists everything they teach. Both
@@ -696,11 +708,11 @@ def _course_slugs(html: str, marker: str) -> list[str]:
             continue
         target = unescape(href.group(1))
         course = re.match(r"/learn/([^/?#]+)", target)
-        if not course or LANGUAGE_SUFFIX.search(course.group(1)):
+        if not course or course.group(1) in slugs:
             continue
-        if course.group(1) not in slugs:
-            slugs.append(course.group(1))
-    return slugs
+        slugs.append(course.group(1))
+    known = set(slugs)
+    return [slug for slug in slugs if not is_language_variant(slug, known)]
 
 
 def extract_specialization_courses(html: str) -> list[str]:
