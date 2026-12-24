@@ -24,7 +24,7 @@ import sys
 import time
 from pathlib import Path
 
-from .adapter import LANGUAGE_SUFFIX as _LANGUAGE_SUFFIX
+from .adapter import is_language_variant
 from .crawl import SCORES_PATH, SOURCES_PATH, canonical_source, normalize_source, write_atomic
 from .fetch import fetch_page
 from .paths import CACHE_DIR
@@ -222,7 +222,7 @@ def load_slugs(
         cache_path,
         fetch=fetch,
         refresh=refresh,
-        reject=_LANGUAGE_SUFFIX,
+        filter_slugs=lambda slug, all_slugs: not is_language_variant(slug, all_slugs),
         max_age_days=max_age_days,
     )
 
