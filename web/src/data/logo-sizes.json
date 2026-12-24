@@ -1446,5 +1446,21 @@
   "unesco": {
     "tile": "/logos/tile/unesco.png",
     "full": "/logos/full/unesco.png"
+  },
+  "eden-marco": {
+    "tile": "/logos/tile/eden-marco.jpg",
+    "full": "/logos/full/eden-marco.jpg"
+  },
+  "qualcomm-academy": {
+    "tile": "/logos/tile/qualcomm-academy.jpg",
+    "full": "/logos/full/qualcomm-academy.jpg"
+  },
+  "iimb-iim-bangalore": {
+    "tile": "/logos/tile/iimb-iim-bangalore.jpg",
+    "full": "/logos/full/iimb-iim-bangalore.jpg"
+  },
+  "digital-marketing-institute": {
+    "tile": "/logos/tile/digital-marketing-institute.png",
+    "full": "/logos/full/digital-marketing-institute.png"
   }
 }
