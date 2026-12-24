@@ -21165,6 +21165,27 @@
       "5": 3
     }
   },
+  "specializations/claude-certification-path-associate-to-architect": {
+    "key": "specializations/claude-certification-path-associate-to-architect",
+    "type": "specialization",
+    "title": "Claude Certified Associate to Architect: CCAO CCDV CCAR",
+    "url": "https://www.coursera.org/specializations/claude-certification-path-associate-to-architect",
+    "courses": [
+      "learn/claude-certified-associate-foundations",
+      "learn/claude-certified-developer-foundations",
+      "learn/claude-certified-architect-foundations-explained",
+      "learn/claude-certified-architect-professional"
+    ],
+    "provider": "SkillsBooster Academy",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 6
+    }
+  },
   "specializations/claves-genero": {
     "key": "specializations/claves-genero",
     "type": "specialization",
@@ -26726,6 +26747,7 @@
     "title": "Data Literacy",
     "url": "https://www.coursera.org/specializations/data-literacy",
     "courses": [
+      "learn/data-what-it-is-what-can-we-do-with-it",
       "learn/measurement-turning-concepts-data",
       "learn/quantifying-relationships-regression-models",
       "learn/chances-probability-uncertainty-statistics",
@@ -30744,6 +30766,18 @@
       "learn/ec-council-applying-ai-to-network-defense"
     ],
     "provider": "EC-Council"
+  },
+  "specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach": {
+    "key": "specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach",
+    "type": "specialization",
+    "title": "ECG/EKG Interpretation Explained Clearly",
+    "url": "https://www.coursera.org/specializations/ecg-ekg-interpretation-explained-clearly-a-clinical-approach",
+    "courses": [
+      "learn/ecg-ekg-interpretation-foundations-of-physiology-and-rhythm",
+      "learn/ecg-ekg-interpretation-blocks-axis--infarction",
+      "learn/ecg-ekg-interpretation-systematic-reading-and-practice"
+    ],
+    "provider": "MedCram"
   },
   "specializations/ecological-gardening": {
     "key": "specializations/ecological-gardening",
@@ -37357,7 +37391,11 @@
     "title": "Architecting with Google Compute Engine in italiano",
     "url": "https://www.coursera.org/specializations/gcp-architecture-it",
     "courses": [
-      "learn/gcp-fundamentals-ita"
+      "learn/gcp-fundamentals-ita",
+      "learn/gcp-infrastructure-foundation-it",
+      "learn/gcp-infrastructure-core-services-it",
+      "learn/gcp-infrastructure-scaling-automation-it",
+      "learn/cloud-infrastructure-design-process-it"
     ],
     "provider": "Google Cloud",
     "ratings_total": 4,
@@ -40246,6 +40284,27 @@
       "3": 28,
       "4": 182,
       "5": 1068
+    }
+  },
+  "specializations/global-perspectives-of-dei-in-the-workplace": {
+    "key": "specializations/global-perspectives-of-dei-in-the-workplace",
+    "type": "specialization",
+    "title": "Global Perspectives of DEI in the Workplace",
+    "url": "https://www.coursera.org/specializations/global-perspectives-of-dei-in-the-workplace",
+    "courses": [
+      "learn/your-world-and-what-shapes-it",
+      "learn/their-world-and-how-you-define-it",
+      "learn/our-world-and-how-to-accept-it"
+    ],
+    "provider": "University of Colorado Boulder",
+    "coursera": 4.0,
+    "ratings_total": 10,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 5
     }
   },
   "specializations/globalizacion-crecimiento-economico-y-estabilidad": {
@@ -74262,6 +74321,7 @@
     "title": "Securities Law for Business and Finance Professionals",
     "url": "https://www.coursera.org/specializations/securities-law-for-business-and-finance-professionals",
     "courses": [
+      "learn/securities-law-what-is-a-security-and-who-regulates-it",
       "learn/securities-law-ipos-private-placements-and-disclosure",
       "learn/securities-law-public-company-disclosure-and-governance",
       "learn/securities-law-fraud-and-insider-trading"

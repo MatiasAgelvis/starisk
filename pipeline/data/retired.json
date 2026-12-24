@@ -39,6 +39,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/google-ads-mastery-search-to-performance-max/reviews",
     "had_score": true
   },
+  "learn/industry-and-competitor-analysis": {
+    "at": "2026-12-24T13:32:11.999247+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/industry-and-competitor-analysis/reviews",
+    "had_score": false
+  },
   "learn/major-purchases-and-borrowing": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/major-purchases-and-borrowing/reviews",

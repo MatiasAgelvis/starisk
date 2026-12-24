@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import re
 import time
+from collections.abc import Callable
 from pathlib import Path
 
 from .fetch import fetch_page
@@ -43,15 +44,18 @@ def load_slugs(
     fetch=fetch_page,
     refresh: bool = False,
     reject: re.Pattern[str] | None = None,
+    filter_slugs: Callable[[str, set[str]], bool] | None = None,
     max_age_days: float | None = None,
 ) -> list[str]:
     """Slugs under `marker`, cached to disk.
 
     `marker` includes its trailing slash (`/learn/`), so the slug is whatever
     follows it. `reject` drops variants that are not separate entries (language
-    suffixes, in the course sitemap). `max_age_days` re-downloads a cache that is
-    older than that; `None` keeps it forever, which is right for lists whose
-    staleness costs nothing (the denominators of a coverage report).
+    suffixes, in the course sitemap). `filter_slugs` sees each slug next to the
+    whole set, for variants that can only be spotted with context. `max_age_days`
+    re-downloads a cache that is older than that; `None` keeps it forever, which
+    is right for lists whose staleness costs nothing (the denominators of a
+    coverage report).
     """
     stale = (
         max_age_days is not None
@@ -65,8 +69,13 @@ def load_slugs(
             if marker not in loc:
                 continue
             slug = loc.rsplit(marker, 1)[1].strip("/")
-            if slug and (reject is None or not reject.search(slug)):
+            if slug:
                 found.append(slug)
+        all_slugs = set(found)
+        if filter_slugs is not None:
+            found = [slug for slug in found if filter_slugs(slug, all_slugs)]
+        elif reject is not None:
+            found = [slug for slug in found if not reject.search(slug)]
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         cache_path.write_text("\n".join(sorted(set(found))) + "\n", encoding="utf-8")
 
