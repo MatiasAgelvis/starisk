@@ -1462,5 +1462,37 @@
   "digital-marketing-institute": {
     "tile": "/logos/tile/digital-marketing-institute.png",
     "full": "/logos/full/digital-marketing-institute.png"
+  },
+  "universitat-pompeu-fabra-of-barcelona": {
+    "tile": "/logos/tile/universitat-pompeu-fabra-of-barcelona.jpg",
+    "full": "/logos/full/universitat-pompeu-fabra-of-barcelona.jpg"
+  },
+  "braze": {
+    "tile": "/logos/tile/braze.jpg",
+    "full": "/logos/full/braze.jpg"
+  },
+  "heriot-watt-university": {
+    "tile": "/logos/tile/heriot-watt-university.jpg",
+    "full": "/logos/full/heriot-watt-university.jpg"
+  },
+  "replit": {
+    "tile": "/logos/tile/replit.png",
+    "full": "/logos/full/replit.png"
+  },
+  "tencent-cloud": {
+    "tile": "/logos/tile/tencent-cloud.png",
+    "full": "/logos/full/tencent-cloud.png"
+  },
+  "capitals-coalition": {
+    "tile": "/logos/tile/capitals-coalition.png",
+    "full": "/logos/full/capitals-coalition.png"
+  },
+  "365-careers": {
+    "tile": "/logos/tile/365-careers.png",
+    "full": "/logos/full/365-careers.png"
+  },
+  "nikolai-schuler": {
+    "tile": "/logos/tile/nikolai-schuler.png",
+    "full": "/logos/full/nikolai-schuler.png"
   }
 }
