@@ -1494,5 +1494,13 @@
   "nikolai-schuler": {
     "tile": "/logos/tile/nikolai-schuler.png",
     "full": "/logos/full/nikolai-schuler.png"
+  },
+  "the-open-university": {
+    "tile": "/logos/tile/the-open-university.png",
+    "full": "/logos/full/the-open-university.png"
+  },
+  "saviynt": {
+    "tile": "/logos/tile/saviynt.png",
+    "full": "/logos/full/saviynt.png"
   }
 }
