@@ -33,6 +33,7 @@ from pathlib import Path
 from .adapter import (
     extract_aggregate,
     extract_details,
+    extract_program_description,
     extract_specialization_courses,
     extract_title,
 )
@@ -136,7 +137,7 @@ def extract_grouping(
     provider = details.get("provider")
     if provider:
         grouping["provider"] = provider
-    description = details.get("description")
+    description = extract_program_description(html) or details.get("description")
     if description:
         grouping["description"] = description
 
