@@ -1259,6 +1259,10 @@
     "tile": "/logos/tile/nanyang-technological-university-singapore.jpg",
     "full": "/logos/full/nanyang-technological-university-singapore.jpg"
   },
+  "jordan-university-of-science-and-technology": {
+    "tile": "/logos/tile/jordan-university-of-science-and-technology.jpg",
+    "full": "/logos/full/jordan-university-of-science-and-technology.jpg"
+  },
   "northwestern-university": {
     "tile": "/logos/tile/northwestern-university.jpg",
     "full": "/logos/full/northwestern-university.jpg"
@@ -1415,6 +1419,10 @@
     "tile": "/logos/tile/match-teacher-residency.jpg",
     "full": "/logos/full/match-teacher-residency.jpg"
   },
+  "the-world-bank-group": {
+    "tile": "/logos/tile/the-world-bank-group.jpg",
+    "full": "/logos/full/the-world-bank-group.jpg"
+  },
   "eindhoven-university-of-technology": {
     "tile": "/logos/tile/eindhoven-university-of-technology.png",
     "full": "/logos/full/eindhoven-university-of-technology.png"
@@ -1446,6 +1454,10 @@
   "unesco": {
     "tile": "/logos/tile/unesco.png",
     "full": "/logos/full/unesco.png"
+  },
+  "genentech": {
+    "tile": "/logos/tile/genentech.jpg",
+    "full": "/logos/full/genentech.jpg"
   },
   "eden-marco": {
     "tile": "/logos/tile/eden-marco.jpg",
@@ -1602,5 +1614,49 @@
   "paulo-dichone": {
     "tile": "/logos/tile/paulo-dichone.jpg",
     "full": "/logos/full/paulo-dichone.jpg"
+  },
+  "accenture": {
+    "tile": "/logos/tile/accenture.jpg",
+    "full": "/logos/full/accenture.jpg"
+  },
+  "morehouse-college": {
+    "tile": "/logos/tile/morehouse-college.jpg",
+    "full": "/logos/full/morehouse-college.jpg"
+  },
+  "neal-davis": {
+    "tile": "/logos/tile/neal-davis.png",
+    "full": "/logos/full/neal-davis.png"
+  },
+  "cinematic-health": {
+    "tile": "/logos/tile/cinematic-health.jpg",
+    "full": "/logos/full/cinematic-health.jpg"
+  },
+  "international-institute-of-information-technology-bangalore": {
+    "tile": "/logos/tile/international-institute-of-information-technology-bangalore.jpg",
+    "full": "/logos/full/international-institute-of-information-technology-bangalore.jpg"
+  },
+  "james-spurin": {
+    "tile": "/logos/tile/james-spurin.png",
+    "full": "/logos/full/james-spurin.png"
+  },
+  "technics-publications": {
+    "tile": "/logos/tile/technics-publications.png",
+    "full": "/logos/full/technics-publications.png"
+  },
+  "universidad-galileo": {
+    "tile": "/logos/tile/universidad-galileo.png",
+    "full": "/logos/full/universidad-galileo.png"
+  },
+  "moderna": {
+    "tile": "/logos/tile/moderna.png",
+    "full": "/logos/full/moderna.png"
+  },
+  "al-farabi-kazakh-national-university": {
+    "tile": "/logos/tile/al-farabi-kazakh-national-university.png",
+    "full": "/logos/full/al-farabi-kazakh-national-university.png"
+  },
+  "alignor": {
+    "tile": "/logos/tile/alignor.png",
+    "full": "/logos/full/alignor.png"
   }
 }
