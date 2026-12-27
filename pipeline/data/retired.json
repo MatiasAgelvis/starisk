@@ -49,6 +49,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/google-ads-mastery-search-to-performance-max/reviews",
     "had_score": true
   },
+  "learn/india": {
+    "at": "2026-12-27T18:55:01.062537+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/india/reviews",
+    "had_score": false
+  },
   "learn/industry-and-competitor-analysis": {
     "at": "2026-12-24T13:32:11.999247+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/industry-and-competitor-analysis/reviews",
@@ -77,6 +82,11 @@
   "learn/preparing-the-legal-foundation": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/preparing-the-legal-foundation/reviews",
+    "had_score": false
+  },
+  "learn/project-management": {
+    "at": "2026-12-27T18:55:01.062537+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/project-management/reviews",
     "had_score": false
   },
   "learn/psychological-disorders-and-therapies": {
