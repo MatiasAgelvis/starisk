@@ -1,9 +1,9 @@
 // The published dataset (IDEAS.md I6).
 //
 // Built from the same imports as every page, and deliberately narrower than
-// `scores.json`: LICENSING.md puts reviewed prose, course descriptions and
-// provider marks in the third-party tier, so none of it is here. What remains is
-// measurements and identifiers — what someone would cite, join or plot.
+// `scores.json`: LICENSING.md puts reviewed prose, course and program descriptions
+// and provider marks in the third-party tier, so none of it is here. What remains
+// is measurements and identifiers — what someone would cite, join or plot.
 //
 // Courses are an array, not a map keyed by slug, so a data tool can read this
 // without knowing the site's key format.
@@ -118,7 +118,7 @@ export function buildDataset(scores, groupings, generatedAt) {
       attribution: `Starisk — ${SITE}`,
       excludes: [
         'review text',
-        'course descriptions',
+        'course and program descriptions',
         'provider logos',
         'instructor photos',
       ],

@@ -106,6 +106,7 @@ export function buildGroupings(groupings, scores) {
       title: group.title ?? key,
       type: group.type ?? 'specialization',
       provider: group.provider ?? null,
+      description: group.description ?? null,
       url: group.url ?? `https://www.coursera.org/${key}`,
       // The program page's own mark when there is a record; otherwise any member
       // course's, which is the same provider's logo. Programs have no image of
