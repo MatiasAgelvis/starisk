@@ -19,7 +19,7 @@
       "learn/career-guide-and-interview-prep-for-data-science-pc"
     ],
     "provider": "IBM",
-    "description": "Offered by IBM. Prepare for a career as a data scientist. Build job-ready skills – and must-have AI skills – for an in-demand career. Earn a ... Enroll for free.",
+    "description": "Prepare for a career in the high-growth field of data science. In this program, you’ll develop the skills, tools, and portfolio to have a competitive edge in the job market as an entry-level data scientist in as little as 4 months. No prior knowledge of computer science or programming languages is required.\n\nData science involves gathering, cleaning, organizing, and analyzing data with the goal of extracting helpful insights and predicting expected outcomes. The demand for skilled data scientists who can use data to tell compelling stories to inform business decisions has never been greater.\n\nYou’ll learn in-demand skills used by professional data scientistsincluding databases, data visualization, statistical analysis, predictive modeling, machine learning algorithms, and data mining. You’ll also work with the latest languages, tools,and libraries including Python, SQL, Jupyter notebooks, Github, Rstudio, Pandas, Numpy, ScikitLearn, Matplotlib, and more.\n\nUpon completing the full program, you will have built a portfolio of data science projects to provide you with the confidence to excel in your interviews. You will also receive access to join IBM’s Talent Network where you’ll see job opportunities as soon as they are posted, recommendations matched to your skills and interests, and tips and tricks to help you stand apart from the crowd.\n\nThis program is ACE® and FIBAA recommended —when you complete, you can earn up to 12 college credits and 6 ECTS credits.",
     "coursera": 4.6,
     "ratings_total": 259925,
     "rating_counts": {
@@ -45,7 +45,7 @@
       "learn/ai-transformation-advisory-package"
     ],
     "provider": "IBM",
-    "description": "Offered by IBM. Become an AI Transformation Consultant. Build the AI strategy skills for the right projects, roadmap, and ROI, with no ... Enroll for free.",
+    "description": "AI transformation consultants help organizations decide where AI is worth the investment, whether they are ready, and how to make it work responsibly. This IBM Professional Certificate prepares you for that role, with no prior experience or coding required. Across seven courses, including a capstone, you learn to identify and prioritize high-value AI use cases, assess AI readiness across data, technology, and people, design a phased AI transformation roadmap, build an ROI business case, apply AI governance and risk management frameworks, and present AI strategy to senior leaders. Every course includes hands-on practice and ends with a professional deliverable. In the capstone, you create a complete AI transformation strategy for a realistic company, making and defending your own recommendations. Along the way, you see how enterprise platforms such as IBM watsonx support AI strategy, while building skills that apply to any tool.\n\nGo beyond high-level AI strategy without needing to become an AI engineer. Learn the practical methods, frameworks, and deliverables AI transformation consultants use to evaluate opportunities and guide enterprise AI adoption. Most programs either provide executives a high-level overview or train engineers to build AI systems. This program teaches the AI strategy and AI governance roles in between.",
     "coursera": 3.3,
     "ratings_total": 14,
     "rating_counts": {
@@ -67,7 +67,7 @@
       "learn/asset-pricing-models"
     ],
     "provider": "Università di Napoli Federico II",
-    "description": "Offered by Università di Napoli Federico II. Launch your Career in Finance. Acquire the key analytical and empirical methods for ... Enroll for free.",
+    "description": "This Finance specialization is intended for students who want to acquire the analytical and empirical tools needed to understand the functioning of financial markets. Students will learn how investors choose their portfolios and how their choices determine equilibrium asset prices. Students will analyze the role of liquidity in securities markets, and they will understand how security trading is organized and regulated and how it has been reshaped by algorithmic and high frequency trading, and how the trading process affects the formation of asset prices. The program will equip students with the tools and the skills necessary to pursue a career in the financial industry.",
     "coursera": 4.4,
     "ratings_total": 15,
     "rating_counts": {
@@ -90,7 +90,7 @@
       "learn/3d-print-hardware"
     ],
     "provider": "University of Illinois Urbana-Champaign",
-    "description": "Offered by University of Illinois Urbana-Champaign. Turn Your Ideas into Objects with 3D Printing. Obtain a rich understanding of what 3D ... Enroll for free.",
+    "description": "This Specialization will introduce you to the magic of 3D printing. Through a series of four cohesive courses, you will acquire the knowledge and skills to turn your ideas into objects and your objects into ideas. This course brings together a unique mix of academics and industry through partnerships with Ultimaker, a leading desktop 3D Printer manufacturer, and Autodesk, the leader in 3D modeling software.",
     "coursera": 4.6,
     "ratings_total": 3083,
     "rating_counts": {
@@ -113,7 +113,7 @@
       "learn/3ds-max-architecture-model-texture-light"
     ],
     "provider": "EDUCBA",
-    "description": "Offered by EDUCBA. Master 3D Interior Design Visualization. Create photorealistic interiors using 3ds Max modeling, texturing, and lighting ... Enroll for free.",
+    "description": "The 3ds Max Architectural Rendering Masterclass guides learners through the complete process of modeling, texturing, and lighting professional-quality interiors. Across four project-based courses, you’ll master essential tools in Autodesk 3ds Max—from creating and refining furniture and structural models to applying realistic materials and advanced lighting setups. Designed for beginners and aspiring designers, this specialization emphasizes real-world application, precision modeling, and industry-standard rendering workflows to help you confidently produce portfolio-ready architectural visualizations.",
     "coursera": 4.8,
     "ratings_total": 73,
     "rating_counts": {
@@ -136,7 +136,7 @@
       "learn/trustworthy-generative-ai"
     ],
     "provider": "Vanderbilt University",
-    "description": "Offered by Vanderbilt University. Build Reliable AI Agents With TypeScript & MCP. Master TypeScript and MCP patterns to build AI agents that ... Enroll for free.",
+    "description": "This Specialization teaches learners to build production-ready AI agents using TypeScript and the Model Context Protocol (MCP), focusing on the architectural patterns that make agents reliable, efficient, and autonomous. Learners master designing tool servers that connect agents to real-world systems, implementing the universal agent loop, and applying critical patterns like Response-as-Instruction, Failing Forward, and Intelligence Budget. Graduates can ship AI agents that discover context dynamically, recover from errors automatically, and operate effectively in production environments.",
     "coursera": 4.8,
     "ratings_total": 9659,
     "rating_counts": {
@@ -160,7 +160,7 @@
       "learn/ai-in-healthcare-capstone"
     ],
     "provider": "Stanford Online",
-    "description": "Offered by Stanford Online. Artificial intelligence (AI) has transformed industries around the world, and has the potential to radically ... Enroll for free.",
+    "description": "Artificial intelligence (AI) has transformed industries around the world, and has the potential to radically alter the field of healthcare. Imagine being able to analyze data on patient visits to the clinic, medications prescribed, lab tests, and procedures performed, as well as data outside the health system -- such as social media, purchases made using credit cards, census records, Internet search activity logs that contain valuable health information, and you’ll get a sense of how AI could transform patient care and diagnoses.\n\nIn this specialization, we'll discuss the current and future applications of AI in healthcare with the goal of learning to bring AI technologies into the clinic safely and ethically.\n\nThis specialization is designed for both healthcare providers and computer science professionals, offering insights to facilitate collaboration between the disciplines.\n\nCME Accreditation\n\nThe Stanford University School of Medicine is accredited by the Accreditation Council for Continuing Medical Education (ACCME) to provide continuing medical education for physicians. View the full CME accreditation information on the individual course FAQ page.",
     "coursera": 4.7,
     "ratings_total": 3421,
     "rating_counts": {
@@ -183,7 +183,7 @@
       "learn/algorithms-npcomplete"
     ],
     "provider": "Stanford Online",
-    "description": "Offered by Stanford Online. Learn To Think Like A Computer Scientist. Master the fundamentals of the design and analysis of algorithms. Enroll for free.",
+    "description": "Algorithms are the heart of computer science, and the subject has countless practical applications as well as intellectual depth. This specialization is an introduction to algorithms for learners with at least a little programming experience. The specialization is rigorous but emphasizes the big picture and conceptual understanding over low-level implementation and mathematical details. After completing this specialization, you will be well-positioned to ace your technical interviews and speak fluently about algorithms with other programmers and computer scientists.\n\nAbout the instructor: Tim Roughgarden has been a professor in the Computer Science Department at Stanford University since 2004. He has taught and published extensively on the subject of algorithms and their applications.",
     "coursera": 4.8,
     "ratings_total": 9458,
     "rating_counts": {
@@ -209,7 +209,7 @@
       "learn/fundamentals-of-computing-capstone"
     ],
     "provider": "Rice University",
-    "description": "Offered by Rice University. Prepare for Advanced Computer Science Courses. Learn how to program and think like a Computer Scientist Enroll for free.",
+    "description": "This Specialization covers much of the material that first-year Computer Science students take at Rice University, brought to you by the world-class Faculty who teach our master's and PhD programs. Students learn sophisticated programming skills in Python from the ground up and apply these skills in building more than 20 fun projects. The Specialization concludes with a Capstone exam that allows the students to demonstrate the range of knowledge that they have acquired in the Specialization.",
     "coursera": 4.8,
     "ratings_total": 6212,
     "rating_counts": {
@@ -232,7 +232,7 @@
       "learn/natural-language-processing-captsone-assignment"
     ],
     "provider": "University of California, Irvine",
-    "description": "Offered by University of California, Irvine. Gain an overview of data science fundamentals. Enroll for free.",
+    "description": "This specialization demystifies data science and familiarizes learners with key data science skills, techniques, and concepts. The course begins with foundational concepts such as analytics taxonomy, the Cross-Industry Standard Process for Data Mining, and data diagnostics, and then moves on to compare data science with classical statistical techniques. The course also provides an overview of the most common techniques used in data science, including data analysis, statistical modeling, data engineering, manipulation of data at scale (big data), algorithms for data mining, data quality, remediation and consistency operations.",
     "coursera": 4.3,
     "ratings_total": 332,
     "rating_counts": {
@@ -256,7 +256,7 @@
       "learn/nlp-sequence-models"
     ],
     "provider": "DeepLearning.AI",
-    "description": "Offered by DeepLearning.AI. Become a Machine Learning expert. Master the fundamentals of deep learning and break into AI. Recently updated ... Enroll for free.",
+    "description": "The Deep Learning Specialization is a foundational program that will help you understand the capabilities, challenges, and consequences of deep learning and prepare you to participate in the development of leading-edge AI technology.\n\nIn this Specialization, you will build and train neural network architectures such as Convolutional Neural Networks, Recurrent Neural Networks, LSTMs, Transformers, and learn how to make them better with strategies such as Dropout, BatchNorm, Xavier/He initialization, and more. Get ready to master theoretical concepts and their industry applications using Python and TensorFlow and tackle real-world cases such as speech recognition, music synthesis, chatbots, machine translation, natural language processing, and more.\n\nAI is transforming many industries. The Deep Learning Specialization provides a pathway for you to take the definitive step in the world of AI by helping you gain the knowledge and skills to level up your career. Along the way, you will also get career advice from deep learning experts from industry and academia.",
     "coursera": 4.8,
     "ratings_total": 311506,
     "rating_counts": {
@@ -279,7 +279,7 @@
       "learn/calculus-through-data-and-modelling-applying-differentiation"
     ],
     "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Learn differentiable Calculus through modelling. Master differentiation techniques for common single ... Enroll for free.",
+    "description": "This specialization provides an introduction to topics in single and multivariable calculus, and focuses on using calculus to address questions in the natural and social sciences. Students will learn to use the tools of calculus to process, analyze, and interpret data, and to communicate meaningful results, using scientific computing and mathematical modeling. Topics include functions as models of data, differential and integral calculus of functions of one and several variables, differential equations, and optimization and estimation techniques.",
     "coursera": 4.8,
     "ratings_total": 525,
     "rating_counts": {
@@ -302,7 +302,7 @@
       "learn/autonomous-runway-detection"
     ],
     "provider": "28DIGITAL",
-    "description": "Offered by 28DIGITAL. Secure Embedded Systems save lives and your career. Learn how to develop secure embedded systems with tools used in ... Enroll for free.",
+    "description": "Three people died after the crash landing of an Asiana Airlines aircraft from Seoul, Korea, at San Fransisco International Airport (SFO) on July 6, 2013. The American National Transportation Safety Board (NTSB) established that the crash most probably was caused by the flight crew's (in)actions. Three teenage girls lost their lives; two in the airplane and another was accidentally run over by a firetruck.\n\nThe human factor is often cause for accidents. NTSB and others report that more than 50 percent of plane crashes is caused by pilot error (and for road accidents it is even 90 perc.) Correctly designed safety and security critical systems can prevent these errors.\n\nAfter following this course successfully, you are able to develop secure embedded systems that are at the core of these safety and security critical systems. You are even challenged to program your own landing guiding system in our capstone project.\n\nIf you are interested in building secure embedded systems for the benefit of humanity, this specialization is for you!\n\nEIT Digital has chosen 3 MOOC topics of industrial interest, namely: 1) Embedded design and hardware, 2) Security in embedded connectivity and 3) Real-Time systems. These MOOCs show what it takes to program Internet-of-Things systems. We focus on tools used in the modern IoT industry, and we push for a practical learn-by-programming approach in which you are exposed to the actual development in an early stage.\n\nWe hope to see you soon!",
     "coursera": 4.3,
     "ratings_total": 1415,
     "rating_counts": {
@@ -325,7 +325,7 @@
       "learn/financial-risk-management-with-r"
     ],
     "provider": "Duke University",
-    "description": "Offered by Duke University. From entrepreneurs to executives, this Specialization provides an opportunity for you to learn how to advance ... Enroll for free.",
+    "description": "From entrepreneurs to executives, this Specialization provides an opportunity for you to learn how to advance business innovation in your company and gain insights from leading faculty in the Fuqua School of Business at Duke University.\n\nIn the first course, you will learn how to valuate entrepreneurial ventures—including high-growth startups—using Excel spreadsheet models. You will also learn how to discern between the tradeoffs of different financing strategies: loan investments, venture capital, angel investing, and crowdfunding.\n\nThe second course will teach you how to manage a startup’s financing strategy, where you will learn how to build capitalization tables (or “cap tables”) in Excel. Cap tables will help you explore different financing strategies for your startup company and determine which financing decisions are best for your entrepreneurial venture.\n\nThe third course transitions to an analysis of blockchain technologies, where you will learn how to identify opportunities to disrupt and innovate business models using blockchain as well as avoid poorly executed applications of blockchain to business.\n\nThe fourth course will teach you how to use R programming to calculate the return of a stock portfolio as well as quantify the market risk of that portfolio.\n\nThis Specialization is also an excellent opportunity for professionals interested in Fuqua’s master’s programs to get an inside look into Fuqua’s faculty expertise and courses.",
     "coursera": 4.5,
     "ratings_total": 1674,
     "rating_counts": {
@@ -349,7 +349,7 @@
       "learn/algorithms-and-complexity"
     ],
     "provider": "University of London",
-    "description": "Build Mathematical Skills for Computing Success. Build core maths skills to design algorithms, analyse complexity, and apply logic in computing Enroll for free.",
+    "description": "The Essential Mathematics for Computer Science specialisation provides the fundamental toolkit needed to excel in computing, data science, and software engineering. Across five courses, you will progress from core mathematical foundations to advanced topics that underpin modern computer science. You’ll begin with sets, number systems, functions, and relations, move into advanced mathematical methods such as algebra, vectors, combinatorics, and probability, then explore geometry, trigonometry, and calculus for modelling motion and change. The pathway continues with logic and reasoning, where you’ll master propositional and predicate logic, Boolean algebra, and proof strategies, before concluding with algorithms and complexity, analysing efficiency, recursion, and computational limits.\n\nBy completing this specialisation, you will gain industry-relevant skills in discrete mathematics, logic, algebra, calculus, probability, and algorithmic reasoning. These competencies prepare you to design efficient algorithms, analyse complexity, reason formally, and apply mathematical methods to real computing challenges. Whether your goal is to pursue further study in computer science, strengthen your programming and problem-solving skills, or advance in fields such as data science, artificial intelligence, or systems design, this specialisation ensures you have the rigorous mathematical foundation that employers and universities expect.",
     "coursera": 4.1,
     "ratings_total": 22,
     "rating_counts": {
@@ -372,7 +372,7 @@
       "learn/excel-advanced"
     ],
     "provider": "Macquarie University",
-    "description": "Offered by Macquarie University. Learn Excel Skills for Business. Master Excel to add a highly valuable asset to your employability portfolio. Enroll for free.",
+    "description": "This specialization is intended for anyone who seeks to develop one of the most critical and fundamental digital skills today. Spreadsheet software remains one of the most ubiquitous pieces of software used in workplaces across the world. Learning to confidently operate this software means adding a highly valuable asset to your employability portfolio. In the United States alone, millions of job advertisements requiring Excel skills are posted every day. Research by Burning Glass Technologies and Capital One shows that digital skills lead to higher income and better employment opportunities. At a time when digital skills jobs are growing much faster than non-digital jobs, completing this specialization will position you way ahead of others.\n\nIn this Specialization, learners develop advanced Excel Skills for Business. Upon completing the four courses in this Specialization, learners can design sophisticated spreadsheets, including professional dashboards, and perform complex calculations using advanced Excel features and techniques. Learners have acquired the skills to manage large datasets efficiently, extract meaningful information from datasets, present data and extract information effectively. In addition, learners have mastered the skills needed to validate data and prevent errors in spreadsheets, create automation, apply advanced formulas and conditional logic to help make decisions and create spreadsheets that help forecast and model data.",
     "coursera": 4.9,
     "ratings_total": 83964,
     "rating_counts": {
@@ -397,7 +397,7 @@
       "learn/statistical-genomics"
     ],
     "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Be a next generation sequencing data scientist.. Master the tools and techniques at the forefront of ... Enroll for free.",
+    "description": "With genomics sparks a revolution in medical discoveries, it becomes imperative to be able to better understand the genome, and be able to leverage the data and information from genomic datasets. Genomic Data Science is the field that applies statistics and data science to the genome.\n\nThis Specialization covers the concepts and tools to understand, analyze, and interpret data from next generation sequencing experiments. It teaches the most common tools used in genomic data science including how to use the command line, along with a variety of software implementation tools like Python, R, and Bioconductor.\n\nThis Specialization is designed to serve as both a standalone introduction to genomic data science or as a perfect compliment to a primary degree or postdoc in biology, molecular biology, or genetics, for scientists in these fields seeking to gain familiarity in data science and statistical tools to better interact with the data in their everyday work.\n\nTo audit Genomic Data Science courses for free, visit https://www.coursera.org/jhu, click the course, click Enroll, and select Audit. Please note that you will not receive a Certificate of Completion if you choose to Audit.",
     "coursera": 4.5,
     "ratings_total": 9023,
     "rating_counts": {
@@ -420,7 +420,7 @@
       "learn/writing-editing-revising"
     ],
     "provider": "University of Michigan",
-    "description": "Offered by University of Michigan. Writing. Editing. Persuasion. Learn the mechanics and strategy of effective communication. Enroll for free.",
+    "description": "Perhaps the most important thing students and professionals of all kinds can do to improve their effectiveness is embrace the following advice: become good with words.\n\nThis series of courses targets the writing side of that recommendation. The skills it focuses on include everything from how to arrange a complex set of information in a reader-friendly way, to how to give and receive high-quality feedback, to how to consistently hit deadlines.",
     "coursera": 4.7,
     "ratings_total": 3399,
     "rating_counts": {
@@ -443,7 +443,7 @@
       "learn/english-communication-capstone"
     ],
     "provider": "Georgia Institute of Technology",
-    "description": "Offered by Georgia Institute of Technology. Improve Your English Communication Skills. Write and speak more professionally in English to ... Enroll for free.",
+    "description": "This Specialization helps you improve your professional communication in English for successful business interactions. Each course focuses on a particular area of communication in English: writing emails, speaking at meetings and interviews, giving presentations, and networking online. Whether you want to communicate to potential employers, employees, partners or clients, better English communication can help you achieve your language and professional goals. The Capstone course will focus especially on making those important connections to take your career or business to the next level. Make yourself more competitive by improving your English through this Specialization: Improve Your English Communication Skills.",
     "coursera": 4.7,
     "ratings_total": 30709,
     "rating_counts": {
@@ -466,7 +466,7 @@
       "learn/machine-learning-asset-management-alternative-data"
     ],
     "provider": "EDHEC Business School",
-    "description": "Offered by EDHEC Business School. The Data Science and Machine Learning for Asset Management Specialization has been designed to deliver a ... Enroll for free.",
+    "description": "The Data Science and Machine Learning for Asset Management Specialization has been designed to deliver a broad and comprehensive introduction to modern methods in Investment Management, with a particular emphasis on the use of data science and machine learning techniques to improve investment decisions.By the end of this specialization, you will have acquired the tools required for making sound investment decisions, with an emphasis not only on the foundational theory and underlying concepts, but also on practical applications and implementation. Instead of merely explaining the science, we help you build on that foundation in a practical manner, with an emphasis on the hands-on implementation of those ideas in the Python programming language through a series of dedicated lab sessions.",
     "coursera": 4.6,
     "ratings_total": 2566,
     "rating_counts": {
@@ -490,7 +490,7 @@
       "learn/spanish-vocabulary-project"
     ],
     "provider": "University of California, Davis",
-    "description": "Offered by University of California, Davis. Learn Spanish. Build a working vocabulary of 1,500 of the most used words and phrases. Enroll for free.",
+    "description": "¿Habla usted español? Spanish is the second most spoken language on earth, second only to Mandarin, and growing in use every day. This specialization is designed for the beginner who may have no experience with learning a second language but who wants to be able to read, write and speak Spanish for personal, travel or business use, or who just wants to learn a second language and build cultural awareness. The topical approach of each course allows learners to develop sets of vocabularies that will form the foundation for a broad understanding of the language. Learners will start with the basics, including common expressions, pronunciation and grammar, and work toward building a functional vocabulary of the 1500 most commonly used Spanish words. The specialization includes 4 courses that progressively build on the skills learned previously, and culminates in a project that allows learners to apply their knowledge and language skills.",
     "coursera": 4.5,
     "ratings_total": 4562,
     "rating_counts": {
@@ -512,7 +512,7 @@
       "learn/pca-machine-learning"
     ],
     "provider": "Imperial College London",
-    "description": "Offered by Imperial College London. Mathematics for Machine Learning. Learn about the prerequisite mathematics for applications in data ... Enroll for free.",
+    "description": "For a lot of higher level courses in Machine Learning and Data Science, you find you need to freshen up on the basics in mathematics - stuff you may have studied before in school or university, but which was taught in another context, or not very intuitively, such that you struggle to relate it to how it’s used in Computer Science. This specialization aims to bridge that gap, getting you up to speed in the underlying mathematics, building an intuitive understanding, and relating it to Machine Learning and Data Science.\n\nIn the first course on Linear Algebra we look at what linear algebra is and how it relates to data. Then we look through what vectors and matrices are and how to work with them.\n\nThe second course, Multivariate Calculus, builds on this to look at how to optimize fitting functions to get good fits to data. It starts from introductory calculus and then uses the matrices and vectors from the first course to look at data fitting.\n\nThe third course, Dimensionality Reduction with Principal Component Analysis, uses the mathematics from the first two courses to compress high-dimensional data. This course is of intermediate difficulty and will require Python and numpy knowledge.\n\nAt the end of this specialization you will have gained the prerequisite mathematical knowledge to continue your journey and take more advanced courses in machine learning.",
     "coursera": 4.6,
     "ratings_total": 21604,
     "rating_counts": {
@@ -534,7 +534,7 @@
       "learn/medical-billing-coding-essentials"
     ],
     "provider": "MedCerts",
-    "description": "Offered by MedCerts. Gain the Medical Billing and Coding Fundamentals. Prepare for a career in the Medical Billing industry by gaining an ... Enroll for free.",
+    "description": "Through this Specialization, students learn the essential skills of an Insurance Billing Specialist. Knowledge of human anatomy and medicine is necessary for any healthcare role, so students are also taught this terminology and structure. Additionally, this Specialization includes skills to stand out to employers by teaching professionalism, communication, and soft skills specific to an allied health environment.\n\nIMPORTANT: This specialization is not designed to prepare students for national certification. Enrollees will gain the foundational/fundamental knowledge on subject matter relevant to the profession. However, to gain industry certification, a more comprehensive program must be completed through enrollment via approved/eligible schools such as MedCerts.",
     "coursera": 4.7,
     "ratings_total": 2038,
     "rating_counts": {
@@ -556,7 +556,7 @@
       "learn/photography"
     ],
     "provider": "The Museum of Modern Art",
-    "description": "Offered by The Museum of Modern Art. Explore art and ideas of our time. Gain new knowledge and confidence in looking at modern and ... Enroll for free.",
+    "description": "In a rapidly changing global landscape, the ability to analyze and interpret complex visual information is vital. This Specialization offers a comprehensive framework for understanding the art of our time by embracing your curiosity and expanding your perspective on art.\n\nYou will explore three important topic areas—Modern Art, Contemporary Art, and Photography—hearing directly from experts in the field and from artists to see how they respond to the social and cultural shifts that define our world. You won’t just learn art history, you will develop a toolkit for understanding the ideas, materials, and strategies that shape art and visual culture today.",
     "coursera": 4.8,
     "ratings_total": 13415,
     "rating_counts": {
@@ -579,7 +579,7 @@
       "learn/music-production-capstone"
     ],
     "provider": "Berklee",
-    "description": "Offered by Berklee. Develop Your Creativity as a Music Producer . Learn the art and technology of music production to create professional ... Enroll for free.",
+    "description": "This Specialization will give you the knowledge and tools you need to record and produce professional sounding music. You will begin by developing your identity, vision, and intention as an artist and producer. Next, you will learn the technical aspects of music production, including how sound is translated into audio signals, recording techniques, and effects such as reverb, delay, and compression. You will also learn how to use the industry standard Digital Audio Workstation, Pro Tools, to create professional recordings. Finally, you will apply the knowledge and tools you gained in a culminating 4-week Capstone where you will complete a project beginning at the pre-production stage through the recording, mixing, and mastering stages.",
     "coursera": 4.8,
     "ratings_total": 3958,
     "rating_counts": {
@@ -603,7 +603,7 @@
       "learn/cplusplus-crypto-v"
     ],
     "provider": "University of London",
-    "description": "Build a Crypto-Trading Platform with C++. Develop Object Oriented programming and data handling skills in C++ through an exciting worked example Enroll for free.",
+    "description": "In this 5-course specialisation, you will develop various C++ programming skills. Rather than building many small programs as you will in other courses, we have taken a different approach: you will create a single, extensive program through the five courses. The program will be a simplified cryptocurrency exchange platform. We will cover the following learning objectives:\n\nUse control flow to build interactive, multi-branched, iterated programs\n\nSelect appropriate data types to model the trading platform's information\n\nConvert algorithms from pseudo-code to C++ and test them\n\nUse classes to combine data and functions and to model interactions between different parts of a program\n\nUnderstand how to construct an extensive program from multiple modules\n\nThe content for this specialisation is taken from the University of London's online BSc Computer Science degree. If you complete the courses and eventually take the course 'Object Oriented Programming' in the degree, you progress should be carried across.",
     "coursera": 4.7,
     "ratings_total": 357,
     "rating_counts": {
@@ -626,7 +626,7 @@
       "learn/git-distributed-development"
     ],
     "provider": "The Linux Foundation",
-    "description": "Offered by The Linux Foundation. Learn How To Develop Open Source Software. Get the skills and knowledge you need to develop open source ... Enroll for free.",
+    "description": "The Open Source Software Development, Linux and Git Specialization will give you a strong foundation for working comfortably and productively in open source development communities. By completing the Specialization, you’ll have a better understanding of the Linux environment, as well as methods and tools required to successfully use it, and you’ll know how to use Git, the distributed version control system.\n\nUpon completion of this Specialization, you will receive a certificate from Coursera as well as a digital badge from The Linux Foundation recognizing your proficiency in open source software development, Linux environment and Git. Use your verified digital badge to promote your achievement online, and access job insights related to your new skills.",
     "coursera": 4.6,
     "ratings_total": 4274,
     "rating_counts": {
@@ -651,7 +651,7 @@
       "learn/people-soft-skills-assessment"
     ],
     "provider": "IBM",
-    "description": "Offered by IBM. Develop key power skills to boost your work life. Master powerful people and soft skills for achieving professional success. Enroll for free.",
+    "description": "Knowledge of soft skills or people Skills are increasingly coming into focus and being recognized as critical for success - hence at IBM we call them \"Success Skills\", and categorize them as \"Hot Skills\".\n\nA research by Harvard University, Carnegie Foundation and Stanford Research Center has concluded that 85% of job success comes from having well developed soft skills and people skills,and only 15% of job success comes from Technical skills and knowledge (hard skills).\n\nThis specialization is aimed at helping you develop these powerful people and soft skills and behaviors that include:\n\n• creating & delivering impactful presentations;\n• working professionally to deliver quality work & experiences;\n• collaborating effectively with teams;\n• communicating productively and efficiently;\n• dealing with challenges, solving problems & implementing solutions.\n\nThe program is made up of 5 short courses that you can take in any order, followed by a final assessment course. Upon completing this specialization, you will have developed knowledge and demonstrated an understanding of these essential skills.\n\nThis specialization can be taken by anyone no matter your age or work experience. And is especially beneficial for those entering the workforce or in early stages of their careers.\n\nThere are no course pre-requisites and this course can be completed either using the Coursera mobile app or a web browser on a laptop/desktop/tablet/mobile device.",
     "coursera": 4.7,
     "ratings_total": 6678,
     "rating_counts": {
@@ -673,7 +673,7 @@
       "learn/openai-custom-gpts"
     ],
     "provider": "Vanderbilt University",
-    "description": "Offered by Vanderbilt University. Law's Generative AI Edge. Harness Generative AI to transform legal research and practice Enroll for free.",
+    "description": "Step into the cutting-edge intersection of law and technology with the \"Prompt Engineering for Law\" specialization, designed for legal professionals seeking to harness the power of Generative AI. This course introduces the foundations of Generative AI, exploring its burgeoning role in legal applications from contract analysis to litigation support. Dive into the ethical considerations and privacy concerns intrinsic to the legal profession, and gain proficiency in crafting targeted prompts to leverage AI in augmenting your legal practice efficiently. Prepare not just for the changes at hand, but for a future of perpetual advancement, cultivating a mindset of ceaseless curiosity that empowers you to adapt and thrive alongside rapid technological evolution. Whether enhancing due diligence processes or synthesizing complex legal research, you will emerge from this specialization as an innovator, ready to carve a niche in the technologically driven landscape of law.",
     "coursera": 4.8,
     "ratings_total": 9162,
     "rating_counts": {
@@ -696,7 +696,7 @@
       "learn/speak-to-inspire-ceremonial-motivational-speeches"
     ],
     "provider": "University of Washington",
-    "description": "Offered by University of Washington. Become an Excellent Public Speaker. Master techniques for designing and delivering clear and compelling ... Enroll for free.",
+    "description": "Good speaking is your most enduring job skill. This four-course specialization will provide you with the instruction, experience, and practice to develop and deliver compelling presentations. Drawing from the established knowledge in communication, rhetoric, linguistics, and argumentation, each course balances proven ideas with lots of speech practice.\n\nThe courses in this specializations should help speakers at all levels. If you are nervous about public speaking, this is for you! I have spent an entire career helping nervous novice speakers grow into confident communicators. We slowly work up specific skills that you can practice multiple times before putting together a longer speech.",
     "coursera": 4.7,
     "ratings_total": 3410,
     "rating_counts": {
@@ -719,7 +719,7 @@
       "learn/complete-reinforcement-learning-system"
     ],
     "provider": "University of Alberta",
-    "description": "Master the Concepts of Reinforcement Learning. Implement a complete RL solution and understand how to apply AI tools to solve real-world ... Enroll for free.",
+    "description": "The Reinforcement Learning Specialization consists of 4 courses exploring the power of adaptive learning systems and artificial intelligence (AI).\n\nHarnessing the full potential of artificial intelligence requires adaptive learning systems. Learn how Reinforcement Learning (RL) solutions help solve real-world problems through trial-and-error interaction by implementing a complete RL solution from beginning to end.\n\nBy the end of this Specialization, learners will understand the foundations of much of modern probabilistic artificial intelligence (AI) and be prepared to take more advanced courses or to apply AI tools and ideas to real-world problems. This content will focus on “small-scale” problems in order to understand the foundations of Reinforcement Learning, as taught by world-renowned experts at the University of Alberta, Faculty of Science.\n\nThe tools learned in this Specialization can be applied to game development (AI), customer interaction (how a website interacts with customers), smart assistants, recommender systems, supply chain, industrial control, finance, oil & gas pipelines, industrial control systems, and more.",
     "coursera": 4.7,
     "ratings_total": 5687,
     "rating_counts": {
@@ -742,7 +742,7 @@
       "learn/ableton-live"
     ],
     "provider": "Berklee",
-    "description": "Offered by Berklee. Write, perform, and record original music. Learn how to transform your ideas and emotions into songs that are uniquely you Enroll for free.",
+    "description": "Do you have a song in your heart that you want to share it with others? In the Singer/Songwriter specialization, you will learn all the skills you need to write, perform, and record your own original music. You’ll begin by learning how to play the guitar to accompany yourself in Guitar for Beginners. You’ll learn how to play chords and scales, as well as strumming patterns and finger picking patterns. In Singing Popular Music, you’ll explore your voice and develop your own personal style. You’ll learn how to sing properly, mastering the correct techniques and breath support. From there, you’ll hone your writing craft, focusing on lyrics. You’ll learn about stressed and unstressed syllables, rhyme schemes, and lyrical phrasing.You’ll also record into a Digital Audio Workstation, focusing on Ableton Live and capturing both MIDI and real instruments into your DAW to record and share your ideas with the world.",
     "coursera": 4.8,
     "ratings_total": 4599,
     "rating_counts": {
@@ -764,7 +764,7 @@
       "learn/computational-and-graphical-models-in-probability"
     ],
     "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Master Statistical Methods for Data Analysis. Gain advanced skills in probability, statistical ... Enroll for free.",
+    "description": "This Specialization is intended for students and professionals in computer science and data science seeking to develop advanced skills in probability and statistical modeling. Through three comprehensive courses, you will cover essential topics such as joint probability distributions, expectation, simulation techniques, exponential random graph models, and probabilistic graphical models. These courses will prepare you to analyze complex data structures, conduct hypothesis testing, and implement statistical methods in real-world scenarios. By the end of the Specialization, you will be equipped with the practical tools and theoretical knowledge needed to make informed decisions based on data analysis, enhancing your capabilities in both academic and industry settings. Additionally, you will gain hands-on experience with programming tools like R, which is widely used in the industry for statistical computing and graphics, making you a competitive candidate for roles that require data analysis, modeling, and interpretation skills in technology-driven environments.",
     "coursera": 5.0,
     "ratings_total": 8,
     "rating_counts": {
