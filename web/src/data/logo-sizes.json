@@ -1658,5 +1658,21 @@
   "alignor": {
     "tile": "/logos/tile/alignor.png",
     "full": "/logos/full/alignor.png"
+  },
+  "international-institute-of-information-technology-hyderabad": {
+    "tile": "/logos/tile/international-institute-of-information-technology-hyderabad.jpg",
+    "full": "/logos/full/international-institute-of-information-technology-hyderabad.jpg"
+  },
+  "king-abdullah-university-of-science-and-technology": {
+    "tile": "/logos/tile/king-abdullah-university-of-science-and-technology.jpg",
+    "full": "/logos/full/king-abdullah-university-of-science-and-technology.jpg"
+  },
+  "brightline-initiative": {
+    "tile": "/logos/tile/brightline-initiative.png",
+    "full": "/logos/full/brightline-initiative.png"
+  },
+  "university-of-nebraska": {
+    "tile": "/logos/tile/university-of-nebraska.jpg",
+    "full": "/logos/full/university-of-nebraska.jpg"
   }
 }
