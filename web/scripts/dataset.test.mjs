@@ -39,6 +39,7 @@ const groupings = {
     title: 'Program S',
     type: 'specialization',
     provider: 'Provider',
+    description: 'SECRET PROGRAM MARKETING',
     url: 'https://www.coursera.org/specializations/s',
     courses: ['learn/a', 'learn/empty'],
     coursera: 4.7,
@@ -68,6 +69,7 @@ test('carries the measurements and the identifiers', () => {
 test('never includes third-party prose, marks or photos', () => {
   assert.ok(!serialized.includes('SECRET REVIEW'));
   assert.ok(!serialized.includes('SECRET MARKETING'));
+  assert.ok(!serialized.includes('SECRET PROGRAM MARKETING'));
   assert.ok(!serialized.includes('cdn.example'));
   assert.ok(!serialized.includes('/logos/'));
   assert.deepEqual(Object.keys(dataset.courses[0]).sort(), [

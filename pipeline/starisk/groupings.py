@@ -102,9 +102,9 @@ def extract_grouping(
 
     A program has no written reviews of its own — Coursera renders the review
     widget of whichever course is selected — so this never stores a score. What
-    it does store is the page's own aggregate: the pooled rating Coursera shows
-    for the bundle, and the population behind it. That is the one number a
-    program has that is not derived from its courses.
+    it does store is the page's own metadata and aggregate: title, description,
+    provider, and the pooled rating Coursera shows for the bundle. That is the
+    one number a program has that is not derived from its courses.
 
     Members are classified, not prefixed: a bundle can contain a Guided Project,
     and the page links it under `/learn/` like any course. `projects` is the
@@ -136,6 +136,9 @@ def extract_grouping(
     provider = details.get("provider")
     if provider:
         grouping["provider"] = provider
+    description = details.get("description")
+    if description:
+        grouping["description"] = description
 
     aggregate = extract_aggregate(html)
     if aggregate["rating"] is not None:

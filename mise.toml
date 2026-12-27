@@ -224,7 +224,9 @@ run = "sudo systemd-run --unit=starisk-manual --collect --property=SyslogIdentif
 
 [tasks."ops:follow"]
 description = "Follow the journal of a running crawl"
-run = "sudo journalctl -t starisk-nightly -f -n 40"
+# --no-pager: journalctl would otherwise hand the follow stream to less, which
+# grabs keystrokes and cursor keys until it is quit.
+run = "sudo journalctl -t starisk-nightly -f -n 40 --no-pager"
 
 [tasks."ops:last"]
 description = "The last run's record"
