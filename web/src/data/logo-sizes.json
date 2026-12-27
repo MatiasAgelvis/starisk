@@ -1526,5 +1526,81 @@
   "university-of-oxford": {
     "tile": "/logos/tile/university-of-oxford.jpg",
     "full": "/logos/full/university-of-oxford.jpg"
+  },
+  "the-george-washington-university": {
+    "tile": "/logos/tile/the-george-washington-university.png",
+    "full": "/logos/full/the-george-washington-university.png"
+  },
+  "uso": {
+    "tile": "/logos/tile/uso.png",
+    "full": "/logos/full/uso.png"
+  },
+  "imd-international-institute-for-management-development": {
+    "tile": "/logos/tile/imd-international-institute-for-management-development.png",
+    "full": "/logos/full/imd-international-institute-for-management-development.png"
+  },
+  "digital-auto": {
+    "tile": "/logos/tile/digital-auto.jpg",
+    "full": "/logos/full/digital-auto.jpg"
+  },
+  "futurethink": {
+    "tile": "/logos/tile/futurethink.png",
+    "full": "/logos/full/futurethink.png"
+  },
+  "roi-training": {
+    "tile": "/logos/tile/roi-training.jpg",
+    "full": "/logos/full/roi-training.jpg"
+  },
+  "indiaai": {
+    "tile": "/logos/tile/indiaai.jpg",
+    "full": "/logos/full/indiaai.jpg"
+  },
+  "insper": {
+    "tile": "/logos/tile/insper.png",
+    "full": "/logos/full/insper.png"
+  },
+  "openai": {
+    "tile": "/logos/tile/openai.png",
+    "full": "/logos/full/openai.png"
+  },
+  "data-universe": {
+    "tile": "/logos/tile/data-universe.png",
+    "full": "/logos/full/data-universe.png"
+  },
+  "hao-test-inst": {
+    "tile": "/logos/tile/hao-test-inst.jpg",
+    "full": "/logos/full/hao-test-inst.jpg"
+  },
+  "isaca": {
+    "tile": "/logos/tile/isaca.png",
+    "full": "/logos/full/isaca.png"
+  },
+  "mehmet-ozkaya": {
+    "tile": "/logos/tile/mehmet-ozkaya.jpg",
+    "full": "/logos/full/mehmet-ozkaya.jpg"
+  },
+  "tom-phillips": {
+    "tile": "/logos/tile/tom-phillips.png",
+    "full": "/logos/full/tom-phillips.png"
+  },
+  "universidad-ort-uruguay": {
+    "tile": "/logos/tile/universidad-ort-uruguay.jpg",
+    "full": "/logos/full/universidad-ort-uruguay.jpg"
+  },
+  "bryan-krausen": {
+    "tile": "/logos/tile/bryan-krausen.jpg",
+    "full": "/logos/full/bryan-krausen.jpg"
+  },
+  "google-ar-vr": {
+    "tile": "/logos/tile/google-ar-vr.jpg",
+    "full": "/logos/full/google-ar-vr.jpg"
+  },
+  "vmware": {
+    "tile": "/logos/tile/vmware.jpg",
+    "full": "/logos/full/vmware.jpg"
+  },
+  "paulo-dichone": {
+    "tile": "/logos/tile/paulo-dichone.jpg",
+    "full": "/logos/full/paulo-dichone.jpg"
   }
 }
