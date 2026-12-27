@@ -49,6 +49,21 @@ const reasons = [
 ].filter(Boolean);
 const verdicts = program.verdicts ?? { 'holds-up': 0, padded: 0, inflated: 0 };
 const inside = verdicts['holds-up'] + verdicts.padded + verdicts.inflated;
+
+// Same collapse as the course page's About block: cut on a sentence boundary,
+// not a character count.
+const aboutText = (program.description ?? '').trim();
+const TARGET = 260;
+
+function splitDescription(text: string) {
+  if (text.length <= TARGET + 120) return { head: text, tail: '' };
+  const found = text.slice(TARGET).search(/[.!?](?=\s)/);
+  if (found === -1) return { head: text, tail: '' };
+  const cut = TARGET + found + 1;
+  return { head: text.slice(0, cut).trim(), tail: text.slice(cut).trim() };
+}
+
+const about = splitDescription(aboutText);
 const description =
   average == null
     ? `${program.title}: ${program.total} ${units}, none with written reviews yet.`
@@ -150,6 +165,23 @@ const description =
             <span class="badge badge-error badge-sm">Inflated {verdicts.inflated}</span>
           )}
         </p>
+      )
+    }
+
+    {
+      about.head && (
+        <section class="mt-8">
+          <h2 class="font-display text-xl font-bold">About this program</h2>
+          <p class="mt-2 whitespace-pre-line text-base-content/80">{about.head}</p>
+          {about.tail && (
+            <details class="mt-2">
+              <summary class="cursor-pointer text-sm text-base-content/60 hover:text-base-content">
+                Read more
+              </summary>
+              <p class="mt-2 whitespace-pre-line text-base-content/80">{about.tail}</p>
+            </details>
+          )}
+        </section>
       )
     }
 
