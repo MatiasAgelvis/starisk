@@ -1502,5 +1502,29 @@
   "saviynt": {
     "tile": "/logos/tile/saviynt.png",
     "full": "/logos/full/saviynt.png"
+  },
+  "international-telecommunication-union": {
+    "tile": "/logos/tile/international-telecommunication-union.jpg",
+    "full": "/logos/full/international-telecommunication-union.jpg"
+  },
+  "iit-bombay": {
+    "tile": "/logos/tile/iit-bombay.png",
+    "full": "/logos/full/iit-bombay.png"
+  },
+  "osmosis": {
+    "tile": "/logos/tile/osmosis.png",
+    "full": "/logos/full/osmosis.png"
+  },
+  "pepsico": {
+    "tile": "/logos/tile/pepsico.png",
+    "full": "/logos/full/pepsico.png"
+  },
+  "indian-institute-of-science": {
+    "tile": "/logos/tile/indian-institute-of-science.png",
+    "full": "/logos/full/indian-institute-of-science.png"
+  },
+  "university-of-oxford": {
+    "tile": "/logos/tile/university-of-oxford.jpg",
+    "full": "/logos/full/university-of-oxford.jpg"
   }
 }
