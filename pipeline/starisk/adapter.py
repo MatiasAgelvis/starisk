@@ -22,6 +22,7 @@ import unicodedata
 from contextlib import suppress
 from datetime import datetime, timezone
 from html import unescape
+from html.parser import HTMLParser
 
 REVIEW_CARD = 'data-e2e="review-table-card"'
 CML_VIEWER = 'data-testid="cml-viewer"'
@@ -466,6 +467,106 @@ def extract_title(html: str) -> str | None:
 
     match = _TITLE_TAG.search(html)
     return _clean_title(match.group(1)) if match else None
+
+
+class _CmlText(HTMLParser):
+    """Flatten Coursera's CML HTML into paragraphs and bullet lines."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self.in_li = False
+
+    def _newlines(self, count: int) -> None:
+        if not self.parts:
+            return
+        tail = "".join(self.parts[-3:])
+        if not tail.endswith("\n" * count):
+            self.parts.append("\n" * count)
+
+    def handle_starttag(self, tag: str, attrs) -> None:
+        if tag in ("text", "heading") and not self.in_li:
+            self._newlines(2)
+        elif tag == "list":
+            self._newlines(1)
+        elif tag == "li":
+            self._newlines(1)
+            self.parts.append("• ")
+            self.in_li = True
+        elif tag == "br":
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("text", "heading") and not self.in_li:
+            self._newlines(2)
+        elif tag == "li":
+            self.in_li = False
+            self._newlines(1)
+        elif tag == "list":
+            self._newlines(2)
+
+    def handle_data(self, data: str) -> None:
+        text = re.sub(r"\s+", " ", data)
+        if not text.strip():
+            return
+        if self.parts and self.parts[-1].endswith("\n"):
+            text = text.lstrip()
+        self.parts.append(text)
+
+    def text(self) -> str:
+        lines = [
+            re.sub(r"[ \t]+", " ", line).strip()
+            for line in "".join(self.parts).splitlines()
+        ]
+        out: list[str] = []
+        for line in lines:
+            if line:
+                out.append(line)
+            elif out and out[-1]:
+                out.append("")
+        return "\n".join(out).strip()
+
+
+def cml_to_text(value: str) -> str:
+    """Plain text from a Coursera CML description body."""
+    parser = _CmlText()
+    try:
+        parser.feed(value)
+        parser.close()
+    except Exception:  # noqa: BLE001 - malformed markup still keeps what parsed
+        pass
+    return parser.text()
+
+
+def extract_program_description(html: str) -> str | None:
+    """The full program description from the page's embedded Apollo state.
+
+    Program JSON-LD carries only Coursera's meta summary (about 160 characters,
+    cut with `...` and ending in `Enroll for free.`). The complete copy lives in
+    `DescriptionPage_*.cmlDescription.cmlValue`; decode just that value rather than
+    parsing the whole state blob.
+    """
+    marker = '"cmlDescription":'
+    decoder = json.JSONDecoder()
+    start = 0
+    while True:
+        index = html.find(marker, start)
+        if index < 0:
+            return None
+        position = index + len(marker)
+        while position < len(html) and html[position].isspace():
+            position += 1
+        try:
+            value, end = decoder.raw_decode(html, position)
+        except (json.JSONDecodeError, ValueError):
+            start = position
+            continue
+        start = end
+        raw = value.get("cmlValue") if isinstance(value, dict) else None
+        if isinstance(raw, str) and raw.strip():
+            text = cml_to_text(raw)
+            if text:
+                return text
 
 
 def _brand_name(candidate) -> str | None:
