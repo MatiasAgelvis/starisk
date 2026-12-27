@@ -43,6 +43,30 @@ test('the lookup payload keeps only what the island draws', () => {
   assert.equal(program.projectCount, 0);
 });
 
+test('carries the scraped program description for the detail page', () => {
+  const [program] = buildGroupings(
+    {
+      'specializations/a': {
+        title: 'Program A',
+        description: 'Offered by Test U. Learn things.',
+        courses: ['learn/one'],
+      },
+    },
+    scores,
+  );
+
+  assert.equal(program.description, 'Offered by Test U. Learn things.');
+});
+
+test('a program without a description stays null', () => {
+  const [program] = buildGroupings(
+    { 'specializations/a': { title: 'Program A', courses: ['learn/one'] } },
+    scores,
+  );
+
+  assert.equal(program.description, null);
+});
+
 test('names each member’s family and counts them', () => {
   const [program] = buildGroupings(
     {

@@ -36,6 +36,7 @@ RATED_PAGE = (
     '<meta property="og:title" content="Algorithms">'
     '<script type="application/ld+json">'
     '{"@type":"Product","name":"Algorithms",'
+    '"description":"Offered by Test U. Learn algorithms.",'
     '"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":3408}}'
     "</script>"
     '<a href="/learn/algorithms-part1" data-e2e="sdp-course-list-link">A</a>'
@@ -104,6 +105,7 @@ class ExtractGroupingTest(unittest.TestCase):
 
         self.assertEqual(grouping["coursera"], 4.7)
         self.assertEqual(grouping["ratings_total"], 3408)
+        self.assertEqual(grouping["description"], "Offered by Test U. Learn algorithms.")
         # The page's review widget belongs to one of its courses, so nothing that
         # looks like a score may come out of here.
         self.assertNotIn("starisk", grouping)
@@ -112,6 +114,11 @@ class ExtractGroupingTest(unittest.TestCase):
 
     def test_a_page_without_courses_is_not_a_program(self):
         self.assertIsNone(extract_grouping("<html></html>", "specializations/empty"))
+
+    def test_a_page_without_a_description_omits_the_field(self):
+        grouping = extract_grouping(PAGE, "specializations/algorithms")
+
+        self.assertNotIn("description", grouping)
 
     def test_boilerplate_titles_are_not_programs(self):
         html = (
