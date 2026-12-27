@@ -2,11 +2,20 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from starisk.cache import store_page
 from starisk.logos import localize_images, prune_base_logos, sniff_extension
 from starisk.naming import provider_slug
 
 PNG = b"\x89PNG\r\n\x1a\n" + b"0" * 32
 WEBP = b"RIFF\x00\x00\x00\x00WEBP" + b"0" * 32
+AVIF = b"\x00\x00\x00\x1cftypavif" + b"0" * 32
+TIFF = b"II*\x00" + b"0" * 32
+
+PAGE = (
+    '<img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/'
+    'https://coursera-university-assets.s3.amazonaws.com/aa/bb/logo.png'
+    '?auto=format%2Ccompress&amp;dpr=1&amp;w=28&amp;h=28" alt=""/>'
+)
 
 
 class ProviderSlugTest(unittest.TestCase):
@@ -30,6 +39,7 @@ class SniffTest(unittest.TestCase):
         self.assertEqual(sniff_extension(PNG), ".png")
         self.assertEqual(sniff_extension(b"\xff\xd8\xff\xe0rest"), ".jpg")
         self.assertEqual(sniff_extension(WEBP), ".webp")
+        self.assertEqual(sniff_extension(AVIF), ".avif")
         self.assertEqual(sniff_extension(b"GIF89a...."), ".gif")
         self.assertEqual(sniff_extension(b'  <svg xmlns="...">'), ".svg")
 
@@ -177,6 +187,83 @@ class LocalizeTest(unittest.TestCase):
 
             self.assertEqual(scores["learn/a"]["image"], "https://cdn/y.png")
             self.assertEqual(list(Path(tmp).iterdir()), [])
+
+    def test_a_broken_lockup_falls_back_to_the_cached_header_mark(self):
+        scores = {
+            "learn/a": {
+                "provider": "Jordan University of Science and Technology",
+                "image": "https://proxy/broken.pn",
+            }
+        }
+        calls, logged = [], []
+
+        def fetch(url):
+            calls.append(url)
+            if "broken" in url:
+                raise RuntimeError("HTTP 400 for broken")
+            return PNG
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cache, out = root / "cache", root / "out"
+            store_page("learn/a", PAGE, cache)
+            localize_images(
+                scores,
+                fetch=fetch,
+                out_dir=out,
+                cache_dir=cache,
+                log=logged.append,
+            )
+
+            self.assertEqual(
+                scores["learn/a"]["image"],
+                "/logos/jordan-university-of-science-and-technology.png",
+            )
+            self.assertTrue((out / "jordan-university-of-science-and-technology.png").exists())
+
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(
+            calls[1],
+            "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/"
+            "https://coursera-university-assets.s3.amazonaws.com/aa/bb/logo.png",
+        )
+        self.assertEqual(logged, [])
+
+    def test_a_tiff_course_photo_falls_back_to_the_cached_header_mark(self):
+        scores = {
+            "learn/a": {
+                "provider": "The World Bank Group",
+                "image": "https://cdn/CrossRiver.jpg",
+            }
+        }
+
+        def fetch(url):
+            if "CrossRiver" in url:
+                return TIFF
+            return PNG
+
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cache, out = root / "cache", root / "out"
+            store_page("learn/a.landing", PAGE, cache)
+            localize_images(
+                scores,
+                fetch=fetch,
+                out_dir=out,
+                cache_dir=cache,
+                log=lambda *_: None,
+            )
+
+            self.assertEqual(scores["learn/a"]["image"], "/logos/the-world-bank-group.png")
+
+    def test_avif_lockups_are_kept(self):
+        scores = {"learn/a": {"provider": "Genentech", "image": "https://cdn/genlogo.png"}}
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            localize_images(scores, fetch=lambda _: AVIF, out_dir=out, log=lambda *_: None)
+
+            self.assertEqual(scores["learn/a"]["image"], "/logos/genentech.avif")
+            self.assertTrue((out / "genentech.avif").exists())
 
     def test_a_serialized_provider_is_not_a_filename(self):
         # An old crawl stored the JSON-LD person blob as the provider; the logo
