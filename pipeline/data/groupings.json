@@ -1,4 +1,780 @@
 {
+  "professional-certificates/ibm-data-science": {
+    "key": "professional-certificates/ibm-data-science",
+    "type": "professional-certificate",
+    "title": "IBM Data Science",
+    "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+    "courses": [
+      "learn/what-is-datascience",
+      "learn/open-source-tools-for-data-science",
+      "learn/data-science-methodology",
+      "learn/python-for-applied-data-science-ai",
+      "learn/python-project-for-data-science",
+      "learn/sql-data-science",
+      "learn/data-analysis-with-python",
+      "learn/python-for-data-visualization",
+      "learn/machine-learning-with-python",
+      "learn/applied-data-science-capstone",
+      "learn/generative-ai-elevate-your-data-science-career",
+      "learn/career-guide-and-interview-prep-for-data-science-pc"
+    ],
+    "provider": "IBM",
+    "description": "Offered by IBM. Prepare for a career as a data scientist. Build job-ready skills – and must-have AI skills – for an in-demand career. Earn a ... Enroll for free.",
+    "coursera": 4.6,
+    "ratings_total": 259925,
+    "rating_counts": {
+      "1": 3301,
+      "2": 3400,
+      "3": 10856,
+      "4": 50090,
+      "5": 192278
+    }
+  },
+  "professional-certificates/ibm-enterprise-ai-transformation-and-consulting": {
+    "key": "professional-certificates/ibm-enterprise-ai-transformation-and-consulting",
+    "type": "professional-certificate",
+    "title": "IBM Enterprise AI Transformation and Consulting",
+    "url": "https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting",
+    "courses": [
+      "learn/the-ai-transformation-advisor",
+      "learn/identify-and-prioritize-ai-opportunities",
+      "learn/assess-ai-readiness",
+      "learn/design-ai-transformation-roadmaps",
+      "learn/ai-business-cases-and-roi-models",
+      "learn/ai-governance-risk-and-executive-communication",
+      "learn/ai-transformation-advisory-package"
+    ],
+    "provider": "IBM",
+    "description": "Offered by IBM. Become an AI Transformation Consultant. Build the AI strategy skills for the right projects, roadmap, and ROI, with no ... Enroll for free.",
+    "coursera": 3.3,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 11
+    }
+  },
+  "specializations/-finance": {
+    "key": "specializations/-finance",
+    "type": "specialization",
+    "title": "Finance",
+    "url": "https://www.coursera.org/specializations/-finance",
+    "courses": [
+      "learn/market-microstructure",
+      "learn/asset-pricing-fundamentals",
+      "learn/asset-pricing-models"
+    ],
+    "provider": "Università di Napoli Federico II",
+    "description": "Offered by Università di Napoli Federico II. Launch your Career in Finance. Acquire the key analytical and empirical methods for ... Enroll for free.",
+    "coursera": 4.4,
+    "ratings_total": 15,
+    "rating_counts": {
+      "1": 0,
+      "2": 2,
+      "3": 1,
+      "4": 0,
+      "5": 12
+    }
+  },
+  "specializations/3d-printing-additive-manufacturing": {
+    "key": "specializations/3d-printing-additive-manufacturing",
+    "type": "specialization",
+    "title": "3D Printing and Additive Manufacturing",
+    "url": "https://www.coursera.org/specializations/3d-printing-additive-manufacturing",
+    "courses": [
+      "learn/3d-printing-revolution",
+      "learn/3d-printing-applications",
+      "learn/3d-printing-software",
+      "learn/3d-print-hardware"
+    ],
+    "provider": "University of Illinois Urbana-Champaign",
+    "description": "Offered by University of Illinois Urbana-Champaign. Turn Your Ideas into Objects with 3D Printing. Obtain a rich understanding of what 3D ... Enroll for free.",
+    "coursera": 4.6,
+    "ratings_total": 3083,
+    "rating_counts": {
+      "1": 57,
+      "2": 46,
+      "3": 116,
+      "4": 571,
+      "5": 2293
+    }
+  },
+  "specializations/3ds-max-architectural-rendering-masterclass": {
+    "key": "specializations/3ds-max-architectural-rendering-masterclass",
+    "type": "specialization",
+    "title": "3ds Max Architectural Rendering Masterclass",
+    "url": "https://www.coursera.org/specializations/3ds-max-architectural-rendering-masterclass",
+    "courses": [
+      "learn/3ds-max-architecture-model-refine-create",
+      "learn/3ds-max-interior-design-model-create-spaces",
+      "learn/3ds-max-interior-design-model-arrange-refine",
+      "learn/3ds-max-architecture-model-texture-light"
+    ],
+    "provider": "EDUCBA",
+    "description": "Offered by EDUCBA. Master 3D Interior Design Visualization. Create photorealistic interiors using 3ds Max modeling, texturing, and lighting ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 73,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 67
+    }
+  },
+  "specializations/ai-agents-mode-context-protocol": {
+    "key": "specializations/ai-agents-mode-context-protocol",
+    "type": "specialization",
+    "title": "AI Agents with Model Context Protocol & Typescript",
+    "url": "https://www.coursera.org/specializations/ai-agents-mode-context-protocol",
+    "courses": [
+      "learn/ai-agents-with-model-context-protocol",
+      "learn/prompt-engineering",
+      "learn/claude-code",
+      "learn/trustworthy-generative-ai"
+    ],
+    "provider": "Vanderbilt University",
+    "description": "Offered by Vanderbilt University. Build Reliable AI Agents With TypeScript & MCP. Master TypeScript and MCP patterns to build AI agents that ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 9659,
+    "rating_counts": {
+      "1": 96,
+      "2": 52,
+      "3": 190,
+      "4": 1179,
+      "5": 8142
+    }
+  },
+  "specializations/ai-healthcare": {
+    "key": "specializations/ai-healthcare",
+    "type": "specialization",
+    "title": "AI in Healthcare",
+    "url": "https://www.coursera.org/specializations/ai-healthcare",
+    "courses": [
+      "learn/intro-to-healthcare",
+      "learn/introduction-clinical-data",
+      "learn/fundamental-machine-learning-healthcare",
+      "learn/evaluations-ai-applications-healthcare",
+      "learn/ai-in-healthcare-capstone"
+    ],
+    "provider": "Stanford Online",
+    "description": "Offered by Stanford Online. Artificial intelligence (AI) has transformed industries around the world, and has the potential to radically ... Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 3421,
+    "rating_counts": {
+      "1": 38,
+      "2": 31,
+      "3": 102,
+      "4": 517,
+      "5": 2733
+    }
+  },
+  "specializations/algorithms": {
+    "key": "specializations/algorithms",
+    "type": "specialization",
+    "title": "Algorithms",
+    "url": "https://www.coursera.org/specializations/algorithms",
+    "courses": [
+      "learn/algorithms-divide-conquer",
+      "learn/algorithms-graphs-data-structures",
+      "learn/algorithms-greedy",
+      "learn/algorithms-npcomplete"
+    ],
+    "provider": "Stanford Online",
+    "description": "Offered by Stanford Online. Learn To Think Like A Computer Scientist. Master the fundamentals of the design and analysis of algorithms. Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 9458,
+    "rating_counts": {
+      "1": 77,
+      "2": 45,
+      "3": 163,
+      "4": 1201,
+      "5": 7972
+    }
+  },
+  "specializations/computer-fundamentals": {
+    "key": "specializations/computer-fundamentals",
+    "type": "specialization",
+    "title": "Fundamentals of Computing",
+    "url": "https://www.coursera.org/specializations/computer-fundamentals",
+    "courses": [
+      "learn/interactive-python-1",
+      "learn/interactive-python-2",
+      "learn/principles-of-computing-1",
+      "learn/principles-of-computing-2",
+      "learn/algorithmic-thinking-1",
+      "learn/algorithmic-thinking-2",
+      "learn/fundamentals-of-computing-capstone"
+    ],
+    "provider": "Rice University",
+    "description": "Offered by Rice University. Prepare for Advanced Computer Science Courses. Learn how to program and think like a Computer Scientist Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 6212,
+    "rating_counts": {
+      "1": 78,
+      "2": 35,
+      "3": 139,
+      "4": 638,
+      "5": 5322
+    }
+  },
+  "specializations/data-science-fundamentals": {
+    "key": "specializations/data-science-fundamentals",
+    "type": "specialization",
+    "title": "Data Science Fundamentals",
+    "url": "https://www.coursera.org/specializations/data-science-fundamentals",
+    "courses": [
+      "learn/intro-analyticthinking-datascience-datamining",
+      "learn/predictive-modeling-model-fitting-regression-analysis",
+      "learn/cluster-analysis-association-mining-and-model-evaluation",
+      "learn/natural-language-processing-captsone-assignment"
+    ],
+    "provider": "University of California, Irvine",
+    "description": "Offered by University of California, Irvine. Gain an overview of data science fundamentals. Enroll for free.",
+    "coursera": 4.3,
+    "ratings_total": 332,
+    "rating_counts": {
+      "1": 15,
+      "2": 15,
+      "3": 26,
+      "4": 63,
+      "5": 213
+    }
+  },
+  "specializations/deep-learning": {
+    "key": "specializations/deep-learning",
+    "type": "specialization",
+    "title": "Deep Learning",
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "courses": [
+      "learn/neural-networks-deep-learning",
+      "learn/deep-neural-network",
+      "learn/machine-learning-projects",
+      "learn/convolutional-neural-networks",
+      "learn/nlp-sequence-models"
+    ],
+    "provider": "DeepLearning.AI",
+    "description": "Offered by DeepLearning.AI. Become a Machine Learning expert. Master the fundamentals of deep learning and break into AI. Recently updated ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 311506,
+    "rating_counts": {
+      "1": 506,
+      "2": 757,
+      "3": 4492,
+      "4": 33307,
+      "5": 272444
+    }
+  },
+  "specializations/differential-calculus-data-modeling": {
+    "key": "specializations/differential-calculus-data-modeling",
+    "type": "specialization",
+    "title": "Differential Calculus through Data and Modeling",
+    "url": "https://www.coursera.org/specializations/differential-calculus-data-modeling",
+    "courses": [
+      "learn/calculus-through-data-and-modelling-precalculus-review",
+      "learn/calculus-through-data-and-modelling-imits-derivatives",
+      "learn/calculus-through-data-and-modelling-differentiation-rules",
+      "learn/calculus-through-data-and-modelling-applying-differentiation"
+    ],
+    "provider": "Johns Hopkins University",
+    "description": "Offered by Johns Hopkins University. Learn differentiable Calculus through modelling. Master differentiation techniques for common single ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 525,
+    "rating_counts": {
+      "1": 3,
+      "2": 6,
+      "3": 13,
+      "4": 56,
+      "5": 447
+    }
+  },
+  "specializations/embedded-systems-security": {
+    "key": "specializations/embedded-systems-security",
+    "type": "specialization",
+    "title": "Development of Secure Embedded Systems",
+    "url": "https://www.coursera.org/specializations/embedded-systems-security",
+    "courses": [
+      "learn/embedded-operating-system",
+      "learn/iot-connectivity-security",
+      "learn/real-time-systems",
+      "learn/autonomous-runway-detection"
+    ],
+    "provider": "28DIGITAL",
+    "description": "Offered by 28DIGITAL. Secure Embedded Systems save lives and your career. Learn how to develop secure embedded systems with tools used in ... Enroll for free.",
+    "coursera": 4.3,
+    "ratings_total": 1415,
+    "rating_counts": {
+      "1": 58,
+      "2": 50,
+      "3": 99,
+      "4": 337,
+      "5": 871
+    }
+  },
+  "specializations/entrepreneurial-finance": {
+    "key": "specializations/entrepreneurial-finance",
+    "type": "specialization",
+    "title": "Entrepreneurial Finance: Strategy and Innovation",
+    "url": "https://www.coursera.org/specializations/entrepreneurial-finance",
+    "courses": [
+      "learn/startup-valuation-methods",
+      "learn/financing-startup-businesses",
+      "learn/blockchain-business-models",
+      "learn/financial-risk-management-with-r"
+    ],
+    "provider": "Duke University",
+    "description": "Offered by Duke University. From entrepreneurs to executives, this Specialization provides an opportunity for you to learn how to advance ... Enroll for free.",
+    "coursera": 4.5,
+    "ratings_total": 1674,
+    "rating_counts": {
+      "1": 41,
+      "2": 33,
+      "3": 102,
+      "4": 370,
+      "5": 1128
+    }
+  },
+  "specializations/essential-mathematics-for-computer-science-odc": {
+    "key": "specializations/essential-mathematics-for-computer-science-odc",
+    "type": "specialization",
+    "title": "Essential Mathematics for Computer Science",
+    "url": "https://www.coursera.org/specializations/essential-mathematics-for-computer-science-odc",
+    "courses": [
+      "learn/mathematical-foundations-for-computing",
+      "learn/applied-mathematical-methods-for-computing",
+      "learn/geometry-and-calculus-for-computing",
+      "learn/logic-and-reasoning-for-computing",
+      "learn/algorithms-and-complexity"
+    ],
+    "provider": "University of London",
+    "description": "Build Mathematical Skills for Computing Success. Build core maths skills to design algorithms, analyse complexity, and apply logic in computing Enroll for free.",
+    "coursera": 4.1,
+    "ratings_total": 22,
+    "rating_counts": {
+      "1": 3,
+      "2": 0,
+      "3": 1,
+      "4": 2,
+      "5": 16
+    }
+  },
+  "specializations/excel": {
+    "key": "specializations/excel",
+    "type": "specialization",
+    "title": "Excel Skills for Business",
+    "url": "https://www.coursera.org/specializations/excel",
+    "courses": [
+      "learn/excel-essentials",
+      "learn/excel-intermediate-1",
+      "learn/excel-intermediate-2",
+      "learn/excel-advanced"
+    ],
+    "provider": "Macquarie University",
+    "description": "Offered by Macquarie University. Learn Excel Skills for Business. Master Excel to add a highly valuable asset to your employability portfolio. Enroll for free.",
+    "coursera": 4.9,
+    "ratings_total": 83964,
+    "rating_counts": {
+      "1": 269,
+      "2": 177,
+      "3": 844,
+      "4": 8806,
+      "5": 73868
+    }
+  },
+  "specializations/genomic-data-science": {
+    "key": "specializations/genomic-data-science",
+    "type": "specialization",
+    "title": "Genomic Data Science",
+    "url": "https://www.coursera.org/specializations/genomic-data-science",
+    "courses": [
+      "learn/introduction-genomics",
+      "learn/python-genomics",
+      "learn/dna-sequencing",
+      "learn/genomic-tools",
+      "learn/bioconductor",
+      "learn/statistical-genomics"
+    ],
+    "provider": "Johns Hopkins University",
+    "description": "Offered by Johns Hopkins University. Be a next generation sequencing data scientist.. Master the tools and techniques at the forefront of ... Enroll for free.",
+    "coursera": 4.5,
+    "ratings_total": 9023,
+    "rating_counts": {
+      "1": 194,
+      "2": 219,
+      "3": 642,
+      "4": 2307,
+      "5": 5661
+    }
+  },
+  "specializations/good-with-words": {
+    "key": "specializations/good-with-words",
+    "type": "specialization",
+    "title": "Good with Words: Writing and Editing",
+    "url": "https://www.coursera.org/specializations/good-with-words",
+    "courses": [
+      "learn/writing-editing-words",
+      "learn/writing-editing-structure",
+      "learn/writing-editing-drafting",
+      "learn/writing-editing-revising"
+    ],
+    "provider": "University of Michigan",
+    "description": "Offered by University of Michigan. Writing. Editing. Persuasion. Learn the mechanics and strategy of effective communication. Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 3399,
+    "rating_counts": {
+      "1": 39,
+      "2": 30,
+      "3": 94,
+      "4": 444,
+      "5": 2792
+    }
+  },
+  "specializations/improve-english": {
+    "key": "specializations/improve-english",
+    "type": "specialization",
+    "title": "Improve Your English Communication Skills",
+    "url": "https://www.coursera.org/specializations/improve-english",
+    "courses": [
+      "learn/professional-emails-english",
+      "learn/speak-english-professionally",
+      "learn/eportfolio-english",
+      "learn/english-communication-capstone"
+    ],
+    "provider": "Georgia Institute of Technology",
+    "description": "Offered by Georgia Institute of Technology. Improve Your English Communication Skills. Write and speak more professionally in English to ... Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 30709,
+    "rating_counts": {
+      "1": 374,
+      "2": 203,
+      "3": 739,
+      "4": 4569,
+      "5": 24824
+    }
+  },
+  "specializations/investment-management-python-machine-learning": {
+    "key": "specializations/investment-management-python-machine-learning",
+    "type": "specialization",
+    "title": "Investment Management with Python and Machine Learning",
+    "url": "https://www.coursera.org/specializations/investment-management-python-machine-learning",
+    "courses": [
+      "learn/introduction-portfolio-construction-python",
+      "learn/advanced-portfolio-construction-python",
+      "learn/python-machine-learning-for-investment-management",
+      "learn/machine-learning-asset-management-alternative-data"
+    ],
+    "provider": "EDHEC Business School",
+    "description": "Offered by EDHEC Business School. The Data Science and Machine Learning for Asset Management Specialization has been designed to deliver a ... Enroll for free.",
+    "coursera": 4.6,
+    "ratings_total": 2566,
+    "rating_counts": {
+      "1": 75,
+      "2": 79,
+      "3": 139,
+      "4": 357,
+      "5": 1916
+    }
+  },
+  "specializations/learn-spanish": {
+    "key": "specializations/learn-spanish",
+    "type": "specialization",
+    "title": "Learn Spanish: Basic Spanish Vocabulary",
+    "url": "https://www.coursera.org/specializations/learn-spanish",
+    "courses": [
+      "learn/spanish-vocabulary-meeting-people",
+      "learn/spanish-vocabulary-cultural-experience",
+      "learn/spanish-vocabulary-sports-travel-home",
+      "learn/spanish-vocabulary-careers",
+      "learn/spanish-vocabulary-project"
+    ],
+    "provider": "University of California, Davis",
+    "description": "Offered by University of California, Davis. Learn Spanish. Build a working vocabulary of 1,500 of the most used words and phrases. Enroll for free.",
+    "coursera": 4.5,
+    "ratings_total": 4562,
+    "rating_counts": {
+      "1": 173,
+      "2": 67,
+      "3": 147,
+      "4": 728,
+      "5": 3447
+    }
+  },
+  "specializations/mathematics-machine-learning": {
+    "key": "specializations/mathematics-machine-learning",
+    "type": "specialization",
+    "title": "Mathematics for Machine Learning",
+    "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+    "courses": [
+      "learn/linear-algebra-machine-learning",
+      "learn/multivariate-calculus-machine-learning",
+      "learn/pca-machine-learning"
+    ],
+    "provider": "Imperial College London",
+    "description": "Offered by Imperial College London. Mathematics for Machine Learning. Learn about the prerequisite mathematics for applications in data ... Enroll for free.",
+    "coursera": 4.6,
+    "ratings_total": 21604,
+    "rating_counts": {
+      "1": 413,
+      "2": 401,
+      "3": 1013,
+      "4": 4257,
+      "5": 15520
+    }
+  },
+  "specializations/medical-billing-coding-fundamentals": {
+    "key": "specializations/medical-billing-coding-fundamentals",
+    "type": "specialization",
+    "title": "Medical Billing and Coding Fundamentals",
+    "url": "https://www.coursera.org/specializations/medical-billing-coding-fundamentals",
+    "courses": [
+      "learn/professionalism-allied-health",
+      "learn/medical-terminology-human-body-fundamentals",
+      "learn/medical-billing-coding-essentials"
+    ],
+    "provider": "MedCerts",
+    "description": "Offered by MedCerts. Gain the Medical Billing and Coding Fundamentals. Prepare for a career in the Medical Billing industry by gaining an ... Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 2038,
+    "rating_counts": {
+      "1": 39,
+      "2": 12,
+      "3": 52,
+      "4": 209,
+      "5": 1726
+    }
+  },
+  "specializations/modern-contemporary-art-design": {
+    "key": "specializations/modern-contemporary-art-design",
+    "type": "specialization",
+    "title": "Modern and Contemporary Art and Design",
+    "url": "https://www.coursera.org/specializations/modern-contemporary-art-design",
+    "courses": [
+      "learn/modern-art-ideas",
+      "learn/contemporary-art",
+      "learn/photography"
+    ],
+    "provider": "The Museum of Modern Art",
+    "description": "Offered by The Museum of Modern Art. Explore art and ideas of our time. Gain new knowledge and confidence in looking at modern and ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 13415,
+    "rating_counts": {
+      "1": 83,
+      "2": 81,
+      "3": 319,
+      "4": 1921,
+      "5": 11011
+    }
+  },
+  "specializations/music-production": {
+    "key": "specializations/music-production",
+    "type": "specialization",
+    "title": "Music Production",
+    "url": "https://www.coursera.org/specializations/music-production",
+    "courses": [
+      "learn/producing-music",
+      "learn/technology-of-music-production",
+      "learn/protools",
+      "learn/music-production-capstone"
+    ],
+    "provider": "Berklee",
+    "description": "Offered by Berklee. Develop Your Creativity as a Music Producer . Learn the art and technology of music production to create professional ... Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 3958,
+    "rating_counts": {
+      "1": 35,
+      "2": 32,
+      "3": 88,
+      "4": 459,
+      "5": 3344
+    }
+  },
+  "specializations/object-oriented-programming-s12n": {
+    "key": "specializations/object-oriented-programming-s12n",
+    "type": "specialization",
+    "title": "Object Oriented Programming",
+    "url": "https://www.coursera.org/specializations/object-oriented-programming-s12n",
+    "courses": [
+      "learn/cplusplus-crypto-i",
+      "learn/cplusplus-crypto-ii",
+      "learn/cplusplus-crypto-iii",
+      "learn/cplusplus-crypto-iv",
+      "learn/cplusplus-crypto-v"
+    ],
+    "provider": "University of London",
+    "description": "Build a Crypto-Trading Platform with C++. Develop Object Oriented programming and data handling skills in C++ through an exciting worked example Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 357,
+    "rating_counts": {
+      "1": 11,
+      "2": 3,
+      "3": 8,
+      "4": 43,
+      "5": 292
+    }
+  },
+  "specializations/oss-development-linux-git": {
+    "key": "specializations/oss-development-linux-git",
+    "type": "specialization",
+    "title": "Open Source Software Development, Linux and Git",
+    "url": "https://www.coursera.org/specializations/oss-development-linux-git",
+    "courses": [
+      "learn/open-source-software-development-methods",
+      "learn/linux-for-developers",
+      "learn/linux-tools-for-developers",
+      "learn/git-distributed-development"
+    ],
+    "provider": "The Linux Foundation",
+    "description": "Offered by The Linux Foundation. Learn How To Develop Open Source Software. Get the skills and knowledge you need to develop open source ... Enroll for free.",
+    "coursera": 4.6,
+    "ratings_total": 4274,
+    "rating_counts": {
+      "1": 65,
+      "2": 68,
+      "3": 211,
+      "4": 870,
+      "5": 3060
+    }
+  },
+  "specializations/people-and-soft-skills-for-professional-success": {
+    "key": "specializations/people-and-soft-skills-for-professional-success",
+    "type": "specialization",
+    "title": "People & Soft Skills: Essential for Professional Success",
+    "url": "https://www.coursera.org/specializations/people-and-soft-skills-for-professional-success",
+    "courses": [
+      "learn/collaborate-effectively",
+      "learn/present-with-purpose",
+      "learn/delivering-quality-work-with-agility",
+      "learn/solving-problems-with-creative-and-critical-thinking",
+      "learn/interpersonal-skills",
+      "learn/people-soft-skills-assessment"
+    ],
+    "provider": "IBM",
+    "description": "Offered by IBM. Develop key power skills to boost your work life. Master powerful people and soft skills for achieving professional success. Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 6678,
+    "rating_counts": {
+      "1": 102,
+      "2": 79,
+      "3": 204,
+      "4": 1135,
+      "5": 5158
+    }
+  },
+  "specializations/prompt-engineering-for-law": {
+    "key": "specializations/prompt-engineering-for-law",
+    "type": "specialization",
+    "title": "Prompt Engineering for Law",
+    "url": "https://www.coursera.org/specializations/prompt-engineering-for-law",
+    "courses": [
+      "learn/prompt-engineering",
+      "learn/generative-ai-for-legal-services-primer",
+      "learn/openai-custom-gpts"
+    ],
+    "provider": "Vanderbilt University",
+    "description": "Offered by Vanderbilt University. Law's Generative AI Edge. Harness Generative AI to transform legal research and practice Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 9162,
+    "rating_counts": {
+      "1": 93,
+      "2": 48,
+      "3": 173,
+      "4": 1094,
+      "5": 7754
+    }
+  },
+  "specializations/public-speaking": {
+    "key": "specializations/public-speaking",
+    "type": "specialization",
+    "title": "Dynamic Public Speaking",
+    "url": "https://www.coursera.org/specializations/public-speaking",
+    "courses": [
+      "learn/public-speaking",
+      "learn/inform-speech",
+      "learn/persuade-speech",
+      "learn/speak-to-inspire-ceremonial-motivational-speeches"
+    ],
+    "provider": "University of Washington",
+    "description": "Offered by University of Washington. Become an Excellent Public Speaker. Master techniques for designing and delivering clear and compelling ... Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 3410,
+    "rating_counts": {
+      "1": 56,
+      "2": 17,
+      "3": 63,
+      "4": 441,
+      "5": 2833
+    }
+  },
+  "specializations/reinforcement-learning": {
+    "key": "specializations/reinforcement-learning",
+    "type": "specialization",
+    "title": "Reinforcement Learning",
+    "url": "https://www.coursera.org/specializations/reinforcement-learning",
+    "courses": [
+      "learn/fundamentals-of-reinforcement-learning",
+      "learn/sample-based-learning-methods",
+      "learn/prediction-control-function-approximation",
+      "learn/complete-reinforcement-learning-system"
+    ],
+    "provider": "University of Alberta",
+    "description": "Master the Concepts of Reinforcement Learning. Implement a complete RL solution and understand how to apply AI tools to solve real-world ... Enroll for free.",
+    "coursera": 4.7,
+    "ratings_total": 5687,
+    "rating_counts": {
+      "1": 45,
+      "2": 31,
+      "3": 162,
+      "4": 793,
+      "5": 4656
+    }
+  },
+  "specializations/singer-songwriter": {
+    "key": "specializations/singer-songwriter",
+    "type": "specialization",
+    "title": "The Singer Songwriter",
+    "url": "https://www.coursera.org/specializations/singer-songwriter",
+    "courses": [
+      "learn/guitar",
+      "learn/singing-popular-music",
+      "learn/songwriting-lyrics",
+      "learn/ableton-live"
+    ],
+    "provider": "Berklee",
+    "description": "Offered by Berklee. Write, perform, and record original music. Learn how to transform your ideas and emotions into songs that are uniquely you Enroll for free.",
+    "coursera": 4.8,
+    "ratings_total": 4599,
+    "rating_counts": {
+      "1": 59,
+      "2": 37,
+      "3": 90,
+      "4": 579,
+      "5": 3834
+    }
+  },
+  "specializations/statistical-methods-for-computer-science": {
+    "key": "specializations/statistical-methods-for-computer-science",
+    "type": "specialization",
+    "title": "Statistical Methods for Computer Science",
+    "url": "https://www.coursera.org/specializations/statistical-methods-for-computer-science",
+    "courses": [
+      "learn/foundations-of-probability-and-random-variables",
+      "learn/advanced-probability-and-statistical-methods",
+      "learn/computational-and-graphical-models-in-probability"
+    ],
+    "provider": "Johns Hopkins University",
+    "description": "Offered by Johns Hopkins University. Master Statistical Methods for Data Analysis. Gain advanced skills in probability, statistical ... Enroll for free.",
+    "coursera": 5.0,
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 7
+    }
+  },
   "professional-certificates/10x-your-work-with-anthropic-tools": {
     "key": "professional-certificates/10x-your-work-with-anthropic-tools",
     "type": "professional-certificate",
@@ -3094,37 +3870,6 @@
       "5": 17007
     }
   },
-  "professional-certificates/ibm-data-science": {
-    "key": "professional-certificates/ibm-data-science",
-    "type": "professional-certificate",
-    "title": "IBM Data Science",
-    "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
-    "courses": [
-      "learn/what-is-datascience",
-      "learn/open-source-tools-for-data-science",
-      "learn/data-science-methodology",
-      "learn/python-for-applied-data-science-ai",
-      "learn/python-project-for-data-science",
-      "learn/sql-data-science",
-      "learn/data-analysis-with-python",
-      "learn/python-for-data-visualization",
-      "learn/machine-learning-with-python",
-      "learn/applied-data-science-capstone",
-      "learn/generative-ai-elevate-your-data-science-career",
-      "learn/career-guide-and-interview-prep-for-data-science-pc"
-    ],
-    "provider": "IBM",
-    "description": "Offered by IBM. Prepare for a career as a data scientist. Build job-ready skills – and must-have AI skills – for an in-demand career. Earn a ... Enroll for free.",
-    "coursera": 4.6,
-    "ratings_total": 259820,
-    "rating_counts": {
-      "1": 3299,
-      "2": 3398,
-      "3": 10855,
-      "4": 50080,
-      "5": 192188
-    }
-  },
   "professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow": {
     "key": "professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow",
     "type": "professional-certificate",
@@ -3174,32 +3919,6 @@
       "3": 14,
       "4": 34,
       "5": 294
-    }
-  },
-  "professional-certificates/ibm-enterprise-ai-transformation-and-consulting": {
-    "key": "professional-certificates/ibm-enterprise-ai-transformation-and-consulting",
-    "type": "professional-certificate",
-    "title": "IBM Enterprise AI Transformation and Consulting",
-    "url": "https://www.coursera.org/professional-certificates/ibm-enterprise-ai-transformation-and-consulting",
-    "courses": [
-      "learn/the-ai-transformation-advisor",
-      "learn/identify-and-prioritize-ai-opportunities",
-      "learn/assess-ai-readiness",
-      "learn/design-ai-transformation-roadmaps",
-      "learn/ai-business-cases-and-roi-models",
-      "learn/ai-governance-risk-and-executive-communication",
-      "learn/ai-transformation-advisory-package"
-    ],
-    "provider": "IBM",
-    "description": "Offered by IBM. Become an AI Transformation Consultant. Build the AI strategy skills for the right projects, roadmap, and ROI, with no ... Enroll for free.",
-    "coursera": 3.4,
-    "ratings_total": 10,
-    "rating_counts": {
-      "1": 2,
-      "2": 0,
-      "3": 0,
-      "4": 0,
-      "5": 8
     }
   },
   "professional-certificates/ibm-ethical-hacking-with-open-source-tools": {
@@ -7028,28 +7747,6 @@
       "5": 20
     }
   },
-  "specializations/-finance": {
-    "key": "specializations/-finance",
-    "type": "specialization",
-    "title": "Finance",
-    "url": "https://www.coursera.org/specializations/-finance",
-    "courses": [
-      "learn/market-microstructure",
-      "learn/asset-pricing-fundamentals",
-      "learn/asset-pricing-models"
-    ],
-    "provider": "Università di Napoli Federico II",
-    "description": "Offered by Università di Napoli Federico II. Launch your Career in Finance. Acquire the key analytical and empirical methods for ... Enroll for free.",
-    "coursera": 4.4,
-    "ratings_total": 15,
-    "rating_counts": {
-      "1": 0,
-      "2": 2,
-      "3": 1,
-      "4": 0,
-      "5": 12
-    }
-  },
   "specializations/-genai-enhanced-financial-analysis": {
     "key": "specializations/-genai-enhanced-financial-analysis",
     "type": "specialization",
@@ -7062,52 +7759,6 @@
     ],
     "provider": "SkillUp",
     "description": "Offered by SkillUp. Faster Financial Analysis You Can Defend . Use GenAI to cut data prep and drafting time while every number stays ... Enroll for free."
-  },
-  "specializations/3d-printing-additive-manufacturing": {
-    "key": "specializations/3d-printing-additive-manufacturing",
-    "type": "specialization",
-    "title": "3D Printing and Additive Manufacturing",
-    "url": "https://www.coursera.org/specializations/3d-printing-additive-manufacturing",
-    "courses": [
-      "learn/3d-printing-revolution",
-      "learn/3d-printing-applications",
-      "learn/3d-printing-software",
-      "learn/3d-print-hardware"
-    ],
-    "provider": "University of Illinois Urbana-Champaign",
-    "description": "Offered by University of Illinois Urbana-Champaign. Turn Your Ideas into Objects with 3D Printing. Obtain a rich understanding of what 3D ... Enroll for free.",
-    "coursera": 4.6,
-    "ratings_total": 3083,
-    "rating_counts": {
-      "1": 57,
-      "2": 46,
-      "3": 116,
-      "4": 571,
-      "5": 2293
-    }
-  },
-  "specializations/3ds-max-architectural-rendering-masterclass": {
-    "key": "specializations/3ds-max-architectural-rendering-masterclass",
-    "type": "specialization",
-    "title": "3ds Max Architectural Rendering Masterclass",
-    "url": "https://www.coursera.org/specializations/3ds-max-architectural-rendering-masterclass",
-    "courses": [
-      "learn/3ds-max-architecture-model-refine-create",
-      "learn/3ds-max-interior-design-model-create-spaces",
-      "learn/3ds-max-interior-design-model-arrange-refine",
-      "learn/3ds-max-architecture-model-texture-light"
-    ],
-    "provider": "EDUCBA",
-    "description": "Offered by EDUCBA. Master 3D Interior Design Visualization. Create photorealistic interiors using 3ds Max modeling, texturing, and lighting ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 73,
-    "rating_counts": {
-      "1": 3,
-      "2": 0,
-      "3": 0,
-      "4": 3,
-      "5": 67
-    }
   },
   "specializations/3ds-max-mastery-character-modeling-animation": {
     "key": "specializations/3ds-max-mastery-character-modeling-animation",
@@ -10108,29 +10759,6 @@
       "5": 7025
     }
   },
-  "specializations/ai-agents-mode-context-protocol": {
-    "key": "specializations/ai-agents-mode-context-protocol",
-    "type": "specialization",
-    "title": "AI Agents with Model Context Protocol & Typescript",
-    "url": "https://www.coursera.org/specializations/ai-agents-mode-context-protocol",
-    "courses": [
-      "learn/ai-agents-with-model-context-protocol",
-      "learn/prompt-engineering",
-      "learn/claude-code",
-      "learn/trustworthy-generative-ai"
-    ],
-    "provider": "Vanderbilt University",
-    "description": "Offered by Vanderbilt University. Build Reliable AI Agents With TypeScript & MCP. Master TypeScript and MCP patterns to build AI agents that ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 9609,
-    "rating_counts": {
-      "1": 93,
-      "2": 51,
-      "3": 189,
-      "4": 1169,
-      "5": 8107
-    }
-  },
   "specializations/ai-agents-model-context-protocol": {
     "key": "specializations/ai-agents-model-context-protocol",
     "type": "specialization",
@@ -11735,30 +12363,6 @@
     ],
     "provider": "SkillUp",
     "description": "Offered by SkillUp. AI Governance and Risk Essentials. Govern AI use, protect data privacy, and respond to AI-powered fraud and deepfake threats Enroll for free."
-  },
-  "specializations/ai-healthcare": {
-    "key": "specializations/ai-healthcare",
-    "type": "specialization",
-    "title": "AI in Healthcare",
-    "url": "https://www.coursera.org/specializations/ai-healthcare",
-    "courses": [
-      "learn/intro-to-healthcare",
-      "learn/introduction-clinical-data",
-      "learn/fundamental-machine-learning-healthcare",
-      "learn/evaluations-ai-applications-healthcare",
-      "learn/ai-in-healthcare-capstone"
-    ],
-    "provider": "Stanford Online",
-    "description": "Offered by Stanford Online. Artificial intelligence (AI) has transformed industries around the world, and has the potential to radically ... Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 3408,
-    "rating_counts": {
-      "1": 37,
-      "2": 31,
-      "3": 102,
-      "4": 517,
-      "5": 2721
-    }
   },
   "specializations/ai-in-business-negotiation-project-management-leadership-practical": {
     "key": "specializations/ai-in-business-negotiation-project-management-leadership-practical",
@@ -13621,29 +14225,6 @@
       "3": 53,
       "4": 545,
       "5": 2632
-    }
-  },
-  "specializations/algorithms": {
-    "key": "specializations/algorithms",
-    "type": "specialization",
-    "title": "Algorithms",
-    "url": "https://www.coursera.org/specializations/algorithms",
-    "courses": [
-      "learn/algorithms-divide-conquer",
-      "learn/algorithms-graphs-data-structures",
-      "learn/algorithms-greedy",
-      "learn/algorithms-npcomplete"
-    ],
-    "provider": "Stanford Online",
-    "description": "Offered by Stanford Online. Learn To Think Like A Computer Scientist. Master the fundamentals of the design and analysis of algorithms. Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 9457,
-    "rating_counts": {
-      "1": 77,
-      "2": 45,
-      "3": 163,
-      "4": 1200,
-      "5": 7972
     }
   },
   "specializations/alibabacloud": {
@@ -24055,32 +24636,6 @@
       "5": 3218
     }
   },
-  "specializations/computer-fundamentals": {
-    "key": "specializations/computer-fundamentals",
-    "type": "specialization",
-    "title": "Fundamentals of Computing",
-    "url": "https://www.coursera.org/specializations/computer-fundamentals",
-    "courses": [
-      "learn/interactive-python-1",
-      "learn/interactive-python-2",
-      "learn/principles-of-computing-1",
-      "learn/principles-of-computing-2",
-      "learn/algorithmic-thinking-1",
-      "learn/algorithmic-thinking-2",
-      "learn/fundamentals-of-computing-capstone"
-    ],
-    "provider": "Rice University",
-    "description": "Offered by Rice University. Prepare for Advanced Computer Science Courses. Learn how to program and think like a Computer Scientist Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 6211,
-    "rating_counts": {
-      "1": 78,
-      "2": 35,
-      "3": 139,
-      "4": 638,
-      "5": 5321
-    }
-  },
   "specializations/computer-network-security": {
     "key": "specializations/computer-network-security",
     "type": "specialization",
@@ -28434,29 +28989,6 @@
       "5": 73555
     }
   },
-  "specializations/data-science-fundamentals": {
-    "key": "specializations/data-science-fundamentals",
-    "type": "specialization",
-    "title": "Data Science Fundamentals",
-    "url": "https://www.coursera.org/specializations/data-science-fundamentals",
-    "courses": [
-      "learn/intro-analyticthinking-datascience-datamining",
-      "learn/predictive-modeling-model-fitting-regression-analysis",
-      "learn/cluster-analysis-association-mining-and-model-evaluation",
-      "learn/natural-language-processing-captsone-assignment"
-    ],
-    "provider": "University of California, Irvine",
-    "description": "Offered by University of California, Irvine. Gain an overview of data science fundamentals. Enroll for free.",
-    "coursera": 4.3,
-    "ratings_total": 332,
-    "rating_counts": {
-      "1": 15,
-      "2": 15,
-      "3": 26,
-      "4": 63,
-      "5": 213
-    }
-  },
   "specializations/data-science-methods-for-quality-improvement": {
     "key": "specializations/data-science-methods-for-quality-improvement",
     "type": "specialization",
@@ -29457,30 +29989,6 @@
     "provider": "Edureka",
     "description": "Offered by Edureka. Build Deep Learning Models with PyTorch. Train neural networks, CNNs, sequence models, and transformers with practical ... Enroll for free."
   },
-  "specializations/deep-learning": {
-    "key": "specializations/deep-learning",
-    "type": "specialization",
-    "title": "Deep Learning",
-    "url": "https://www.coursera.org/specializations/deep-learning",
-    "courses": [
-      "learn/neural-networks-deep-learning",
-      "learn/deep-neural-network",
-      "learn/machine-learning-projects",
-      "learn/convolutional-neural-networks",
-      "learn/nlp-sequence-models"
-    ],
-    "provider": "DeepLearning.AI",
-    "description": "Offered by DeepLearning.AI. Become a Machine Learning expert. Master the fundamentals of deep learning and break into AI. Recently updated ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 311483,
-    "rating_counts": {
-      "1": 505,
-      "2": 757,
-      "3": 4492,
-      "4": 33305,
-      "5": 272424
-    }
-  },
   "specializations/deepseek-ai": {
     "key": "specializations/deepseek-ai",
     "type": "specialization",
@@ -30463,29 +30971,6 @@
       "3": 2,
       "4": 3,
       "5": 6
-    }
-  },
-  "specializations/differential-calculus-data-modeling": {
-    "key": "specializations/differential-calculus-data-modeling",
-    "type": "specialization",
-    "title": "Differential Calculus through Data and Modeling",
-    "url": "https://www.coursera.org/specializations/differential-calculus-data-modeling",
-    "courses": [
-      "learn/calculus-through-data-and-modelling-precalculus-review",
-      "learn/calculus-through-data-and-modelling-imits-derivatives",
-      "learn/calculus-through-data-and-modelling-differentiation-rules",
-      "learn/calculus-through-data-and-modelling-applying-differentiation"
-    ],
-    "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Learn differentiable Calculus through modelling. Master differentiation techniques for common single ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 524,
-    "rating_counts": {
-      "1": 3,
-      "2": 6,
-      "3": 13,
-      "4": 56,
-      "5": 446
     }
   },
   "specializations/differential": {
@@ -33067,29 +33552,6 @@
       "5": 280
     }
   },
-  "specializations/embedded-systems-security": {
-    "key": "specializations/embedded-systems-security",
-    "type": "specialization",
-    "title": "Development of Secure Embedded Systems",
-    "url": "https://www.coursera.org/specializations/embedded-systems-security",
-    "courses": [
-      "learn/embedded-operating-system",
-      "learn/iot-connectivity-security",
-      "learn/real-time-systems",
-      "learn/autonomous-runway-detection"
-    ],
-    "provider": "28DIGITAL",
-    "description": "Offered by 28DIGITAL. Secure Embedded Systems save lives and your career. Learn how to develop secure embedded systems with tools used in ... Enroll for free.",
-    "coursera": 4.3,
-    "ratings_total": 1413,
-    "rating_counts": {
-      "1": 57,
-      "2": 50,
-      "3": 99,
-      "4": 337,
-      "5": 870
-    }
-  },
   "specializations/embedding-sensors-motors": {
     "key": "specializations/embedding-sensors-motors",
     "type": "specialization",
@@ -33808,29 +34270,6 @@
       "5": 2
     }
   },
-  "specializations/entrepreneurial-finance": {
-    "key": "specializations/entrepreneurial-finance",
-    "type": "specialization",
-    "title": "Entrepreneurial Finance: Strategy and Innovation",
-    "url": "https://www.coursera.org/specializations/entrepreneurial-finance",
-    "courses": [
-      "learn/startup-valuation-methods",
-      "learn/financing-startup-businesses",
-      "learn/blockchain-business-models",
-      "learn/financial-risk-management-with-r"
-    ],
-    "provider": "Duke University",
-    "description": "Offered by Duke University. From entrepreneurs to executives, this Specialization provides an opportunity for you to learn how to advance ... Enroll for free.",
-    "coursera": 4.5,
-    "ratings_total": 1674,
-    "rating_counts": {
-      "1": 41,
-      "2": 33,
-      "3": 102,
-      "4": 370,
-      "5": 1128
-    }
-  },
   "specializations/entrepreneurship-growing-your-business": {
     "key": "specializations/entrepreneurship-growing-your-business",
     "type": "specialization",
@@ -34253,30 +34692,6 @@
       "3": 8,
       "4": 36,
       "5": 173
-    }
-  },
-  "specializations/essential-mathematics-for-computer-science-odc": {
-    "key": "specializations/essential-mathematics-for-computer-science-odc",
-    "type": "specialization",
-    "title": "Essential Mathematics for Computer Science",
-    "url": "https://www.coursera.org/specializations/essential-mathematics-for-computer-science-odc",
-    "courses": [
-      "learn/mathematical-foundations-for-computing",
-      "learn/applied-mathematical-methods-for-computing",
-      "learn/geometry-and-calculus-for-computing",
-      "learn/logic-and-reasoning-for-computing",
-      "learn/algorithms-and-complexity"
-    ],
-    "provider": "University of London",
-    "description": "Build Mathematical Skills for Computing Success. Build core maths skills to design algorithms, analyse complexity, and apply logic in computing Enroll for free.",
-    "coursera": 4.1,
-    "ratings_total": 22,
-    "rating_counts": {
-      "1": 3,
-      "2": 0,
-      "3": 1,
-      "4": 2,
-      "5": 16
     }
   },
   "specializations/essential-skills-for-new-managers": {
@@ -35773,29 +36188,6 @@
       "3": 83,
       "4": 583,
       "5": 5358
-    }
-  },
-  "specializations/excel": {
-    "key": "specializations/excel",
-    "type": "specialization",
-    "title": "Excel Skills for Business",
-    "url": "https://www.coursera.org/specializations/excel",
-    "courses": [
-      "learn/excel-essentials",
-      "learn/excel-intermediate-1",
-      "learn/excel-intermediate-2",
-      "learn/excel-advanced"
-    ],
-    "provider": "Macquarie University",
-    "description": "Offered by Macquarie University. Learn Excel Skills for Business. Master Excel to add a highly valuable asset to your employability portfolio. Enroll for free.",
-    "coursera": 4.9,
-    "ratings_total": 83888,
-    "rating_counts": {
-      "1": 265,
-      "2": 177,
-      "3": 844,
-      "4": 8800,
-      "5": 73802
     }
   },
   "specializations/executive-ai-leadership-mastery": {
@@ -41440,31 +41832,6 @@
       "5": 18
     }
   },
-  "specializations/genomic-data-science": {
-    "key": "specializations/genomic-data-science",
-    "type": "specialization",
-    "title": "Genomic Data Science",
-    "url": "https://www.coursera.org/specializations/genomic-data-science",
-    "courses": [
-      "learn/introduction-genomics",
-      "learn/python-genomics",
-      "learn/dna-sequencing",
-      "learn/genomic-tools",
-      "learn/bioconductor",
-      "learn/statistical-genomics"
-    ],
-    "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Be a next generation sequencing data scientist.. Master the tools and techniques at the forefront of ... Enroll for free.",
-    "coursera": 4.5,
-    "ratings_total": 9016,
-    "rating_counts": {
-      "1": 194,
-      "2": 218,
-      "3": 641,
-      "4": 2306,
-      "5": 5657
-    }
-  },
   "specializations/geospatial-foundations-python-tooling": {
     "key": "specializations/geospatial-foundations-python-tooling",
     "type": "specialization",
@@ -42362,29 +42729,6 @@
       "3": 14,
       "4": 81,
       "5": 341
-    }
-  },
-  "specializations/good-with-words": {
-    "key": "specializations/good-with-words",
-    "type": "specialization",
-    "title": "Good with Words: Writing and Editing",
-    "url": "https://www.coursera.org/specializations/good-with-words",
-    "courses": [
-      "learn/writing-editing-words",
-      "learn/writing-editing-structure",
-      "learn/writing-editing-drafting",
-      "learn/writing-editing-revising"
-    ],
-    "provider": "University of Michigan",
-    "description": "Offered by University of Michigan. Writing. Editing. Persuasion. Learn the mechanics and strategy of effective communication. Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 3399,
-    "rating_counts": {
-      "1": 39,
-      "2": 30,
-      "3": 94,
-      "4": 444,
-      "5": 2792
     }
   },
   "specializations/goodwill-digital-navigator-certificate": {
@@ -45939,29 +46283,6 @@
       "5": 4
     }
   },
-  "specializations/improve-english": {
-    "key": "specializations/improve-english",
-    "type": "specialization",
-    "title": "Improve Your English Communication Skills",
-    "url": "https://www.coursera.org/specializations/improve-english",
-    "courses": [
-      "learn/professional-emails-english",
-      "learn/speak-english-professionally",
-      "learn/eportfolio-english",
-      "learn/english-communication-capstone"
-    ],
-    "provider": "Georgia Institute of Technology",
-    "description": "Offered by Georgia Institute of Technology. Improve Your English Communication Skills. Write and speak more professionally in English to ... Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 30693,
-    "rating_counts": {
-      "1": 370,
-      "2": 202,
-      "3": 738,
-      "4": 4568,
-      "5": 24815
-    }
-  },
   "specializations/improve-your-css": {
     "key": "specializations/improve-your-css",
     "type": "specialization",
@@ -48701,29 +49022,6 @@
     ],
     "provider": "EDUCBA",
     "description": "Offered by EDUCBA. Master Investment And Capital Markets. Build equity, bond, trading, and portfolio skills for investment decisions Enroll for free."
-  },
-  "specializations/investment-management-python-machine-learning": {
-    "key": "specializations/investment-management-python-machine-learning",
-    "type": "specialization",
-    "title": "Investment Management with Python and Machine Learning",
-    "url": "https://www.coursera.org/specializations/investment-management-python-machine-learning",
-    "courses": [
-      "learn/introduction-portfolio-construction-python",
-      "learn/advanced-portfolio-construction-python",
-      "learn/python-machine-learning-for-investment-management",
-      "learn/machine-learning-asset-management-alternative-data"
-    ],
-    "provider": "EDHEC Business School",
-    "description": "Offered by EDHEC Business School. The Data Science and Machine Learning for Asset Management Specialization has been designed to deliver a ... Enroll for free.",
-    "coursera": 4.6,
-    "ratings_total": 2565,
-    "rating_counts": {
-      "1": 75,
-      "2": 79,
-      "3": 139,
-      "4": 357,
-      "5": 1915
-    }
   },
   "specializations/investment-management": {
     "key": "specializations/investment-management",
@@ -51777,30 +52075,6 @@
       "3": 3,
       "4": 10,
       "5": 76
-    }
-  },
-  "specializations/learn-spanish": {
-    "key": "specializations/learn-spanish",
-    "type": "specialization",
-    "title": "Learn Spanish: Basic Spanish Vocabulary",
-    "url": "https://www.coursera.org/specializations/learn-spanish",
-    "courses": [
-      "learn/spanish-vocabulary-meeting-people",
-      "learn/spanish-vocabulary-cultural-experience",
-      "learn/spanish-vocabulary-sports-travel-home",
-      "learn/spanish-vocabulary-careers",
-      "learn/spanish-vocabulary-project"
-    ],
-    "provider": "University of California, Davis",
-    "description": "Offered by University of California, Davis. Learn Spanish. Build a working vocabulary of 1,500 of the most used words and phrases. Enroll for free.",
-    "coursera": 4.5,
-    "ratings_total": 4558,
-    "rating_counts": {
-      "1": 171,
-      "2": 67,
-      "3": 147,
-      "4": 728,
-      "5": 3445
     }
   },
   "specializations/learn-sql-basics-data-science": {
@@ -55557,28 +55831,6 @@
       "5": 3162
     }
   },
-  "specializations/mathematics-machine-learning": {
-    "key": "specializations/mathematics-machine-learning",
-    "type": "specialization",
-    "title": "Mathematics for Machine Learning",
-    "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
-    "courses": [
-      "learn/linear-algebra-machine-learning",
-      "learn/multivariate-calculus-machine-learning",
-      "learn/pca-machine-learning"
-    ],
-    "provider": "Imperial College London",
-    "description": "Offered by Imperial College London. Mathematics for Machine Learning. Learn about the prerequisite mathematics for applications in data ... Enroll for free.",
-    "coursera": 4.6,
-    "ratings_total": 21596,
-    "rating_counts": {
-      "1": 412,
-      "2": 401,
-      "3": 1013,
-      "4": 4254,
-      "5": 15516
-    }
-  },
   "specializations/matlab-programming-engineers-scientists": {
     "key": "specializations/matlab-programming-engineers-scientists",
     "type": "specialization",
@@ -55886,28 +56138,6 @@
       "3": 0,
       "4": 1,
       "5": 24
-    }
-  },
-  "specializations/medical-billing-coding-fundamentals": {
-    "key": "specializations/medical-billing-coding-fundamentals",
-    "type": "specialization",
-    "title": "Medical Billing and Coding Fundamentals",
-    "url": "https://www.coursera.org/specializations/medical-billing-coding-fundamentals",
-    "courses": [
-      "learn/professionalism-allied-health",
-      "learn/medical-terminology-human-body-fundamentals",
-      "learn/medical-billing-coding-essentials"
-    ],
-    "provider": "MedCerts",
-    "description": "Offered by MedCerts. Gain the Medical Billing and Coding Fundamentals. Prepare for a career in the Medical Billing industry by gaining an ... Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 2028,
-    "rating_counts": {
-      "1": 39,
-      "2": 12,
-      "3": 52,
-      "4": 208,
-      "5": 1717
     }
   },
   "specializations/medical-office-procedures-and-administration-fundamentals": {
@@ -57869,28 +58099,6 @@
       "5": 17
     }
   },
-  "specializations/modern-contemporary-art-design": {
-    "key": "specializations/modern-contemporary-art-design",
-    "type": "specialization",
-    "title": "Modern and Contemporary Art and Design",
-    "url": "https://www.coursera.org/specializations/modern-contemporary-art-design",
-    "courses": [
-      "learn/modern-art-ideas",
-      "learn/contemporary-art",
-      "learn/photography"
-    ],
-    "provider": "The Museum of Modern Art",
-    "description": "Offered by The Museum of Modern Art. Explore art and ideas of our time. Gain new knowledge and confidence in looking at modern and ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 13405,
-    "rating_counts": {
-      "1": 83,
-      "2": 81,
-      "3": 319,
-      "4": 1919,
-      "5": 11003
-    }
-  },
   "specializations/modern-data-analytics-with-python-excel-and-genai": {
     "key": "specializations/modern-data-analytics-with-python-excel-and-genai",
     "type": "specialization",
@@ -58694,29 +58902,6 @@
       "3": 73,
       "4": 368,
       "5": 2616
-    }
-  },
-  "specializations/music-production": {
-    "key": "specializations/music-production",
-    "type": "specialization",
-    "title": "Music Production",
-    "url": "https://www.coursera.org/specializations/music-production",
-    "courses": [
-      "learn/producing-music",
-      "learn/technology-of-music-production",
-      "learn/protools",
-      "learn/music-production-capstone"
-    ],
-    "provider": "Berklee",
-    "description": "Offered by Berklee. Develop Your Creativity as a Music Producer . Learn the art and technology of music production to create professional ... Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 3955,
-    "rating_counts": {
-      "1": 34,
-      "2": 32,
-      "3": 88,
-      "4": 458,
-      "5": 3343
     }
   },
   "specializations/musicianship-specialization": {
@@ -59977,30 +60162,6 @@
       "5": 27
     }
   },
-  "specializations/object-oriented-programming-s12n": {
-    "key": "specializations/object-oriented-programming-s12n",
-    "type": "specialization",
-    "title": "Object Oriented Programming",
-    "url": "https://www.coursera.org/specializations/object-oriented-programming-s12n",
-    "courses": [
-      "learn/cplusplus-crypto-i",
-      "learn/cplusplus-crypto-ii",
-      "learn/cplusplus-crypto-iii",
-      "learn/cplusplus-crypto-iv",
-      "learn/cplusplus-crypto-v"
-    ],
-    "provider": "University of London",
-    "description": "Build a Crypto-Trading Platform with C++. Develop Object Oriented programming and data handling skills in C++ through an exciting worked example Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 357,
-    "rating_counts": {
-      "1": 11,
-      "2": 3,
-      "3": 8,
-      "4": 43,
-      "5": 292
-    }
-  },
   "specializations/object-oriented-programming": {
     "key": "specializations/object-oriented-programming",
     "type": "specialization",
@@ -60602,29 +60763,6 @@
       "3": 223,
       "4": 1441,
       "5": 9348
-    }
-  },
-  "specializations/oss-development-linux-git": {
-    "key": "specializations/oss-development-linux-git",
-    "type": "specialization",
-    "title": "Open Source Software Development, Linux and Git",
-    "url": "https://www.coursera.org/specializations/oss-development-linux-git",
-    "courses": [
-      "learn/open-source-software-development-methods",
-      "learn/linux-for-developers",
-      "learn/linux-tools-for-developers",
-      "learn/git-distributed-development"
-    ],
-    "provider": "The Linux Foundation",
-    "description": "Offered by The Linux Foundation. Learn How To Develop Open Source Software. Get the skills and knowledge you need to develop open source ... Enroll for free.",
-    "coursera": 4.6,
-    "ratings_total": 4272,
-    "rating_counts": {
-      "1": 65,
-      "2": 68,
-      "3": 211,
-      "4": 870,
-      "5": 3058
     }
   },
   "specializations/our-responses-climate-change": {
@@ -69640,31 +69778,6 @@
       "5": 3
     }
   },
-  "specializations/people-and-soft-skills-for-professional-success": {
-    "key": "specializations/people-and-soft-skills-for-professional-success",
-    "type": "specialization",
-    "title": "People & Soft Skills: Essential for Professional Success",
-    "url": "https://www.coursera.org/specializations/people-and-soft-skills-for-professional-success",
-    "courses": [
-      "learn/collaborate-effectively",
-      "learn/present-with-purpose",
-      "learn/delivering-quality-work-with-agility",
-      "learn/solving-problems-with-creative-and-critical-thinking",
-      "learn/interpersonal-skills",
-      "learn/people-soft-skills-assessment"
-    ],
-    "provider": "IBM",
-    "description": "Offered by IBM. Develop key power skills to boost your work life. Master powerful people and soft skills for achieving professional success. Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 6631,
-    "rating_counts": {
-      "1": 101,
-      "2": 79,
-      "3": 202,
-      "4": 1134,
-      "5": 5115
-    }
-  },
   "specializations/people-data-foundations-metrics-visualization": {
     "key": "specializations/people-data-foundations-metrics-visualization",
     "type": "specialization",
@@ -73460,28 +73573,6 @@
       "5": 102
     }
   },
-  "specializations/prompt-engineering-for-law": {
-    "key": "specializations/prompt-engineering-for-law",
-    "type": "specialization",
-    "title": "Prompt Engineering for Law",
-    "url": "https://www.coursera.org/specializations/prompt-engineering-for-law",
-    "courses": [
-      "learn/prompt-engineering",
-      "learn/generative-ai-for-legal-services-primer",
-      "learn/openai-custom-gpts"
-    ],
-    "provider": "Vanderbilt University",
-    "description": "Offered by Vanderbilt University. Law's Generative AI Edge. Harness Generative AI to transform legal research and practice Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 9154,
-    "rating_counts": {
-      "1": 93,
-      "2": 48,
-      "3": 173,
-      "4": 1092,
-      "5": 7748
-    }
-  },
   "specializations/prompt-engineering": {
     "key": "specializations/prompt-engineering",
     "type": "specialization",
@@ -73736,29 +73827,6 @@
       "3": 0,
       "4": 0,
       "5": 8
-    }
-  },
-  "specializations/public-speaking": {
-    "key": "specializations/public-speaking",
-    "type": "specialization",
-    "title": "Dynamic Public Speaking",
-    "url": "https://www.coursera.org/specializations/public-speaking",
-    "courses": [
-      "learn/public-speaking",
-      "learn/inform-speech",
-      "learn/persuade-speech",
-      "learn/speak-to-inspire-ceremonial-motivational-speeches"
-    ],
-    "provider": "University of Washington",
-    "description": "Offered by University of Washington. Become an Excellent Public Speaker. Master techniques for designing and delivering clear and compelling ... Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 3398,
-    "rating_counts": {
-      "1": 56,
-      "2": 17,
-      "3": 63,
-      "4": 440,
-      "5": 2822
     }
   },
   "specializations/puppet-infrastructure-automation-specialization": {
@@ -75380,29 +75448,6 @@
       "3": 55,
       "4": 431,
       "5": 3542
-    }
-  },
-  "specializations/reinforcement-learning": {
-    "key": "specializations/reinforcement-learning",
-    "type": "specialization",
-    "title": "Reinforcement Learning",
-    "url": "https://www.coursera.org/specializations/reinforcement-learning",
-    "courses": [
-      "learn/fundamentals-of-reinforcement-learning",
-      "learn/sample-based-learning-methods",
-      "learn/prediction-control-function-approximation",
-      "learn/complete-reinforcement-learning-system"
-    ],
-    "provider": "University of Alberta",
-    "description": "Master the Concepts of Reinforcement Learning. Implement a complete RL solution and understand how to apply AI tools to solve real-world ... Enroll for free.",
-    "coursera": 4.7,
-    "ratings_total": 5679,
-    "rating_counts": {
-      "1": 45,
-      "2": 31,
-      "3": 162,
-      "4": 792,
-      "5": 4649
     }
   },
   "specializations/remoteleadership": {
@@ -78507,29 +78552,6 @@
       "5": 466
     }
   },
-  "specializations/singer-songwriter": {
-    "key": "specializations/singer-songwriter",
-    "type": "specialization",
-    "title": "The Singer Songwriter",
-    "url": "https://www.coursera.org/specializations/singer-songwriter",
-    "courses": [
-      "learn/guitar",
-      "learn/singing-popular-music",
-      "learn/songwriting-lyrics",
-      "learn/ableton-live"
-    ],
-    "provider": "Berklee",
-    "description": "Offered by Berklee. Write, perform, and record original music. Learn how to transform your ideas and emotions into songs that are uniquely you Enroll for free.",
-    "coursera": 4.8,
-    "ratings_total": 4572,
-    "rating_counts": {
-      "1": 57,
-      "2": 37,
-      "3": 90,
-      "4": 580,
-      "5": 3808
-    }
-  },
   "specializations/six-sigma-black-belt": {
     "key": "specializations/six-sigma-black-belt",
     "type": "specialization",
@@ -80471,28 +80493,6 @@
       "3": 0,
       "4": 3,
       "5": 29
-    }
-  },
-  "specializations/statistical-methods-for-computer-science": {
-    "key": "specializations/statistical-methods-for-computer-science",
-    "type": "specialization",
-    "title": "Statistical Methods for Computer Science",
-    "url": "https://www.coursera.org/specializations/statistical-methods-for-computer-science",
-    "courses": [
-      "learn/foundations-of-probability-and-random-variables",
-      "learn/advanced-probability-and-statistical-methods",
-      "learn/computational-and-graphical-models-in-probability"
-    ],
-    "provider": "Johns Hopkins University",
-    "description": "Offered by Johns Hopkins University. Master Statistical Methods for Data Analysis. Gain advanced skills in probability, statistical ... Enroll for free.",
-    "coursera": 5.0,
-    "ratings_total": 8,
-    "rating_counts": {
-      "1": 0,
-      "2": 1,
-      "3": 0,
-      "4": 0,
-      "5": 7
     }
   },
   "specializations/statistical-modeling-for-data-science-applications": {
