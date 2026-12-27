@@ -31,7 +31,6 @@ from __future__ import annotations
 
 import json
 import os
-import re
 import sys
 import tempfile
 import time
@@ -40,24 +39,13 @@ from pathlib import Path
 from .cache import CACHE_DIR, load_page
 from .crawl import SCORES_PATH, write_atomic
 from .fetch import fetch_bytes, jitter
-from .logos import LOGO_DELAY, LOGO_DIR, sniff_extension
+from .logos import LOGO_DELAY, LOGO_DIR, header_logo_url, sniff_extension
 from .naming import IMAGE_PREFIX, stem
 
 # name -> device pixel ratio. The directory is named after the size, not the dpr,
 # so the web build can ask for a role ("tile", "full") rather than a number.
 VARIANTS = (("tile", 1), ("full", 2))
 MAP_PATH = Path(__file__).resolve().parents[2] / "web" / "src" / "data" / "logo-sizes.json"
-
-_HEADER_LOGO = re.compile(r'<img src="(https://[^"]*coursera-university-assets[^"]*)"')
-
-
-def header_logo_url(html: str) -> str | None:
-    """The partner mark in a course page's header (not the JSON-LD thumbnail)."""
-    match = _HEADER_LOGO.search(html)
-    if match is None:
-        return None
-    return match.group(1).replace("&amp;", "&")
-
 
 def hires_url(url: str, dpr: int = 2) -> str:
     """Ask the proxy for the same asset at `dpr` times its natural size."""

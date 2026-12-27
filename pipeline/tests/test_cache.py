@@ -1,3 +1,4 @@
+import gzip
 import io
 import json
 import unittest
@@ -5,7 +6,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from starisk.cache import key_of, main, path_for, stats, store_page, verify
+from starisk.cache import key_of, load_page, main, path_for, stats, store_page, verify
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "review_cards.html"
 
@@ -69,6 +70,18 @@ class VerifyTest(unittest.TestCase):
             data = verify(Path(tmp))
 
             self.assertEqual(data["counts"], {"learn (landing)": {"ok": 1}})
+
+    def test_invalid_utf8_bytes_do_not_hide_a_cached_page(self):
+        with TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            path = path_for("learn/legacy", directory)
+            with gzip.open(path, "wb") as handle:
+                handle.write(b"<html>\xffok</html>")
+
+            html = load_page("learn/legacy", directory)
+
+        self.assertIsNotNone(html)
+        self.assertIn("ok", html)
 
     def test_a_page_with_nothing_to_find_is_unparsed(self):
         with TemporaryDirectory() as tmp:

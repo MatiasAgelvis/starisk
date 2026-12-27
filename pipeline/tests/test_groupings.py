@@ -120,6 +120,25 @@ class ExtractGroupingTest(unittest.TestCase):
 
         self.assertNotIn("description", grouping)
 
+    def test_prefers_the_full_apollo_description_over_the_truncated_json_ld(self):
+        page = (
+            '<meta property="og:title" content="Algorithms">'
+            '<script type="application/ld+json">'
+            '{"@type":"Product","name":"Algorithms",'
+            '"description":"Offered by Test U. Learn ... Enroll for free."}'
+            "</script>"
+            '<script>window.__APOLLO_STATE__ = {"DescriptionPage_SpecializationPage:x":'
+            '{"cmlDescription":{"__typename":"CmlContent",'
+            '"cmlValue":"<co-content><text>Full description.</text>'
+            '<list><li><text>First item</text></li></list>'
+            '</co-content>"}}}</script>'
+            '<a href="/learn/algorithms-part1" data-e2e="sdp-course-list-link">A</a>'
+        )
+
+        grouping = extract_grouping(page, "specializations/algorithms")
+
+        self.assertEqual(grouping["description"], "Full description.\n\n• First item")
+
     def test_boilerplate_titles_are_not_programs(self):
         html = (
             '<meta property="og:title" '

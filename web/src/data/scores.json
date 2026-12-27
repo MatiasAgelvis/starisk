@@ -1067171,5 +1067171,2460 @@
     "type": "course",
     "slug": "learn/packt-implementing-gitops-with-kubernetes",
     "scrapedAt": "2026-12-27T09:59:38.978783+00:00"
+  },
+  "learn/celulas-y-tejidos": {
+    "title": "Células y tejidos",
+    "provider": "Universitat Politècnica de València",
+    "description": "Este curso sobre \"Células y Tejidos\" ofrece una introducción integral a los fundamentos de la biología celular y la histología, estructurado en módulos que exploran desde las generalidades de la célula, su estructura y componentes (como la membrana plasmática, citoplasma, núcleo y orgánulos), hasta los procesos dinámicos como la división celular, el ciclo celular y la muerte celular. Abarca también los tipos de tejidos (epitelial, conjuntivo, muscular y nervioso), las conexiones intercelulares, el transporte membranoso y aspectos avanzados como la regeneración tisular, el daño celular y los eventos del cáncer, incluyendo los \"hallmarks\" del cáncer. Basado en videos educativos y recursos complementarios como apuntes, resúmenes, objetivos de aprendizaje y preguntas evaluativas, el curso enfatiza la relación entre estructura y función celular, preparando a los estudiantes para entender la complejidad de los sistemas biológicos en organismos unicelulares y pluricelulares, con un enfoque en aplicaciones médicas y biológicas.",
+    "image": "/logos/universitat-politecnica-de-valencia.png",
+    "coursera": null,
+    "language": "es",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Rafael Sirera",
+        "slug": "~4590610",
+        "url": "https://www.coursera.org/instructor/~4590610",
+        "page": "rafael-sirera",
+        "id": "4590610",
+        "role": null,
+        "department": null,
+        "learners": 535,
+        "courses_taught": 2,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "type": "course",
+    "slug": "learn/celulas-y-tejidos",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/international-vertical-marketing-capstone-project": {
+    "title": "International Marketing & Cross Industry Growth Capstone Project",
+    "provider": "Yonsei University",
+    "description": "This course will act as the culmination of the Specialization: International Marketing & Cross Industry Growth. The aim is to help you apply what you have learned during the 16 weeks of the 5 courses and conduct an \"action learning\" project that will consist of the following:\n\n1. Situation Analysis for their chosen company or brand.\n2. Marketing Mix Analysis for their chosen company or brand.\n3. Cross Country Innovation Plan when expanding abroad.\n4. Cross Industry Innovation Plan when sourcing ideas or expanding into another industry.\n\nAll of these analyses will have templates that will be explained in the video lectures using an exemplar case, \"Yuhan Kimberly.\" You will be required to choose a company on which these analyses will be performed. As such, the intent will be to provide you an integrated set of insights and application to a chosen managerial situation and problems at hand in the context of a specific region or country. You will be required to also choose another industry (from the ones covered in the Specialization: B2C, B2B, Healthcare, Hospitality, Entertainment, Sports) when developing your Cross Industry Innovation Plan. For example, if you work for a company in the Healthcare industry and have analyzed that company, you should then conduct a Cross Industry Innovation project using concepts from a different industry such as Entertainment.",
+    "image": "/logos/yonsei-university.jpg",
+    "coursera": 4.7,
+    "language": "en",
+    "starisk": 4.6,
+    "spread": 1.01,
+    "spread_weighted": 1.0,
+    "reviews": 18,
+    "review_counts": {
+      "1.0": 1,
+      "3.0": 1,
+      "4.0": 2,
+      "5.0": 14
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Give key points in practice so that this works in the area of international marketing",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 17,
+    "ratings_total": 83,
+    "rating_counts": {
+      "1": 2,
+      "2": 1,
+      "3": 1,
+      "4": 9,
+      "5": 70
+    },
+    "instructors": [
+      {
+        "name": "Dae Ryun Chang",
+        "slug": "chang",
+        "url": "https://www.coursera.org/instructor/chang",
+        "page": "chang",
+        "id": "10324047",
+        "role": "Professor of Marketing",
+        "department": "School of Business",
+        "learners": 102819,
+        "courses_taught": 7,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d2/d62aa0af9f11e5bfec591131c93482/drc-coursera-pic.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Intermediate",
+    "enrollment": 9630,
+    "type": "course",
+    "slug": "learn/international-vertical-marketing-capstone-project",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/innovative-finance": {
+    "title": "Innovative Finance: Hacking finance to change the world",
+    "provider": "University of Cape Town",
+    "description": "To address global poverty - do we really not have enough resources or do we not have the right tools to allocate our resources? \n\nThe tools of finance, when applied correctly, can be an enabler of social and environmental outcomes. This course is designed to give you the ability to build innovative financing strategies that work towards outcomes such as financial inclusion, access to energy, and access to education.  The innovative finance process has five key components.  It starts with identifying the outcomes you are looking to achieve and next moves on to due diligencing your issue area using techniques like design thinking to make sure you are designing with the end user.  Next, you must map all of the resources available for your outcome and then discover opportunities to augment these through business model innovation, multi-stakeholder partnerships, and innovative financial structures.  Finally, the last step is to put all of these pieces together to design an innovating financing strategy.  \n\nEach week dives into a component of the process using examples and real case studies from social entrepreneurs, non-profits, development funders, impact investors, governments, foundations, and more.  Over five weeks you’ll learn about new types of revenue creation, financing approaches, business models, and partnerships. By the end of the course, you’ll have the ability to hack finance for social change.",
+    "image": "/logos/university-of-cape-town.jpg",
+    "coursera": 4.7,
+    "language": "en",
+    "starisk": 4.8,
+    "spread": 0.44,
+    "spread_weighted": 0.64,
+    "reviews": 20,
+    "review_counts": {
+      "3.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "This course is just ok. There's somewhat of a deception running through that we're supposed to take it on faith that the cases we studied were successful based on the techniques or approaches we studied. While I liked all the interviews with the social projects, not a minute was spent on showing us the hard data of the results of all the real-life projects we studied. Did they get financed? At what levels? What were the outputs/outcomes? What return did investors get?",
+      "stars": 3.0,
+      "likes": 6
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 58,
+    "ratings_total": 154,
+    "rating_counts": {
+      "1": 0,
+      "2": 2,
+      "3": 4,
+      "4": 28,
+      "5": 120
+    },
+    "instructors": [
+      {
+        "name": "Aunnie Patton Power",
+        "slug": "aunnie-patton-power",
+        "url": "https://www.coursera.org/instructor/aunnie-patton-power",
+        "page": "aunnie-patton-power",
+        "id": "24920301",
+        "role": "Innovative Finance Lead",
+        "department": "Bertha Centre for Social Innovation and Entrepreneurship",
+        "learners": 17728,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/05/605bc0bf1c11e799afebc7ff4f4e24/Aunnie-Patton---photo-for-webpage---2017---resized.jpg"
+      },
+      {
+        "name": "Tsakane Ngoepe",
+        "slug": "tsakanengoepe",
+        "url": "https://www.coursera.org/instructor/tsakanengoepe",
+        "page": "tsakanengoepe",
+        "id": "9395407",
+        "role": "Investment Analyst",
+        "department": "AHL Venture Partners",
+        "learners": 17728,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6a/2960e0d0ee11e7accae1ca7f7e5d1c/Tsakane---1_edited.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 17728,
+    "type": "course",
+    "slug": "learn/innovative-finance",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/mycredskills-solucion-de-problemas-sv": {
+    "title": "MyCredSkills Solución de problemas para estudiantes",
+    "provider": "Pearson International Higher Education",
+    "description": "Este curso está dedicado principalmente a estudiantes universitarios interesados en aplicar estrategias de solución de problemas en todos los ámbitos de la vida.",
+    "image": "/logos/pearson-international-higher-education.png",
+    "coursera": null,
+    "language": "es",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Pearson International Higher Education",
+        "slug": "~209582205",
+        "url": "https://www.coursera.org/instructor/~209582205",
+        "page": "pearson-international-higher-education",
+        "id": "209582205",
+        "role": null,
+        "department": null,
+        "learners": 54,
+        "courses_taught": 33,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d2/82e2ad29be49108b89395ee47dbd5c/pearson-logo-P.jpg"
+      }
+    ],
+    "categories": [
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/mycredskills-solucion-de-problemas-sv",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/cli---command-line-basics": {
+    "title": "Command Line (CLI) & Terminal Basics",
+    "provider": "Scrimba",
+    "description": "Unlock the full potential of your computer with this beginner-friendly course on the command line (CLI). Whether you're a developer, data analyst, or just curious about tech, this course will help you confidently interact with your system using text-based commands. \n\nYou'll start by understanding what the command line is and why it's useful, before covering real-world tasks including navigating files and directories, creating and deleting files, and manipulating text-based data.\n\nSection Two introduces you to even more powerful Command Line tools. You'll learn to find files, search and replace across a codebase, count values and sort output, turning the terminal from a mystery into your fastest tool.\n\n Each lesson in the course is short, focused, and interactive, making it easy to absorb and apply what you learn right away. Graded Assignments helps solidify your knowledge and prepare you for using the command line in real scenarios. \n\nBy the end, you’ll no longer rely solely on your mouse. You’ll move through your system like a pro, with speed and precision.",
+    "image": "/logos/scrimba.jpg",
+    "coursera": null,
+    "language": "en",
+    "starisk": 3.5,
+    "spread": 1.5,
+    "spread_weighted": 1.5,
+    "reviews": 2,
+    "review_counts": {
+      "2.0": 1,
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "I can't review anything in the Terminal. So I got a bit lost because I could follow along and type in my own commands.",
+      "stars": 2.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Ajo Borgvold",
+        "slug": "~172433386",
+        "url": "https://www.coursera.org/instructor/~172433386",
+        "page": "ajo-borgvold",
+        "id": "172433386",
+        "role": null,
+        "department": null,
+        "learners": 1420,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/44/698a5c3dc24574b8f349940a4cbeb4/ajo.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/cli---command-line-basics",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-email-security-phishing-spam-awareness-for-everyone-ilren": {
+    "title": "Email Security - Phishing & Spam Awareness for Everyone",
+    "provider": "Packt",
+    "description": "Explore phishing and spam threats in depth, uncover AI-enhanced scams, and learn practical strategies to protect yourself and your organization. Gain hands-on, real-world insights, recognize evolving tactics, and strengthen security awareness through focused, actionable lessons.\n\nThis course provides a practical approach to understanding email security threats, including phishing, spam, and AI-driven scams. Learners will explore how human error contributes to attacks, recognize email-based risks, and study real-world incidents to grasp the tangible consequences of a single click.\n\nThe content delves into the anatomy of phishing emails, malicious attachments, and embedded malware, highlighting patterns attackers exploit. By analyzing AI-driven techniques such as generative text, voice scams, and deepfake impersonations, learners will understand the evolving landscape of threats and how automation and social engineering enhance attack sophistication.\n\nThis course is suitable for all employees, business users, and professionals aiming to boost email security awareness. IT managers, security teams, and decision-makers will also gain insights into risk mitigation, reporting protocols, and fostering a security-conscious culture.\n\nBy the end of this course, learners will confidently identify phishing attempts, understand the risks posed by spam and AI-powered attacks, implement protective measures, follow proper reporting channels, utilize security tools, and foster a culture of awareness in their workplace.\n\nEmployees, business users, and IT professionals who want to enhance email security awareness. Basic familiarity with email systems helps, but no prior technical experience is required. This course benefits security-conscious individuals, managers, and decision-makers aiming to reduce organizational risk and cultivate a safe digital environment.\n\nInteractive lessons combine practical examples with real-world case studies. Participants engage with content showing how phishing attacks operate, how AI amplifies threats, and how defenses are applied. By following step-by-step guidance, learners internalize best practices and implement security strategies effectively.\n\nThis course is based on Email Security - Phishing & Spam Awareness for Everyone, by Alexander Oni.\n\nCopyright © Alexander Oni\nAll rights reserved. No part of this course may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, without the prior written permission of the publisher, except in the case of brief quotations embedded in critical articles or reviews.\n\nPackt is one of the world's most prolific publishers of cutting-edge technical content. For over two decades we've made it our mission to curate and publish the knowledge of only the very best technical experts. We focus on real-world courses that help our customers get the job done, with coverage that extends across a wide range of established and cutting-edge technical topics. If you're an individual or an organisation that embraces learning by doing, Packt is the perfect fit for you.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/packt-email-security-phishing-spam-awareness-for-everyone-ilren",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-cyber-resilient-leadership-for-modern-teams-zkgfl": {
+    "title": "Cyber-Resilient Leadership for Modern Teams",
+    "provider": "Packt",
+    "description": "This course features Coursera Coach!\n\nA smarter way to learn with interactive, real-time conversations that help you test your knowledge, challenge assumptions, and deepen your understanding as you progress through the course. \n\nThis course empowers leaders to build resilience at every level—personal, team, and organizational—enhancing performance and fostering high-trust cultures. You will explore emotional agility, stress management, and burnout prevention while gaining strategies to support team cohesion and psychological safety. \n\nThe course is structured around real-world case studies, actionable frameworks, and role-specific tools that guide you step-by-step from understanding resilience architecture to implementing a Team Resilience Operating System (TROS). Interactive exercises and simulations reinforce learning, helping you practice adaptive leadership in complex scenarios.\n\nDesigned for managers, HR professionals, and team leads, the course requires no prior expertise in resilience frameworks, making it accessible yet impactful.\n\nBy the end of the course, you will be able to design resilience strategies for your team, foster psychological safety, implement stress recovery rituals, and use AI tools to reinforce adaptive leadership and long-term organizational resilience.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/packt-cyber-resilient-leadership-for-modern-teams-zkgfl",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/type-and-visual-organization": {
+    "title": "Type and Visual Organization",
+    "provider": "University of Colorado Boulder",
+    "description": "By the end of this course, learners will understand how type is used to effectively communicate meaning and how specific methods of visual organization engage viewers. To obtain these skills we will learn more about and offer instruction in typesetting, layout design, and using design thinking to create comprehensive campaigns. The final project in this course emphasizes effective visual communication with a focus on typographic and informational hierarchy to practice the concept development process.",
+    "image": "/logos/university-of-colorado-boulder.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Lori Poole",
+        "slug": "lori-poole",
+        "url": "https://www.coursera.org/instructor/lori-poole",
+        "page": "lori-poole",
+        "id": "35648545",
+        "role": "Instructor",
+        "department": "College of Media, Communication and Information",
+        "learners": 92468,
+        "courses_taught": 7,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/cb/400661ed9245a5a05e67a003a872dd/LoriPoole.jpg"
+      }
+    ],
+    "categories": [
+      "Arts and Humanities",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/type-and-visual-organization",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/housing-assessments-child-safety": {
+    "title": "Child Housing Assessment for a Safer Environment Teach-Out",
+    "provider": "Johns Hopkins University",
+    "description": "Unintentional injuries are the leading cause of death for children aged 1-14. Young children spend most of their time at home, making them more vulnerable to home injuries. Many of these injuries are preventable with proper education and safety measures. By addressing common household hazards, we can significantly reduce the risk of injury and create a safer living environment for children. \n\nThe CHASE (Children’s Housing Assessment for a Safe Environment) protocol is a comprehensive tool designed to identify and mitigate injury risks in children’s homes. This course provides both families and health professionals with the knowledge and tools necessary to prevent common home injuries through a structured approach.  \n\nEach module covers a specific risk area, including carbon monoxide safety, falling furniture, fire safety, bathroom safety, window safety, stair safety, hot water safety, electrical safety, poison storage, and strangulation hazards. Assessors will learn about the risks, practical solutions, and engage in activities to ensure a safer living environment. \n\nEach module includes detailed training on assessing specific risks, using the CHASE tool effectively, and providing recommendations and interventions. Assessors will learn how to conduct thorough home inspections, provide educational materials, and facilitate necessary modifications to create safer homes for children. \n\nThe course emphasizes the importance of proactive measures and equips participants with knowledge and tools to safeguard their homes effectively. Each module includes videos, readings, discussion prompts, and hands-on activities to ensure comprehensive understanding and practical application of the safety measures.",
+    "image": "/logos/johns-hopkins-university.jpg",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Wendy Shields",
+        "slug": "~168701067",
+        "url": "https://www.coursera.org/instructor/~168701067",
+        "page": "wendy-shields",
+        "id": "168701067",
+        "role": "Senior Scientist",
+        "department": "Health Policy and Management",
+        "learners": 307,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/4f/4613cc0b24431da6cb932ac8de9cfb/Shields-Photo_WShields.jpg"
+      }
+    ],
+    "categories": [
+      "Health",
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/housing-assessments-child-safety",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/plan-de-negocios": {
+    "title": "Plan de Negocios",
+    "provider": "Universidad de Palermo",
+    "description": "¿Cómo construir el escenario futuro en un mundo volátil, incierto, complejo y ambiguo en el cual se desarrollará un proyecto? ¿Cómo elaborar un plan estratégico para lograr los objetivos de un proyecto? ¿Cómo investigar las oportunidades que brinda el mercado y diseñar una propuesta de valor que sea apreciada por los destinatarios? ¿Cómo diseñar una organización adecuada para lograr los objetivos, medir sus impactos y sus riesgos? Estos son algunos de los interrogantes sobre los que trabajaremos en el curso.\n\nLos objetivos son:  \n• Asumir y gestionar la incertidumbre a futuro inherente de un proyecto.\n• Comprender el rol del planeamiento estratégico en la gestión de proyectos.\n• Internalizar la metodología plan de negocios y su vigencia.\n• Reconocer al análisis externo como evaluación de oportunidades y amenazas.\n• Reconocer el desarrollo de la propuesta de valor.\n• Examinar los condicionantes del mercado.\n• Planear los ingresos y su proyección a futuro.\n• Elaborar un cuadro de resultados para calcular los resultados. \n• Realizar un análisis de sensibilidad de algunas variables. ¿Qué pasaría si…?",
+    "image": "/logos/universidad-de-palermo.jpg",
+    "coursera": 4.6,
+    "language": "es",
+    "starisk": 4.2,
+    "spread": 0.96,
+    "spread_weighted": 1.01,
+    "reviews": 20,
+    "review_counts": {
+      "2.0": 1,
+      "3.0": 4,
+      "4.0": 2,
+      "5.0": 13
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Poco práctico , algo tedioso , poco didactico para quienes queremos adentrarnos y realziar nuestros propios planos de negocios , sirve como informacion general , mas no se le puede considerar un conocimiento practico que pueda ser 100% aplicado o validado",
+      "stars": 3.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 71,
+    "ratings_total": 155,
+    "rating_counts": {
+      "1": 4,
+      "2": 2,
+      "3": 10,
+      "4": 25,
+      "5": 114
+    },
+    "instructors": [
+      {
+        "name": "José Manuel Pano",
+        "slug": "~115497995",
+        "url": "https://www.coursera.org/instructor/~115497995",
+        "page": "jose-manuel-pano",
+        "id": "115497995",
+        "role": "Profesor",
+        "department": "Facultad de Negocios",
+        "learners": 13356,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d8/55673dee9b441fbf9c587ebcd702ad/Pano.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 13356,
+    "type": "course",
+    "slug": "learn/plan-de-negocios",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/leadership-and-change-management-for-sustainability-success": {
+    "title": "Leadership and Change Management for Sustainability Success",
+    "provider": "University of Leeds",
+    "description": "Transform your leadership skills and become a catalyst for change in sustainability. This course provides practical strategies and proven change management techniques to help you drive sustainable transformation in your organisation.\n\nYou’ll explore key leadership models, change management frameworks, and sustainability strategies, equipping you with the tools to navigate organisational challenges and implement impactful change. Through real-world case studies and interactive learning, you’ll develop the confidence to lead sustainability initiatives that drive long-term success.\n\nThis course is suitable for professionals looking to enhance their leadership capabilities in sustainability and change management.",
+    "image": "/logos/university-of-leeds.png",
+    "coursera": 4.6,
+    "language": "en",
+    "starisk": 4.4,
+    "spread": 1.4,
+    "spread_weighted": 1.4,
+    "reviews": 7,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 6
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 7,
+    "ratings_total": 19,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 15
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Dr Qin Zhou",
+        "slug": "~173957424",
+        "url": "https://www.coursera.org/instructor/~173957424",
+        "page": "qin-zhou",
+        "id": "173957424",
+        "role": null,
+        "department": null,
+        "learners": 2136,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/90/a9c325c61e4be59db834348ca99010/QinZhouProfilePic.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Intermediate",
+    "enrollment": 2136,
+    "type": "course",
+    "slug": "learn/leadership-and-change-management-for-sustainability-success",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-helm-masterclass-from-beginner-to-advanced-u4sg2": {
+    "title": "Helm Masterclass - From Beginner to Advanced",
+    "provider": "Packt",
+    "description": "This course features Coursera Coach!\nA smarter way to learn with interactive, real-time conversations that help you test your knowledge, challenge assumptions, and deepen your understanding as you progress through the course.\nMaster Helm, the leading Kubernetes package manager, through hands-on projects and real-world examples. By the end of the course, you’ll deploy and manage Kubernetes apps using Helm charts, create custom charts with Go templating, manage chart dependencies, and use advanced Helm features like hooks and plugins.\nYou’ll start by setting up your environment and exploring Helm's role in Kubernetes. Then, you’ll progress to installing and using charts, customizing deployments, and managing releases. In-depth sections cover Helm architecture, creating reusable charts, and upgrading releases.\nThe course covers advanced templating, managing chart dependencies, and integrating Helm plugins. You’ll also learn to use Helm hooks for automation and validation functions for dynamic deployments.\nThis course is ideal for developers, DevOps engineers, and cloud professionals with basic Kubernetes and CLI knowledge, aiming to build advanced deployment workflows.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-helm-masterclass-from-beginner-to-advanced-u4sg2",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/power-query-and-power-pivot-for-excel": {
+    "title": "Power Query and Power Pivot for Excel",
+    "provider": "Microsoft",
+    "description": "If you're a business, operations, or finance professional who works with reports and wants to prepare and present data more efficiently, this course is for you. You'll learn to use Power Query to import data from multiple sources, clean and standardize datasets, and combine files while reducing repetitive manual work. These techniques help streamline reporting workflows and improve data quality.\n\nNext, you'll use Power Pivot to build data models that connect related tables and create DAX measures for dynamic calculations. You'll turn these models into interactive reports and dashboards using PivotTables, PivotCharts, slicers, and filters.\n\nThrough hands-on activities, you'll work with sales, customer, expense, and performance data to build practical reporting solutions.\n\nBy the end of the course, you'll be able to:\n• Import, clean, standardise, and combine business data using Power Query.\n• Build connected Excel Data Models and create DAX measures using Power Pivot.\n• Develop interactive, stakeholder-ready PivotTable reports and dashboards.\n\nTo get the most from this course, you should have foundational Excel skills, including using basic formulas and functions and working with tables. Microsoft 365 Excel desktop on Windows is required.",
+    "image": "/logos/microsoft.jpg",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "url": "https://www.coursera.org/instructor/microsoft",
+        "page": "microsoft",
+        "id": "56970540",
+        "role": null,
+        "department": null,
+        "learners": 3165709,
+        "courses_taught": 541,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/58/9c44dd47404d2f8dc57e1b1cdf50e1/msft_1.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/power-query-and-power-pivot-for-excel",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/tcm-sh": {
+    "title": "中医汉语",
+    "provider": "Shanghai Jiao Tong University",
+    "description": "Unlock the fascinating world of Traditional Chinese Medicine (TCM) through its language! This course takes you on a journey through 20 engaging modules, introducing 15 essential Chinese radicals and components that form the foundation of TCM characters—along with 40+ commonly used characters.\n\nWhether you're a student of Chinese medicine, a TCM enthusiast, or a Chinese language learner, this course will help you master key characters, understand fundamental terms, and explore the deep cultural roots of TCM. It will help  strengthen your ability to read classical texts, recognize medical terminologies, and thus  enhance  your language skills as well as  your understanding of Chinese medicine.\n\nWhat you'll gain:\n•\tConfidence in writing and pronouncing essential TCM characters.\n•\tA clear understanding of key TCM terms and their practical uses.\n•\tImproved ability to read and interpret classical medical texts.\n•\tA deeper appreciation of TCM culture and its rich traditions.\nNo matter your starting point, this course will guide you step by step, making Chinese characters in TCM more accessible and meaningful. Ready to dive in? Let’s get started!",
+    "image": "/logos/shanghai-jiao-tong-university.jpg",
+    "coursera": null,
+    "language": "zh",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Rather a common Chinese CHARACTERs introduction with traditional chinese medicine/culture/dailylife for foreign chinese intermediate learners(just NOT a course teach TCM learners how to read/understand TCM orginal chinese classic text). Video embeded chinese subtitle with pinyin is great, well made linguistic knowledge details with tons of famous chinese myth/lore/jokes that even chinese worth to spend time review. In the other hand auto subtitle just a mess, can understand give up to make english subtitles mixed chinese characters, but chinese subtitle script should be human checked so at least learners can use translation tools to enjoy the video contents... please kindly consider, this series deserve a good english explained scripts to introduce great chinese lang & culture to foreigners.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "颜彦",
+        "slug": "yanyan",
+        "url": "https://www.coursera.org/instructor/yanyan",
+        "page": "yanyan",
+        "id": "175453579",
+        "role": null,
+        "department": "上海中医药大学国际教育学院",
+        "learners": 771,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/23/acf9d165314cedbaea4327a6d9b589/Wei-Xin-Tu-Pian_20250927160639_190_1373.jpg"
+      },
+      {
+        "name": "张莹",
+        "slug": "~31312838",
+        "url": "https://www.coursera.org/instructor/~31312838",
+        "page": "~31312838",
+        "id": "31312838",
+        "role": null,
+        "department": null,
+        "learners": 540,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/49/3f8d86c0cc4bf093b39f4354717320/Wei-Xin-Tu-Pian_20250721191024.jpg"
+      },
+      {
+        "name": "YU JIANBO 余建波",
+        "slug": "~1120173",
+        "url": "https://www.coursera.org/instructor/~1120173",
+        "page": "yu-jianbo",
+        "id": "1120173",
+        "role": null,
+        "department": null,
+        "learners": 540,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/3c/856dade53146a2a9d4f444797b82dc/a43ek-xyg3n.jpg"
+      }
+    ],
+    "categories": [
+      "Language Learning",
+      "Health"
+    ],
+    "type": "course",
+    "slug": "learn/tcm-sh",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-chatgpt-for-soc-analyst-master-cyber-security-with-ai-oifkr": {
+    "title": "ChatGPT for SOC Analyst - Master Cyber Security with AI",
+    "provider": "Packt",
+    "description": "Enhance your cybersecurity skills and accelerate your SOC Analyst career by harnessing the power of ChatGPT. This course dives into how AI can streamline incident investigations, automate responses, and optimize threat detection. You’ll explore fundamental and advanced ChatGPT prompts, utilize OpenAI tools for phishing analysis, SQL injection detection, code reviews, and threat intelligence generation.\n\nThe course begins with an introduction to ChatGPT’s capabilities and essential prompts for cybersecurity tasks. You’ll then progress to advanced SOC Analyst workflows, such as log analysis, vulnerability identification, and custom AI agent setups. A dedicated section covers integrating ChatGPT with cloud security tools in Azure, including SIEM solutions for enhanced real-time monitoring and automation.\n\nIn the final modules, you’ll master incident investigation workflows, automate cybersecurity playbooks, and connect ChatGPT with tools like Microsoft Sentinel. Learn to optimize AI-driven security processes and maximize efficiency across complex security operations.\n\nThis course is ideal for aspiring or current SOC Analysts, cybersecurity professionals, and those preparing for cybersecurity certifications. A basic understanding of security tools and processes is recommended. Suitable for intermediate learners aiming to integrate AI into their cybersecurity workflows.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 5
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-chatgpt-for-soc-analyst-master-cyber-security-with-ai-oifkr",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/introduction-to-ai-literacy-for-beginners": {
+    "title": "Introduction to AI Literacy for Beginners",
+    "provider": "SkillsBooster Academy",
+    "description": "Use AI chatbots such as ChatGPT, Claude, Gemini and Microsoft Copilot with confidence at work, from writing clear prompts to checking AI output before you share it. This beginner-friendly AI literacy course helps you turn everyday tasks into reliable results with generative AI, and it requires no technical background.\n\nThroughout the course, you'll explore:\n\nPrompt Writing: Turn a quick request into a structured prompt with a clear task, audience, context and format, then refine it into a reusable template.\n\nEmails, Summaries and Action Items: Draft emails from rough notes, choose the right summary type for your reader, and turn meeting notes into tasks with owners and deadlines.\n\nMeetings and Difficult Conversations: Build meeting agendas from notes, prepare for tough conversations, and rehearse them with an AI role-play partner that gives you feedback.\n\nLinkedIn Content: Find post ideas, draft a post around your own experience, edit it into your own voice, and create a matching AI image.\n\nResponsible AI Use: Spot invented facts and bias, decide what information is safe to paste into a chatbot, and apply basic copyright and disclosure checks.\n\nAI Productivity: Identify repetitive tasks AI can help with, prioritize your week, and save reusable prompts for daily planning and weekly reviews.\n\nBy the end of the course, you'll be able to write effective prompts, produce useful first drafts for common work tasks, check AI output for accuracy, bias, privacy and copyright issues, and build a simple weekly routine with AI assistants.",
+    "image": "/logos/skillsbooster-academy.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 1,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Anton Voroniuk",
+        "slug": "antonvoroniuk",
+        "url": "https://www.coursera.org/instructor/antonvoroniuk",
+        "page": "antonvoroniuk",
+        "id": "179742967",
+        "role": "CEO, SkillsBooster Academy | Google Academy Trainer | Generative AI Leader",
+        "department": null,
+        "learners": 147907,
+        "courses_taught": 150,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/22/2f45ae738344d6b148b8c0e9d12869/1694802236591.jpg"
+      }
+    ],
+    "categories": [
+      "Personal Development",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/introduction-to-ai-literacy-for-beginners",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/concevoirune-experience-utilisateur-pour-le-bien-commun-et-se-preparer-a-lemploi": {
+    "title": "Concevoir une expérience utilisateur pour le bien commun et se préparer à l’emploi",
+    "provider": "Google",
+    "description": "Concevoir une expérience utilisateur pour le bien commun et se préparer à l'emploi est le septième et dernier cours d'un programme qui vous permettra d'acquérir les compétences nécessaires pour devenir un concepteur UX débutant. Dans ce cours, vous concevrez une application mobile dédiée et un site Web réactif axé sur le bien commun. Vous présenterez tout ce que vous avez appris au cours de cette formation certifiante pour effectuer le processus de conception du début à la fin : l’empathie avec les utilisateurs ; la définition de leurs points sensibles ; trouver des idées de solutions conceptuelles ; créer des maquettes fonctionnelles et des prototypes ; et tester des conceptions pour obtenir un feedback. À la fin du cours, vous aurez un nouveau projet de conception multiplateforme à inclure dans votre portfolio UX professionnel. \n\nCours vous préparera également à décrocher votre premier emploi en tant que concepteur UX. Vous apprendrez comment passer des entretiens pour des postes de concepteur UX débutant. Vous obtiendrez des conseils d’employés de Google, basés sur leurs propres expériences d'entretien et leurs perspectives uniques en tant que responsables du recrutement. Enfin, vous peaufinerez le portfolio professionnel UX que vous avez constitué tout au long du programme afin qu'il soit prêt pour les candidatures. \n\nDes concepteurs et chercheurs UX de Google vous serviront d’instructeurs. Vous réaliserez des travaux pratiques simulant des scénarios de conception UX. Les participants qui termineront les sept cours de cette formation certifiante seront aptes à postuler aux emplois de concepteurs UX débutants. \n\nÀ la fin de ce cours, vous serez en mesure de :\n   - Appliquer chaque étape du processus de conception UX (empathie, définition, conceptualisation, prototype, test) afin de créer un site Web réactif.\n   - Identifier les différences entre les applications mobiles dédiées et les applications Web réactives.\n   - Comprendre les approches d'amélioration progressive et de dégradation progressive pour la conception d’appareils. \n  - Réaliser des wireframes, des maquettes et des prototypes de basse et de haute fidélité dans Figma ou Adobe XD. \n   - Ajouter un nouveau projet de conception à votre portfolio professionnel d’expérience utilisateur. \n   - Préparez votre portfolio de travaux de conception pour les demandes d'emploi. \n   - Entretien pour un poste de concepteur UX débutant. \n   - Déterminer si le travail de conception en freelance est une bonne solution pour votre carrière.\n\nCe cours convient aux concepteurs UX de niveau débutant ayant suivi les cinq cours précédents du certificat de conception UX de Google.",
+    "image": "/logos/google.png",
+    "coursera": null,
+    "language": "fr",
+    "starisk": 4.7,
+    "spread": 0.47,
+    "spread_weighted": 0.47,
+    "reviews": 3,
+    "review_counts": {
+      "4.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Muy dinamico y aprende varias herramientas",
+      "stars": 4.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 9,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Google Career Certificates",
+        "slug": "google-career-certificates",
+        "url": "https://www.coursera.org/instructor/google-career-certificates",
+        "page": "google-career-certificates",
+        "id": "82360329",
+        "role": null,
+        "department": null,
+        "learners": 19173873,
+        "courses_taught": 398,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/61/36584e2633455296817e987d653e8d/500x500_Google.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Arts and Humanities"
+    ],
+    "type": "course",
+    "slug": "learn/concevoirune-experience-utilisateur-pour-le-bien-commun-et-se-preparer-a-lemploi",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/introduction-to-tourism-and-hospitality": {
+    "title": "Introduction to Tourism and Hospitality",
+    "provider": "Universidad de Palermo",
+    "description": "Tourism is one of the most motivating activities for any person. It fills us with enthusiasm, with the desire to get to know new places and establish new bonds. The trip begins long before we start it: when we dream about it, when we imagine ourselves visiting places, tasting flavors, getting to know new cultures. In it we enjoy, investigate, discover and above all, we are amazed with experiences to be revealed. “Once a year go somewhere you've never been before” (Dalai Lama), is one of the phrases that surely awakens in us the desire to take a trip soon to unveil new directions. \nIn this online course we will analyze the main characteristics of this phenomenon. The concepts of tourism and hospitality will allow us to address the relevance they have on the economy, culture and environment worldwide. \nYou will learn the importance of incorporating good practices in tourism and hospitality; respecting cultural diversity, the environment, tangible and intangible heritage, and thus generate a conscious and sustainable tourism. \n\nCourse objectives: \n\n- Understand the complexity of the tourism phenomenon. \n- Recognize the importance of the interrelationship between the tourist and the natural, socioeconomic and cultural environment.  \n- Understand the characteristics of transportation, hotel, and gastronomic services companies as an integral part of the tourism system, in digital environments. \n- To learn the specific technical language of the sector.  \n- Identify techniques, strategies and frameworks for action to achieve sustainable tourism development.",
+    "image": "/logos/universidad-de-palermo.jpg",
+    "coursera": 4.4,
+    "language": "en",
+    "starisk": 4.2,
+    "spread": 1.35,
+    "spread_weighted": 1.31,
+    "reviews": 19,
+    "review_counts": {
+      "1.0": 2,
+      "2.0": 1,
+      "3.0": 1,
+      "4.0": 3,
+      "5.0": 12
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Tests have confusing multiple choices per question answering. The material content is full of good insight.",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 21,
+    "ratings_total": 75,
+    "rating_counts": {
+      "1": 3,
+      "2": 3,
+      "3": 4,
+      "4": 13,
+      "5": 52
+    },
+    "instructors": [
+      {
+        "name": "Vanesa Cerdán",
+        "slug": "~155828277",
+        "url": "https://www.coursera.org/instructor/~155828277",
+        "page": "vanesa-cerdan",
+        "id": "155828277",
+        "role": "Profesora",
+        "department": "Facultad de Negocios",
+        "learners": 9091,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ac/ac088d44534bde8252549ddf9e84ac/Vanesa.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Personal Development"
+    ],
+    "level": "Beginner",
+    "enrollment": 9091,
+    "type": "course",
+    "slug": "learn/introduction-to-tourism-and-hospitality",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/gemini-for-devops-engineers---deutsch": {
+    "title": "Gemini for DevOps Engineers - Deutsch",
+    "provider": "Google Cloud",
+    "description": "In diesem Kurs erfahren Sie, wie Gemini, ein auf generativer KI basierendes Produkt von Google Cloud, Engineers bei der Verwaltung von Infrastruktur unterstützt. Sie lernen die Prompts kennen, mit denen Gemini dazu gebracht werden kann, Anwendungslogs zu suchen und zu verstehen, einen GKE-Cluster zu erstellen und Informationen zur Erstellung einer Build-Umgebung zu liefern. In einem praxisorientierten Lab können Sie sich davon überzeugen, wie der DevOps-Workflow durch Gemini verbessert wird.\n\nDuet AI wurde umbenannt in Gemini, unser Modell der nächsten Generation.",
+    "image": "/logos/google-cloud.png",
+    "coursera": null,
+    "language": "de",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4930923,
+        "courses_taught": 2362,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/gemini-for-devops-engineers---deutsch",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-intelligent-features-and-architecture-in-ios-development-s36am": {
+    "title": "Intelligent Features & Architecture in iOS Development",
+    "provider": "Packt",
+    "description": "This course delves into advanced iOS development, focusing on integrating intelligent features like Apple ML and app architecture best practices. You'll learn to enhance app functionality and user experience with AI-driven features such as Siri integration and advanced Swift testing techniques.\n\nThrough hands-on learning, you'll implement machine learning models, use App Intents to make your apps smarter, and boost app quality with advanced testing methods. The course also explores essential iOS architectures, ensuring your app is robust and scalable.\n\nWhat sets this course apart is its combination of real-world examples and theory, enabling learners to apply cutting-edge technologies in their app development workflows. It is designed to empower developers with both the technical skills and architectural knowledge needed to build high-performing, intelligent iOS applications.\n\nIdeal for intermediate to advanced iOS developers looking to integrate machine learning, Siri functionality, and implement best practices in app architecture. Basic knowledge of Swift and iOS app development is recommended.\n\nThis course is part three of a three-course Specialization designed to provide a comprehensive learning pathway in this subject area. While it delivers standalone value and practical skills, learners seeking a more integrated and in-depth progression may benefit from completing the full Specialization.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-intelligent-features-and-architecture-in-ios-development-s36am",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/mycredskills-autogestao-para-estudantes": {
+    "title": "MyCredSkills Autogestão",
+    "provider": "Pearson International Higher Education",
+    "description": "Descripción del curso: Este curso é dedicado principalmente a estudantes universitários interessados em aplicar estratégias de autogestão em todas as áreas da vida.",
+    "image": "/logos/pearson-international-higher-education.png",
+    "coursera": null,
+    "language": "es",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Pearson International Higher Education",
+        "slug": "~209582205",
+        "url": "https://www.coursera.org/instructor/~209582205",
+        "page": "pearson-international-higher-education",
+        "id": "209582205",
+        "role": null,
+        "department": null,
+        "learners": 54,
+        "courses_taught": 33,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d2/82e2ad29be49108b89395ee47dbd5c/pearson-logo-P.jpg"
+      }
+    ],
+    "categories": [
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/mycredskills-autogestao-para-estudantes",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/data-processing-with-excel": {
+    "title": "Data Processing with Excel",
+    "provider": "National Taiwan University",
+    "description": "Data processing is essential in all research fields, and Excel is one of the most widely used general-purpose tools for data processing on personal computers. Through lectures and hands-on practice, this course introduces both fundamental and advanced Excel functions for data processing.",
+    "image": "/logos/national-taiwan-university.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "You-Yu Lin",
+        "slug": "youylin",
+        "url": "https://www.coursera.org/instructor/youylin",
+        "page": "youylin",
+        "id": "216753616",
+        "role": "Assistant Professor",
+        "department": "Genome and Systems Biology Degree Program",
+        "learners": 126,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ae/0e1ddeb7354ad68ffa5ba6633620ef/7c0f8ee5-9d7e-4b45-822e-4efbff1a183e.jpg"
+      }
+    ],
+    "categories": [
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/data-processing-with-excel",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/hands-on-labs-google-cloud-networking-engineer": {
+    "title": "Hands-On Labs in Google Cloud for Networking Engineers",
+    "provider": "Google Cloud",
+    "description": "This course consists of a series of labs, designed to provide the learner hands-on experience performing a variety of tasks pertaining to setup and maintenance of their Google VPC networks.",
+    "image": "/logos/google-cloud.png",
+    "coursera": 4.7,
+    "language": "en",
+    "starisk": 4.6,
+    "spread": 0.9,
+    "spread_weighted": 1.03,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 1,
+      "4.0": 2,
+      "5.0": 17
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The second lab is broken (deprecated by quicklabs) and the course can't be finished.",
+      "stars": 1.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 23,
+    "ratings_total": 104,
+    "rating_counts": {
+      "1": 3,
+      "2": 1,
+      "3": 0,
+      "4": 14,
+      "5": 86
+    },
+    "instructors": [
+      {
+        "name": "Google Cloud Training",
+        "slug": "google-cloud-training",
+        "url": "https://www.coursera.org/instructor/google-cloud-training",
+        "page": "google-cloud-training",
+        "id": "22997770",
+        "role": null,
+        "department": null,
+        "learners": 4930923,
+        "courses_taught": 2362,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c9/b2a070c36c11e68cc141fab179b5aa/Google-Cloud-logo-color-850.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "level": "Intermediate",
+    "enrollment": 5237,
+    "type": "course",
+    "slug": "learn/hands-on-labs-google-cloud-networking-engineer",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/enforce-ethical-tax-practices": {
+    "title": "Enforce Ethical Tax Practices",
+    "provider": "Coursera",
+    "description": "This course teaches tax professionals how to apply ethical safeguards when using AI in tax workflows. Learners will examine what information must never be entered into public AI tools, how to classify tax data by sensitivity, how to apply approved AI use controls in systems such as ONESOURCE and Excel-based workfiles, and how to respond to ethical concerns and potential breaches. The course is designed for early-career tax staff and other professionals who need practical, workflow-based guidance for protecting client confidentiality and maintaining professional integrity.\n\nCourse Learning Objectives\nExplain why confidentiality and ethical controls are essential in modern tax practice\nDistinguish between public AI tools and approved enterprise or internal AI environments\nClassify tax-related information using a four-tier data classification model\nApply core AI use controls such as anonymization, draft labeling, source verification, human review, and documentation\nEvaluate common ethical scenarios in tax work and identify appropriate responses\nFollow reporting and escalation pathways for breaches, misstatements, policy violations, and workplace concerns",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Samuel Oduro",
+        "slug": "~210722292",
+        "url": "https://www.coursera.org/instructor/~210722292",
+        "page": "samuel-oduro",
+        "id": "210722292",
+        "role": null,
+        "department": null,
+        "learners": 1096,
+        "courses_taught": 21,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/enforce-ethical-tax-practices",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/agile-healthy-and-attractive-organizations": {
+    "title": "Agile, Healthy, and Attractive Organizations",
+    "provider": "University of Maryland, College Park",
+    "description": "Discover how Agile, Healthy, and Attractive(AHA) organizations differ from traditional models by using complexity economics, adaptive thinking, and modern technologies to remain resilient and competitive in rapidly changing environments.\n\nLearn how agile organizations continuously evolve their business models, foster healthier workplaces, and create environments where both employees and customers can thrive. The course explores why communication is central to organizational adaptability and how leaders can build cultures that encourage collaboration, innovation, and faster decision-making.\n\nThis course integrates organizational theory with emerging technologies such as AI, digital twins, cloud technologies, and data-driven decision-making tools. \n\nBy the end of the course, you will have practical insights into how modern organizations build adaptability, strengthen resilience, and create long-term value in an increasingly complex world.",
+    "image": "/logos/university-of-maryland-college-park.jpg",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "William A. Brantley",
+        "slug": "~176881844",
+        "url": "https://www.coursera.org/instructor/~176881844",
+        "page": "william-a-brantley",
+        "id": "176881844",
+        "role": null,
+        "department": null,
+        "learners": 11983,
+        "courses_taught": 13,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/e1/0f487b3045469eb72b8f7ab6498d49/Bill-Brantley-Headshot-3-.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/agile-healthy-and-attractive-organizations",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/generative-ai-for-marketing-content-seo-automation": {
+    "title": "Generative AI for Marketing: Content, SEO & Automation",
+    "provider": "STARWEAVER",
+    "description": "This is a practical, hands-on course designed for professionals who want to use generative AI for marketing, creating high-quality content, optimizing SEO, automating workflows, and delivering personalized customer experiences. Whether you're a digital marketer, marketing manager, brand leader, or customer experience professional, this course helps you understand how AI can improve productivity, strengthen customer engagement, and generate measurable marketing ROI.\n\nThrough four structured modules, you'll explore the fundamentals of generative AI in marketing, AI-powered content creation, SEO and Answer Engine Optimization (AEO), conversational AI, hyper-personalization, Agentic AI, marketing analytics, and AI-driven performance optimization. You'll learn how to use generative AI for marketing by integrating tools such as ChatGPT and other generative AI tools for marketing into your workflows, while maintaining brand voice, ensuring ethical AI adoption, and implementing governance best practices. The course emphasizes strategic thinking and practical application, enabling you to confidently deploy AI across the marketing value chain and drive meaningful business outcomes.\n\nInteractive activities, role-play scenarios, hands-on labs, discussion prompts, and a capstone AI implementation project reinforce key concepts and prepare you to apply generative AI in real marketing environments. By the end of the course, you'll be equipped to automate marketing processes, enhance customer engagement, optimize campaign performance, measure AI-driven ROI, and develop a practical roadmap for responsible and scalable AI adoption within your organization.",
+    "image": "/logos/starweaver.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Starweaver",
+        "slug": "~141793623",
+        "url": "https://www.coursera.org/instructor/~141793623",
+        "page": "starweaver",
+        "id": "141793623",
+        "role": "Global Leaders in Professional & Technology Education",
+        "department": null,
+        "learners": 1390819,
+        "courses_taught": 673,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/f6/26431e032743168ec60acf7acac92f/Logo-Starweaver-AI-1.jpg"
+      },
+      {
+        "name": "Sam Kariuki",
+        "slug": "~164124976",
+        "url": "https://www.coursera.org/instructor/~164124976",
+        "page": "sam-kariuki",
+        "id": "164124976",
+        "role": "Sales Performance Improvement Expert",
+        "department": null,
+        "learners": 749,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/eb/53cf8c1ad549a18f487df97c9f6b86/image-removebg-preview.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Data Science"
+    ],
+    "type": "course",
+    "slug": "learn/generative-ai-for-marketing-content-seo-automation",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/leadership-challenge": {
+    "title": "CAPSTONE: Your Leadership Challenge",
+    "provider": "HEC Paris",
+    "description": "Welcome to the capstone project course in the Coursera Inspirational Leadership Specialization! \nIn the next 6 weeks you'll apply the skills you learned in the Specialization to tackle a real world leadership challenge. \n\nTo better meet your own goals of taking this Specialization, we will provide one capstone project: \n\n-Personal leadership challenge; \n\nYou'll select one project to implement and will receive assessments from your Capstone peers. No matter which option you choose, the capstone project will examine your skills, including self-awareness, developing quality relationships and trust, resilience, and how making decisions entails a strong sense of responsibility.\n\nFor the personal challenge, you will work on your own question addressing your capacity to grow as a leader. A challenge can be a target objective (starting a company, running a project, designing a product, winning a competition, running a marathon…) you have for yourself which puts into question what you want to achieve and how. The Capstone will help you measure the challenge, establish a process and build the steps to meet your goals.\n\nWhatever personal challenge you choose, specific questions will attest to your capacity to analyze and criticize the the problem which is faced by by yourself.\n\nThe process that will drive the Business plan will follow step by step the relational circuit model developed in MOOC2 “Giving Sense to your Leadership Experience” and MOOC3 “Leading Organizations” with its two phases of Exploration and Projection.\n\nIn the EXPLORATION, you will engage in a first step of holistic perception of the problem using your sensible skills to give a sense of perspective and give voice to you subjective apprehension of the situation as a whole. The second stage of exploration will involve your analytical skills to understand each and every component (elements of data relevant to the challenge) that plays a role in defining the situation. And the third stage of exploration will apply your relational skills where you will make sense and connect your subjective perception with your analysis. You will share the exploration results with peers to receive feedback before your can move on.\n\nThe second phase, the PROJECTION part of your business plan leading to recommendations for the personal challenge at stake. In the projection phase you will first look at what the situation might be when you decenter the problem in time and space. Using benchmark and competitive analysis, you will work on different scenarios for the projected outcomes. Finally, with a view to build sense out of the challenge you will come up with recommendations arguing for a preferred scenario.",
+    "image": "/logos/hec-paris.png",
+    "coursera": 4.7,
+    "language": "en",
+    "starisk": 4.8,
+    "spread": 0.87,
+    "spread_weighted": 0.94,
+    "reviews": 20,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "no Feedback provided and waiting for approval of submitted work",
+      "stars": 1.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 28,
+    "ratings_total": 85,
+    "rating_counts": {
+      "1": 2,
+      "2": 2,
+      "3": 3,
+      "4": 5,
+      "5": 73
+    },
+    "instructors": [
+      {
+        "name": "Valérie Gauthier",
+        "slug": "valeriegauthier",
+        "url": "https://www.coursera.org/instructor/valeriegauthier",
+        "page": "valeriegauthier",
+        "id": "11182902",
+        "role": "Associate Professor, HEC Paris",
+        "department": null,
+        "learners": 137303,
+        "courses_taught": 7,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d4/b11bd035f311e587401b4f7483ef08/VGAUTHIER_portrait_xsmallD-300-300.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Mixed",
+    "enrollment": 4948,
+    "type": "course",
+    "slug": "learn/leadership-challenge",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/nouvelles-approches-pour-mesurer-la-sante-de-la-population": {
+    "title": "Nouvelles approches pour mesurer la santé de la population",
+    "provider": "Johns Hopkins University",
+    "description": "Dans ce cours, vous apprendrez les techniques traditionnelles et nouvelles de collecte de données au niveau de la population qui peuvent être utilisées pour renforcer les programmes et les politiques de santé publique. Des experts du monde entier définiront et expliqueront les concepts clés de la conception et de la mise en œuvre d’enquêtes basées sur la population, en mettant l’accent sur l’utilisation de nouvelles techniques d’enquête telles que les enquêtes par téléphone portable et en ligne, les données sur les services de santé et les systèmes d’information sur la santé, ainsi que les registres de santé basés sur la population. Vous apprendrez comment ces données peuvent être utilisées pour éclairer la prise de décision au niveau de la population, et comment appliquer une perspective de genre et d’équité pour s’assurer qu’ils répondent aux besoins des populations. Les objectifs primordiaux du cours sont de soutenir la collecte de données sanitaires au niveau de la population, de suivre les tendances, de programmer les interventions et d’améliorer le suivi des principaux facteurs de risque de décès prématuré - en particulier pour les maladies non transmissibles. \n\nLe cours est le fruit d’une collaboration entre de multiples partenaires, dont Vital Strategies, des Centres de contrôle et de prévention des maladies (CDC), la Johns Hopkins Bloomberg School of Public, le ministère de la Santé du Rwanda, les Nations Unies, l’Université de Colombo au Sri Lanka et l’Organisation mondiale de la Santé. Ce cours a été financé par Bloomberg Philanthropies et co-financé par le gouvernement australien et la Fondation Bill et Melinda Gates.",
+    "image": "/logos/johns-hopkins-university.jpg",
+    "coursera": null,
+    "language": "fr",
+    "starisk": 3.7,
+    "spread": 1.89,
+    "spread_weighted": 1.89,
+    "reviews": 3,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "Merci beaucoup pour la connaissance acquise, merci car nous étudions sans nous déplacer avec des professeurs.",
+      "stars": 1.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 6,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 3
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Michelle Colder Carras",
+        "slug": "~142930984",
+        "url": "https://www.coursera.org/instructor/~142930984",
+        "page": "michelle-colder-carras",
+        "id": "142930984",
+        "role": null,
+        "department": null,
+        "learners": 4144,
+        "courses_taught": 7,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c1/163a5f12f34d899e7872549fff630f/Me-headshot-w-background.jpg"
+      },
+      {
+        "name": "Smisha Agarwal",
+        "slug": "~1091689",
+        "url": "https://www.coursera.org/instructor/~1091689",
+        "page": "smisha-agarwal",
+        "id": "1091689",
+        "role": "Associate Professor in Department of International Health; Executive Director of the Center for Global Digital Health Innovation at BSPH",
+        "department": "BSPH Department of International Health",
+        "learners": 5478,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a5/17b26d9f734c9893ff347e2d16f168/f544a555a10ed6f7.jpg"
+      },
+      {
+        "name": "shivani pandya",
+        "slug": "~42482788",
+        "url": "https://www.coursera.org/instructor/~42482788",
+        "page": "shivani-pandya",
+        "id": "42482788",
+        "role": "Research Associate for the Center for Global Digital Health Innovation",
+        "department": "BSPH Department of International Health",
+        "learners": 5478,
+        "courses_taught": 10,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/56/dd1227aa6c41198ed0c4a204a1fb51/Shivani_Pandya-2.jpg"
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "type": "course",
+    "slug": "learn/nouvelles-approches-pour-mesurer-la-sante-de-la-population",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/healthcare-management-strategy": {
+    "title": "Healthcare Management: Strategy",
+    "provider": "Taipei Medical University",
+    "description": "The course \"Healthcare Management: Strategy\", offered by Taipei Medical University School of Management, responds to global trends in smart healthcare by equipping students and healthcare professionals with advanced management knowledge and strategic vision. Integrating advanced management theories with evidence-based case studies, the course fosters innovative problem-solving and operational leadership across four core modules:\n1.Strategic Management: Cultivates strategic thinking and value creation in dynamic healthcare environments, covering SWOT/OTSW situational analysis, Porter's Five Forces, strategy formulation, execution, and continuous strategic control loops.\n2.Organizational Behavior & HR: Analyzes individual, group, and organizational dynamics, McGregor's Theory X/Y, contingency/transformational leadership, organizational structures, and competing values culture frameworks.\n3.Financial Management: Explores healthcare financial statement analysis, Activity-Based Costing/Management (ABC/ABM), Cost-Volume-Profit analysis, and the Balanced Scorecard for hospital performance evaluation.\n4.U.S. Health System & Managed Care: Examines the structural characteristics of the U.S. healthcare delivery system, managed care models, clinical practice guidelines, benchmarking, defensive medicine, and quality metrics.\nDesigned for undergraduate/graduate students and healthcare leaders, this course provides a comprehensive strategic blueprint for the healthcare industry.",
+    "image": "/logos/taipei-medical-university.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "TMU MOOCs Team",
+        "slug": "~227067021",
+        "url": "https://www.coursera.org/instructor/~227067021",
+        "page": "tmu-moocs-team",
+        "id": "227067021",
+        "role": null,
+        "department": null,
+        "learners": 3018,
+        "courses_taught": 16,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/11/2b41ce4ea44c4b9ea2ca27e9daad67/LOGO.jpg"
+      }
+    ],
+    "categories": [
+      "Health",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/healthcare-management-strategy",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/urban-landscapes-of-care-ucp": {
+    "title": "Urban Landscapes of Care - Designing child friendly cities",
+    "provider": "Universidad Peruana de Ciencias Aplicadas",
+    "description": "Latin American cities are still growing in an uncontrolled way, due to informal place occupation and the absence of urban planning policies, generating the construction of informal human settlements. In this vulnerable urban context, many children are born and raised without having access to safe, inclusive and stimulating public spaces.\n\nThe MOOC “Urban Landscapes of Care” invites students from the planning and designing disciplines to participate in this important discussion and to experience the city through children´s eyes. Based on the SDG-goal 11 to make cities and human settlements inclusive, safe, resilient and sustainable, you will be invited to explore, analyze and propose initiatives and strategies within the urban context that focus on early childhood development and the question of how the city can become an “Urban Landscape of Care”. \n\nThe MOOC was developed by the Peruvian urban laboratory IntuyLab in cooperation with the Bernard van Leer Foundation and the design school of the University of Applied Science UPC of Lima, Peru in the context of the Global Center of Spatial Methods for Urban Sustainability organized by the Technical University TU-Berlin and funded by the DAAD, the German Academic Exchange Service. \n\n+++ Course language: All educational material is developed in English, nevertheless, videos are recorded in Spanish. Subtitles in English are provided. +++\n\nBased on the empirical experience of the Urban95 program of the Bernard van Leer Foundation the MOOC will generate a knowledge transfer between academy and society, striving an integrated improvement of the city by generating safe and stimulating environments for young children and their caregivers. Although the MOOC will take reference to Peruvian urban reality, parallels can be drawn to other urban contexts.\n\nAfter taken this course you will be able to: \n• Analyze the urban context through quantitative and qualitative methods focusing on Early Childhood Development\n• Design safe, inclusive and stimulating public spaces for early childhood.\n• Recognize strategies of community engagement processes and participatory tools for the development of urban landscapes of care.\n• Elaborate an implementation roadmap for the realization of an urban landscape of care for young children and their caregivers.",
+    "image": "/logos/universidad-peruana-de-ciencias-aplicadas.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "This course was hard but easy learning. but enhanced my knowledge.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Hannah Klug",
+        "slug": "~89459235",
+        "url": "https://www.coursera.org/instructor/~89459235",
+        "page": "hannah-klug",
+        "id": "89459235",
+        "role": "M.Sc.",
+        "department": null,
+        "learners": 3356,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/eba59bdfad43cc9c0286368926199f/Portait_02_small.jpg"
+      },
+      {
+        "name": "José Cepero Saravia",
+        "slug": "~88711204",
+        "url": "https://www.coursera.org/instructor/~88711204",
+        "page": "jose-cepero-saravia",
+        "id": "88711204",
+        "role": "M.Sc.",
+        "department": "Design Faculty",
+        "learners": 3356,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/8a/1f793eddb6475fa4375e7561de5806/Jose-Cepero_BN.jpg"
+      },
+      {
+        "name": "Walter JP Soto Barrenechea",
+        "slug": "~89763531",
+        "url": "https://www.coursera.org/instructor/~89763531",
+        "page": "walter-jp-soto-barrenechea",
+        "id": "89763531",
+        "role": "B.Arch.",
+        "department": null,
+        "learners": 3356,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/60/73207060d2479aab00bc9437b3472e/WalterJP-Soto_BN.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences",
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/urban-landscapes-of-care-ucp",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/aws-monitoring-logging-governance-and-compliance": {
+    "title": "AWS Monitoring, Logging, Governance and Compliance",
+    "provider": "Whizlabs",
+    "description": "The AWS Monitoring, Logging, Governance and Compliance course is designed for cloud engineers, DevOps professionals, security and compliance engineers, and solution architects who want to monitor, audit, govern, and enforce compliance across Amazon Web Services (AWS) environments.\n\nThis course provides a comprehensive introduction to observability, API auditing, configuration tracking, and multi-account governance on AWS and covers the core services required to maintain visibility and control at scale. You will explore Amazon CloudWatch, AWS CloudTrail, AWS Config, and AWS Organizations, learning how to detect anomalies, track user and API activity, evaluate resource compliance, and structure multi-account environments.\n\nThe course begins with monitoring and auditing services, covering Amazon CloudWatch, CloudWatch Logs Agent and Unified Agent, and AWS CloudTrail for tracking account and API activity. You will then explore configuration management and governance using AWS Config, Config rules with Amazon SNS notifications, continuous compliance monitoring and auditing, and multi-account management with AWS Organizations.\n\nYou will also gain practical hands-on experience through guided demonstrations that walk you through CloudWatch and CloudTrail setup, configuring AWS Config with SNS, monitoring and auditing resource compliance, and working with AWS Organizations. Through conceptual explanations and hands-on labs, this course helps you strengthen security, auditability, and operational control on AWS.\n\nThe course includes approximately 4–10 hours of structured video content, organized into two modules, with quizzes and knowledge checks to reinforce key concepts.\n\nEnroll in AWS Monitoring, Logging, Governance and Compliance to gain practical experience with AWS observability, auditing, and governance and confidently enforce compliance across cloud environments.\n\nCourse Modules\nModule 1: Monitoring and Auditing with AWS Services\n\nModule 2: Configuration Management and Compliance\n\nBy the End of This Course, You Will Be Able To\nMonitor metrics and collect logs using Amazon CloudWatch and the CloudWatch Logs Agent and Unified Agent\n\nTrack account activity and audit API calls using AWS CloudTrail\n\nEvaluate, monitor, and audit resource configurations and compliance using AWS Config and Amazon SNS\n\nManage and govern multiple AWS accounts centrally using AWS Organizations",
+    "image": "/logos/whizlabs.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Whizlabs Instructor",
+        "slug": "~126164860",
+        "url": "https://www.coursera.org/instructor/~126164860",
+        "page": "whizlabs-instructor",
+        "id": "126164860",
+        "role": null,
+        "department": null,
+        "learners": 149393,
+        "courses_taught": 241,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/fbdc701ab9478b8b20cf93642bee55/MicrosoftTeams-image-6-.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/aws-monitoring-logging-governance-and-compliance",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/build-advanced-ruby-applications-through-projects": {
+    "title": "Build Advanced Ruby Applications Through Projects",
+    "provider": "EDUCBA",
+    "description": "By the end of this course, learners will be able to design, implement, optimize, test, and deploy a complete Ruby application using advanced programming and software engineering practices.\n\nThis project-based course guides learners through the full lifecycle of building an advanced Ruby application, starting from project planning and environment setup to deployment and post-deployment validation. Learners will strengthen their ability to translate requirements into business logic, apply object-oriented design principles, manage data flow and persistence, and structure applications for scalability and maintainability. The course also emphasizes clean code practices, modularization, testing strategies, refactoring, performance optimization, and security considerations.\n\nLearners benefit by gaining hands-on experience that mirrors real-world Ruby development workflows, enabling them to build production-ready applications with confidence. Unlike concept-only courses, this course integrates planning, implementation, optimization, and deployment into a single cohesive project, reinforcing practical problem-solving skills. By completing the course, learners develop job-relevant expertise in advanced Ruby development, making them better prepared for professional software engineering roles or complex Ruby-based projects.",
+    "image": "/logos/educba.jpg",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "EDUCBA",
+        "slug": "~136048342",
+        "url": "https://www.coursera.org/instructor/~136048342",
+        "page": "educba",
+        "id": "136048342",
+        "role": null,
+        "department": null,
+        "learners": 542508,
+        "courses_taught": 1786,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/9fb4dc67aa400684506807b78bf757/Educba-logo-Symbol-360-x-360-with-White-BG.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/build-advanced-ruby-applications-through-projects",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/rotoscoping-video-masking-fundamentals": {
+    "title": "Rotoscoping and Video Masking Fundamentals",
+    "provider": "The Skill Valley",
+    "description": "Develop practical rotoscoping and video masking skills to isolate moving subjects, create animated masks, and refine edges for cleaner visual effects and compositions.\n\nDesigned for aspiring video editors, visual effects artists, and motion graphics learners, this course guides you from basic mask creation to advanced character extraction and refinement.\n\nStart by tracing subjects in still images and video footage. Explore pen tool techniques, timeline analysis, keyframe animation, and mask properties to track moving heads and bodies. Learn to apply mask feathering for smoother transitions.\n\nProgress to Roto Brush extraction techniques using foreground and background strokes to isolate vehicles and characters. Practice compositing extracted elements with text, background blur, and desaturation to emphasize subjects. Refine character mattes across successive frames and apply edge-refinement techniques to complex hair and semitransparent boundaries.\n\nBy the end of this course, you'll be able to create and animate masks, isolate moving subjects, integrate extracted layers into compositions, and refine difficult edges.\n\nWhat makes this course distinctive is its step-by-step progression from manual masking to brush-assisted extraction and fine-edge refinement. Enroll to develop a repeatable rotoscoping workflow for varied video footage.",
+    "image": "/logos/the-skill-valley.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 2,
+    "review_counts": {
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Great course! It breaks down complex masking and rotoscoping techniques into simple, easy-to-follow steps.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "TSV Learning",
+        "slug": "~217955221",
+        "url": "https://www.coursera.org/instructor/~217955221",
+        "page": "tsv-learning",
+        "id": "217955221",
+        "role": null,
+        "department": null,
+        "learners": 8754,
+        "courses_taught": 266,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c1/aa941aeb4f4a8a9324bbd93ab32036/WHITE-SQUARE-TSV-Learning.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/rotoscoping-video-masking-fundamentals",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/aws-microsoft-on-aws-porting-assistant-for-net": {
+    "title": "Microsoft on AWS - Porting Assistant for .NET",
+    "provider": "Amazon Web Services",
+    "description": "Porting applications from .NET Framework to .NET can be a significant manual effort. The process includes spending valuable time identifying the dependencies and APIs that are incompatible with .NET, and estimating the level of effort involved to remediate. Porting Assistant for .NET is an analysis tool that helps you port your applications to Linux faster. Additionally, porting .NET Framework applications to .NET lets you take advantage of the performance, cost savings, and robust ecosystem of Linux. \n\nPorting Assistant for .NET quickly scans .NET Framework applications to identify incompatibilities with .NET, finds known replacements, and generates a detailed compatibility assessment. This reduces the manual effort involved in modernizing your applications to Linux.\n\nAs you progress through this course, you will relate the concepts that you are learning about to a real-world scenario use case. For illustration purposes, we will refer to the company in this use case as AnyCompany.",
+    "image": "/logos/amazon-web-services.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 3,
+    "review_counts": {
+      "5.0": 3
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "This course shows some topics about assistant for .NET of clearly way. Thanks a ton.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 5
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "AWS Instructor",
+        "slug": "~143913599",
+        "url": "https://www.coursera.org/instructor/~143913599",
+        "page": "aws-instructor",
+        "id": "143913599",
+        "role": null,
+        "department": null,
+        "learners": 416608,
+        "courses_taught": 268,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c8/af19cfa9eb4e95b82fb251beb91b20/a7c6ede40689fe04bb72e221945f1a12.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/aws-microsoft-on-aws-porting-assistant-for-net",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/explore-management-concepts-through-metaphor-and-music": {
+    "title": "Explore Management Concepts through Metaphor and Music",
+    "provider": "University of London",
+    "description": "How can exploring and analysing music and metaphors help us to better understand management, work organisations, working lives, and ultimately ourselves too? As you set out on your journey through this innovative course, the answers to these questions will be revealed. Through the lens of metaphor and music, you will be introduced to core managerial and organisational concepts and theories. You will explore issues related to, for example: organisational and work design; motivation and productivity; employee voice; careers; and management and leadership styles. You will research and analyse contemporary management dilemmas and challenges and gain new insights into the lived experience of work. You will explore the power of music to creatively engage and motivate employees, boost their morale, and give voice to workers who might otherwise remain unheard.  \n \nThe course has been designed to be highly interactive and creative with lots of opportunities for you to share your ideas and engage in discussion and debate with your fellow students. You will develop your own original organisational metaphors, write lyrics to your own company song, write and record your own short radio play, and develop your own motivational music playlist. By the end of the course, your understanding of management, organisations and the lived experience of work will have increased considerably. You will develop new skills in research and creative writing and will have lots of new ideas to take away with you and apply in your own organisation and your own working life.",
+    "image": "/logos/university-of-london.jpg",
+    "coursera": 4.8,
+    "language": "en",
+    "starisk": 4.6,
+    "spread": 0.7,
+    "spread_weighted": 0.7,
+    "reviews": 8,
+    "review_counts": {
+      "3.0": 1,
+      "4.0": 1,
+      "5.0": 6
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "A source of personal growth. After compleeting this cours I know more about music, metaphor and leadership. Interesting, rewarding, and valuable. I now have gained knowledge that can increase my performance at work. Thank you Dr Amal El-Sawad, and thanks to all my fellow students sharing their knowledge and helping others to grow.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 8,
+    "ratings_total": 14,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 12
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Dr Amal El-Sawad",
+        "slug": "~79139384",
+        "url": "https://www.coursera.org/instructor/~79139384",
+        "page": "amal-el-sawad",
+        "id": "79139384",
+        "role": null,
+        "department": null,
+        "learners": 6420,
+        "courses_taught": 3,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/14/1d386fa42f40e7a2dddab368d936f7/20201230_114613.jpg"
+      }
+    ],
+    "categories": [
+      "Business"
+    ],
+    "level": "Beginner",
+    "enrollment": 5370,
+    "type": "course",
+    "slug": "learn/explore-management-concepts-through-metaphor-and-music",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-microsoft-cybersecurity-architect-sc-100-exam-prep-6na5e": {
+    "title": "Microsoft Cybersecurity Architect - SC-100 Exam Prep",
+    "provider": "Packt",
+    "description": "Updated in May 2025.\n \nThis course now features Coursera Coach!\n \nA smarter way to learn with interactive, real-time conversations that help you test your knowledge, challenge assumptions, and deepen your understanding as you progress through the course.\n\nGain the skills and confidence to excel in the SC-100 Microsoft Cybersecurity Architect exam with this comprehensive course. You'll master key cybersecurity principles, including Zero Trust architecture, identity and access management, and advanced security strategies for Azure infrastructure.\n\nThe course begins by introducing the foundational concepts of Zero Trust, including its guiding principles and Microsoft Cybersecurity Reference Architecture (MCRA). You’ll dive into hybrid security, SOC tools, endpoint protection, and information security while exploring real-world applications through case studies.\n\nNext, you'll explore advanced strategies for governance, risk, and compliance, as well as incident management and workflow automation. From threat intelligence to designing robust security for data and applications, this course provides a deep understanding of cybersecurity's evolving challenges.\n\nDesigned for aspiring and experienced security professionals, this course equips you with practical knowledge, hands-on labs, and best practices. Whether you're preparing for the SC-100 exam or strengthening your cybersecurity skills, this course offers the tools and expertise to succeed.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Information Technology"
+    ],
+    "type": "course",
+    "slug": "learn/packt-microsoft-cybersecurity-architect-sc-100-exam-prep-6na5e",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/infrastructure-automation-with-terraform": {
+    "title": "Infrastructure Automation with Terraform",
+    "provider": "Whizlabs",
+    "description": "Terraform is one of the most recognized infrastructure automation tools that help in addressing various real-life challenges. Infrastructure automation is a reliable instrument for improving productivity, efficiency, and reduction of operational downtime for enterprises. As a result, you can gain better career opportunities with skills in infrastructure automation with Terraform. \n\nThis training course helps you develop your skills and knowledge in Terraform. You can learn the skills for developing cloud infrastructure in an effective and reliable manner. In addition, you can also develop the skills for automation of infrastructure by using Terraform for public cloud platforms such as AWS, GCP, and Azure. Therefore, you can become a valuable asset for many enterprises and access many opportunities for career growth. \n\nThis course contains  5+ hours of training videos. Learners could find a total of 33 lectures in the training course with comprehensive coverage of all topics regarding the implementation of Terraform for infrastructure automation. These lectures are divided into 5 Modules and each module is further split into lessons. The entire course includes Assessments to validate knowledge checks of learners. Also a set of Graded Questions is available at the end of every module.\n\nBy the end of this course, you will be able to:\n-Describe how to automate infrastructure on Cloud using Terraform.\n-Deploy resources on AWS, GCP and Azure using Terraform\n-Analyze basic to Advanced features available in Terraform\n-Implement setup and manage infrastructure with Terraform",
+    "image": "/logos/whizlabs.png",
+    "coursera": 4.2,
+    "language": "en",
+    "starisk": 3.0,
+    "spread": 2.0,
+    "spread_weighted": 2.0,
+    "reviews": 2,
+    "review_counts": {
+      "1.0": 1,
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "reviews_total": 2,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 3,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Whizlabs Instructor",
+        "slug": "~126164860",
+        "url": "https://www.coursera.org/instructor/~126164860",
+        "page": "whizlabs-instructor",
+        "id": "126164860",
+        "role": null,
+        "department": null,
+        "learners": 149393,
+        "courses_taught": 241,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6f/fbdc701ab9478b8b20cf93642bee55/MicrosoftTeams-image-6-.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology"
+    ],
+    "level": "Mixed",
+    "enrollment": 2648,
+    "type": "course",
+    "slug": "learn/infrastructure-automation-with-terraform",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/salesforce-on-aws-from-basics-to-business-innovation-latam": {
+    "title": "Salesforce on AWS - From Basics to Business Innovation-LATAM",
+    "provider": "Amazon Web Services",
+    "description": "A lo largo de este curso, examinará la propuesta de valor de la integración de Amazon Web Services (AWS) y Salesforce. Se centrará en cómo esta integración permite la agilidad empresarial, mejora las experiencias del cliente e impulsa la excelencia operativa. Cada lección construye sus conocimientos progresivamente. Comenzará con conceptos básicos antes de explorar aplicaciones prácticas. Al comprender estos patrones de integración, estará mejor equipado para evaluar cómo esta asociación podría beneficiar a su organización. Al final de este curso, comprenderá claramente cómo funciona la integración de Salesforce y AWS, el valor comercial que ofrece y los tipos de problemas que resuelve. Este conocimiento le ayudará a identificar oportunidades para implementar estas tecnologías en su propia organización.",
+    "image": "/logos/amazon-web-services.png",
+    "coursera": null,
+    "language": "es",
+    "ratings_total": 3,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "AWS Instructor",
+        "slug": "~143913599",
+        "url": "https://www.coursera.org/instructor/~143913599",
+        "page": "aws-instructor",
+        "id": "143913599",
+        "role": null,
+        "department": null,
+        "learners": 416608,
+        "courses_taught": 268,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/c8/af19cfa9eb4e95b82fb251beb91b20/a7c6ede40689fe04bb72e221945f1a12.jpg"
+      }
+    ],
+    "categories": [
+      "Information Technology",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/salesforce-on-aws-from-basics-to-business-innovation-latam",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/application-engineering-and-development-part-2": {
+    "title": "Application Engineering and Development Part 2",
+    "provider": "Northeastern University",
+    "description": "This course is an introduction to the Java programming language and the concepts of object-oriented design. It not only covers the fundamentals of programming in Java, but it also brings in the concepts of object-oriented design. Topics include, but are not limited to, fundamentals of programming in Java, classes and methods, objects and references, overloading, inheritance, polymorphism, abstract classes and interfaces, basic data structures, and GUI applications. Students are expected to apply learned knowledge to address an identified problem found in the real world.",
+    "image": "/logos/northeastern-university.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Kal Bugrara",
+        "slug": "~143979192",
+        "url": "https://www.coursera.org/instructor/~143979192",
+        "page": "kal-bugrara",
+        "id": "143979192",
+        "role": null,
+        "department": null,
+        "learners": 2827,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/fc/f241d14f0445d18617158fea90f74c/bugara-k.jpg"
+      },
+      {
+        "name": "Kaleigh Sieczkowski",
+        "slug": "~202056746",
+        "url": "https://www.coursera.org/instructor/~202056746",
+        "page": "kaleigh-sieczkowski",
+        "id": "202056746",
+        "role": null,
+        "department": null,
+        "learners": 195,
+        "courses_taught": 2,
+        "photo": null
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/application-engineering-and-development-part-2",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/general-relativity-ii": {
+    "title": "General Relativity II: Applications",
+    "provider": "The Hong Kong University of Science and Technology",
+    "description": "This is an introductory course on general relativity (GR). We will introduce the physics of curved spacetime, Einstein field equations and their applications to the solar system, black hole physics, gravitational wave astronomy and cosmology.",
+    "image": "/logos/the-hong-kong-university-of-science-and-technology.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 5,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 4
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Yi Wang",
+        "slug": "yiwang",
+        "url": "https://www.coursera.org/instructor/yiwang",
+        "page": "yiwang",
+        "id": "6648923",
+        "role": "Professor",
+        "department": "Department of Physics",
+        "learners": 32876,
+        "courses_taught": 5,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/05/c325526b5344a1a6783d807490a75d/instructor_pic_yiwang.jpg"
+      }
+    ],
+    "categories": [
+      "Physical Science and Engineering"
+    ],
+    "type": "course",
+    "slug": "learn/general-relativity-ii",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/simulacion-salud": {
+    "title": "Simulación en ciencias de la salud",
+    "provider": "Universidad Nacional Autónoma de México",
+    "description": "En este curso aprenderás a  diseñar actividades por simulación en el contexto de la salud para desarrollar y evaluar habilidades psicomotrices para el diagnóstico, tratamiento y prevención en el manejo integral del paciente. Aprenderás como tomar decisiones y plantear la solución de problemas clínicos.",
+    "image": "/logos/universidad-nacional-autonoma-de-mexico.jpg",
+    "coursera": 4.8,
+    "language": "es",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 19,
+    "review_counts": {
+      "5.0": 19
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Me pareció un curso interesante y dinámico, gracias.",
+      "stars": 5.0,
+      "likes": 1
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 29,
+    "ratings_total": 72,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 2,
+      "4": 4,
+      "5": 64
+    },
+    "instructors": [
+      {
+        "name": "Cassandra Durán Cárdenas",
+        "slug": "~71764045",
+        "url": "https://www.coursera.org/instructor/~71764045",
+        "page": "cassandra-duran-cardenas",
+        "id": "71764045",
+        "role": "Doctora",
+        "department": "Departamento de Integración de Ciencias Médicas. Facultad de Medicina.",
+        "learners": 3422,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/6d/cd1a7a17624dcca866c44c8813889f/kurinami.jpg"
+      },
+      {
+        "name": "A. Vianey Barona Núñez",
+        "slug": "~86821375",
+        "url": "https://www.coursera.org/instructor/~86821375",
+        "page": "a-vianey-barona-nunez",
+        "id": "86821375",
+        "role": "Doctora",
+        "department": "Coordinación de investigación. Departamento de integración de Ciencias Médicas. Facultad de Medicina.",
+        "learners": 3422,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/09/3db9f872724fb096d91ac7a87b3def/WhatsApp-Image-2023-05-09-at-10.47.15-PM.jpg"
+      },
+      {
+        "name": "Laura S. Hernández Gutiérrez",
+        "slug": "~124577690",
+        "url": "https://www.coursera.org/instructor/~124577690",
+        "page": "laura-s-hernandez-gutierrez",
+        "id": "124577690",
+        "role": "Doctora",
+        "department": "Departamento de Integración de Ciencias Médicas. Facultad de Medicina.",
+        "learners": 3422,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/f1/70c2af572b4ff180d2e26990b5bafc/foto_Dra_Laura.jpg"
+      },
+      {
+        "name": "Hugo Erick Olvera Cortés",
+        "slug": "~90506380",
+        "url": "https://www.coursera.org/instructor/~90506380",
+        "page": "hugo-erick-olvera-cortes",
+        "id": "90506380",
+        "role": "Doctor",
+        "department": "Centro de Enseñanza y Certificación de Aptitudes Médicas del Departamento de Integración de Ciencias Médicas, Facultad de Medicina",
+        "learners": 3422,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/63/5b6408f9054a7b8029a64927093cfa/Hugo.jpg"
+      },
+      {
+        "name": "Alba Brenda Daniel Guerrero",
+        "slug": "~93588425",
+        "url": "https://www.coursera.org/instructor/~93588425",
+        "page": "alba-brenda-daniel-guerrero",
+        "id": "93588425",
+        "role": "Doctora",
+        "department": "Coordinación de evaluación. Departamento de Integración de Ciencias Médicas Facultad de Medicina.",
+        "learners": 3422,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/95/08b975c0b041ed824d9a64169438d4/Foto-ABDG.jpg"
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "level": "Beginner",
+    "enrollment": 3422,
+    "type": "course",
+    "slug": "learn/simulacion-salud",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/nbi-coping-with-imposter-syndrome-in-the-legal-industry": {
+    "title": "Coping With Imposter Syndrome in the Legal Industry",
+    "provider": "National Business Institute",
+    "description": "Recognize imposter syndrome and know where to turn for confidential support.\n\nThis course equips legal professionals to recognize and address imposter syndrome in the practice of law. You'll learn how lawyers assistance programs work and how they protect confidentiality, what imposter syndrome is, and its causes and common forms, then work through the imposter subtypes (the natural genius, the soloist and the expert) and why lawyers are particularly vulnerable to burnout.\n\nPractical guidance covers setting realistic goals, dealing with denial, and finding state LAP resources and support networks.",
+    "image": "/logos/national-business-institute.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "NBI - National Business Institute",
+        "slug": "~213108633",
+        "url": "https://www.coursera.org/instructor/~213108633",
+        "page": "nbi-national-business-institute",
+        "id": "213108633",
+        "role": null,
+        "department": null,
+        "learners": 1559,
+        "courses_taught": 45,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/4f/99bd37fb7b48aa92d94b1aceaee7da/national_business_institute_nbi_inc__logo.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences"
+    ],
+    "type": "course",
+    "slug": "learn/nbi-coping-with-imposter-syndrome-in-the-legal-industry",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/packt-unreal-engine-5-environment-design-qvlzz": {
+    "title": "Unreal Engine 5 - Environment Design",
+    "provider": "Packt",
+    "description": "This course offers a comprehensive journey into the world of environment design using Unreal Engine 5. You will begin with the foundational elements, learning how to brainstorm creative ideas and plan your scene. The course ensures you understand the critical first steps in shaping a 3D environment, making it easier to build complex and visually appealing worlds.\n\nAs you progress, you will dive deeper into scene setup and development, where you’ll be guided through blocking out the environment. Here, you’ll learn about scene structure, placing key assets, and ensuring your design flows organically. The hands-on approach will help you gain confidence in crafting professional-level environments.\n\nFinally, you’ll get to explore the creative side of environment design. You'll refine your scene, adding details that bring it to life. From lighting to scattering assets, this part of the course ensures your environments not only look stunning but are optimized for performance. By the end, you’ll be able to create and finalize polished, immersive 3D environments suitable for games, films, or virtual experiences.\n\nThis course is designed for aspiring environment artists, game developers, and 3D artists looking to enhance their Unreal Engine 5 skills. A basic understanding of Unreal Engine is recommended, but the course will guide beginners through the process step by step.",
+    "image": "/logos/packt.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 2,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 2
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Packt - Course Instructors",
+        "slug": "~158375127",
+        "url": "https://www.coursera.org/instructor/~158375127",
+        "page": "packt-course-instructors",
+        "id": "158375127",
+        "role": null,
+        "department": null,
+        "learners": 824509,
+        "courses_taught": 2837,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/2b/9c92f373414941b4a0bbda577bd627/profile.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "type": "course",
+    "slug": "learn/packt-unreal-engine-5-environment-design-qvlzz",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/soft-skills-career-success": {
+    "title": "Soft Skills for Career Success",
+    "provider": "EDUCBA",
+    "description": "Build the professional soft skills employers value most and accelerate career success with practical workplace-ready training.\nMaster communication, teamwork, interview preparation, time management, and professional etiquette with confidence.\n\nThis course is designed for students, fresh graduates, and professionals who want to improve workplace communication, interpersonal effectiveness, and career readiness. Learners will develop essential soft skills including active listening, public speaking, writing professional emails, teamwork, resume creation, interview preparation, stress management, and positive workplace behavior.\n\nThrough structured modules and practical concepts, learners will strengthen productivity, confidence, leadership, collaboration, and professional presence. The course also helps learners improve group discussion performance, body language, self-awareness, and career planning skills needed for modern workplaces.\n\nBy the end of the course, learners will be able to communicate effectively, work confidently in teams, manage stress productively, and present themselves professionally in academic and corporate environments.",
+    "image": "/logos/educba.jpg",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "EDUCBA",
+        "slug": "~136048342",
+        "url": "https://www.coursera.org/instructor/~136048342",
+        "page": "educba",
+        "id": "136048342",
+        "role": null,
+        "department": null,
+        "learners": 542508,
+        "courses_taught": 1786,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/45/9fb4dc67aa400684506807b78bf757/Educba-logo-Symbol-360-x-360-with-White-BG.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/soft-skills-career-success",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/ai-for-freelancers-win-more-clients-with-free-ai-tools": {
+    "title": "AI for Freelancers: Win More Clients with Free AI Tools",
+    "provider": "Board Infinity",
+    "description": "This course teaches freelancers with zero AI experience how to use AI tools all free across every part of their workflow, from landing clients to invoicing. It starts with the fundamentals of how AI tools work and how to prompt them, then builds up to real freelance workflows. Every tool used is free, so learners can implement everything the same day without a subscription. By course end, learners will have a complete AI-powered freelance operating system built entirely on free tools.\nTarget Audience: Freelancers across all disciplines writers, designers, developers, marketers, consultants, virtual assistants with no prior AI experience and no budget for paid AI tools.\n\nDisclaimer: This is an independent educational resource created by Board Infinity for informational and educational purposes only. This course is not affiliated with, endorsed by, sponsored by, or officially associated with any company, organization, or certification body unless explicitly stated. The content provided is based on industry knowledge and best practices but does not constitute official training material for any specific employer or certification program. All company names, trademarks, service marks, and logos referenced are the property of their respective owners and are used solely for educational identification and comparison purposes.",
+    "image": "/logos/board-infinity.png",
+    "coursera": null,
+    "language": "en",
+    "ratings_total": 0,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "reviews": 0,
+    "no_reviews": true,
+    "instructors": [
+      {
+        "name": "Board Infinity",
+        "slug": "board-infinity",
+        "url": "https://www.coursera.org/instructor/board-infinity",
+        "page": "board-infinity",
+        "id": "128073001",
+        "role": "Instructor",
+        "department": null,
+        "learners": 503627,
+        "courses_taught": 291,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/d4/d032cdf0024f2fbf886df6a5d39b23/Frame-4-2-.jpg"
+      }
+    ],
+    "categories": [
+      "Personal Development",
+      "Business"
+    ],
+    "type": "course",
+    "slug": "learn/ai-for-freelancers-win-more-clients-with-free-ai-tools",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/async-javascript": {
+    "title": "Async JavaScript",
+    "provider": "Scrimba",
+    "description": "This concise one-hour course dives into asynchronous JavaScript, a key concept for crafting efficient web applications. It covers the essentials of non-blocking execution with promises, async/await, and callbacks, demonstrating how these features enable tasks such as API calls to function without freezing the user interface. \n\nUpon completing this course, learners will confidently use asynchronous JavaScript, equipping them with skills to tackle modern web development challenges. Ideal for those with basic JavaScript knowledge, this course is a fast track to gaining a solid understanding of asynchronous programming essentials.",
+    "image": "/logos/scrimba.jpg",
+    "coursera": 4.9,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 7,
+    "review_counts": {
+      "5.0": 7
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "thank you! The ability to pause the video and code in it is really helpful.",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 7,
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 11
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Per Harald Borgen",
+        "slug": "~115377598",
+        "url": "https://www.coursera.org/instructor/~115377598",
+        "page": "per-harald-borgen",
+        "id": "115377598",
+        "role": "CEO at Scrimba",
+        "department": null,
+        "learners": 69656,
+        "courses_taught": 17,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/7b/52a6b7c13f4c179849222951357b75/per.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science"
+    ],
+    "level": "Intermediate",
+    "enrollment": 1890,
+    "type": "course",
+    "slug": "learn/async-javascript",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/advanced-architectures-in-embedded-software-design": {
+    "title": "Advanced Architectures in Embedded Software Design",
+    "provider": "Coursera",
+    "description": "Advanced Architectures in Embedded Software Design is an intermediate-to-advanced course built for engineers who want to architect embedded systems that are modular, scalable, and resilient in real-world deployments. Whether you’re working on IoT devices, industrial controls, robotics, or wearables, success depends on your ability to build software that can evolve with hardware, support real-time responsiveness, and operate within tight power and memory constraints.\n\nIn this course, you’ll go beyond coding techniques to explore embedded software architecture as a discipline. Through hands-on labs, coach-led design evaluations, and case-driven learning, you’ll implement abstraction layers, manage multithreading with an RTOS, optimize low-power design, and build reusable, testable code structures. You’ll also assess how safety, modularity, and scalability factor into production-grade systems—preparing you to lead high-stakes embedded software design in complex environments.",
+    "image": "/logos/coursera.png",
+    "coursera": null,
+    "language": "en",
+    "starisk": 1.8,
+    "spread": 0.83,
+    "spread_weighted": 0.83,
+    "reviews": 4,
+    "review_counts": {
+      "1.0": 2,
+      "2.0": 1,
+      "3.0": 1
+    },
+    "top_review": {
+      "kind": "dissent",
+      "text": "The AI dialog assignments are a interesting way to test and use the knowledge from the course. However, the course content is very rushed, barely going into definitions and examples of the concepts that it uses in the assignments. Anyone learning these concepts for the first time is going to have a hard time. But it's fine if you're just reviewing them.",
+      "stars": 3.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 12,
+    "rating_counts": {
+      "1": 4,
+      "2": 2,
+      "3": 2,
+      "4": 0,
+      "5": 4
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Professionals in the Industry",
+        "slug": "~193200302",
+        "url": "https://www.coursera.org/instructor/~193200302",
+        "page": "professionals-in-the-industry",
+        "id": "193200302",
+        "role": null,
+        "department": null,
+        "learners": 116021,
+        "courses_taught": 491,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/a7/dced089c9f4b6695470f62a3b8708a/apple-touch-icon.jpg"
+      }
+    ],
+    "categories": [
+      "Computer Science",
+      "Physical Science and Engineering"
+    ],
+    "type": "course",
+    "slug": "learn/advanced-architectures-in-embedded-software-design",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/international-education": {
+    "title": "Internationalization of Education: Global Issues & Trends",
+    "provider": "University of Geneva",
+    "description": "A child born in 2020 is projected into an interconnected, interdependent world, in which local events can have global resonances and in which international phenomena impact the daily lives of many individuals. In order to prepare for this, not only the school, but also all the actors who make up the world of education must grasp new challenges characterized by an unprecedented internationalization.\n \nThe main objective of this MOOC is to understand how events that are far away from school actors can impact their daily life: to do so, we will proceed by playing with scale and will alternate between presentations of global issues and local responses. \n\nThe second key objective is to better understand the themes that structure what we will call here the field of international education; in other words, an education impacted by the interdependencies of the world. We will deal with migration, forced migration, North-South relations, international cooperation and global citizenship education.\n \nThrough modules and lessons, you will have the keys to better understand these themes and resources to deepen their understanding. You will be able to mobilize concepts and various theoretical resources to analyze, put into perspective and criticize the developments that the world of education is following in a globalized context.",
+    "image": "/logos/university-of-geneva.jpg",
+    "coursera": 4.6,
+    "language": "en",
+    "starisk": 4.4,
+    "spread": 0.5,
+    "spread_weighted": 0.5,
+    "reviews": 4,
+    "review_counts": {
+      "4.0": 2,
+      "5.0": 2
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "Few interviews were not in English and didn't even have English subtitle. Other than that, I really enjoyed the course. :)",
+      "stars": 4.0,
+      "likes": 2
+    },
+    "model": "sqrt-likes",
+    "reviews_total": 5,
+    "ratings_total": 18,
+    "rating_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 3,
+      "5": 14
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Myriam Radhouane",
+        "slug": "radhouane",
+        "url": "https://www.coursera.org/instructor/radhouane",
+        "page": "radhouane",
+        "id": "50546175",
+        "role": "Maitre-assistante",
+        "department": "Psychologie et Sciences de l’Education - SSED",
+        "learners": 6874,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/b9/4875e13a854556b8cc83657451978a/Myriam-Radhouane.jpg"
+      },
+      {
+        "name": "Abdeljalil Akkari",
+        "slug": "akkari",
+        "url": "https://www.coursera.org/instructor/akkari",
+        "page": "akkari",
+        "id": "1102926",
+        "role": "Professeur",
+        "department": "Psychologie et Sciences de l’Education",
+        "learners": 6874,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/ab/acee20554c4014a29bd39731ec336b/image_2021-09-14_154928.jpg"
+      }
+    ],
+    "categories": [
+      "Social Sciences"
+    ],
+    "level": "Beginner",
+    "enrollment": 4433,
+    "type": "course",
+    "slug": "learn/international-education",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/product-positioning-strategies": {
+    "title": "استراتيجيات تمركز المنتج | Product Positioning Strategies",
+    "provider": "Alfaisal University | KLD",
+    "description": "إن مكانة المنتج في الأسواق (Product Positioning) هي عنصر أساسي كي تحقق المؤسسات النجاح والاستمرارية وتحافظ على ميزتها التنافسية، ومن أجل الوصول إلى هذه الغاية تقوم المؤسسات بصياغة استراتيجياتها التسويقية لتشمل ما يُسمى بالمزيج التسويقي (Marketing Mix)، الذي يتضمن المنتج والمكان والعروض الترويجية والسعر، بهدف ترك صورة ذهنية قوية في عقول العملاء، ينتج عنها تفضيلهم لمنتجات وخدمات تلك المؤسسة على المنتجات المنافسة، فأغلب المؤسسات التي تمكنت من أن تكون عملاقة هي التي نجحت في صناعة أسماء وعلامات تجارية بلغت مراحل من القوة والثبات، نتج عنها شراء العملاء منتجاتها وخدماتها دون تردد، لمجرد الوثوق في أسمائها وعلاماتها التجارية، ويمكن تحقيق ذلك عبر العديد من الاستراتيجيات، أبرزها ما يعرف بتمييز السلعة (Differentiation) الذي يقوم على تمييز منتجات الشركة عبر تحديد نقاط قوتها، والتركيز عليها في صياغة صورة ذهنية مبنية على الفهم الجيد لما يوجد في أذهان العملاء المستهدفين (Target Customers) وتطلعاتهم، وإيصال هذه الصورة ضمن رسائلها التسويقية.\n\nهذه الدورة هي دورة تمهيدية؛ فهي تلقي الضوء على أساسيات الموضوع بشكل عام بهدف التعريف به وبمحاوره الأساسية التي يجب الإلمام بها.\n\nإذا كنت من المهتمين بفهم استراتيجيات تمركز المنتج، أو كان مجال عملك يتطلب توظيف ذلك في سياق عملك، فهذه الدورة ستكون مثالية لإغناء خبرتك وتطوير مهاراتك بشكل فعال ومؤثر.\n\nحيث ستزودك هذه الدورة باطلاع واسع ودقيق على مجموعة من المحاور المتعلقة بهذا الموضوع، مثل: فهم العلامة التجارية واستراتيجيات إدارة خط المنتج، تعريف العلامة التجارية وعناصرها واستراتيجيات إدارتها، شرح استراتيجيات مكانة تمييز المنتج، استعراض عناصر استراتيجيات مكانة المنتج في السوق.",
+    "image": "/logos/alfaisal-university-kld.jpg",
+    "coursera": null,
+    "language": "ar",
+    "starisk": 3.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "3.0": 1
+    },
+    "top_review": null,
+    "model": "sqrt-likes",
+    "ratings_total": 4,
+    "rating_counts": {
+      "1": 2,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 1
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Alfaisal.KLD",
+        "slug": "~106946985",
+        "url": "https://www.coursera.org/instructor/~106946985",
+        "page": "alfaisal-kld",
+        "id": "106946985",
+        "role": null,
+        "department": null,
+        "learners": 220568,
+        "courses_taught": 113,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/49/0d55c8b83e40c6912fb442768e9b1a/Coursera-Instructor-Profile-Pic.jpg"
+      }
+    ],
+    "categories": [
+      "Business",
+      "Personal Development"
+    ],
+    "type": "course",
+    "slug": "learn/product-positioning-strategies",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
+  },
+  "learn/science-of-firearm-injury-prevention-children-teens": {
+    "title": "Science of Firearm Injury Prevention Among Children & Teens",
+    "provider": "University of Michigan",
+    "description": "Firearm injuries are a leading cause of death among children and teens. However, there are many ways that these injuries and deaths can be prevented using evidence-based practices and policies.  \n\nPresented by the University of Michigan Institute for Firearm Injury Prevention and the Firearm Safety among Children and Teens (FACTS) Consortium, this course lays a broad foundation for understanding the science of pediatric firearm injury prevention and the latest research and evidence-based solution. This course covers a range of firearm injury topics including firearm-related suicide, unintentional firearm injury, firearm-related community and youth violence, firearm-related intimate partner violence, school and mass shootings, and officer-involved shootings. Through lectures and interviews from leading firearm injury researchers, and activities, readings, discussion boards, and quizzes, learners can become familiar with the epidemiology, prevention strategies, and policy efforts related to pediatric firearm injury prevention. The course also covers important gaps in existing research and future directions for expanding the knowledge base of the field. \n\nThis course is designed for multiple fields and levels of training, including students and researchers from public health, medicine, public policy, social work, nursing, criminology, sociology and psychology fields. The course is also appropriate for practitioners, educators and parents. As a learner, you will have the ability to select all modules or individual topics that interest you most. Composed of 7 modules, this course may be taken from the comfort of your home or office, and you can learn at your own pace.\n\nSupported by a grant to the University of Michigan by the National Institutes of Health - Eunice Kennedy Shriver National Institute of Child Health and Human Development (NIH/NICHD) (Award Number: R24HD087149) and the University of Michigan Institute for Firearm Injury Prevention. The content is solely the responsibility of the contributors and does not necessarily represent the official views of the National Institutes of Health - Eunice Kennedy Shriver National Institute of Child Health and Human Development (NIH/NICHD) or the Department of Health and Human Services.",
+    "image": "/logos/university-of-michigan.jpg",
+    "coursera": null,
+    "language": "en",
+    "starisk": 5.0,
+    "spread": 0.0,
+    "spread_weighted": 0.0,
+    "reviews": 1,
+    "review_counts": {
+      "5.0": 1
+    },
+    "top_review": {
+      "kind": "consensus",
+      "text": "A tremendous well structured course with great instructions. Highly recommend!",
+      "stars": 5.0,
+      "likes": 0
+    },
+    "model": "sqrt-likes",
+    "ratings_total": 8,
+    "rating_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 1,
+      "5": 7
+    },
+    "low_sample": true,
+    "instructors": [
+      {
+        "name": "Marc A Zimmerman, PhD",
+        "slug": "~69272172",
+        "url": "https://www.coursera.org/instructor/~69272172",
+        "page": "marc-a-zimmerman",
+        "id": "69272172",
+        "role": "Co-Director, Institute for Firearm Injury Prevention",
+        "department": "Institute for Firearm Injury Prevention",
+        "learners": 2156,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/80/390dc7ef39482bb60aa7d1a390d912/Screen-Shot-2022-09-26-at-3.47.55-PM.jpg"
+      },
+      {
+        "name": "Patrick Carter, MD",
+        "slug": "~44511654",
+        "url": "https://www.coursera.org/instructor/~44511654",
+        "page": "patrick-carter",
+        "id": "44511654",
+        "role": "Co-Director, Institute for Firearm Injury Prevention",
+        "department": "Institute for Firearm Injury Prevention",
+        "learners": 2156,
+        "courses_taught": 1,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/74/bddad6653545f8bd9b365272e5e926/Screen-Shot-2022-09-26-at-3.45.18-PM.jpg"
+      },
+      {
+        "name": "Rebecca Cunningham",
+        "slug": "~44202445",
+        "url": "https://www.coursera.org/instructor/~44202445",
+        "page": "rebecca-cunningham",
+        "id": "44202445",
+        "role": "Interim Vice President for Research at the University of Michigan; Director of the Firearm Safety Among Children & Teens Consortium (FACTS)",
+        "department": null,
+        "learners": 3921,
+        "courses_taught": 2,
+        "photo": "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://coursera-instructor-photos.s3.amazonaws.com/16/e3054fd63a4ce8b74a4daa32156d91/Cunningham-Headshot-Only-947x1024.jpg"
+      }
+    ],
+    "categories": [
+      "Health"
+    ],
+    "type": "course",
+    "slug": "learn/science-of-firearm-injury-prevention-children-teens",
+    "scrapedAt": "2026-12-27T14:57:26.232565+00:00"
   }
 }

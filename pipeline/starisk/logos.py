@@ -19,11 +19,14 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import tempfile
 import time
 from pathlib import Path
 
+from .cache import CACHE_DIR as PAGE_CACHE
+from .cache import load_page
 from .crawl import SCORES_PATH, write_atomic
 from .fetch import fetch_bytes, jitter
 from .naming import IMAGE_PREFIX, stem
@@ -50,8 +53,37 @@ def sniff_extension(body: bytes) -> str | None:
             return extension
     if body[:4] == b"RIFF" and body[8:12] == b"WEBP":
         return ".webp"
+    if body[4:8] == b"ftyp" and body[8:12] in (b"avif", b"avis"):
+        return ".avif"
     if body.lstrip()[:4] in (b"<svg", b"<?xm"):
         return ".svg"
+    return None
+
+
+# The partner mark in a course page header, not the 160x60 JSON-LD thumbnail.
+_HEADER_LOGO = re.compile(r'<img src="(https://[^"]*coursera-university-assets[^"]*)"')
+
+
+def header_logo_url(html: str) -> str | None:
+    """The partner mark in a course page's header (not the JSON-LD thumbnail)."""
+    match = _HEADER_LOGO.search(html)
+    if match is None:
+        return None
+    return match.group(1).replace("&amp;", "&")
+
+
+def _cached_header_logo(keys: list[str], cache_dir: Path) -> str | None:
+    """A provider's header mark from any of its cached course pages, if present."""
+    for key in keys:
+        for candidate in (key, f"{key}.landing"):
+            html = load_page(candidate, cache_dir)
+            if not html:
+                continue
+            url = header_logo_url(html)
+            if url:
+                # The header copy carries w=28&h=28 sizing; ask for the asset
+                # itself, as `logo_hires` does when it requests a dpr.
+                return url.split("?", 1)[0]
     return None
 
 
@@ -73,22 +105,39 @@ def localize_images(
     log=print,
     delay: float = 0.0,
     sleep=time.sleep,
+    cache_dir: Path = PAGE_CACHE,
 ) -> dict:
     """Download each unique provider logo and rewrite `image` to a local path.
 
     Fail-safe: a logo that cannot be fetched keeps its remote URL, so a bad
-    download never blanks the site. Idempotent: an existing file is reused
-    unless `force` is set.
+    download never blanks the site. If the JSON-LD lockup is missing, malformed
+    or not a browser image (TIFF course photos), fall back to the partner header
+    mark from a cached course page — the same source `logo_hires` uses. Idempotent:
+    an existing file is reused unless `force` is set.
     """
     out_dir.mkdir(parents=True, exist_ok=True)
 
     # One download per provider: three DeepLearning.AI courses, one file.
     wanted: dict[str, str] = {}
-    for record in scores.values():
+    keys_by_name: dict[str, list[str]] = {}
+    for key, record in scores.items():
+        name = stem(record)
+        keys_by_name.setdefault(name, []).append(key)
         image = record.get("image")
         if not _is_remote(image):
             continue
-        wanted.setdefault(stem(record), image)
+        wanted.setdefault(name, image)
+
+    def download(url: str):
+        try:
+            body = fetch(url)
+        except Exception as error:  # noqa: BLE001 - a logo must not stop the pipeline
+            return None, None, error
+        finally:
+            # Pause even after a failure: the request still reached the CDN.
+            if delay:
+                sleep(jitter(delay))
+        return body, sniff_extension(body), None
 
     resolved: dict[str, str] = {}
     for name, url in wanted.items():
@@ -97,17 +146,19 @@ def localize_images(
             resolved[name] = f"{IMAGE_PREFIX}{found.name}"
             continue
 
-        try:
-            body = fetch(url)
-        except Exception as error:  # noqa: BLE001 - a logo must not stop the pipeline
+        body, extension, error = download(url)
+        if extension is None:
+            fallback = _cached_header_logo(keys_by_name.get(name, []), cache_dir)
+            if fallback and fallback != url.split("?", 1)[0]:
+                tried_body, tried_ext, tried_error = download(fallback)
+                if tried_ext is not None:
+                    body, extension, error = tried_body, tried_ext, None
+                elif error is None:
+                    error = tried_error
+
+        if body is None:
             log(f"  ! logo failed ({name}): {error}")
             continue
-        finally:
-            # Pause even after a failure: the request still reached the CDN.
-            if delay:
-                sleep(jitter(delay))
-
-        extension = sniff_extension(body)
         if extension is None:
             log(f"  ! logo skipped ({name}): unrecognised image format")
             continue

@@ -54,15 +54,17 @@ def load_page(key: str, directory: Path = CACHE_DIR) -> str | None:
     """Read a cached page, treating a corrupt file as a miss.
 
     A truncated cache is not data: an offline reparse should skip the course
-    and leave its record alone, not abort the whole run.
+    and leave its record alone, not abort the whole run. Stray invalid UTF-8
+    bytes are replaced rather than dropping the whole page: older cached HTML
+    can contain a few of them, and the text around them is still good.
     """
     path = path_for(key, directory)
     if not path.exists():
         return None
     try:
-        with gzip.open(path, "rt", encoding="utf-8") as handle:
+        with gzip.open(path, "rt", encoding="utf-8", errors="replace") as handle:
             return handle.read()
-    except (OSError, EOFError, UnicodeDecodeError):
+    except (OSError, EOFError):
         return None
 
 
