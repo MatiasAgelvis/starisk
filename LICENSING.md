@@ -16,13 +16,13 @@ Use them with attribution: **Starisk — https://starisk.matiasagelvis.com**.
 
 ## 3. Third-party content — not licensed here
 
-`pipeline/data/scores.json` also carries material we do not own and cannot
-relicense:
+`pipeline/data/scores.json` and `pipeline/data/groupings.json` also carry material
+we do not own and cannot relicense:
 
 | Field | What it is | How it is used |
 |---|---|---|
 | `top_review` | A Coursera learner's written review, excerpted (≤ 1,200 characters) | Quoted, with a link to the original review page |
-| `description` | The course's marketing copy (Coursera / the partner) | Shown on the course page to describe the course |
+| `description` | A course's or program's marketing copy (Coursera / the partner) | Shown on the course or program page to describe it |
 | `web/public/logos/*` | Providers' marks, trademarks of their owners | Identifying the provider |
 | `instructors[].photo` | A URL to Coursera's CDN | Hotlinked; the image is never copied into this repository |
 
