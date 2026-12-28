@@ -31,8 +31,8 @@ and puts the result next to Coursera's number.
   the same measurement re-cut by instructor, with the best and weakest of their
   courses. Publisher accounts (Starweaver, IBM Skills Network) are labelled.
 - **A program directory.** Specializations and Professional Certificates, with the
-  courses they contain and the average score of those courses. Complete sets are
-  shown by default.
+  courses they contain and the average score of those courses. Fully read sets are
+  shown by default; the gap badge needs every member scored.
 - **A wanted list.** Courses readers asked for but Starisk has not scored yet, what
   came of the ones it has, and an Atom feed for the handful who follow them.
 - **A dataset.** `/data/dataset.json` — the scores, the counts behind them and the
