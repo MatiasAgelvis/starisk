@@ -13,10 +13,10 @@
   let query = $state('');
   let type = $state('all');
   let provider = $state('all');
-  // What the directory admits. A set with nothing scored has no number to compare
-  // on either side, so it is noise on a comparison table — but it is a third of the
-  // index, so it stays one click away rather than being dropped.
-  let scope = $state('complete');
+  // What the directory admits. The corpus reads every member, so a set whose only
+  // gap is courses Coursera shows no written reviews for is finished, not partial;
+  // the default is coverage, and the scored subsets are one click away.
+  let scope = $state('read');
   // Same rule as the course leaderboard: a bundle inherits a language from its
   // members, and one whose members are mostly not English reads as an outlier in
   // a directory of English titles. Never silent — the count is in the label.
@@ -62,9 +62,10 @@
     { id: 'professional-certificate', label: 'Professional Certificates' },
   ];
 
-  // Narrowest to widest, so the counts read as cumulative.
+  // Coverage first, then the scored subsets the comparison needs.
   const SCOPES = {
-    complete: { label: 'Complete sets', test: (row) => row.complete },
+    read: { label: 'Fully read', test: (row) => row.read },
+    complete: { label: 'Every member scored', test: (row) => row.complete },
     scored: { label: 'At least one score', test: (row) => row.scored > 0 },
     all: { label: 'All programs', test: () => true },
   };
@@ -160,7 +161,7 @@
     query = '';
     type = 'all';
     provider = 'all';
-    scope = 'complete';
+    scope = 'read';
     includeOther = !excludeOtherLanguages;
     page = 1;
   }
@@ -460,11 +461,17 @@
                     {row.provider ?? 'Unknown provider'}{' · '}{row.total}{' '}
                     {row.total === 1 ? row.nounOne : row.noun}
                   </span>
-                  {#if !row.complete}
-                    <!-- The same badge at any level of coverage: a program with none
-                         scored is the most incomplete one, not a quieter case. -->
+                  {#if row.unread}
+                    <!-- Unread is the only genuinely unfinished set, at any count. -->
                     <span class="badge badge-warning badge-sm shrink-0 whitespace-nowrap">
-                      Incomplete {row.scored}/{row.total}
+                      Incomplete {row.total - row.unread}/{row.total}
+                    </span>
+                  {:else if !row.complete}
+                    <span
+                      class="badge badge-ghost badge-sm shrink-0 whitespace-nowrap"
+                      title="The gap needs every member scored"
+                    >
+                      {row.scored}/{row.total} scored
                     </span>
                   {/if}
                 </div>
@@ -490,7 +497,7 @@
             {#if style}
               <span class="badge whitespace-nowrap {style.badge}">{style.label}</span>
             {:else}
-              <span class="text-base-content/30" title="Only complete sets are compared">—</span>
+              <span class="text-base-content/30" title="The gap needs every member scored">—</span>
             {/if}
           </td>
         </tr>
@@ -540,8 +547,8 @@
   {#if ordered.length === 0}
     <div class="py-10 text-center text-sm text-base-content/60">
       <p>
-        {scope === 'complete'
-          ? 'No complete program matches those filters.'
+        {scope === 'read'
+          ? 'No fully read program matches those filters.'
           : 'No program matches those filters.'}
       </p>
       <button class="btn btn-sm btn-ghost mt-3" onclick={clearFilters}>Reset filters</button>
