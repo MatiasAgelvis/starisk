@@ -1710,5 +1710,61 @@
   "school-of-ai": {
     "tile": "/logos/tile/school-of-ai.jpg",
     "full": "/logos/full/school-of-ai.jpg"
+  },
+  "google-quantum-ai": {
+    "tile": "/logos/tile/google-quantum-ai.jpg",
+    "full": "/logos/full/google-quantum-ai.jpg"
+  },
+  "consensys-academy": {
+    "tile": "/logos/tile/consensys-academy.jpg",
+    "full": "/logos/full/consensys-academy.jpg"
+  },
+  "gitlab": {
+    "tile": "/logos/tile/gitlab.png",
+    "full": "/logos/full/gitlab.png"
+  },
+  "yeshiva-university": {
+    "tile": "/logos/tile/yeshiva-university.png",
+    "full": "/logos/full/yeshiva-university.png"
+  },
+  "henry-habib": {
+    "tile": "/logos/tile/henry-habib.jpg",
+    "full": "/logos/full/henry-habib.jpg"
+  },
+  "carlos-martinez-phd": {
+    "tile": "/logos/tile/carlos-martinez-phd.jpg",
+    "full": "/logos/full/carlos-martinez-phd.jpg"
+  },
+  "talend": {
+    "tile": "/logos/tile/talend.jpg",
+    "full": "/logos/full/talend.jpg"
+  },
+  "tinder": {
+    "tile": "/logos/tile/tinder.jpg",
+    "full": "/logos/full/tinder.jpg"
+  },
+  "blue-prism": {
+    "tile": "/logos/tile/blue-prism.png",
+    "full": "/logos/full/blue-prism.png"
+  },
+  "university-of-california-berkeley": {
+    "tile": "/logos/tile/university-of-california-berkeley.jpg",
+    "full": "/logos/full/university-of-california-berkeley.jpg"
+  },
+  "seaportai": {
+    "tile": "/logos/tile/seaportai.png",
+    "full": "/logos/full/seaportai.png"
+  },
+  "navdeep-yadav": {
+    "tile": "/logos/tile/navdeep-yadav.jpg",
+    "full": "/logos/full/navdeep-yadav.jpg"
+  },
+  "adrian-resag": {
+    "tile": "/logos/tile/adrian-resag.jpg",
+    "full": "/logos/full/adrian-resag.jpg"
+  },
+  "raghu-the-security-expert": {
+    "tile": "/logos/tile/raghu-the-security-expert.jpg",
+    "full": "/logos/full/raghu-the-security-expert.jpg"
   }
 }

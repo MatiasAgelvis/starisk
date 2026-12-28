@@ -59,6 +59,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/industry-and-competitor-analysis/reviews",
     "had_score": false
   },
+  "learn/junos": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/junos/reviews",
+    "had_score": false
+  },
   "learn/major-purchases-and-borrowing": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/major-purchases-and-borrowing/reviews",
@@ -67,6 +72,11 @@
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
+    "had_score": false
+  },
+  "learn/microsoft-azure-dp-203-data-engineering": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/microsoft-azure-dp-203-data-engineering/reviews",
     "had_score": false
   },
   "learn/middle-and-late-adulthood": {
@@ -82,6 +92,11 @@
   "learn/preparing-the-legal-foundation": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/preparing-the-legal-foundation/reviews",
+    "had_score": false
+  },
+  "learn/product-management": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/product-management/reviews",
     "had_score": false
   },
   "learn/project-management": {
