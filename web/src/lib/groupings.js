@@ -52,9 +52,9 @@ export function buildGroupings(groupings, scores) {
     const projectCount = members.length - courseCount;
     const scored = members.filter((course) => typeof course.starisk === 'number');
     const reviews = scored.reduce((total, course) => total + (course.reviews ?? 0), 0);
-    // Why a set is incomplete matters: a course we have never crawled is a crawl
-    // away from being measured, while one Coursera shows no written reviews for
-    // may never have a score at all.
+    // Two different gaps, and only one of them is a crawl away: a member we have
+    // never read leaves the set incomplete on our side, while one Coursera shows
+    // no written reviews for can never have a score, however long the crawl runs.
     const noReviews = members.filter((course) => course.no_reviews === true).length;
     const unread = members.filter(
       (course) => typeof course.starisk !== 'number' && course.no_reviews !== true,
@@ -121,7 +121,12 @@ export function buildGroupings(groupings, scores) {
       total: members.length,
       courseCount,
       projectCount,
+      // Every member scored: the bundle average covers the same members Coursera's
+      // pooled rating does, so this is the only case the two are compared.
       complete: members.length > 0 && scored.length === members.length,
+      // Every member read: scored, or read with no written reviews. A set whose
+      // only gap is unreviewed courses has nothing left for a crawl to fix.
+      read: members.length > 0 && unread === 0,
       reviews,
       average,
       noReviews,
