@@ -6,6 +6,7 @@ import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
 
 const programs = buildGroupings(groupings, scores);
+const readPrograms = programs.filter((program) => program.read).length;
 const completePrograms = programs.filter((program) => program.complete).length;
 
 // The island only needs the columns it draws; shipping every course in every
@@ -31,6 +32,7 @@ const rows = programs.map((program) => ({
   projectCount: program.projectCount,
   noun: memberNoun(program),
   nounOne: memberNoun(program, false),
+  read: program.read,
   complete: program.complete,
   reviews: program.reviews,
   noReviews: program.noReviews,
@@ -71,8 +73,9 @@ const rows = programs.map((program) => ({
       rating for the program — two bundle-level numbers, from different populations.
     </p>
     <p class="mt-2 max-w-2xl text-sm text-base-content/60">
-      Only <strong>complete sets</strong> are shown by default: every member of the program has a
-      Starisk score. The toggle shows how many partial programs are hidden.
+      The directory opens on <strong>fully read</strong> sets: every member has been read, whether
+      it scored or Coursera lists no written reviews for it. The <strong>Gap</strong> is drawn only
+      when every member is scored.
     </p>
 
     <div class="mt-8">
@@ -81,8 +84,9 @@ const rows = programs.map((program) => ({
 
     <section class="mt-10 space-y-3 text-sm text-base-content/60">
       <p>
-        {programs.length} programs; {completePrograms} complete. A course can belong to more than
-        one program; each membership is counted separately.
+        {programs.length} programs; {readPrograms} fully read, {completePrograms} with every member
+        scored. A course can belong to more than one program; each membership is counted
+        separately.
       </p>
       <p>
         None of this is a rating of the program as a product. It is the same measurement as

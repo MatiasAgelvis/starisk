@@ -163,6 +163,29 @@ test('separates never-read courses from ones with no written reviews', () => {
   assert.equal(program.scored, 1);
   assert.equal(program.noReviews, 1);
   assert.equal(program.unread, 1);
+  assert.equal(program.read, false);
+  assert.equal(program.complete, false);
+});
+
+test('a set with every member read is fully read even when one has no reviews', () => {
+  const [program] = buildGroupings(
+    {
+      'specializations/a': {
+        title: 'A',
+        courses: ['learn/one', 'learn/empty'],
+      },
+    },
+    {
+      'learn/one': { starisk: 4, reviews: 10 },
+      'learn/empty': { no_reviews: true, reviews: 0 },
+    },
+  );
+
+  assert.equal(program.read, true);
+  assert.equal(program.unread, 0);
+  assert.equal(program.noReviews, 1);
+  // Fully read still does not make it comparable: one member has no score.
+  assert.equal(program.complete, false);
 });
 
 test('counts how the courses inside the bundle landed', () => {
@@ -260,6 +283,7 @@ test('weights the average by reviews read', () => {
   assert.equal(program.scored, 2);
   assert.equal(program.total, 3);
   assert.equal(program.complete, false);
+  assert.equal(program.read, false);
   assert.equal(program.reviews, 40);
   assert.equal(program.coursera, 4.2);
   assert.equal(program.ratings, 1000);
@@ -288,6 +312,7 @@ test('falls back to the plain mean when no course has reviews', () => {
 
   assert.equal(program.average, 5.0);
   assert.equal(program.scored, 1);
+  assert.equal(program.read, true);
   assert.equal(program.complete, true);
   assert.equal(program.coursera, null);
 });
@@ -362,6 +387,7 @@ test('a program with no scored courses has no average', () => {
   assert.equal(program.scored, 0);
   assert.equal(program.total, 1);
   assert.equal(program.complete, false);
+  assert.equal(program.read, false);
 });
 
 test('a program inherits the language most of its tagged members are written in', () => {

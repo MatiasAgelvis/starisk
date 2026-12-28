@@ -98,7 +98,7 @@ Front and back are **separate**, joined by one file: `scores.json`.
 | D23 | Instructor pages are keyed by **Coursera's id**, linked by its slug, and **URL'd by a readable slug** | The id is the only stable identity (names collide, slugs get assigned later). But 12 of 30 have no vanity slug, and `/instructors/~219741545` is a bad URL, so the page slug falls back to the name (`kara-pritchard`). The outbound link always goes to Coursera's profile. |
 | D24 | Instructor photos are **remote and `loading="lazy"`**, like course thumbnails — not self-hosted like provider logos | Deliberate exception to D20: there are 30 faces, they change, and only the rows a visitor scrolls to fetch anything. Logos were 4 files that must never flicker; photos are a directory you browse. Initials render behind each photo and take over if it 404s. |
 | D25 | The crawl list grows along **edges that already exist**: certificate specializations → their constituent courses, and indexed teachers → their other courses. Not by sampling the sitemap | A random sample of 23k slugs produces a leaderboard nobody cares about. Expanding along the two graphs the corpus already has is coherent (each new course belongs next to one already scored) and costs one cached request per parent page. Measured on the first run: 74 new courses from 30 teacher profiles, 8 from 7 certificates. |
-| D26 | **Programs are a derived surface, not a crawl unit.** `/programs` + `/programs/...`, built from `groupings.json` | A specialization or Professional Certificate is a many-to-many relationship. `groupings.json` is generated from cached program pages and its `courses` are foreign keys into `scores.json`, so a program does not need its own scored record. The course average is review-weighted like the teacher directory; the program's own rating is shown when we have it. The directory defaults to complete sets; partial programs are hidden behind a toggle. |
+| D26 | **Programs are a derived surface, not a crawl unit.** `/programs` + `/programs/...`, built from `groupings.json` | A specialization or Professional Certificate is a many-to-many relationship. `groupings.json` is generated from cached program pages and its `courses` are foreign keys into `scores.json`, so a program does not need its own scored record. The course average is review-weighted like the teacher directory; the program's own rating is shown when we have it. The directory defaults to fully read sets (every member read, scored or confirmed to have no written reviews); the gap badge needs every member scored. |
 
 ## 7. The scoring model
 
@@ -214,10 +214,10 @@ Every key starts with `learn/`: this file is the course corpus and nothing else.
 - `pipeline/data/programs.json` is the seed list for programs that are not in the
   calibration file (currently the Professional Certificates). `python -m
   starisk.groupings --fetch --write` fetches any missing seed pages first.
-- The Programs directory defaults to **complete sets** — every course in the
-  program has a Starisk score. Partial programs stay in the index (and have a
-  direct URL) but are hidden behind a toggle, and are not given a gap badge: one
-  scored course is not comparable to the bundle's whole rating population.
+- The Programs directory defaults to **fully read sets** — every member was
+  read, whether it scored or Coursera shows no written reviews for it. The gap
+  badge needs **every member scored**: one or two scored courses are not
+  comparable to the bundle's whole rating population.
 
 - `description` — JSON-LD `description`. Coursera caps the landing page's copy at
   500 characters, cut mid-word, while the reviews page carries the full text, so
