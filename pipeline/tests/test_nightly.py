@@ -382,6 +382,13 @@ class CoverageTest(unittest.TestCase):
         # No scored figure at all: the family has no reviews to read.
         self.assertEqual(lines[3], "- MasterTrack 0 / 30 · 0.0%")
 
+    def test_off_sitemap_records_are_not_counted_in_the_share(self):
+        lines = nightly.coverage_lines(
+            {"families": [{"label": "Courses", "have": 9, "total": 10, "extra": 4}]}
+        )
+
+        self.assertEqual(lines[2], "- Courses 9 / 10 · 90.0% · 4 not in the sitemap")
+
     def test_nothing_to_report_is_not_a_block(self):
         self.assertEqual(nightly.coverage_lines(None), [])
 

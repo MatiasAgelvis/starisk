@@ -285,7 +285,8 @@ def coverage_lines(coverage: dict | None) -> list[str]:
         have = row.get("have") or 0
         share = f"{have / total * 100:.1f}%" if total else "—"
         scored = f" · {row['scored']:,} scored" if row.get("scored") else ""
-        lines.append(f"- {row['label']} {have:,} / {total:,} · {share}{scored}")
+        extra = f" · {row['extra']:,} not in the sitemap" if row.get("extra") else ""
+        lines.append(f"- {row['label']} {have:,} / {total:,} · {share}{scored}{extra}")
     return lines
 
 

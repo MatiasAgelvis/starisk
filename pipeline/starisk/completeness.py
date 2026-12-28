@@ -75,46 +75,59 @@ def _extra_slugs(kind: str, refresh: bool) -> list[str]:
     return load_slugs(url, marker, cache, refresh=refresh)
 
 
-def _count(keys, path: str) -> tuple[int, int]:
-    """(have, scored) for keys under `path`."""
+def _count(keys, path: str, slugs: set[str]) -> tuple[int, int, int]:
+    """(have, scored, extra) for keys under `path`.
+
+    `have` counts only slugs the sitemap still lists: a record whose course dropped
+    out of it (removed, renamed, or a language variant the filter now rejects)
+    stays in the corpus for its page and lookup entry, but it is not coverage of
+    the current list. `extra` is that off-sitemap remainder.
+    """
     have = 0
     scored = 0
+    extra = 0
+    prefix = path + "/"
     for key, record in keys.items():
-        if not key.startswith(path + "/"):
+        if not key.startswith(prefix):
+            continue
+        if key[len(prefix) :] not in slugs:
+            extra += 1
             continue
         have += 1
         if isinstance(record.get("starisk"), (int, float)):
             scored += 1
-    return have, scored
+    return have, scored, extra
 
 
 def build(refresh: bool = False) -> dict:
     scores = _read(SCORES_PATH)
     groupings = _read(GROUPINGS_PATH)
 
-    totals = {
-        "courses": len(course_slugs(refresh=refresh)),
-        "specializations": len(program_slugs(refresh=refresh)),
-        "professional-certificates": len(procert_slugs(refresh=refresh)),
-        "projects": len(_extra_slugs("projects", refresh)),
-        "mastertrack": len(_extra_slugs("mastertrack", refresh)),
-        "degrees": len(_extra_slugs("degrees", refresh)),
+    sitemaps = {
+        "courses": set(course_slugs(refresh=refresh)),
+        "specializations": set(program_slugs(refresh=refresh)),
+        "professional-certificates": set(procert_slugs(refresh=refresh)),
+        "projects": set(_extra_slugs("projects", refresh)),
+        "mastertrack": set(_extra_slugs("mastertrack", refresh)),
+        "degrees": set(_extra_slugs("degrees", refresh)),
     }
 
     rows = []
     by_kind = {"scores": scores, "groupings": groupings, None: {}}
     for kind, label, path, source in FAMILIES:
-        have, scored = _count(by_kind[source], path)
+        have, scored, extra = _count(by_kind[source], path, sitemaps[kind])
         row = {
             "kind": kind,
             "label": label,
             "path": path,
             "source": source,
-            "total": totals[kind],
+            "total": len(sitemaps[kind]),
             "have": have,
         }
         if scored:
             row["scored"] = scored
+        if extra:
+            row["extra"] = extra
         rows.append(row)
 
     return {
@@ -126,10 +139,11 @@ def build(refresh: bool = False) -> dict:
 def report(data: dict) -> None:
     for row in data["families"]:
         share = row["have"] / row["total"] * 100 if row["total"] else 0.0
-        extra = f" ({row['scored']} scored)" if row.get("scored") is not None else ""
+        scored = f" ({row['scored']} scored)" if row.get("scored") is not None else ""
+        extra = f" · {row['extra']:,} not in the sitemap" if row.get("extra") else ""
         print(
             f"{row['label']:<24} {row['have']:>7,} / {row['total']:>7,} "
-            f"{share:5.1f}%{extra}"
+            f"{share:5.1f}%{scored}{extra}"
         )
 
 
