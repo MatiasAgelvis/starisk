@@ -4,10 +4,13 @@ Small, near-term work. The bigger threads — calibration, the dataset, the corp
 story — live in [`IDEAS.md`](IDEAS.md) with their reasoning and an order of work.
 Shipped and rejected threads live in [`ARCHIVE.md`](ARCHIVE.md).
 
-Current shape (2026-12-27): **22,225 records — 20,037 courses and 2,188 Guided
-Projects — 12,769 scored, 9,456 with no written reviews, 0 errors, 4,049 programs,
-25,936 sources listed, 3,684 queued, 28 retired.** The nightly moves these;
-`pipeline/data/stats.json` has the counts it wrote.
+Current shape (2026-12-28): **25,900 records — 23,712 courses and 2,188 Guided
+Projects — 14,714 scored, 11,186 with no written reviews, 0 errors, 4,049 programs,
+25,936 sources listed, 4 queued, 33 retired.** Of the 23,708 courses on the
+sitemap, 23,666 are read (99.8%); 46 more records are courses Coursera no longer
+lists (removed, renamed, or a language variant the filter drops) and are reported
+apart, never as coverage. The nightly moves these; `pipeline/data/stats.json` has
+the counts it wrote.
 
 ## Blocked
 
@@ -47,9 +50,10 @@ samples the course sitemap, and the nightly reads `--new-courses` (80) new, the 
 of `--limit` (100) as refreshes, and `--project-limit` (60) projects. `expand` still
 queues program members as a side effect of discovery. The course sitemap cache
 re-downloads itself weekly (one request); `--refresh` forces it sooner. 25,936
-sources listed against 22,225 records — the gap is 3,684 still queued; of the
-records read, 9,456 have no written reviews at all. Once the queue drains every
-course on the sitemap has been read (or retired).
+sources listed against 25,900 records — the gap is 4 still queued and 32 retired
+(Coursera 404s them); of the records read, 11,186 have no written reviews at all.
+23,666 of the 23,708 sitemap courses are read; 31 slugs have never entered the
+queue (sampling picks them up) and 7 are retired.
 
 - **Program memberships drift slowly, and no program page is ever re-read.**
   Coursera usually replaces a course or ships a new program (which discovery finds),
@@ -60,8 +64,9 @@ course on the sitemap has been read (or retired).
   still refusing widespread change) or clearing `cache/pages/specializations/*` and
   re-running `pipeline:seed-programs` (one night of requests).
 
-- **Program coverage: 4,049 of 4,126 (3,766 of 3,800 specializations, 283 of 326
-  Professional Certificates).** Discovery samples both sitemaps at `DISCOVER_PER_RUN`
+- **Program coverage: 4,049 of 4,126 (3,762 of 3,800 specializations, 283 of 326
+  Professional Certificates, plus 4 specialization entries off the current
+  sitemap).** Discovery samples both sitemaps at `DISCOVER_PER_RUN`
   — 100 a night — from one shared budget taken round-robin (when the smaller
   certificate list runs dry its share passes to specializations), in stable hash
   order so it spreads across each catalogue instead of stopping at `advanced-*`.
@@ -74,8 +79,8 @@ course on the sitemap has been read (or retired).
   the cache lives** (the crawl server), not on a laptop:
   groupings is derived, and a rebuild from a partial cache diverges from the
   server's in hunks git cannot merge.
-- **Teacher pages are only as good as the corpus.** 3,264 of 5,379 teacher
-  entries have exactly one scored course and 1,363 have three or more, where the
+- **Teacher pages are only as good as the corpus.** 4,515 of 7,024 teacher
+  entries have exactly one scored course and 1,491 have three or more, where the
   surface gets interesting. Growing that is a crawl problem, not a code one.
 - Program aggregate *scoring* is done (groupings + the gap mark); what's missing is
   nothing at this level — see `IDEAS.md` I5 for what a program-level claim would
@@ -88,8 +93,8 @@ and the gap to "all of them":
 
 | Type | Path | Total | Status |
 |---|---|---|---|
-| Courses | `learn/*` | 23,708 | **in** — 20,037 read (11,315 scored) |
-| Specializations | `specializations/*` | 3,800 | **in** — 3,766 discovered, expanded to members |
+| Courses | `learn/*` | 23,708 | **in** — 23,666 read (13,250 scored), 46 more off-sitemap |
+| Specializations | `specializations/*` | 3,800 | **in** — 3,762 discovered, expanded to members |
 | Professional Certificates | `professional-certificates/*` | 326 | **in** — 283 read, aliases deduped |
 | Guided Projects | `projects/*` | 2,188 | **in** — 2,188 read (1,454 scored), 60/night |
 | MasterTrack | `mastertrack/*` | 30 | **out** — no course-list hook |
