@@ -1259,6 +1259,10 @@
     "tile": "/logos/tile/nanyang-technological-university-singapore.jpg",
     "full": "/logos/full/nanyang-technological-university-singapore.jpg"
   },
+  "jordan-university-of-science-and-technology": {
+    "tile": "/logos/tile/jordan-university-of-science-and-technology.jpg",
+    "full": "/logos/full/jordan-university-of-science-and-technology.jpg"
+  },
   "northwestern-university": {
     "tile": "/logos/tile/northwestern-university.jpg",
     "full": "/logos/full/northwestern-university.jpg"
@@ -1415,6 +1419,10 @@
     "tile": "/logos/tile/match-teacher-residency.jpg",
     "full": "/logos/full/match-teacher-residency.jpg"
   },
+  "the-world-bank-group": {
+    "tile": "/logos/tile/the-world-bank-group.jpg",
+    "full": "/logos/full/the-world-bank-group.jpg"
+  },
   "eindhoven-university-of-technology": {
     "tile": "/logos/tile/eindhoven-university-of-technology.png",
     "full": "/logos/full/eindhoven-university-of-technology.png"
@@ -1446,6 +1454,10 @@
   "unesco": {
     "tile": "/logos/tile/unesco.png",
     "full": "/logos/full/unesco.png"
+  },
+  "genentech": {
+    "tile": "/logos/tile/genentech.jpg",
+    "full": "/logos/full/genentech.jpg"
   },
   "eden-marco": {
     "tile": "/logos/tile/eden-marco.jpg",
@@ -1602,5 +1614,157 @@
   "paulo-dichone": {
     "tile": "/logos/tile/paulo-dichone.jpg",
     "full": "/logos/full/paulo-dichone.jpg"
+  },
+  "accenture": {
+    "tile": "/logos/tile/accenture.jpg",
+    "full": "/logos/full/accenture.jpg"
+  },
+  "morehouse-college": {
+    "tile": "/logos/tile/morehouse-college.jpg",
+    "full": "/logos/full/morehouse-college.jpg"
+  },
+  "neal-davis": {
+    "tile": "/logos/tile/neal-davis.png",
+    "full": "/logos/full/neal-davis.png"
+  },
+  "cinematic-health": {
+    "tile": "/logos/tile/cinematic-health.jpg",
+    "full": "/logos/full/cinematic-health.jpg"
+  },
+  "international-institute-of-information-technology-bangalore": {
+    "tile": "/logos/tile/international-institute-of-information-technology-bangalore.jpg",
+    "full": "/logos/full/international-institute-of-information-technology-bangalore.jpg"
+  },
+  "james-spurin": {
+    "tile": "/logos/tile/james-spurin.png",
+    "full": "/logos/full/james-spurin.png"
+  },
+  "technics-publications": {
+    "tile": "/logos/tile/technics-publications.png",
+    "full": "/logos/full/technics-publications.png"
+  },
+  "universidad-galileo": {
+    "tile": "/logos/tile/universidad-galileo.png",
+    "full": "/logos/full/universidad-galileo.png"
+  },
+  "moderna": {
+    "tile": "/logos/tile/moderna.png",
+    "full": "/logos/full/moderna.png"
+  },
+  "al-farabi-kazakh-national-university": {
+    "tile": "/logos/tile/al-farabi-kazakh-national-university.png",
+    "full": "/logos/full/al-farabi-kazakh-national-university.png"
+  },
+  "alignor": {
+    "tile": "/logos/tile/alignor.png",
+    "full": "/logos/full/alignor.png"
+  },
+  "international-institute-of-information-technology-hyderabad": {
+    "tile": "/logos/tile/international-institute-of-information-technology-hyderabad.jpg",
+    "full": "/logos/full/international-institute-of-information-technology-hyderabad.jpg"
+  },
+  "king-abdullah-university-of-science-and-technology": {
+    "tile": "/logos/tile/king-abdullah-university-of-science-and-technology.jpg",
+    "full": "/logos/full/king-abdullah-university-of-science-and-technology.jpg"
+  },
+  "brightline-initiative": {
+    "tile": "/logos/tile/brightline-initiative.png",
+    "full": "/logos/full/brightline-initiative.png"
+  },
+  "university-of-nebraska": {
+    "tile": "/logos/tile/university-of-nebraska.jpg",
+    "full": "/logos/full/university-of-nebraska.jpg"
+  },
+  "aaron-lynn": {
+    "tile": "/logos/tile/aaron-lynn.jpg",
+    "full": "/logos/full/aaron-lynn.jpg"
+  },
+  "united-cities-and-local-governments-of-africa": {
+    "tile": "/logos/tile/united-cities-and-local-governments-of-africa.jpg",
+    "full": "/logos/full/united-cities-and-local-governments-of-africa.jpg"
+  },
+  "diego-davila": {
+    "tile": "/logos/tile/diego-davila.jpg",
+    "full": "/logos/full/diego-davila.jpg"
+  },
+  "medcram": {
+    "tile": "/logos/tile/medcram.png",
+    "full": "/logos/full/medcram.png"
+  },
+  "technical-institute-of-america-andrew-ramdayal": {
+    "tile": "/logos/tile/technical-institute-of-america-andrew-ramdayal.png",
+    "full": "/logos/full/technical-institute-of-america-andrew-ramdayal.png"
+  },
+  "carnegie-mellon-university": {
+    "tile": "/logos/tile/carnegie-mellon-university.jpg",
+    "full": "/logos/full/carnegie-mellon-university.jpg"
+  },
+  "centralesupelec": {
+    "tile": "/logos/tile/centralesupelec.jpg",
+    "full": "/logos/full/centralesupelec.jpg"
+  },
+  "nestle": {
+    "tile": "/logos/tile/nestle.jpg",
+    "full": "/logos/full/nestle.jpg"
+  },
+  "school-of-ai": {
+    "tile": "/logos/tile/school-of-ai.jpg",
+    "full": "/logos/full/school-of-ai.jpg"
+  },
+  "google-quantum-ai": {
+    "tile": "/logos/tile/google-quantum-ai.jpg",
+    "full": "/logos/full/google-quantum-ai.jpg"
+  },
+  "consensys-academy": {
+    "tile": "/logos/tile/consensys-academy.jpg",
+    "full": "/logos/full/consensys-academy.jpg"
+  },
+  "gitlab": {
+    "tile": "/logos/tile/gitlab.png",
+    "full": "/logos/full/gitlab.png"
+  },
+  "yeshiva-university": {
+    "tile": "/logos/tile/yeshiva-university.png",
+    "full": "/logos/full/yeshiva-university.png"
+  },
+  "henry-habib": {
+    "tile": "/logos/tile/henry-habib.jpg",
+    "full": "/logos/full/henry-habib.jpg"
+  },
+  "carlos-martinez-phd": {
+    "tile": "/logos/tile/carlos-martinez-phd.jpg",
+    "full": "/logos/full/carlos-martinez-phd.jpg"
+  },
+  "talend": {
+    "tile": "/logos/tile/talend.jpg",
+    "full": "/logos/full/talend.jpg"
+  },
+  "tinder": {
+    "tile": "/logos/tile/tinder.jpg",
+    "full": "/logos/full/tinder.jpg"
+  },
+  "blue-prism": {
+    "tile": "/logos/tile/blue-prism.png",
+    "full": "/logos/full/blue-prism.png"
+  },
+  "university-of-california-berkeley": {
+    "tile": "/logos/tile/university-of-california-berkeley.jpg",
+    "full": "/logos/full/university-of-california-berkeley.jpg"
+  },
+  "seaportai": {
+    "tile": "/logos/tile/seaportai.png",
+    "full": "/logos/full/seaportai.png"
+  },
+  "navdeep-yadav": {
+    "tile": "/logos/tile/navdeep-yadav.jpg",
+    "full": "/logos/full/navdeep-yadav.jpg"
+  },
+  "adrian-resag": {
+    "tile": "/logos/tile/adrian-resag.jpg",
+    "full": "/logos/full/adrian-resag.jpg"
+  },
+  "raghu-the-security-expert": {
+    "tile": "/logos/tile/raghu-the-security-expert.jpg",
+    "full": "/logos/full/raghu-the-security-expert.jpg"
   }
 }

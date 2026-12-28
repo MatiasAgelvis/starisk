@@ -49,9 +49,19 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/google-ads-mastery-search-to-performance-max/reviews",
     "had_score": true
   },
+  "learn/india": {
+    "at": "2026-12-27T18:55:01.062537+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/india/reviews",
+    "had_score": false
+  },
   "learn/industry-and-competitor-analysis": {
     "at": "2026-12-24T13:32:11.999247+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/industry-and-competitor-analysis/reviews",
+    "had_score": false
+  },
+  "learn/junos": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/junos/reviews",
     "had_score": false
   },
   "learn/major-purchases-and-borrowing": {
@@ -62,6 +72,11 @@
   "learn/matlab-programming-with-chatgpt": {
     "at": "2026-12-07T17:05:10.065221+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/matlab-programming-with-chatgpt/reviews",
+    "had_score": false
+  },
+  "learn/microsoft-azure-dp-203-data-engineering": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/microsoft-azure-dp-203-data-engineering/reviews",
     "had_score": false
   },
   "learn/middle-and-late-adulthood": {
@@ -77,6 +92,16 @@
   "learn/preparing-the-legal-foundation": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/preparing-the-legal-foundation/reviews",
+    "had_score": false
+  },
+  "learn/product-management": {
+    "at": "2026-12-28T12:31:32.143954+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/product-management/reviews",
+    "had_score": false
+  },
+  "learn/project-management": {
+    "at": "2026-12-27T18:55:01.062537+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/project-management/reviews",
     "had_score": false
   },
   "learn/psychological-disorders-and-therapies": {
@@ -107,6 +132,11 @@
   "learn/sociological-perspectives-culture-and-research": {
     "at": "2026-11-29T22:05:26.621899+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/sociological-perspectives-culture-and-research/reviews",
+    "had_score": false
+  },
+  "learn/solving-complex-problems": {
+    "at": "2026-12-27T16:05:44.735173+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/solving-complex-problems/reviews",
     "had_score": false
   },
   "learn/the-chemistry-of-life": {
