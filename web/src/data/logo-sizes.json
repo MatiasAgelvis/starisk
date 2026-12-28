@@ -1674,5 +1674,41 @@
   "university-of-nebraska": {
     "tile": "/logos/tile/university-of-nebraska.jpg",
     "full": "/logos/full/university-of-nebraska.jpg"
+  },
+  "aaron-lynn": {
+    "tile": "/logos/tile/aaron-lynn.jpg",
+    "full": "/logos/full/aaron-lynn.jpg"
+  },
+  "united-cities-and-local-governments-of-africa": {
+    "tile": "/logos/tile/united-cities-and-local-governments-of-africa.jpg",
+    "full": "/logos/full/united-cities-and-local-governments-of-africa.jpg"
+  },
+  "diego-davila": {
+    "tile": "/logos/tile/diego-davila.jpg",
+    "full": "/logos/full/diego-davila.jpg"
+  },
+  "medcram": {
+    "tile": "/logos/tile/medcram.png",
+    "full": "/logos/full/medcram.png"
+  },
+  "technical-institute-of-america-andrew-ramdayal": {
+    "tile": "/logos/tile/technical-institute-of-america-andrew-ramdayal.png",
+    "full": "/logos/full/technical-institute-of-america-andrew-ramdayal.png"
+  },
+  "carnegie-mellon-university": {
+    "tile": "/logos/tile/carnegie-mellon-university.jpg",
+    "full": "/logos/full/carnegie-mellon-university.jpg"
+  },
+  "centralesupelec": {
+    "tile": "/logos/tile/centralesupelec.jpg",
+    "full": "/logos/full/centralesupelec.jpg"
+  },
+  "nestle": {
+    "tile": "/logos/tile/nestle.jpg",
+    "full": "/logos/full/nestle.jpg"
+  },
+  "school-of-ai": {
+    "tile": "/logos/tile/school-of-ai.jpg",
+    "full": "/logos/full/school-of-ai.jpg"
   }
 }
