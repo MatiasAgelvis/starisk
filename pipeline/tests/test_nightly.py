@@ -398,7 +398,7 @@ class EnvFileTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / ".env.prod"
             path.write_text(
-                "TURSO_DATABASE_URL=libsql://db.turso.io\nexport GITHUB_TOKEN=abc\n",
+                "NTFY_URL=https://ntfy.sh/starisk\nexport GITHUB_TOKEN=abc\n",
                 encoding="utf-8",
             )
             environ = {"PATH": "/bin"}
@@ -406,10 +406,10 @@ class EnvFileTest(unittest.TestCase):
             env, error = nightly.apply_env_file(str(path), environ)
 
         self.assertIsNone(error)
-        self.assertEqual(env["TURSO_DATABASE_URL"], "libsql://db.turso.io")
+        self.assertEqual(env["NTFY_URL"], "https://ntfy.sh/starisk")
         self.assertEqual(env["GITHUB_TOKEN"], "abc")
         self.assertEqual(env["PATH"], "/bin")
-        # demand reads os.environ, so the merge has to be visible there too.
+        # Subprocesses read os.environ, so the merge has to be visible there too.
         self.assertEqual(environ["GITHUB_TOKEN"], "abc")
 
     def test_a_missing_file_is_reported(self):

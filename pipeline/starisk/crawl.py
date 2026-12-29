@@ -974,7 +974,7 @@ def main(argv: list[str]) -> int:
         write_retired(retired)
     # A run that read nothing (everything fresh, or rate-limited before the first
     # course) leaves the file alone: a stats-only commit every night would make
-    # "did anything change?" unanswerable, the same reason demand keeps its stamp.
+    # "did anything change?" unanswerable.
     if state["done"]:
         write_atomic(
             STATS_PATH,

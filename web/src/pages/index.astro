@@ -40,8 +40,7 @@ const rows = Object.entries(courses)
 // scrapes are excluded: they have no score and no state the island can render.
 const lookup = buildLookup(courses);
 
-// Programs are the other lookup answer: a known one gets a card and a link, an
-// unknown one becomes a request like a course.
+// Programs are the other lookup answer: a known one gets a card and a link.
 const programs = buildProgramLookup(groupings, courses);
 
 // Coursera profile slug -> our page, so pasting either URL works.

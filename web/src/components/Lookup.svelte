@@ -1,7 +1,6 @@
 <script>
   import Stars from './Stars.svelte';
   import { normalizeCourseKey } from '../lib/lookup.js';
-  import { PROGRAM_TYPES, REASON_MESSAGES, validateQuery } from '../lib/requests.js';
   import { buildSearchIndex, search } from '../lib/search.js';
   import { verdictOf } from '../lib/verdict.js';
 
@@ -10,12 +9,7 @@
   let query = $state('');
   let result = $state(null);
 
-  // A miss can be turned into a crawl request. `lastQuery` is the text the
-  // result belongs to, not the live input: editing the box without submitting
-  // must not change what would be sent.
-  let lastQuery = $state('');
-  let requestState = $state('idle'); // idle | sending | sent | error
-  let requestNote = $state('');
+  const PROGRAM_TYPES = ['specializations', 'professional-certificates'];
 
   // Type-ahead. The index is built once; scoring 600 titles on a keystroke is
   // cheaper than debouncing it.
@@ -37,7 +31,6 @@
       query.trim().length >= 2 &&
       (suggestions.length > 0 || !LOOKS_LIKE_LINK.test(query)),
   );
-  const validation = $derived(lastQuery ? validateQuery(lastQuery) : null);
 
   // The payload only carries courses that can be answered, so its size is an
   // honest "read so far" number for the miss state. Scored-only matches the
@@ -72,9 +65,6 @@
 
     focused = false;
     activeIndex = -1;
-    lastQuery = raw;
-    requestState = 'idle';
-    requestNote = '';
 
     // A teacher profile is a different kind of thing, not a course slug. Match
     // it first so `/instructor/x` never falls through to a course lookup.
@@ -99,7 +89,7 @@
 
     // A typed title is not a slug. When the exact key misses and the input is
     // not a link, ask the same matcher that powers the dropdown for its best
-    // guess — otherwise "Financial Markets" would always end in a request.
+    // guess — otherwise "Financial Markets" would always miss the corpus.
     if (!record && !LOOKS_LIKE_LINK.test(raw)) {
       const [best] = search(index, raw, 1);
       if (best?.kind === 'course') {
@@ -115,7 +105,8 @@
       }
     }
 
-    result = { kind: 'course', key: matchedKey, record };
+    const known = ['learn', 'projects'].includes(key.split('/')[0]);
+    result = { kind: 'course', key: matchedKey, record, known };
   }
 
   function onKeydown(event) {
@@ -139,39 +130,7 @@
     }
   }
 
-  async function sendRequest() {
-    if (requestState === 'sending' || !validation?.ok) return;
 
-    requestState = 'sending';
-    requestNote = '';
-
-    try {
-      const response = await fetch('/api/course-request', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ query: lastQuery }),
-      });
-      const body = await response.json().catch(() => null);
-
-      if (response.ok && body?.ok) {
-        requestState = 'sent';
-        requestNote =
-          body.count <= 1
-            ? 'You are the first to ask for this one.'
-            : `${body.count} people have asked for this one.`;
-        return;
-      }
-
-      requestState = 'error';
-      requestNote =
-        response.status === 429
-          ? 'Too many requests from this connection. Try again later.'
-          : (body?.message ?? 'The request list is unavailable right now.');
-    } catch {
-      requestState = 'error';
-      requestNote = 'The request list is unavailable right now.';
-    }
-  }
 </script>
 
 <div class="mx-auto w-full max-w-2xl text-left">
@@ -258,7 +217,7 @@
           </ul>
         {:else}
           <p class="px-3 py-2 text-sm text-base-content/60">
-            No match. Press Enter to ask for this one.
+            No match. Press Enter to look it up anyway.
           </p>
         {/if}
       </div>
@@ -275,28 +234,6 @@
        when the region already exists. The score block keeps the site's `stats`
        treatment; every other answer is the hairline card the teacher result
        already used, so a miss and a hit read as the same kind of thing. -->
-  {#snippet requestAction(buttonLabel, hint)}
-    <div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-      {#if requestState === 'sent'}
-        <span class="badge badge-ghost badge-sm gap-1">
-          <span aria-hidden="true">✓</span> Requested
-        </span>
-        <span class="text-sm text-base-content/60">{requestNote}</span>
-      {:else if requestState === 'sending'}
-        <button type="button" class="btn btn-sm" disabled>
-          <span class="loading loading-spinner loading-xs"></span>
-          Sending…
-        </button>
-      {:else}
-        <button type="button" class="btn btn-sm" onclick={sendRequest}>{buttonLabel}</button>
-        <span class="text-xs text-base-content/60">{hint}</span>
-      {/if}
-      {#if requestState === 'error'}
-        <span class="text-sm text-error">{requestNote}</span>
-      {/if}
-    </div>
-  {/snippet}
-
   <div class="text-left" class:mt-6={Boolean(result)} aria-live="polite">
     {#if result}
       {#if result.kind === 'teacher'}
@@ -312,16 +249,10 @@
           </div>
         {:else}
           <div class="rounded-box border border-base-300 p-5">
-            <p class="font-display text-lg font-semibold">Teacher not indexed yet</p>
+            <p class="font-display text-lg font-semibold">Teacher not indexed</p>
             <p class="mt-1 text-sm text-base-content/70">
               Starisk only knows the teachers on the courses it has read.
             </p>
-            {#if validation?.ok}
-              {@render requestAction(
-                'Request this instructor',
-                'Adds their courses to the crawl queue. No account, no email.',
-              )}
-            {/if}
           </div>
         {/if}
       {:else if result.kind === 'program'}
@@ -349,16 +280,10 @@
           </div>
         {:else}
           <div class="rounded-box border border-base-300 p-5">
-            <p class="font-display text-lg font-semibold">Program not indexed yet</p>
+            <p class="font-display text-lg font-semibold">Program not indexed</p>
             <p class="mt-1 text-sm text-base-content/70">
-              Starisk has read {programCount} programs so far — this isn't one of them.
+              Starisk has read {programCount} programs — this isn't one of them.
             </p>
-            {#if validation?.ok}
-              {@render requestAction(
-                'Request this program',
-                'Fetches the program and the courses it lists. No account, no email.',
-              )}
-            {/if}
           </div>
         {/if}
       {:else if result.record && result.record.no_reviews}
@@ -415,23 +340,17 @@
         >
           Full breakdown, including the top critical review →
         </a>
-      {:else if validation?.ok}
+      {:else if result.known}
         <div class="rounded-box border border-base-300 p-5">
           <p class="font-display text-lg font-semibold">Not indexed yet</p>
           <p class="mt-1 text-sm text-base-content/70">
-            Starisk has scored {scoredCount} courses so far — this isn't one of them.
+            Starisk has scored {scoredCount} courses — this isn't one of them.
           </p>
-          {@render requestAction(
-            'Request this course',
-            'Adds it to the crawl queue. No account, no email.',
-          )}
         </div>
       {:else}
         <div class="rounded-box border border-base-300 p-5">
           <p class="font-display text-lg font-semibold">That doesn't look like a course</p>
-          <p class="mt-1 text-sm text-base-content/70">
-            {validation ? REASON_MESSAGES[validation.reason] : 'Try a Coursera course link.'}
-          </p>
+          <p class="mt-1 text-sm text-base-content/70">Try a Coursera course link.</p>
         </div>
       {/if}
     {/if}

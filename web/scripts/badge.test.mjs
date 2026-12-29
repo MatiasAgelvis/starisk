@@ -35,7 +35,7 @@ const groupings = {
 };
 
 test('keeps only the records a badge can draw', () => {
-  const { courses } = buildBadge(scores, groupings, null);
+  const { courses } = buildBadge(scores, groupings);
 
   assert.deepEqual(Object.keys(courses).sort(), [
     'learn/low',
@@ -45,7 +45,7 @@ test('keeps only the records a badge can draw', () => {
 });
 
 test('carries five fields and no bodies', () => {
-  const { courses } = buildBadge(scores, groupings, null);
+  const { courses } = buildBadge(scores, groupings);
 
   assert.deepEqual(courses['learn/scored'], { t: 'Scored', s: 3.33, c: 4.89, n: 19 });
   assert.equal('description' in courses['learn/scored'], false);
@@ -54,7 +54,7 @@ test('carries five fields and no bodies', () => {
 });
 
 test('omits the headline rating when there is none, and flags low samples', () => {
-  const { courses } = buildBadge(scores, groupings, null);
+  const { courses } = buildBadge(scores, groupings);
 
   assert.equal('c' in courses['learn/unrated'], false);
   assert.equal('l' in courses['learn/unrated'], false);
@@ -62,7 +62,7 @@ test('omits the headline rating when there is none, and flags low samples', () =
 });
 
 test('programs carry the weighted average and both counts', () => {
-  const { programs } = buildBadge(scores, groupings, null);
+  const { programs } = buildBadge(scores, groupings);
   const program = programs['specializations/one'];
 
   // (3.3333333 * 19 + 5 * 2) / 21 = 3.49206…, rounded to two places.
@@ -73,23 +73,13 @@ test('programs carry the weighted average and both counts', () => {
 });
 
 test('a program with nothing read is left out', () => {
-  const { programs } = buildBadge(scores, groupings, null);
+  const { programs } = buildBadge(scores, groupings);
 
   assert.equal('specializations/none' in programs, false);
 });
 
-test('wanted is the ask list, deduplicated, and empty when there is no snapshot', () => {
-  const withRows = buildBadge(scores, groupings, {
-    rows: [{ key: 'learn/asked' }, { key: 'learn/asked' }, {}],
-  });
-
-  assert.deepEqual(withRows.wanted, ['learn/asked']);
-  assert.deepEqual(buildBadge(scores, groupings, null).wanted, []);
-  assert.deepEqual(buildBadge(scores, groupings, {}).wanted, []);
-});
-
 test('the payload survives a JSON round trip', () => {
-  const badge = buildBadge(scores, groupings, { rows: [{ key: 'learn/asked' }] });
+  const badge = buildBadge(scores, groupings);
 
   assert.deepEqual(JSON.parse(JSON.stringify(badge)), badge);
-});;
+});

@@ -1,16 +1,15 @@
-"""One unattended run: queue → smoke → crawl → derive → gate → commit → PR.
+"""One unattended run: smoke → crawl → derive → gate → commit → PR.
 
 The box owns the timing, the residential IP and the notification channel. This
 module owns the decisions, so they can be read and tested in one place instead of
 inside a shell script:
 
-1. Read the request queue (Turso) into `sources.json`.
-2. Check that Coursera still parses and that the deployed data is still served.
-3. Discover the next programs, rebuild the program index, expand the crawl list
+1. Check that Coursera still parses and that the deployed data is still served.
+2. Discover the next programs, rebuild the program index, expand the crawl list
    from them, then crawl, localise logos and copy the data into the site.
-4. Gate the result. A run that lost scores, grew errors or touched code does not
+3. Gate the result. A run that lost scores, grew errors or touched code does not
    become a commit — it becomes a notification.
-5. Publish: a new branch for this run, one commit, a plain push, one pull request.
+4. Publish: a new branch for this run, one commit, a plain push, one pull request.
 
 Publishing is a **create**. The branch is named after the run, so the ref does not
  exist on the remote yet, which is the one push git cannot reject — no rebase, no
@@ -50,7 +49,7 @@ from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
 
-from . import add, completeness, crawl, demand, expand, groupings, language, logo_hires, logos, smoke
+from . import add, completeness, crawl, expand, groupings, language, logo_hires, logos, smoke
 from .paths import LOG_DIR
 
 REPO = Path(__file__).resolve().parents[2]
@@ -104,10 +103,8 @@ DATA_PATHS = (
     "pipeline/data/sources.json",
     "pipeline/data/retired.json",
     "pipeline/data/stats.json",
-    "pipeline/data/requests.json",
     "web/src/data/scores.json",
     "web/src/data/groupings.json",
-    "web/src/data/requests.json",
     "web/src/data/stats.json",
     "web/src/data/logo-sizes.json",
 )
@@ -513,31 +510,76 @@ def now() -> str:
 
 def missing_config(env: dict, options) -> list[str]:
     # A rehearsal must run with no secrets at all: neither mode below touches
-    # Turso or GitHub.
+    # GitHub.
     if options.dry_run or options.no_git:
         return []
-    missing = [name for name in ("TURSO_DATABASE_URL", "TURSO_AUTH_TOKEN") if not env.get(name)]
+    missing = []
     if not options.no_push and not env.get("GITHUB_TOKEN"):
         missing.append("GITHUB_TOKEN")
     return missing
 
 
+def parse_env(text: str) -> dict[str, str]:
+    """`KEY=VALUE` lines, with comments and an optional `export`."""
+    values: dict[str, str] = {}
+
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[len("export ") :]
+
+        key, separator, value = line.partition("=")
+        if not separator:
+            continue
+
+        key = key.strip()
+        if key:
+            values[key] = value.strip().strip('"').strip("'")
+
+    return values
+
+
+def locate_env(
+    value: str,
+    cwd: Path | None = None,
+    root: Path = REPO,
+) -> Path | None:
+    """Find the file a relative `--env-file` points at.
+
+    The shell's directory first, then the repository root. `mise` runs the night
+    from `pipeline/`, while the real `.env.prod` lives at the top of the repo;
+    copying it into `pipeline/` just to make a relative path resolve would be
+    the wrong fix.
+    """
+    path = Path(value).expanduser()
+    if path.is_absolute():
+        return path if path.is_file() else None
+
+    for base in (Path(cwd or Path.cwd()), root):
+        candidate = base / path
+        if candidate.is_file():
+            return candidate
+    return None
+
+
 def apply_env_file(path_value: str, environ: dict | None = None) -> tuple[dict, str | None]:
     """Merge a dotenv file into the environment, for host runs.
 
-    `demand` reads `os.environ` directly, so the values have to land there rather
-    than in a local dict. A relative path is looked up the same way `demand` does
-    it — the shell's directory, then the repo root — so `--env-file .env.prod`
-    works from `pipeline/` without copying the file.
+    The merge has to land in `os.environ` rather than a local dict, because
+    subprocesses (git, the site build) read the environment directly. A relative
+    path is looked up in the shell's directory, then the repo root, so
+    `--env-file .env.prod` works from `pipeline/` without copying the file.
 
-    The container does not need this: compose injects `ops/.env` as the
-    environment before the process starts.
+    The container does not need this: `--env-file` is injected by Docker before
+    the process starts.
     """
     environ = os.environ if environ is None else environ
-    path = demand.locate_env(path_value)
+    path = locate_env(path_value)
     if path is None:
         return dict(environ), f"env file not found: {path_value}"
-    environ.update(demand.parse_env(path.read_text(encoding="utf-8")))
+    environ.update(parse_env(path.read_text(encoding="utf-8")))
     return dict(environ), None
 
 
@@ -680,9 +722,9 @@ def dry_run(options) -> int:
 
     # Deliberately does not touch last-run.json: a rehearsal must not look like a run.
     if options.offline:
-        print("[nightly] would read the queue without link checks, then crawl the cache")
+        print("[nightly] would crawl the cache")
     else:
-        print("[nightly] would read the queue, expand the list, then crawl")
+        print("[nightly] would expand the list, then crawl")
     if report.site:
         print("[nightly] would commit and warn about the site")
     else:
@@ -730,14 +772,6 @@ def run(options) -> int:
         # Files already dirty when we started are not this run's doing: a stray
         # note in a dev clone must not gate the commit.
         baseline = set(changed())
-
-        try:
-            queue_code = demand.main(["--write"] + (["--offline"] if options.offline else []))
-        except Exception as error:  # noqa: BLE001 - the queue is an input, not a prerequisite
-            print(f"[nightly] the queue read failed: {error}")
-            queue_code = 1
-        if queue_code != 0:
-            print("[nightly] crawling the sources we already have")
 
         report = smoke.run()
         if not report.ok:
@@ -949,7 +983,7 @@ def run(options) -> int:
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         prog="python -m starisk.nightly",
-        description="One unattended crawl: queue, smoke, crawl, gate, commit, PR.",
+        description="One unattended crawl: smoke, discover, crawl, gate, commit, PR.",
     )
     parser.add_argument(
         "--dry-run",
