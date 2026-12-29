@@ -33,8 +33,6 @@ and puts the result next to Coursera's number.
 - **A program directory.** Specializations and Professional Certificates, with the
   courses they contain and the average score of those courses. Fully read sets are
   shown by default; the gap badge needs every member scored.
-- **A wanted list.** Courses readers asked for but Starisk has not scored yet, what
-  came of the ones it has, and an Atom feed for the handful who follow them.
 - **A dataset.** `/data/dataset.json` — the scores, the counts behind them and the
   identifiers to join them, under CC BY 4.0. No review text, no logos: those are
   other people's work, and the site quotes them rather than republishing them.
@@ -171,7 +169,7 @@ dedupes against the list, and rejects anything that is not a course. Arguments a
 
 The landing page writes a missed course to Turso when someone asks for it. Turso
 is only the inbox; the durable ask list is `pipeline/data/requests.json`, which
-the site reads.
+the site reads for the bookmarklet's already-asked marker.
 
 ```sh
 cd pipeline
@@ -186,18 +184,11 @@ It never updates Turso — the inbox stays read-only from the pipeline's side. R
 `mise run web:sync` to copy the ask list into `web/src/data/` without a full build;
 `web:dev` and `web:build` do it automatically.
 
-Everything after that is derived from files the site already ships:
-
-- **waiting** — asks in `requests.json` that are not in `scores.json` /
-  `groupings.json`
-- **fulfilled** — asks that are; score and final title come from those files
-
 The ask-list `title` is only the pre-crawl display name captured during
 verification. It is not written back to Turso.
-- **feed** — fulfilled asks at `/feed.xml`, newest `added_at` first (50 max)
 
 A key already in `requests.json` is not processed again. `name/*` stays in the
-inbox and is printed for a human; it never reaches the public list. Courses
+inbox and is printed for a human. Courses
 Coursera no longer serves are reported and left for the next run. Useful flags:
 `--offline` (no link checks or program fetches), `--limit N`, `--min-requests N`.
 
@@ -219,8 +210,7 @@ literal `{SENSITIVE}`. For this file, mint a dedicated token instead:
 - `name/*` — cannot become a slug without a Coursera search; printed for a human.
 
 The intended cadence is one nightly run from a homelab container: `--write`, then
-`pipeline:crawl` (see `TODO.md`). The crawl writes the scores and titles that
-`/wanted` and the feed join against; there is no second reconciliation step.
+`pipeline:crawl` (see `TODO.md`).
 
 For a throwaway database, `turso dev --db-file .turso/dev.db` serves the same
 HTTP API on `127.0.0.1:8080`. Point `pipeline/.env.dev` at it:

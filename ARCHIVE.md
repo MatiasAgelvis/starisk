@@ -165,6 +165,13 @@ fulfilled, no score means waiting. No status machine, no `crawled_at`.
 - **The ask list lives in the repo, not the database.** A couple of rows today; if
   it outgrows git, that's I7's problem.
 
+**Settled since**
+
+- **The public Wanted page and its feed are gone** (2026-12). With the catalogue
+  read, the page only listed asks from the fill-out phase; the intake stays, so a
+  missed course still reaches the crawl, and the bookmarklet still marks what was
+  already asked.
+
 ---
 
 ## I12 — Real course thumbnails — **rejected**
