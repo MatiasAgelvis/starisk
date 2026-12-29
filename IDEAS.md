@@ -90,8 +90,7 @@ People cluster courses; parent products don't, because Coursera recycles them.
 ### I7 — SQLite as the pipeline store — **parked (long-term)**
 
 `sqlite3` is stdlib, so this costs no dependency: courses, reviews, crawl runs,
-score history. Turso later, if it ever needs to be remote — which it now partly is
-(the request inbox).
+score history. A remote store later, if it ever needs to be remote.
 
 **Why parked:** JSON plus git is correct until it isn't. The corpus is ~6,700
 records and the diffs are still readable.
@@ -119,8 +118,7 @@ appears *is* its arrival date.
   crawl date.
 - **Abort on a rewrite.** A commit whose key count is unchanged but whose keys
   changed is a reordering, not an append — every date would collapse onto it.
-- **Prefer the request rows where they overlap:** `data/requests.json` already
-  carries a real `added_at` from the moment a request was validated.
+
 - The same pass yields `last_seen` per key, which is I10's other column.
 
 ### I9 — Compare two courses — **accepted**

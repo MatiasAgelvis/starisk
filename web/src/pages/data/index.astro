@@ -4,7 +4,6 @@ import { resolve } from 'node:path';
 import Base from '../../layouts/Base.astro';
 import scores from '../../data/scores.json';
 import groupings from '../../data/groupings.json';
-import requests from '../../data/requests.json';
 import { buildDataset } from '../../lib/dataset.js';
 import { buildBadge } from '../../lib/badge.js';
 import { coursesToCsv, programsToCsv } from '../../lib/csv.js';
@@ -65,7 +64,7 @@ const files = [
     name: 'badge.json',
     href: '/data/badge.json',
     format: 'JSON, compact',
-    size: kb(JSON.stringify(buildBadge(scores, groupings, requests))),
+    size: kb(JSON.stringify(buildBadge(scores, groupings))),
     contents: "Five fields per course — the bookmarklet's lookup.",
     use: 'Embedding a score elsewhere without pulling the whole corpus.',
   },
@@ -124,9 +123,7 @@ const PROGRAM_FIELDS = [
       {
         asOfLabel && (
           <p class="mt-2 text-xs text-base-content/55">
-            Data as of {asOfLabel} (newest review read). Reviews are read on a nightly
-            crawl; if a course looks stale,{' '}
-            <a class="link link-hover" href="/request">ask for it to be re-read</a>.
+            Data as of {asOfLabel} (newest review read). Reviews are read on a nightly crawl.
           </p>
         )
       }

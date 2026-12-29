@@ -16,7 +16,6 @@ const DATA = {
     'learn/low': { t: 'Low', s: 5, c: 3.6, n: 2, l: 1 },
   },
   programs: { 'specializations/known': { t: 'Program', s: 3.4, n: 5, m: 5 } },
-  wanted: ['learn/asked'],
 };
 
 function makeNode(tag) {
@@ -74,7 +73,6 @@ function card(href) {
  */
 async function run({ pathname, cards = [] }) {
   const appended = [];
-  const opened = [];
 
   const document = {
     body: { appendChild: (node) => appended.push(node) },
@@ -84,9 +82,7 @@ async function run({ pathname, cards = [] }) {
     querySelectorAll: (selector) => (selector === 'a[href] > h3' ? cards.map((c) => c.h3) : []),
   };
 
-  const window = {
-    open: (url) => opened.push(url),
-  };
+  const window = {};
 
   const location = { pathname };
   const fetch = () =>
@@ -103,7 +99,7 @@ async function run({ pathname, cards = [] }) {
   // One macrotask: the payload arrives in a promise chain.
   await new Promise((resolve) => setTimeout(resolve, 0));
 
-  return { appended, opened, cards, window };
+  return { appended, cards, window };
 }
 
 test('the source is valid javascript', () => {
@@ -140,22 +136,12 @@ test('a low-sample course says so', async () => {
   assert.match(text, /Small sample/);
 });
 
-test('an unscored course offers a request that opens the same-origin page', async () => {
-  const { appended, opened } = await run({ pathname: '/learn/never-seen' });
-  const panel = appended[0];
-  const button = panel.children.at(-1);
+test('an unscored course says so without offering a request', async () => {
+  const { appended } = await run({ pathname: '/learn/never-seen' });
+  const text = textOf(appended[0]);
 
-  assert.equal(button.textContent, 'Request a score');
-  button.onclick();
-  assert.deepEqual(opened, [`${ORIGIN}/request?key=learn%2Fnever-seen`]);
-});
-
-test('a course already on the ask list cannot be asked for twice', async () => {
-  const { appended } = await run({ pathname: '/learn/asked' });
-  const button = appended[0].children.at(-1);
-
-  assert.equal(button.textContent, 'Already on the list');
-  assert.equal(button.disabled, true);
+  assert.match(text, /Not scored yet/);
+  assert.equal(text.includes('Request a score'), false);
 });
 
 test('a results page chips the cards we know and counts the page', async () => {

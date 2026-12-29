@@ -74,9 +74,8 @@ else
   echo "[setup] installed $ENV_FILE from $ENV_SOURCE"
 fi
 
-for key in TURSO_DATABASE_URL TURSO_AUTH_TOKEN GITHUB_TOKEN; do
-  grep -q "^$key=" "$ENV_FILE" || echo "[setup] warning: $key missing from $ENV_FILE" >&2
-done
+grep -q '^GITHUB_TOKEN=' "$ENV_FILE" ||
+  echo "[setup] warning: GITHUB_TOKEN missing from $ENV_FILE" >&2
 grep -q '^NTFY_URL=' "$ENV_FILE" ||
   echo "[setup] note: no NTFY_URL, so failures only reach the journal" >&2
 

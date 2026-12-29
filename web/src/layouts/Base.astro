@@ -7,7 +7,7 @@ import { lastCrawl, lastCrawlLabel, scoredCourseCount } from '../lib/courses.js'
 interface Props {
   title?: string;
   description?: string;
-  /** Utility pages — a request landing, a redirect target — stay out of search. */
+  /** Utility pages stay out of search. */
   noindex?: boolean;
 }
 
