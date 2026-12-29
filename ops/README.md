@@ -1,8 +1,8 @@
 # Nightly crawl
 
-One unattended run: read the request queue from Turso, check that Coursera still
-parses, crawl, rebuild the derived data, then publish a branch and open a pull
-request against `develop`. Production is untouched until you merge.
+One unattended run: check that Coursera still parses, crawl, rebuild the derived
+data, then publish a branch and open a pull request against `develop`. Production
+is untouched until you merge.
 
 **The container is stateless.** Every run clones `develop` into its own
 filesystem, does the work, publishes, and exits; the clone dies with the
@@ -14,7 +14,7 @@ the run record. The host supplies three things and nothing else: the image,
 graph TD
     A[cron 03:30] --> B[docker run --rm]
     B --> C[clone --depth 1 develop]
-    C --> D[nightly: queue, smoke, discover, expand, crawl, derive, gate]
+    C --> D[nightly: smoke, discover, expand, crawl, derive, gate]
     D --> E[new branch: data/crawl-STAMP]
     E --> F[git push origin HEAD]
     F --> G[open PR, close older ones]
