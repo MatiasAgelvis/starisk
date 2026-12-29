@@ -54,7 +54,7 @@ python -m starisk.groupings --fetch --write || [ $? -eq 2 ]
 """
 
 [tasks."pipeline:all"]
-description = "One full run: queue, discover, expand, crawl, localise, rebuild, sync"
+description = "One full run: discover, expand, crawl, localise, rebuild, sync"
 dir = "pipeline"
 # Composed rather than copied, so the order and the derived steps live in one
 # place. Discovery comes before expansion because `expand --programs` reads the
@@ -65,10 +65,6 @@ dir = "pipeline"
 run = """
 #!/bin/sh
 set -e
-# The queue is an input, not a prerequisite: an unreachable database must not
-# stop a run that already has sources. STARISK_ENV_FILE picks the database.
-mise run pipeline:demand -- --env-file "${STARISK_ENV_FILE:-.env.prod}" --write \\
-  || echo "[all] the queue read failed; crawling the sources we already have"
 mise run pipeline:discover
 mise run pipeline:expand -- --write --programs --instructors
 mise run pipeline:crawl -- "$@"
@@ -92,10 +88,6 @@ export PYTHONUNBUFFERED=1
 python -m starisk.rekey "$@"
 """
 
-[tasks."pipeline:demand"]
-description = "Turn the Turso request inbox into crawl work and data/requests.json (dry run; --write to apply)"
-dir = "pipeline"
-run = "python -m starisk.demand"
 
 
 [tasks."pipeline:expand"]
@@ -170,10 +162,6 @@ run = "npm run export:findings"
 description = "Copy pipeline data into the site without a full build"
 run = "node web/scripts/sync-data.mjs"
 
-[tasks."web:dev:api"]
-description = "Dev server with the /api function (vercel dev; needs web/.env.local)"
-dir = "web"
-run = "npx --yes vercel dev"
 
 [tasks."site:build"]
 description = "Copy fresh scores from the pipeline, then build the site"

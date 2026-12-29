@@ -19,10 +19,11 @@ requires zero trust from a stranger, and it survives the MV3 tax entirely.
 
 **What shipped:** `/data/badge.json` — five fields per course instead of the whole
 record, against 3.45 MB (800 KB gzipped) for `scores.json`, which stays the dataset
-download. `/request` is the same-origin write path (the edge function only answers
-its own origin, and a JSON body from another site needs a preflight it doesn't
-implement), and `/bookmarklet` keeps its source in `lib/` percent-encoded into the
-drag target, exercised by `scripts/bookmarklet.test.mjs` against a stubbed DOM.
+download. `/request` was the same-origin write path (the edge function only
+answered its own origin, and a JSON body from another site needs a preflight it
+doesn't implement), and `/bookmarklet` keeps its source in `lib/` percent-encoded
+into the drag target, exercised by `scripts/bookmarklet.test.mjs` against a stubbed
+DOM.
 
 **Why it was viable at all:** Coursera sends `content-security-policy:
 frame-ancestors 'self'` and nothing else — no `script-src`, no `connect-src`, no meta
@@ -31,9 +32,8 @@ both of our data endpoints answer `access-control-allow-origin: *`.
 
 **Settled since**
 
-- **Batch asks.** `PER_HOUR` was raised from 6 to 24 per visitor: Coursera's results
-  page appends cards as you scroll, so one page can legitimately ask for a couple of
-  dozen. The site-wide daily cap is the real ceiling on abuse.
+- **The request path is gone.** `/request` and the badge's request button went with
+  the queue (I11, 2026-12); the badge is read-only.
 - **Discovery.** It lives in the footer as *"The score, on Coursera's own pages."*
   Deliberately quiet: the site's tone is academic, and anything louder reads as
   SaaS. Revisit only if someone says they couldn't find it.
@@ -164,6 +164,14 @@ fulfilled, no score means waiting. No status machine, no `crawled_at`.
   reason.
 - **The ask list lives in the repo, not the database.** A couple of rows today; if
   it outgrows git, that's I7's problem.
+
+**Settled since**
+
+- **The Wanted page, its feed, the request intake and Turso are gone** (2026-12).
+  With the catalogue read, the queue had nothing left to queue, and the intake
+  had become a button promising a score for courses Coursera has no written
+  reviews for. The reusable part is the pattern: a small write inbox drained by
+  the nightly batch.
 
 ---
 

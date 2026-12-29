@@ -61,13 +61,9 @@ Front and back are **separate**, joined by one file: `scores.json`.
 - **Read path** = static. The site reads `scores.json`; no server, no DB.
 - **No server, at all.** Not a homelab, not a monolith — v1 is pure static files.
   The crawler runs on my laptop, on demand; that is the only "server" involved.
-- **Write path** ("request this course") is **deferred**. A static site can't
-  write to a DB without *some* server-side trust anchor, so when this becomes
-  real the options are: a GitHub-issue / mailto link (v1, zero infra), a
-  **scoped Turso token used from the browser** (later), or a small serverless
-  function. Seen from the crawler's side it is simply **a queue**: a row is a
-  job, and the local pipeline drains it. That is the one genuinely tricky later
-  decision; don't solve it now. (Design sketch: `ARCHIVE.md` I11.)
+- **Write path** = none. The request queue (Turso inbox + nightly drain) shipped
+  and was removed once the catalogue was read; the site is read-only again. The
+  reasoning is kept in `ARCHIVE.md` I11.
 
 ## 6. Decisions (the log)
 
@@ -80,7 +76,7 @@ Front and back are **separate**, joined by one file: `scores.json`.
 | D5 | Two toolchains in one repo is fine | Python for the pipeline, Node to build the site. Prior art: the docx→cards project already does Python + SvelteKit. |
 | D6 | Crawl **locally, on demand** | Residential IP dodges Cloudflare's bot-challenge for free. Not nightly CI (datacenter IP risk). |
 | D7 | `scores.json` is **the seam** | Keeps pipeline and site decoupled in code even though they ship together. `web/src/data/scores.json` is a committed build-time copy refreshed by `scripts/sync-data.mjs`; `pipeline/data/scores.json` remains the source. |
-| D8 | Reads from **static JSON**; writes (user data) to a **DB later** (Turso) | Keep user writes off the read path. |
+| D8 | Reads from **static JSON**; no write path | Keep writes off the read path; the request inbox (I11) shipped and was later removed. |
 | D9 | **Fail-safe crawl** | Atomic write; never overwrite good data with a broken parse; distinguish an explicit no-review page from a parse failure; report both counts in the run summary. Alerting on N consecutive parse failures is still TODO. |
 | D10 | Port the scoring **faithfully**; the 16 JS tests (tag `legacy-mv2-extension`) are the port spec | Don't silently change behavior. Keep the original model for reference; `SIMPLE` (`1 + likes`) as the default candidate. |
 | D11 | Simplify the model where it doesn't earn its keep | Drop the inert time term; keep one real knob. Decide final model by *calibration*, not taste. |
@@ -281,19 +277,16 @@ starisk/
 - **Phase 3 — The site.** Astro: static leaderboard (build-time data) + lookup
   island (Svelte) + daisyUI presentation.
 - **Phase 4 — Deploy.** Static host (Cloudflare Pages or GitHub Pages).
-- **Phase 5 — Later.** "Request a course": a **mailto / form link** first (the
-  audience isn't developers, and a GitHub issue link 404s on an archived repo —
-  `web/src/lib/config.js` holds the one setting); a Turso request queue (browser
-  with a scoped token, or through a small Cloudflare Worker) once someone other
-  than me asks. Score history / trends.
+- **Phase 5 — Later.** "Request a course" shipped as I11 (Turso inbox + nightly
+  drain) and was removed when the catalogue filled; `ARCHIVE.md` I11 keeps the
+  reasoning. Still open: score history / trends.
 - **Phase 6 — Optional.** Python notebooks over the history (the data asset).
 
 ## 11. Open questions
 
 - Final model: `SIMPLE` vs shrinkage — decide by calibration.
 - Static host: Cloudflare Pages vs GitHub Pages.
-- Write path (deferred): none vs Turso-from-browser (scoped token) vs a small
-  serverless function.
+
 - **Live lookup: a Worker cannot scrape.** Its datacenter IP is exactly what D6
   avoids. If wanted, a Worker enqueues the slug and the local crawler picks it up
   on its next run — queued lookup, not live lookup.

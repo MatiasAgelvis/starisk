@@ -140,23 +140,6 @@ export function bookmarkletSource(origin) {
 
     if (!item) {
       box.appendChild(el('div', 'margin-top:10px;font-size:12px;color:#6b7280', 'Not scored yet.'));
-      var asked = window.__stariskData && window.__stariskData.wanted && window.__stariskData.wanted.indexOf(key) > -1;
-      var ask = el('button', 'margin-top:10px;border:0;border-radius:8px;background:' + NAVY + ';color:#fff;font:600 12px/1 ' + FONT + ';padding:8px 12px;cursor:pointer', asked ? 'Already on the list' : 'Request a score');
-      ask.type = 'button';
-      if (asked) {
-        ask.disabled = true;
-        ask.style.opacity = '0.6';
-        ask.style.cursor = 'default';
-      } else {
-        ask.onclick = function () {
-          window.open(ORIGIN + '/request?key=' + encodeURIComponent(key), '_blank', 'noopener');
-          ask.textContent = 'Requested';
-          ask.disabled = true;
-          ask.style.opacity = '0.6';
-          ask.style.cursor = 'default';
-        };
-      }
-      box.appendChild(ask);
       document.body.appendChild(box);
       return;
     }

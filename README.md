@@ -33,8 +33,6 @@ and puts the result next to Coursera's number.
 - **A program directory.** Specializations and Professional Certificates, with the
   courses they contain and the average score of those courses. Fully read sets are
   shown by default; the gap badge needs every member scored.
-- **A wanted list.** Courses readers asked for but Starisk has not scored yet, what
-  came of the ones it has, and an Atom feed for the handful who follow them.
 - **A dataset.** `/data/dataset.json` — the scores, the counts behind them and the
   identifiers to join them, under CC BY 4.0. No review text, no logos: those are
   other people's work, and the site quotes them rather than republishing them.
@@ -63,8 +61,8 @@ neutral is the thing this project exists to argue against.
   (run locally, on demand)    (the seam)    (deploy anywhere static)
 ```
 
-The crawler runs on a residential IP, on demand — no server and no cron; the only
-database is the request queue (below). It reads Coursera's server-rendered review
+The crawler runs on a residential IP, on demand — no server and no cron; there is
+no database. It reads Coursera's server-rendered review
 cards (`data-e2e` hooks, `aria-label`s) with fallbacks to the page's JSON-LD, and
 writes `scores.json`. A second, derived `groupings.json` records which courses
 belong to which specialization or Professional Certificate; the site reads both.
@@ -167,74 +165,6 @@ dedupes against the list, and rejects anything that is not a course. Arguments a
 `--from` can be combined in one call. The added courses are scored by the next
 `pipeline:crawl`; nothing is fetched by `add` unless you pass `--check`.
 
-### Demand queue
-
-The landing page writes a missed course to Turso when someone asks for it. Turso
-is only the inbox; the durable ask list is `pipeline/data/requests.json`, which
-the site reads.
-
-```sh
-cd pipeline
-python -m starisk.demand --env-file .env.prod            # dry run: what would change
-python -m starisk.demand --env-file .env.prod --write    # verify, add to crawl list, update asks
-```
-
-`--write` reads the inbox, checks each new `learn/*` link, captures its advertised
-title from the same page, appends it to `data/sources.json` (or seeds a
-program/instructor), and merges the ask into `data/requests.json` with `added_at`.
-It never updates Turso — the inbox stays read-only from the pipeline's side. Run
-`mise run web:sync` to copy the ask list into `web/src/data/` without a full build;
-`web:dev` and `web:build` do it automatically.
-
-Everything after that is derived from files the site already ships:
-
-- **waiting** — asks in `requests.json` that are not in `scores.json` /
-  `groupings.json`
-- **fulfilled** — asks that are; score and final title come from those files
-
-The ask-list `title` is only the pre-crawl display name captured during
-verification. It is not written back to Turso.
-- **feed** — fulfilled asks at `/feed.xml`, newest `added_at` first (50 max)
-
-A key already in `requests.json` is not processed again. `name/*` stays in the
-inbox and is printed for a human; it never reaches the public list. Courses
-Coursera no longer serves are reported and left for the next run. Useful flags:
-`--offline` (no link checks or program fetches), `--limit N`, `--min-requests N`.
-
-`--env-file` is any file holding `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`; the
-explicit file wins over an exported variable, so a dev shell cannot silently
-read production. A relative path is looked up in the current directory first,
-then at the repository root — so `mise run pipeline:demand -- --env-file .env.prod`
-finds a file kept at the top of the repo, with no copy inside `pipeline/`.
-Without `--write`, nothing on disk changes (`--dry-run` says so explicitly).
-
-Vercel's **Sensitive** variables cannot be pulled — `vercel env pull` writes the
-literal `{SENSITIVE}`. For this file, mint a dedicated token instead:
-`turso db show <db> --url` and `turso db tokens create <db>`.
-
-- `learn/*` — checked against Coursera, then appended to `data/sources.json`.
-- `instructor/*` — the profile is fetched and the courses it lists are added.
-- `specializations/*`, `professional-certificates/*` — seeded in
-  `data/programs.json`, the program page is fetched, and its courses are added.
-- `name/*` — cannot become a slug without a Coursera search; printed for a human.
-
-The intended cadence is one nightly run from a homelab container: `--write`, then
-`pipeline:crawl` (see `TODO.md`). The crawl writes the scores and titles that
-`/wanted` and the feed join against; there is no second reconciliation step.
-
-For a throwaway database, `turso dev --db-file .turso/dev.db` serves the same
-HTTP API on `127.0.0.1:8080`. Point `pipeline/.env.dev` at it:
-
-```sh
-turso dev --db-file .turso/dev.db          # terminal 1
-```
-
-```sh
-# .env.dev, at the repository root
-TURSO_DATABASE_URL=http://127.0.0.1:8080
-TURSO_AUTH_TOKEN=dev
-```
-
 ### Calibration
 
 ```sh
@@ -250,11 +180,10 @@ would anchor the answer and turn calibration into confirmation.
 The site is static files in `web/dist`. Any static host works; the settings are
 root `web`, build `npm run build`, output `dist`. `npm run build` and
 `npm run dev` first run `scripts/sync-data.mjs`, which copies
-`pipeline/data/scores.json`, `pipeline/data/groupings.json` and
-`pipeline/data/requests.json` into `web/src/data/` — so a fresh clone and a deploy
-always reflect the last crawl and queue export, without anyone remembering to run
-`build.sh`. If a pipeline file is absent (a deploy that ships only `web/`), the
-committed copy is kept.
+`pipeline/data/scores.json` and `pipeline/data/groupings.json` into
+`web/src/data/` — so a fresh clone and a deploy always reflect the last crawl,
+without anyone remembering to run `build.sh`. If a pipeline file is absent (a
+deploy that ships only `web/`), the committed copy is kept.
 
 - **Vercel:** two setups work, but the **dashboard must match the config file**
   you are relying on — Vercel's Project Settings override `vercel.json`:
@@ -272,13 +201,7 @@ committed copy is kept.
   redeploy. There is no repo change that can outvote a dashboard command.
 
   Set `SITE_URL` in the project's environment to the deployment origin.
-
-  The request queue (below) adds `web/api/course-request.js`, which only Vercel
-  picks up when the Root Directory is `web`. Rooted at the repository instead,
-  move that file to `api/course-request.js` — nothing else changes.
-- **Cloudflare Pages:** root `web`, build `npm run build`, output `dist`. The
-  static site works, but there is no Functions adapter, so the request button
-  reports the queue as unavailable.
+- **Cloudflare Pages:** root `web`, build `npm run build`, output `dist`.
 - **GitHub Pages:** a *project* site serves from `/starisk/`, so absolute links
   (`/learn/...`, `/logos/...`) would break. Use a custom domain, or set `base`
   and route internal links through `import.meta.env.BASE_URL` first.
@@ -295,64 +218,6 @@ committed copy is kept.
   `scores.json` honest.
 - `web/public/_headers` sets caching for Cloudflare Pages (ignored elsewhere).
 
-### Course requests
-
-The landing page's lookup runs in the browser. When it misses, the result offers
-**Request this course**, which `POST`s to `/api/course-request` — a Vercel Edge
-Function in `web/api/`, with the logic in `web/src/lib/course-requests.js`. It is
-the only server-side code in the project: it validates the name and writes it to
-Turso over the HTTP API, with no driver and no Node built-ins.
-
-The function lives under `web/`, so the Vercel project's **Root Directory must be
-`web`**, the same directory the static build uses. If the project is rooted at the
-repository instead, add `api/course-request.js` there with the same three lines,
-importing `../web/src/lib/course-requests.js`.
-
-Set three variables in the Vercel project (Production, Preview and Development):
-
-| Variable | Value |
-|---|---|
-| `TURSO_DATABASE_URL` | `libsql://<database>-<org>.turso.io` |
-| `TURSO_AUTH_TOKEN` | from `turso db tokens create <database>` |
-| `REQUEST_SALT` | any random string; visitor IPs are hashed with it |
-
-The function creates its own tables on first use:
-
-- `course_requests` — one row per request (`key` unique, plus `query` and `kind`),
-  with `requests` as the demand count and the first/last seen timestamps. This is
-  an inbox, not a workflow: the pipeline reads it and never writes to it.
-- `request_hits` — hashed visitor and window, which caps the pace at 6 requests
-  per visitor per hour and 400 per day site-wide.
-
-Read the inbox with:
-
-```sh
-turso db shell starisk \
-  "select key, requests from course_requests order by requests desc"
-```
-
-Validation is shared with the browser (`web/src/lib/requests.js`): Coursera course
-links, instructor profiles, program links and typed names, with a length cap,
-control-character stripping and a small unambiguous profanity list. The function
-re-runs every check, because the browser is not a security boundary. A link is
-stored as the key it produced (`learn/…`, `instructor/…`, `specializations/…`),
-not the URL it was pasted from, so tracking parameters never reach the table.
-
-A program already in `groupings.json` resolves to its page in the lookup; an
-unknown one can be requested and is seeded in `programs.json` for the next fetch.
-
-`astro dev` does not serve functions. `mise run web:dev:api` runs `vercel dev`
-instead, which serves the site and `/api/*` together; pull the variables first
-with `vercel env pull .env.local`. For offline work, `turso dev --db-file
-.turso/dev.db` exposes the same HTTP API on `127.0.0.1:8080`.
-
-Edge Functions receive their environment at build time, so changing the Turso
-token or the salt means a redeploy.
-
-On a static-only host (Cloudflare Pages, GitHub Pages) the button says the list is
-unavailable and everything else keeps working; wrapping the same
-`handleCourseRequest` in that host's function format is the only change needed.
-
 ### Layout
 
 ```
@@ -362,7 +227,7 @@ pipeline/      Python — crawler, scoring engine, calibration
                retired.json (slugs Coursera no longer serves),
                stats.json (what the last run did),
                groupings.json (derived program index, with each bundle's pooled rating),
-               programs.json (program seeds), requests.json (exported request queue)
+               programs.json (program seeds)
   tests/       unittest, zero installs
 web/           Astro + Svelte islands + Tailwind + daisyUI
   public/logos/  provider logos: tile/ and full/ marks, plus a lockup fallback

@@ -7,7 +7,7 @@ import { lastCrawl, lastCrawlLabel, scoredCourseCount } from '../lib/courses.js'
 interface Props {
   title?: string;
   description?: string;
-  /** Utility pages — a request landing, a redirect target — stay out of search. */
+  /** Utility pages stay out of search. */
   noindex?: boolean;
 }
 
@@ -71,7 +71,6 @@ const evidenceNav = [
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/atom+xml" title="Starisk — wanted" href="/feed.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Raster fallbacks: Safari has never supported SVG favicons, and a bookmark
          created by pasting a URL has no icon to inherit — the browser falls back
@@ -329,9 +328,7 @@ const evidenceNav = [
               Data
             </p>
             <ul class="space-y-1">
-              <li><a class="link link-hover" href="/wanted">Wanted</a></li>
               <li><a class="link link-hover" href="/bookmarklet">Bookmarklet</a></li>
-              <li><a class="link link-hover" href="/feed.xml">RSS</a></li>
               <li><a class="link link-hover" href="/data">Data</a></li>
               <li>
                 <a

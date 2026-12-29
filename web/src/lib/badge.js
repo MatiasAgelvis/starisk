@@ -18,14 +18,12 @@ const round = (value) => Math.round(value * 100) / 100;
 /**
  * @param {Record<string, any>} scores
  * @param {Record<string, any>} groupings
- * @param {{ rows?: { key?: string }[] } | null} [requests]
  * @returns {{
  *   courses: Record<string, { t: string, s: number, c?: number, n?: number, l?: 1 }>,
  *   programs: Record<string, { t: string, s: number, n: number, m: number }>,
- *   wanted: string[],
  * }}
  */
-export function buildBadge(scores, groupings, requests) {
+export function buildBadge(scores, groupings) {
   const courses = {};
 
   for (const [key, record] of Object.entries(scores)) {
@@ -56,13 +54,5 @@ export function buildBadge(scores, groupings, requests) {
     };
   }
 
-  const wanted = [
-    ...new Set(
-      (requests?.rows ?? [])
-        .map((row) => row?.key)
-        .filter((key) => typeof key === 'string' && key.length > 0),
-    ),
-  ];
-
-  return { courses, programs, wanted };
+  return { courses, programs };
 }
