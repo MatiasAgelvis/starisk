@@ -39,6 +39,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/french-revolution/reviews",
     "had_score": false
   },
+  "learn/full-digital-marketing-course-2026-seo-paid-ads-smm-gtm": {
+    "at": "2026-12-30T03:34:34.784347+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/full-digital-marketing-course-2026-seo-paid-ads-smm-gtm/reviews",
+    "had_score": false
+  },
   "learn/generating-and-testing-ideas": {
     "at": "2026-12-25T16:26:19.217903+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/generating-and-testing-ideas/reviews",
