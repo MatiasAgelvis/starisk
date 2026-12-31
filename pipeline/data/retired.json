@@ -74,6 +74,11 @@
     "reason": "HTTP 404 for https://www.coursera.org/learn/junos/reviews",
     "had_score": false
   },
+  "learn/learn-website-design-on-15-platforms-wix-to-shopify": {
+    "at": "2026-12-31T03:34:25.287107+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/learn-website-design-on-15-platforms-wix-to-shopify/reviews",
+    "had_score": false
+  },
   "learn/major-purchases-and-borrowing": {
     "at": "2026-12-20T15:26:20.902734+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/major-purchases-and-borrowing/reviews",
@@ -92,6 +97,16 @@
   "learn/middle-and-late-adulthood": {
     "at": "2026-12-25T16:26:19.217903+00:00",
     "reason": "HTTP 404 for https://www.coursera.org/learn/middle-and-late-adulthood/reviews",
+    "had_score": false
+  },
+  "learn/paid-advertising-across-9-social-media-platforms": {
+    "at": "2026-12-31T03:34:25.287107+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/paid-advertising-across-9-social-media-platforms/reviews",
+    "had_score": false
+  },
+  "learn/paid-advertising-course-google-meta-linkedin-more": {
+    "at": "2026-12-31T03:34:25.287107+00:00",
+    "reason": "HTTP 404 for https://www.coursera.org/learn/paid-advertising-course-google-meta-linkedin-more/reviews",
     "had_score": false
   },
   "learn/paragraphs": {
