@@ -22148,6 +22148,28 @@
       "5": 6
     }
   },
+  "specializations/claude-code-masterclass-agentic-coding-developers": {
+    "key": "specializations/claude-code-masterclass-agentic-coding-developers",
+    "type": "specialization",
+    "title": "Claude Code Masterclass: Agentic Coding for Developers",
+    "url": "https://www.coursera.org/specializations/claude-code-masterclass-agentic-coding-developers",
+    "courses": [
+      "learn/mastering-claude-code-from-setup-to-real-projects",
+      "learn/claude-code-harness-engineering-fundamentals",
+      "learn/mastering-spec-driven-development-with-ai-coding-agents"
+    ],
+    "provider": "SkillsBooster Academy",
+    "description": "You tried an AI coding agent, and the results were mixed. It writes code that does not fit your project, and you explain the same rules in every new session. It builds a feature you did not ask for. It says \"done\" while tests still fail, or it keeps going after the work is finished. In the end, you spend more time fixing its work than you saved.\n\nThis Specialization fixes these problems in four courses.\n\nIn Mastering Claude Code: From Setup to Real Projects, you learn how the tool works and use it for daily tasks, from new features and bug fixes to tests and code review. You write rules, memories and agent skills, so you stop explaining your project in every session.\n\nIn Claude Code: Harness Engineering Fundamentals, you build the setup around the agent. It gets your project rules and current library docs, hooks block dangerous commands, and automatic checks catch mistakes before the agent says it is done.\n\nIn Mastering Spec-Driven Development with AI Coding Agents, you write a spec before the agent writes code. With OpenSpec and Superpowers, you build, test and archive features, and keep the specs true as the code changes.\n\nIn Loop Engineering: Build AI Agents That Verify Their Own Work, you build a loop around Claude Code with stop conditions, saved state and human checkpoints, so it can work through a backlog on its own.\n\nBy the end, Claude Code follows your rules, builds what the spec says and stops only when the checks pass.",
+    "coursera": 4.3,
+    "ratings_total": 20,
+    "rating_counts": {
+      "1": 1,
+      "2": 4,
+      "3": 0,
+      "4": 0,
+      "5": 15
+    }
+  },
   "specializations/claves-genero": {
     "key": "specializations/claves-genero",
     "type": "specialization",
